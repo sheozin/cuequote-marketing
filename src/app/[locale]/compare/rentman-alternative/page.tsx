@@ -31,7 +31,7 @@ const PRICING_CHECKED = "August 2026";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
-  const title = "Rentman Alternative for AV Quoting | CueQuote";
+  const title = "Rentman Alternative for AV Quoting";
   const description =
     "Looking for a Rentman alternative? CueQuote is built for AV proposals and quoting, not warehouse operations. An honest comparison of what each one does well.";
   return {

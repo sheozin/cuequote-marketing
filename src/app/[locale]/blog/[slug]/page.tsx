@@ -154,9 +154,13 @@ export default async function BlogPostPage({
     ].slice(0, 5);
   }
 
-  // Related posts: same category, excluding current, max 3
+  // Related posts: same category, excluding current, max 3. The cornerstone
+  // comparison is pinned first in its category: it earns the most impressions
+  // on the site (Search Console, Oct-Nov 2026) but "newest 3" never showed it.
+  const CORNERSTONE = "best-av-proposal-software-2026";
   const relatedPosts = publishedPosts()
     .filter(p => p.category === post.category && p.slug !== slug)
+    .sort((a, b) => Number(b.slug === CORNERSTONE) - Number(a.slug === CORNERSTONE))
     .slice(0, 3);
 
   // Popular posts: latest 3 from different slugs

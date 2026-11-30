@@ -27,7 +27,8 @@ export async function generateMetadata({
   const { locale, slug } = await params
   const tutorial = getTutorialBySlug(slug, locale)
   if (!tutorial) return { title: 'Tutorial' }
-  const title = `${tutorial.title} — CueQuote Tutorials`
+  // The layout template appends " | CueQuote"; adding the brand here doubled it.
+  const title = tutorial.title
   const description = tutorial.description
   const localePath = locale === 'en' ? '' : `/${locale}`
   const pagePath = `/tutorials/${slug}`

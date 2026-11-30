@@ -453,6 +453,11 @@ export default async function ForAvCompaniesPage() {
           }}>
             {t("pricingLink")} <ArrowRight size={16} />
           </Link>
+          <p style={{ fontSize: 15, color: "#6b7280", marginTop: 20 }}>
+            <Link href="/blog/best-av-proposal-software-2026" style={{ color: "#059669", fontWeight: 600 }}>
+              {t("compareLink")}
+            </Link>
+          </p>
         </div>
       </section>
 
