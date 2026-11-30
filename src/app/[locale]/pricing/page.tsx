@@ -190,9 +190,9 @@ export default async function PricingPage() {
     { label: t("compTerms", { defaultValue: "Custom terms & T&C" }), free: true, starter: true, pro: true, business: true },
     { label: t("compMultiLang", { defaultValue: "Multi-language" }), free: true, starter: true, pro: true, business: true },
     { label: t("compCsvImport", { defaultValue: "CSV catalog import" }), free: true, starter: true, pro: true, business: true },
-    { label: t("compCrewPrepSheet", { defaultValue: "Crew prep sheet PDF" }), free: false, starter: true, pro: true, business: true },
+    { label: t("compCrewPrepSheet", { defaultValue: "Crew prep sheet PDF" }), free: true, starter: true, pro: true, business: true },
     { label: t("compLayoutDesigner", { defaultValue: "Event layout designer" }), free: false, starter: false, pro: true, business: true },
-    { label: t("compCostMargin", { defaultValue: "Cost & margin tracking" }), free: false, starter: false, pro: true, business: true },
+    { label: t("compCostMargin", { defaultValue: "Category margin targets & cost visibility" }), free: false, starter: false, pro: true, business: true },
     { cat: t("compTeamSupport", { defaultValue: "Team & Support" }) },
     { label: t("compTeamMembers", { defaultValue: "Team members" }), free: "1", starter: "1", pro: "5", business: "20" },
     { label: t("compClients", { defaultValue: "Client management" }), free: false, starter: true, pro: true, business: true },
@@ -410,7 +410,7 @@ export default async function PricingPage() {
             {t("enterpriseDesc")}
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 12, marginBottom: 32 }}>
-            {[t("enterpriseF1"), t("enterpriseF2"), t("enterpriseF3"), t("enterpriseF4"), t("enterpriseF5")].map((f) => (
+            {[t("enterpriseF1"), t("enterpriseF3"), t("enterpriseF4"), t("enterpriseF5")].map((f) => (
               <div key={f} style={{
                 display: "flex", alignItems: "center", gap: 6, fontSize: 14, color: "#cbd5e1",
                 background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)",
