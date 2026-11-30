@@ -1963,6 +1963,44 @@
         "- Have an owner or admin visit the Learned rules page regularly, so useful corrections become rules and one-off changes do not.",
         "Good automation cuts the retyping in a quote without removing the person who understands the job. CueQuote's catalog tools, AI generation, templates and learned rules are built around that split: the software handles the lookup and the first pass, and you decide what reaches the client."
       ]
+    },
+    "audio-video-proposal-software-loads-your-price-list": {
+      "title": "Audio Video Proposal Software That Loads Your Price List",
+      "excerpt": "Audio video proposal software should start from your own rates. CueQuote turns a price list spreadsheet, PDF or photo into a catalog you check first.",
+      "readTime": "5 min read",
+      "content": [
+        "Audio video proposal software only saves time once it knows what you charge. Until your rates are in it, every quote still means opening a spreadsheet, retyping descriptions and checking the arithmetic. CueQuote's price list upload deals with that first step: you give it the price list you already have, check a draft and confirm, and proposals then draw their lines and rates from that catalog. This article covers what to look for in that setup step, how the upload works, what to check before you confirm and how the catalog is used once it is loaded.",
+        "## What audio video proposal software needs from you",
+        "An AV proposal is mostly lines: an item, a short description, a quantity, the number of days and a rate, grouped by department such as audio, video, lighting, staging and crew. Software speeds this up by filling those lines in from a catalog, so the real setup work is getting your rate card into that catalog. Most companies keep it in a spreadsheet, an old PDF quote or a printed sheet, and retyping every item by hand is tedious enough that it often delays the switch to a new tool.",
+        "When you compare tools, a few questions about that setup step tell you more than a long feature list:",
+        "- Will it take your price list in the format you already have, including a PDF or a photo?",
+        "- Does it show you what it read before anything changes in your catalog?",
+        "- Are cost prices and margins kept away from people who should not see them?",
+        "- Does the same catalog feed every proposal, whether you build it line by line or have it generated?",
+        "## How the price list upload works in CueQuote",
+        "You upload your price list from the catalog page, or tick the option when you sign up. It can be a spreadsheet, a PDF, a Word file or a photo. CueQuote picks out every item with its category, unit and price and shows you the result as a draft to check.",
+        "Nothing reaches your catalog until you confirm. If an uploaded item has the same name as one already in your catalog, the upload updates that item's price, which makes the same upload useful later when you revise your rates. Editing the catalog does not change lines already on existing proposals, and the editor's Price Sync panel shows where a proposal's prices differ from the current catalog. Only owners, admins and sales members can change the catalog, so this is a job for one of them.",
+        "Once confirmed, each item sits in the catalog with its name, category, unit, description and default sell price, and you can add an optional cost price. People allowed to see costs also see the margin on each item.",
+        "[IMAGE:/blog/audio-video-proposal-software-loads-your-price-list-equipment-catalog.jpg|The CueQuote equipment catalog listing audio gear and labour items with their categories, units and day prices, ready to use on proposals.]",
+        "## What to check in the draft before you confirm",
+        "Reading a price list is the easy part. Deciding whether each line will make sense on a proposal is your call, and a few minutes spent here saves corrections on every quote that follows.",
+        "- Units and day rates. A CueQuote line total is quantity times unit price times days, so a day rate stays a day rate and a longer hire changes one number. If your old list mixes day, weekly and per-event prices, decide what each item's price means before you confirm.",
+        "- Categories. Proposals group lines by category, so the categories in the draft become the departments your client reads. Merge near duplicates such as Sound and Audio.",
+        "- Names. Clients see item names, and a later upload matches on them. Use a clear, consistent name such as Wireless handheld microphone rather than an internal stock code.",
+        "- Crew and services. Technicians, operators, transport and setup labour belong in the catalog too, or they will be missing when you quote quickly.",
+        "- Tax. Keep catalog prices net of VAT. The tax rate is applied on each proposal, and choosing a client sets it from your country and theirs.",
+        "- Packages. If your list sells bundles, such as a small PA package, decide whether to keep the bundle as one catalog item or list its parts. Bundles are quicker to quote, while separate parts are easier to adjust for each room.",
+        "The upload reads each item's price. To track margins, add cost prices to the items afterwards, either one at a time or through the CSV import, which carries cost and sell prices and is open to people allowed to see costs.",
+        "## How the catalog speeds up every proposal",
+        "With your rates loaded, Build from catalog and Generate with AI both use them. Build from catalog opens an empty proposal with your company's default terms, deposit and payment settings, and you add items from the catalog in each category. As you type a line name, matching catalog items appear, and picking one fills in its name, description, unit and price and links the line to that item.",
+        "Generate with AI works from an event description and, if you have one, the client's brief attached as a PDF, Word or Excel file or a photo. The AI is given your catalog with your prices and is instructed to use catalog items at their exact catalog price. It adds an item from outside the catalog only when nothing fits, marked as estimated, and those items are listed so someone allowed to change the catalog can add them with a category.",
+        "Either way, lines linked to catalog items carry their cost prices over for margin tracking, and every line stays editable in the proposal editor, including quantity, days, line discount and unit price.",
+        "[IMAGE:/blog/audio-video-proposal-software-loads-your-price-list-app-proposal-editor.jpg|A two-day conference proposal open in the editor, with equipment grouped by department and each line showing quantity, days and price.]",
+        "## If you have no price list yet",
+        "New AV companies can start from a catalog priced at CueQuote reference prices for their market, with equipment and crew adjusted separately. Each item is marked Reference price in the catalog and on proposal lines until you change it, and your client never sees the label. That lets you send a first proposal straight away and replace the reference prices with your own rates as you go.",
+        "## Test it with a job you have already quoted",
+        "The fairest test of any audio video proposal software is a quote you already know well. Upload your current price list, check the draft, then rebuild a recent proposal from the catalog and compare it with the original. Anyone can start free at cuequote.com, and that one rebuilt proposal will show you quickly whether your rates came through the way you expect."
+      ]
     }
   },
   "tutorials": {
