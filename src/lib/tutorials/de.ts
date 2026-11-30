@@ -1181,7 +1181,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Den Bereich vergeben',
-        content: 'Klicken Sie beim gewählten Lieferanten auf „Dieses Angebot vergeben“. Es wird zu einem Auftrag zu seinen Preisen, nur für die Positionen, die er kalkuliert hat, und beim Angebot steht „Wurde zum Auftrag“. Aufträge werden im selben Tab aufgelistet. An den Lieferanten geht ein Auftrag über „Arbeit vergeben“: Wählen Sie den Lieferanten und unter „Abschnitt vergeben“ den Bereich, und er erhält einen Link, auf dem er den Auftrag annimmt oder ablehnt. Der Link zeigt Leistungsumfang, Termine, Angaben zum Veranstaltungsort und seinen Preis, nie Ihren Kunden.',
+        content: 'Klicken Sie beim gewählten Lieferanten auf „Dieses Angebot vergeben“. Es wird zu einem Auftrag zu seinen Preisen, nur für die Positionen, die er kalkuliert hat, und beim Angebot steht „Wurde zum Auftrag“. Aufträge werden im selben Tab aufgelistet. Der neue Auftrag steht zunächst auf „Nicht gesendet“: Klicken Sie bei ihm auf „Senden“. CueQuote prüft zuerst die Unterlagen des Lieferanten; fehlt etwas, können Sie mit Begründung trotzdem senden oder den Lieferanten darum bitten. Der Lieferant erhält einen Link, per E-Mail, wenn eine Adresse hinterlegt ist, auf dem er den Auftrag annimmt oder ablehnt. Der Link zeigt Leistungsumfang, Termine, Angaben zum Veranstaltungsort und seinen Preis, nie Ihren Kunden.',
       },
       {
         title: 'Per E-Mail erhaltene Angebote erfassen',
@@ -1376,6 +1376,52 @@ export const TUTORIALS_DE: Tutorial[] = [
         title: 'Pr\u00fcfen Sie markierte Preise und L\u00fccken im Leistungsumfang',
         content: 'Dasselbe Panel meldet zwei weitere Dinge. Eine Preispr\u00fcfung vergleicht jede Position mit dem, was dieser Posten in der Region Ihrer Veranstaltung \u00fcblicherweise kostet, wobei Ger\u00e4te- und Crew-S\u00e4tze getrennt bewertet werden \u2014 so f\u00e4llt ein als Stundensatz eingetragener Tagessatz sofort auf. Eine Umfangsliste zeigt alles, was Ihr angeh\u00e4ngtes Briefing verlangt hat und der Plan noch nicht abdeckt \u2014 Catering, Genehmigungen, Fotografie, G\u00e4stetransport \u2014 und jeder Eintrag verschwindet, sobald Sie die passende Position erg\u00e4nzen.',
         tip: 'Die Preisspannen sind bewusst weit. Sie fangen eine fehlende Null ab, nicht 15% Meinungsverschiedenheit \u2014 lesen Sie eine Markierung als \u201enochmal ansehen\u201c, nicht als \u201edas ist falsch\u201c.',
+      },
+    ],
+  },
+  {
+    slug: 'planner-budget-tracking',
+    title: 'Budget verfolgen: Zeitplan, beauftragt und bezahlt',
+    description: 'Behalten Sie den Ablauf des Veranstaltungstags beim Budget, verknüpfen Sie Angebote von Dienstleistern damit, erfassen Sie Zahlungen und sehen Sie, was sich seit der Annahme geändert hat.',
+    duration: '5 min',
+    difficulty: 'intermediate',
+    category: 'Planner',
+    mode: 'planner',
+    videoUrl: '',
+    whatYouLearn: [
+      'Den Veranstaltungszeitplan bearbeiten und festlegen, ob er im PDF und auf der Freigabeseite erscheint',
+      'Geplant, Beauftragt, Bezahlt und Verbleibend im Tab Plan lesen',
+      'Unter Erhaltene Angebote erfasste Angebote mit einem Budget und Bereich verknüpfen',
+      'Ein Angebot oder einen Auftrag als bezahlt markieren',
+      'Das Budget heute mit der angenommenen Fassung vergleichen',
+    ],
+    steps: [
+      {
+        title: 'Zeitplan und Team beim Budget behalten',
+        content: 'Öffnen Sie ein gespeichertes Planer-Budget. Im Tab Plan behält das Planer-Panel den Veranstaltungszeitplan und das Empfohlene Team aus dem KI-Plan. Klicken Sie auf Zeitplan bearbeiten, um Zeilen zu ändern, hinzuzufügen oder zu entfernen; jede Änderung wird beim Verlassen des Feldes gespeichert. Mit Im PDF und auf der Freigabeseite zeigen sieht auch die freigebende Person den Zeitplan; ohne Haken bleibt er bei Ihnen.',
+        tip: 'Das Empfohlene Team ist mit Nur für dich sichtbar markiert und erscheint nie im PDF oder auf der Freigabeseite.',
+      },
+      {
+        title: 'Die vier Zahlen lesen',
+        content: 'Der Budget-Tracker im selben Panel zeigt Geplant, die Summe der Planpositionen ohne optionale; Beauftragt, was Sie mit Dienstleistern vereinbart haben; Bezahlt, was Sie als bezahlt markiert haben; und Verbleibend, Ihr Zielbudget abzüglich des Beauftragten.',
+        tip: 'Verbleibend erscheint nur, wenn das Budget einen Zielbetrag hat. Bei einem Budget ohne Location verringern Location-Aufträge den Wert nicht.',
+      },
+      {
+        title: 'Unter Erhaltene Angebote erfasste Angebote verknüpfen',
+        content: 'Klicken Sie unter Erhaltene Angebote auf Angebot hinzufügen oder bearbeiten Sie ein Angebot. Wählen Sie unter Budget das Planer-Budget, zu dem es gehört, und auf Wunsch einen Bereich wie Catering. Sobald der Status Angenommen ist, zählt der Betrag in diesem Budget als beauftragt, und der Budgetname steht unter dem Angebotstitel.',
+      },
+      {
+        title: 'Aufträge zählen als beauftragt',
+        content: 'Aufträge im Tab Lieferanten des Budgets, auch einer, der beim Vergeben eines Lieferantenangebots entsteht, zählen in ihrem Bereich als beauftragt, sofern sie nicht abgelehnt oder storniert sind. Ein Auftrag, dessen Kosten Sie nicht sehen dürfen, wird ohne Betrag gezählt, und der Tracker nennt deren Anzahl.',
+      },
+      {
+        title: 'Zahlungen erfassen',
+        content: 'Öffnen Sie die beauftragten Positionen. Jede ist als Erfasstes Angebot oder Auftrag gekennzeichnet. Klicken Sie auf Als bezahlt markieren, geben Sie den bezahlten Betrag und das Zahlungsdatum ein und speichern Sie. Zahlung bearbeiten ändert sie, Nicht bezahlt entfernt sie.',
+        tip: 'Beträge in einer anderen Währung als das Budget werden nie umgerechnet. Sie fließen in keine Zahl ein und werden unter dem Tracker aufgeführt.',
+      },
+      {
+        title: 'Mit dem angenommenen Budget vergleichen',
+        content: 'Wenn das Budget angenommen wird, speichert CueQuote eine Kopie der Gesamtsumme und der Bereichssummen. Der Tracker zeigt dann den freigegebenen Betrag und das Datum neben der heutigen geplanten Summe mit der Differenz, und die Tabelle Nach Bereich erhält eine Spalte Freigegeben, damit Sie sehen, welcher Bereich sich verändert hat.',
       },
     ],
   },

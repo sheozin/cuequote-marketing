@@ -482,6 +482,20 @@
     "api": "API & integrations"
   },
   "posts": {
+    "cuequote-v179-whats-new": {
+      "title": "CueQuote 1.79: Track Your Event Budget From Plan to Payment",
+      "excerpt": "Planner budgets now track committed and paid spend, keep the event-day timeline and read like budgets. Plus work orders you can send and a comparison you can share.",
+      "readTime": "4 min read",
+      "content": [
+        "Version 1.79 is mostly for event planners. A budget plan used to stop changing the moment it was saved: the timeline disappeared from view, and spending was tracked somewhere else. Now the budget keeps working from the first plan to the last payment.",
+        "[IMAGE:/blog/cuequote-v1-79-planner-budget-tracking.jpg|CueQuote 1.79: committed and paid budget tracking, approved budget comparison, event timeline, budget wording, sendable work orders and comparison export]",
+        "Track committed and paid spend. On the Plan tab, a budget now shows four figures: Planned, Committed, Paid and Remaining, with a table by section. Quotes you log on the Quotes page count as committed once they are accepted and linked to the budget and a section, and so do the budget's work orders. Mark each one paid with the amount and the date. Money in another currency is listed separately and never converted.",
+        "See what changed since approval. When a budget is accepted, CueQuote keeps a copy of its total and section totals. The tracker then shows the approved amount and date next to the total now, with the difference, so a section that has grown is easy to spot.",
+        "Keep the timeline and crew. The event-day timeline and recommended crew roles from the AI plan now stay on the Plan tab after you save. Edit, add or remove timeline rows, and choose whether the timeline appears on the PDF and share page. Recommended crew is only visible to you.",
+        "Budgets that read like budgets. New planner budgets no longer start with AV company defaults such as a deposit or equipment terms, and the share page, PDF and client emails talk about a budget plan rather than a proposal.",
+        "Also in 1.79: the work order created when you award a supplier quote can now be sent with Send, after the usual document check. On the proposal comparison page, Share copies the link and Export downloads a CSV, and the Summary panel explains how its value score is weighted. Recurring proposals with auto-send switched on are now emailed to the client automatically."
+      ]
+    },
     "cuequote-v160-whats-new": {
       "title": "CueQuote 1.60: Badge Layouts and a Print File",
       "excerpt": "Choose how your crew badges look, in your own colours, and download a print file your print house can use as it is.",
@@ -2420,7 +2434,7 @@
       "step1": "Open the budget, go to the Suppliers tab and click \"Get quotes\". Tick the vendors, choose a section and the lines to price, set \"Price needed by\" and click \"Send request\". Quantities and dates go out; your prices and your client's name do not",
       "step2": "Each vendor opens their link, enters a unit price per line, can mark a line they cannot supply, adds notes and a lead time and submits. They can revise until you award the job, or decline with a reason",
       "step3": "In the Suppliers tab, the Quotes list marks the lowest total and shows each vendor's prices line by line, and the \"Side by side\" table highlights the lowest price on each line. A dash means that vendor cannot supply the line",
-      "step4": "Click \"Award this quote\" to turn it into a work order at the vendor's prices. A work order goes to the vendor from \"Sub work out\", and they accept or decline it on a link that never shows your client",
+      "step4": "Click \"Award this quote\" to turn it into a work order at the vendor's prices. It starts as Not sent: click Send on it, CueQuote checks the vendor's documents and emails the link, and the vendor accepts or declines it on a link that never shows your client",
       "tip": "Quotes that arrive by email go on the Quotes page with \"Add Quote\": title, vendor, amount, currency, date received, a link to the file and notes. On app.cuequote.com/compare the Summary uses a fixed formula: price 40%, scope 35% and payment terms 25%"
     },
     "marketRateBudgets": {
@@ -2633,6 +2647,18 @@
       "step5": "Click Print file under Badge categories, or on a job or crew event, read the checks and download the PDF",
       "step6": "Send the PDF to your print house and ask for a printed proof before the full run",
       "tip": "Ask your designer for the CMYK values of each category colour. Without them the screen colour is converted, and the printed colour will differ from what you see."
+    },
+    "plannerBudgetTracking": {
+      "title": "Tracking committed and paid spend on a budget",
+      "content1": "A saved planner budget keeps track of what happens after the plan. On the Plan tab, the budget tracker shows Planned (the plan's own lines, without optional ones), Committed (accepted quotes linked to the budget, plus its work orders), Paid (what you have marked paid) and Remaining (your target budget minus what is committed), with a table by section.",
+      "content2": "When the budget is accepted, CueQuote keeps a copy of its total and section totals, so the tracker can show the approved amount next to the total now, with the difference. The event-day timeline and recommended crew roles from the AI plan also stay on the Plan tab: the timeline can be edited and shown on the PDF and share page, and the crew roles are visible only to you. Amounts in a different currency from the budget are never converted; they are listed separately.",
+      "step1": "Open a saved planner budget and find the budget tracker in the panel on the Plan tab",
+      "step2": "On the Quotes page, add or edit a quote and choose its budget and section under Budget",
+      "step3": "Set the quote status to Accepted so it counts as committed; work orders on the Suppliers tab count unless they are declined or cancelled",
+      "step4": "Open Committed items, click Mark paid and enter the amount paid and the date",
+      "step5": "Read the By section table for planned, committed and paid per section, plus approved once the budget has been accepted",
+      "step6": "Click Edit timeline to adjust the event-day schedule, and tick Show on PDF and share page if your approver should see it",
+      "tip": "Remaining appears only when the budget has a target amount. Give every linked quote a section, otherwise it counts in the total only."
     }
   },
   "changelog": {

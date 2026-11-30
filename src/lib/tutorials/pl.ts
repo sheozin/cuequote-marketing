@@ -1139,7 +1139,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Przyznaj sekcję',
-        content: 'Kliknij „Przyznaj tę ofertę” przy wybranym dostawcy. Oferta staje się zleceniem po jego cenach, tylko dla pozycji, które wycenił, a przy wycenie pojawia się „Zamieniono na zlecenie”. Zlecenia są widoczne w tej samej zakładce. Zlecenie trafia do dostawcy przez „Zleć podwykonawcy”: wybierz dostawcę i sekcję w polu „Przyznaj sekcję”, a dostawca dostanie link, na którym je zaakceptuje lub odrzuci. Link pokazuje zakres, daty, informacje o miejscu i jego cenę, nigdy Twojego klienta.',
+        content: 'Kliknij „Przyznaj tę ofertę” przy wybranym dostawcy. Oferta staje się zleceniem po jego cenach, tylko dla pozycji, które wycenił, a przy wycenie pojawia się „Zamieniono na zlecenie”. Zlecenia są widoczne w tej samej zakładce. Nowe zlecenie ma status „Niewysłane”: kliknij przy nim „Wyślij”. CueQuote najpierw sprawdza dokumenty dostawcy, a jeśli czegoś brakuje, możesz wysłać mimo to, podając powód, albo poprosić dostawcę o brakujący dokument. Dostawca dostaje link, e-mailem, jeśli ma adres, na którym akceptuje lub odrzuca zlecenie. Link pokazuje zakres, daty, informacje o miejscu i jego cenę, nigdy Twojego klienta.',
       },
       {
         title: 'Zapisuj oferty otrzymane e-mailem',
@@ -1333,6 +1333,52 @@ export const TUTORIALS_PL: Tutorial[] = [
         title: 'Sprawd\u017a oznaczone ceny i luki w zakresie',
         content: 'Ten sam panel zwraca uwag\u0119 na dwie rzeczy. Kontrola cen por\u00f3wnuje ka\u017cd\u0105 pozycj\u0119 z tym, ile zwykle kosztuje w regionie Twojego wydarzenia, oceniaj\u0105c osobno stawki sprz\u0119tu i ekipy \u2014 dzi\u0119ki temu stawka dzienna wpisana jako godzinowa od razu si\u0119 wyr\u00f3\u017cnia. Lista zakresu pokazuje wszystko, o co prosi\u0142 za\u0142\u0105czony brief, a czego plan jeszcze nie obejmuje \u2014 catering, pozwolenia, fotografi\u0119, transport go\u015bci \u2014 i ka\u017cdy wpis znika, gdy dodasz pozycj\u0119, kt\u00f3ra go wype\u0142nia.',
         tip: 'Widelki cenowe s\u0105 celowo szerokie. Wy\u0142apuj\u0105 brakuj\u0105ce zero, a nie 15% r\u00f3\u017cnicy zda\u0144 \u2014 czytaj ostrze\u017cenie jako \u201esprawd\u017a jeszcze raz\u201d, nie \u201eto jest b\u0142\u0105d\u201d.',
+      },
+    ],
+  },
+  {
+    slug: 'planner-budget-tracking',
+    title: 'Śledzenie budżetu: harmonogram, zakontraktowane i zapłacone',
+    description: 'Zachowaj harmonogram dnia wydarzenia w budżecie, powiąż z nim oferty dostawców, oznaczaj płatności i sprawdzaj, co zmieniło się od akceptacji.',
+    duration: '5 min',
+    difficulty: 'intermediate',
+    category: 'Planner',
+    mode: 'planner',
+    videoUrl: '',
+    whatYouLearn: [
+      'Edycja harmonogramu dnia wydarzenia i wybór, czy trafia do PDF i na stronę udostępnienia',
+      'Odczyt wartości Planowane, Zakontraktowane, Zapłacone i Pozostało w zakładce Plan',
+      'Powiązanie ofert zapisanych w Otrzymanych ofertach z budżetem i sekcją',
+      'Oznaczanie oferty lub zlecenia jako zapłaconego',
+      'Porównanie obecnego budżetu z wersją zaakceptowaną',
+    ],
+    steps: [
+      {
+        title: 'Zachowaj harmonogram i ekipę w budżecie',
+        content: 'Otwórz zapisany budżet w trybie Planera. W zakładce Plan panel planera zachowuje Harmonogram wydarzenia i Zalecaną ekipę z planu AI. Kliknij Edytuj harmonogram, aby zmienić, dodać lub usunąć wiersze; każda zmiana zapisuje się po opuszczeniu pola. Zaznacz Pokaż w PDF i na stronie udostępnienia, aby harmonogram zobaczyła osoba zatwierdzająca, albo odznacz, aby został tylko dla Ciebie.',
+        tip: 'Zalecana ekipa jest oznaczona jako Widoczne tylko dla Ciebie. Nigdy nie pojawia się w PDF ani na stronie udostępnienia.',
+      },
+      {
+        title: 'Odczytaj cztery wartości',
+        content: 'Tracker budżetu w tym samym panelu pokazuje: Planowane, czyli sumę pozycji planu bez opcjonalnych; Zakontraktowane, czyli to, na co umówiłeś się z dostawcami; Zapłacone, czyli to, co oznaczyłeś jako zapłacone; oraz Pozostało, czyli budżet docelowy minus kwota zakontraktowana.',
+        tip: 'Pozostało pojawia się tylko wtedy, gdy budżet ma kwotę docelową. W budżecie bez miejsca wydarzenia zobowiązania za miejsce jej nie zmniejszają.',
+      },
+      {
+        title: 'Powiąż oferty zapisane w Otrzymanych ofertach',
+        content: 'Na stronie Otrzymane oferty kliknij Dodaj ofertę albo edytuj istniejącą. W polu Budżet wybierz budżet, do którego należy, i opcjonalnie sekcję, na przykład Catering. Gdy oferta ma status Zaakceptowana, jej kwota liczy się jako zakontraktowana w tym budżecie, a nazwa budżetu pojawia się pod tytułem oferty.',
+      },
+      {
+        title: 'Zlecenia liczą się jako zakontraktowane',
+        content: 'Zlecenia w zakładce Dostawcy budżetu, także to utworzone po przyznaniu oferty dostawcy, liczą się jako zakontraktowane w swojej sekcji, chyba że zostały odrzucone lub anulowane. Zlecenie, którego kosztu nie możesz widzieć, jest liczone bez kwoty, a tracker podaje, ile takich jest.',
+      },
+      {
+        title: 'Oznacz, co zapłaciłeś',
+        content: 'Otwórz listę zakontraktowanych pozycji. Każda jest oznaczona jako Zapisana oferta lub Zlecenie. Kliknij Oznacz jako zapłacone, wpisz zapłaconą kwotę i datę płatności, i zapisz. Edytuj płatność ją zmienia, a Niezapłacone ją usuwa.',
+        tip: 'Kwoty w innej walucie niż budżet nigdy nie są przeliczane. Nie wchodzą do żadnej wartości i są wymienione pod trackerem.',
+      },
+      {
+        title: 'Porównaj z zaakceptowanym budżetem',
+        content: 'Gdy budżet zostanie zaakceptowany, CueQuote zapisuje kopię jego sumy i sum sekcji. Tracker pokazuje wtedy zatwierdzoną kwotę i datę obok obecnej sumy planowanej, wraz z różnicą, a tabela Według sekcji dostaje kolumnę Zatwierdzone, więc widać, która sekcja się zmieniła.',
       },
     ],
   },

@@ -482,6 +482,20 @@
     "api": "API et intégrations"
   },
   "posts": {
+    "cuequote-v179-whats-new": {
+      "title": "CueQuote 1.79 : suivez le budget de votre événement du plan au paiement",
+      "excerpt": "Les budgets planificateur suivent désormais les montants engagés et payés, gardent le déroulé du jour J et se lisent comme des budgets. Plus des bons de commande à envoyer et une comparaison à partager.",
+      "readTime": "4 min de lecture",
+      "content": [
+        "La version 1.79 s'adresse surtout aux organisateurs d'événements. Un plan budgétaire cessait d'évoluer dès qu'il était enregistré : le déroulé disparaissait de la vue et les dépenses se suivaient ailleurs. Désormais, le budget travaille du premier plan au dernier paiement.",
+        "[IMAGE:/blog/cuequote-v1-79-planner-budget-tracking.jpg|CueQuote 1.79 : suivi des montants engagés et payés, comparaison avec le budget approuvé, déroulé de l'événement, vocabulaire budgétaire, envoi des bons de commande et export de la comparaison]",
+        "Suivez l'engagé et le payé. Dans l'onglet Plan, un budget affiche maintenant quatre chiffres : Prévu, Engagé, Payé et Restant, avec un tableau par section. Les devis saisis dans Devis reçus comptent comme engagés une fois acceptés et liés au budget et à une section, tout comme les bons de commande du budget. Marquez chacun comme payé avec le montant et la date. Les montants dans une autre devise sont listés à part et jamais convertis.",
+        "Voyez ce qui a changé depuis l'approbation. Quand un budget est accepté, CueQuote garde une copie de son total et des totaux par section. Le suivi affiche alors le montant approuvé et sa date à côté du total actuel, avec l'écart, pour repérer facilement une section qui a augmenté.",
+        "Gardez le déroulé et l'équipe. Le déroulé du jour J et les rôles d'équipe recommandés par le plan IA restent désormais dans l'onglet Plan après l'enregistrement. Modifiez, ajoutez ou supprimez des lignes du déroulé, et choisissez s'il apparaît dans le PDF et sur la page de partage. L'équipe recommandée n'est visible que par vous.",
+        "Des budgets qui se lisent comme des budgets. Les nouveaux budgets planificateur ne démarrent plus avec les réglages par défaut d'une société AV, comme un acompte ou des conditions sur le matériel, et la page de partage, le PDF et les e-mails au client parlent d'un plan budgétaire plutôt que d'une proposition.",
+        "Aussi dans la 1.79 : le bon de commande créé quand vous attribuez un devis fournisseur peut maintenant être envoyé avec Envoyer, après la vérification habituelle des documents. Sur la page de comparaison des propositions, Partager copie le lien et Exporter télécharge un fichier CSV, et le panneau Résumé explique comment le score de valeur est pondéré. Les propositions récurrentes avec envoi automatique activé partent maintenant automatiquement par e-mail au client."
+      ]
+    },
     "cuequote-v160-whats-new": {
       "title": "CueQuote 1.60 : badges et fichier d'impression",
       "excerpt": "Choisissez l'apparence de vos badges d'équipe, à vos couleurs, et téléchargez un fichier que votre imprimeur peut utiliser tel quel.",
@@ -2389,7 +2403,7 @@
       "step1": "Ouvrez le budget, allez dans l'onglet Prestataires et cliquez sur « Demander des devis ». Cochez les fournisseurs, choisissez une section et les lignes à chiffrer, indiquez « Prix attendu pour le » et cliquez sur « Envoyer la demande ». Les quantités et les dates partent, pas vos prix ni le nom de votre client",
       "step2": "Chaque fournisseur ouvre son lien, saisit un prix unitaire par ligne, peut signaler une ligne qu'il ne peut pas fournir, ajoute des notes et un délai, puis envoie. Il peut modifier jusqu'à l'attribution ou refuser en indiquant une raison",
       "step3": "Dans l'onglet Prestataires, la liste Devis signale le total le plus bas et montre les prix de chaque fournisseur ligne par ligne, et le tableau « Côte à côte » met en évidence le prix le plus bas de chaque ligne. Un tiret signifie que le fournisseur ne peut pas fournir la ligne",
-      "step4": "Cliquez sur « Attribuer ce devis » pour en faire un ordre de travail aux prix du fournisseur. Un ordre de travail part vers le fournisseur depuis « Sous-traiter », et il l'accepte ou le refuse sur un lien qui ne montre jamais votre client",
+      "step4": "Cliquez sur « Attribuer ce devis » pour en faire un ordre de travail aux prix du fournisseur. Il est d'abord Non envoyé : cliquez sur Envoyer, CueQuote vérifie les documents du fournisseur et envoie le lien, et le fournisseur l'accepte ou le refuse sur un lien qui ne montre jamais votre client",
       "tip": "Les devis reçus par e-mail s'ajoutent sur la page Devis reçus avec « Ajouter un devis » : titre, fournisseur, montant, devise, date de réception, lien vers le fichier et notes. Sur app.cuequote.com/compare, le Résumé utilise une formule fixe : prix 40 %, périmètre 35 % et conditions de paiement 25 %"
     },
     "marketRateBudgets": {
@@ -2602,6 +2616,18 @@
       "step5": "Cliquez sur Fichier d'impression sous Catégories de badge, ou dans un dossier ou un événement d'équipe, lisez les vérifications et téléchargez le PDF",
       "step6": "Envoyez le PDF à votre imprimeur et demandez une épreuve imprimée avant le tirage complet",
       "tip": "Demandez à votre graphiste les valeurs CMJN de chaque couleur de catégorie. Sans elles, la couleur écran est convertie et la couleur imprimée différera de ce que vous voyez."
+    },
+    "plannerBudgetTracking": {
+      "title": "Suivre les montants engagés et payés d'un budget",
+      "content1": "Un budget planificateur enregistré suit ce qui se passe après le plan. Dans l'onglet Plan, le suivi du budget affiche Prévu (les lignes du plan hors options), Engagé (les devis acceptés liés au budget, plus ses bons de commande), Payé (ce que vous avez marqué comme payé) et Restant (votre budget cible moins le montant engagé), avec un tableau par section.",
+      "content2": "Quand le budget est accepté, CueQuote garde une copie de son total et des totaux par section, pour afficher le montant approuvé à côté du total actuel, avec l'écart. Le déroulé du jour J et les rôles d'équipe recommandés par le plan IA restent aussi dans l'onglet Plan : le déroulé peut être modifié et affiché dans le PDF et sur la page de partage, les rôles d'équipe ne sont visibles que par vous. Les montants dans une autre devise que celle du budget ne sont jamais convertis ; ils sont listés à part.",
+      "step1": "Ouvrez un budget planificateur enregistré ; le suivi du budget se trouve dans le panneau de l'onglet Plan",
+      "step2": "Dans Devis reçus, ajoutez ou modifiez un devis et choisissez son budget et sa section sous Budget",
+      "step3": "Passez le statut du devis à Accepté pour qu'il compte comme engagé ; les bons de commande de l'onglet Fournisseurs comptent sauf s'ils sont refusés ou annulés",
+      "step4": "Ouvrez les éléments engagés, cliquez sur Marquer payé et saisissez le montant payé et la date",
+      "step5": "Lisez le tableau Par section : prévu, engagé et payé par section, et approuvé une fois le budget accepté",
+      "step6": "Cliquez sur Modifier le déroulé pour ajuster le programme du jour J, et cochez Afficher dans le PDF et sur la page de partage si la personne qui valide doit le voir",
+      "tip": "Restant n'apparaît que si le budget a un montant cible. Donnez une section à chaque devis lié, sinon il ne compte que dans le total."
     }
   },
   "changelog": {

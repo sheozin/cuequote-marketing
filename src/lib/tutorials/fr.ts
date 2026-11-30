@@ -1181,7 +1181,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Attribuer la section',
-        content: 'Cliquez sur « Attribuer ce devis » chez le fournisseur choisi. Le devis devient un ordre de travail à ses prix, limité aux lignes qu\'il a chiffrées, et affiche « Devenu un ordre de travail ». Les ordres de travail sont listés dans le même onglet. Un ordre de travail part vers un fournisseur depuis « Sous-traiter » : choisissez le fournisseur et la section sous « Attribuer une section », et il reçoit un lien pour l\'accepter ou le refuser. Ce lien montre le périmètre, les dates, les informations sur le site et son prix, jamais votre client.',
+        content: 'Cliquez sur « Attribuer ce devis » chez le fournisseur choisi. Le devis devient un ordre de travail à ses prix, limité aux lignes qu\'il a chiffrées, et affiche « Devenu un ordre de travail ». Les ordres de travail sont listés dans le même onglet. Le nouvel ordre de travail est d\'abord « Non envoyé » : cliquez sur « Envoyer ». CueQuote vérifie d\'abord les documents du fournisseur ; s\'il manque quelque chose, vous pouvez envoyer quand même en indiquant un motif ou demander le document au fournisseur. Le fournisseur reçoit un lien, par e-mail s\'il a une adresse, pour accepter ou refuser l\'ordre. Ce lien montre le périmètre, les dates, les informations sur le site et son prix, jamais votre client.',
       },
       {
         title: 'Enregistrer les devis reçus par e-mail',
@@ -1376,6 +1376,52 @@ export const TUTORIALS_FR: Tutorial[] = [
         title: 'V\u00e9rifiez les prix signal\u00e9s et les manques de p\u00e9rim\u00e8tre',
         content: 'Le m\u00eame panneau signale deux autres choses. Une v\u00e9rification des prix compare chaque ligne \u00e0 ce que cet \u00e9l\u00e9ment co\u00fbte habituellement dans la r\u00e9gion de votre \u00e9v\u00e9nement, en jugeant s\u00e9par\u00e9ment les tarifs mat\u00e9riel et les tarifs \u00e9quipe \u2014 un tarif journalier saisi comme horaire saute alors aux yeux. Une liste de p\u00e9rim\u00e8tre montre tout ce que votre brief joint demandait et que le plan ne couvre pas encore \u2014 traiteur, autorisations, photographie, transport des invit\u00e9s \u2014 et chaque entr\u00e9e dispara\u00eet d\u00e8s que vous ajoutez la ligne qui la comble.',
         tip: 'Les fourchettes de prix sont volontairement larges. Elles attrapent un z\u00e9ro manquant, pas 15% de divergence d\'opinion \u2014 lisez un signalement comme \u00ab\u00a0\u00e0 rev\u00e9rifier\u00a0\u00bb, pas \u00ab\u00a0c\'est faux\u00a0\u00bb.',
+      },
+    ],
+  },
+  {
+    slug: 'planner-budget-tracking',
+    title: 'Suivre votre budget : déroulé, engagé et payé',
+    description: 'Gardez le déroulé du jour J avec votre budget, liez-y les devis des prestataires, notez ce que vous avez payé et voyez ce qui a changé depuis son acceptation.',
+    duration: '5 min',
+    difficulty: 'intermediate',
+    category: 'Planner',
+    mode: 'planner',
+    videoUrl: '',
+    whatYouLearn: [
+      'Modifier le déroulé du jour J et choisir s\'il figure dans le PDF et sur la page de partage',
+      'Lire Prévu, Engagé, Payé et Restant dans l\'onglet Plan',
+      'Lier les devis saisis dans Devis reçus à un budget et une section',
+      'Marquer un devis ou un bon de commande comme payé',
+      'Comparer le budget actuel avec la version acceptée',
+    ],
+    steps: [
+      {
+        title: 'Garder le déroulé et l\'équipe avec le budget',
+        content: 'Ouvrez un budget planificateur enregistré. Dans l\'onglet Plan, le panneau du planificateur conserve la Chronologie de l\'événement et l\'Équipe recommandée issues du plan IA. Cliquez sur Modifier le déroulé pour modifier, ajouter ou supprimer des lignes ; chaque modification est enregistrée quand vous quittez le champ. Cochez Afficher dans le PDF et sur la page de partage pour que la personne qui valide voie le déroulé, ou décochez pour le garder pour vous.',
+        tip: 'L\'Équipe recommandée porte la mention Visible par vous seul. Elle n\'apparaît jamais dans le PDF ni sur la page de partage.',
+      },
+      {
+        title: 'Lire les quatre chiffres',
+        content: 'Le suivi du budget, dans le même panneau, affiche Prévu, le total des lignes du plan hors options ; Engagé, ce que vous avez conclu avec des prestataires ; Payé, ce que vous avez marqué comme payé ; et Restant, votre budget cible moins le montant engagé.',
+        tip: 'Restant n\'apparaît que si le budget a un montant cible. Pour un budget hors lieu, les engagements liés au lieu ne le réduisent pas.',
+      },
+      {
+        title: 'Lier les devis saisis dans Devis reçus',
+        content: 'Dans Devis reçus, cliquez sur Ajouter un devis ou modifiez un devis. Sous Budget, choisissez le budget concerné et, si vous le souhaitez, une section comme Traiteur. Dès que le statut du devis est Accepté, son montant compte comme engagé dans ce budget, et le nom du budget s\'affiche sous le titre du devis.',
+      },
+      {
+        title: 'Les bons de commande comptent comme engagés',
+        content: 'Les bons de commande de l\'onglet Fournisseurs du budget, y compris celui créé quand vous attribuez un devis fournisseur, comptent comme engagés dans leur section, sauf s\'ils sont refusés ou annulés. Un bon de commande dont vous ne pouvez pas voir le coût est compté sans montant, et le suivi indique combien il y en a.',
+      },
+      {
+        title: 'Noter ce que vous avez payé',
+        content: 'Ouvrez les éléments engagés. Chacun est marqué Devis enregistré ou Bon de commande. Cliquez sur Marquer payé, saisissez le montant payé et la date de paiement, puis enregistrez. Modifier le paiement le change, Non payé le supprime.',
+        tip: 'Les montants dans une autre devise que celle du budget ne sont jamais convertis. Ils sont exclus de tous les chiffres et listés sous le suivi.',
+      },
+      {
+        title: 'Comparer avec le budget accepté',
+        content: 'Quand le budget est accepté, CueQuote garde une copie de son total et des totaux par section. Le suivi affiche alors le montant approuvé et sa date à côté du total prévu actuel, avec l\'écart, et le tableau Par section gagne une colonne Approuvé pour voir quelle section a bougé.',
       },
     ],
   },

@@ -482,6 +482,20 @@
     "api": "API i integracje"
   },
   "posts": {
+    "cuequote-v179-whats-new": {
+      "title": "CueQuote 1.79: śledź budżet wydarzenia od planu do płatności",
+      "excerpt": "Budżety w trybie Planera śledzą teraz kwoty zakontraktowane i zapłacone, zachowują harmonogram dnia wydarzenia i brzmią jak budżety. Do tego zlecenia, które można wysłać, i porównanie, które można udostępnić.",
+      "readTime": "4 min czytania",
+      "content": [
+        "Wersja 1.79 jest przede wszystkim dla organizatorów wydarzeń. Plan budżetu przestawał się zmieniać w chwili zapisania: harmonogram znikał z widoku, a wydatki śledziło się gdzie indziej. Teraz budżet pracuje od pierwszego planu do ostatniej płatności.",
+        "[IMAGE:/blog/cuequote-v1-79-planner-budget-tracking.jpg|CueQuote 1.79: śledzenie kwot zakontraktowanych i zapłaconych, porównanie z zatwierdzonym budżetem, harmonogram wydarzenia, słownictwo budżetu, wysyłanie zleceń i eksport porównania]",
+        "Śledź kwoty zakontraktowane i zapłacone. W zakładce Plan budżet pokazuje teraz cztery wartości: Planowane, Zakontraktowane, Zapłacone i Pozostało, z tabelą według sekcji. Oferty zapisane w Otrzymanych ofertach liczą się jako zakontraktowane, gdy są zaakceptowane i powiązane z budżetem oraz sekcją; tak samo zlecenia budżetu. Każdą pozycję oznaczysz jako zapłaconą, z kwotą i datą. Kwoty w innej walucie są wymienione osobno i nigdy nie są przeliczane.",
+        "Zobacz, co zmieniło się od zatwierdzenia. Gdy budżet zostanie zaakceptowany, CueQuote zapisuje kopię jego sumy i sum sekcji. Tracker pokazuje wtedy zatwierdzoną kwotę i datę obok obecnej sumy, wraz z różnicą, więc łatwo zauważyć sekcję, która urosła.",
+        "Zachowaj harmonogram i ekipę. Harmonogram dnia wydarzenia i zalecane role ekipy z planu AI zostają teraz w zakładce Plan po zapisaniu. Edytuj, dodawaj lub usuwaj wiersze harmonogramu i zdecyduj, czy ma się pojawić w PDF i na stronie udostępnienia. Zalecaną ekipę widzisz tylko Ty.",
+        "Budżety, które brzmią jak budżety. Nowe budżety w trybie Planera nie zaczynają się już od domyślnych ustawień firmy AV, takich jak zaliczka czy warunki dotyczące sprzętu, a strona udostępnienia, PDF i e-maile do klienta mówią o planie budżetu, a nie o ofercie.",
+        "Także w 1.79: zlecenie utworzone po przyznaniu oferty dostawcy można teraz wysłać przyciskiem Wyślij, po zwykłej kontroli dokumentów. Na stronie porównania ofert Udostępnij kopiuje link, a Eksportuj pobiera plik CSV, a panel Podsumowanie wyjaśnia, jak ważony jest wynik wartości. Oferty cykliczne z włączoną automatyczną wysyłką trafiają teraz do klienta e-mailem automatycznie."
+      ]
+    },
     "cuequote-v160-whats-new": {
       "title": "CueQuote 1.60: układy identyfikatorów i plik do druku",
       "excerpt": "Wybierz wygląd identyfikatorów ekipy w swoich kolorach i pobierz plik, którego drukarnia użyje bez poprawek.",
@@ -2364,7 +2378,7 @@
       "step1": "Otwórz budżet, przejdź do zakładki Podwykonawcy i kliknij „Zbierz oferty”. Zaznacz dostawców, wybierz sekcję i pozycje do wyceny, ustaw „Wycena potrzebna do” i kliknij „Wyślij zapytanie”. Wysyłane są ilości i daty, bez Twoich cen i bez nazwy klienta",
       "step2": "Dostawca otwiera swój link, wpisuje cenę jednostkową każdej pozycji, może oznaczyć pozycję, której nie zrealizuje, dodaje uwagi i czas realizacji, i wysyła wycenę. Może ją poprawiać do chwili przyznania zlecenia albo odmówić z podaniem powodu",
       "step3": "W zakładce Podwykonawcy lista Oferty oznacza najniższą sumę i pokazuje ceny każdego dostawcy pozycja po pozycji, a tabela „Porównanie” wyróżnia najniższą cenę w każdej pozycji. Myślnik oznacza, że dostawca nie zrealizuje danej pozycji",
-      "step4": "Kliknij „Przyznaj tę ofertę”, aby zamienić ją w zlecenie po cenach dostawcy. Zlecenie trafia do dostawcy przez „Zleć podwykonawcy”, a dostawca akceptuje je lub odrzuca na linku, który nigdy nie pokazuje Twojego klienta",
+      "step4": "Kliknij „Przyznaj tę ofertę”, aby zamienić ją w zlecenie po cenach dostawcy. Zlecenie ma najpierw status Niewysłane: kliknij przy nim Wyślij, CueQuote sprawdzi dokumenty dostawcy i wyśle mu link, a dostawca zaakceptuje lub odrzuci zlecenie na linku, który nigdy nie pokazuje Twojego klienta",
       "tip": "Oferty z e-maila dodajesz na stronie Otrzymane oferty przyciskiem „Dodaj ofertę”: tytuł, dostawca, kwota, waluta, data otrzymania, link do pliku i uwagi. Na app.cuequote.com/compare Podsumowanie używa stałego wzoru: cena 40%, zakres 35% i warunki płatności 25%"
     },
     "marketRateBudgets": {
@@ -2577,6 +2591,18 @@
       "step5": "Kliknij Plik do druku pod Kategoriami albo na zleceniu lub wydarzeniu ekipy, przeczytaj uwagi i pobierz PDF",
       "step6": "Wyślij PDF do drukarni i poproś o wydruk próbny przed całym nakładem",
       "tip": "Poproś projektanta o wartości CMYK każdego koloru kategorii. Bez nich przeliczamy kolor ekranowy, a wydruk będzie się różnił od tego, co widzisz."
+    },
+    "plannerBudgetTracking": {
+      "title": "Śledzenie kwot zakontraktowanych i zapłaconych w budżecie",
+      "content1": "Zapisany budżet w trybie Planera śledzi to, co dzieje się po planie. W zakładce Plan tracker budżetu pokazuje Planowane (pozycje planu bez opcjonalnych), Zakontraktowane (zaakceptowane oferty powiązane z budżetem oraz jego zlecenia), Zapłacone (to, co oznaczyłeś jako zapłacone) i Pozostało (budżet docelowy minus kwota zakontraktowana), z tabelą według sekcji.",
+      "content2": "Gdy budżet zostanie zaakceptowany, CueQuote zapisuje kopię jego sumy i sum sekcji, więc tracker pokazuje zatwierdzoną kwotę obok obecnej sumy, wraz z różnicą. Harmonogram dnia wydarzenia i zalecane role ekipy z planu AI również zostają w zakładce Plan: harmonogram można edytować i pokazać w PDF oraz na stronie udostępnienia, a role ekipy widzisz tylko Ty. Kwoty w innej walucie niż budżet nigdy nie są przeliczane; są wymienione osobno.",
+      "step1": "Otwórz zapisany budżet i znajdź tracker budżetu w panelu w zakładce Plan",
+      "step2": "Na stronie Otrzymane oferty dodaj lub edytuj ofertę i wybierz jej budżet oraz sekcję w polu Budżet",
+      "step3": "Ustaw status oferty na Zaakceptowana, aby liczyła się jako zakontraktowana; zlecenia z zakładki Dostawcy liczą się, chyba że zostały odrzucone lub anulowane",
+      "step4": "Otwórz zakontraktowane pozycje, kliknij Oznacz jako zapłacone i wpisz zapłaconą kwotę oraz datę",
+      "step5": "Sprawdź tabelę Według sekcji: planowane, zakontraktowane i zapłacone dla każdej sekcji, a po akceptacji także zatwierdzone",
+      "step6": "Kliknij Edytuj harmonogram, aby dopasować plan dnia wydarzenia, i zaznacz Pokaż w PDF i na stronie udostępnienia, jeśli osoba zatwierdzająca ma go zobaczyć",
+      "tip": "Pozostało pojawia się tylko wtedy, gdy budżet ma kwotę docelową. Przypisz każdej powiązanej ofercie sekcję, inaczej liczy się tylko w sumie."
     }
   },
   "changelog": {

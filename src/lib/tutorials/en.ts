@@ -1191,7 +1191,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Award the section',
-        content: 'Click "Award this quote" on the vendor you choose. It becomes a work order at their prices, covering only the lines they priced, and the quote shows "Became a work order". Work orders are listed in the same tab. A work order goes to a vendor from "Sub work out": choose the vendor and the section under "Award a section", and they get a link where they accept or decline it. The link shows the scope, dates, site details and their price, never your client.',
+        content: 'Click "Award this quote" on the vendor you choose. It becomes a work order at their prices, covering only the lines they priced, and the quote shows "Became a work order". Work orders are listed in the same tab. The new work order starts as "Not sent": click "Send" on it. CueQuote checks the vendor\'s documents first, and if something is missing you can send anyway with a reason or ask the vendor for it. The vendor gets a link, by email when they have an address, where they accept or decline the order. The link shows the scope, dates, site details and their price, never your client.',
       },
       {
         title: 'Log quotes that arrive by email',
@@ -1386,6 +1386,52 @@ export const TUTORIALS_EN: Tutorial[] = [
         title: 'Check the flagged prices and the scope gaps',
         content: 'The same panel raises two other things. A price check compares each line with what that item usually costs in your event\'s region, judging equipment rates and crew rates separately, so a day rate typed as an hourly one stands out. A scope list shows anything your attached brief asked for that the plan does not yet cover \u2014 catering, permits, photography, guest transport \u2014 and each entry disappears as soon as you add the line that fills it.',
         tip: 'The price bands are deliberately wide. They catch a missing zero, not a 15% difference of opinion \u2014 read a flag as \u201clook again\u201d, not \u201cthis is wrong\u201d.',
+      },
+    ],
+  },
+  {
+    slug: 'planner-budget-tracking',
+    title: 'Tracking Your Budget: Timeline, Committed and Paid',
+    description: 'Keep the event-day timeline with your budget, link vendor quotes to it, mark what you have paid and see what changed since it was accepted.',
+    duration: '5 min',
+    difficulty: 'intermediate',
+    category: 'Planner',
+    mode: 'planner',
+    videoUrl: '',
+    whatYouLearn: [
+      'Editing the event-day timeline and choosing whether it goes on the PDF and share page',
+      'Reading Planned, Committed, Paid and Remaining on the Plan tab',
+      'Linking quotes you log on the Quotes page to a budget and a section',
+      'Marking a quote or work order as paid',
+      'Comparing the budget now with the version that was accepted',
+    ],
+    steps: [
+      {
+        title: 'Keep the timeline and crew with the budget',
+        content: 'Open a saved planner budget. On the Plan tab, the planner panel keeps the Event Timeline and the Recommended Crew from the AI plan. Click Edit timeline to change, add or remove rows; each change is saved when you leave the field. Tick Show on PDF and share page to include the timeline in what your approver sees, or untick it to keep it to yourself.',
+        tip: 'Recommended Crew is marked Only you see this. It never appears on the PDF or the share page.',
+      },
+      {
+        title: 'Read the four figures',
+        content: 'The budget tracker in the same panel shows Planned, the total of the plan\'s own lines without optional ones; Committed, what you have signed up to with vendors; Paid, what you have marked paid; and Remaining, your target budget minus what is committed.',
+        tip: 'Remaining appears only when the budget has a target amount. For a budget that excludes the venue, venue commitments do not reduce it.',
+      },
+      {
+        title: 'Link quotes you log on the Quotes page',
+        content: 'On the Quotes page, click Add Quote or edit a quote. Under Budget, choose the planner budget it belongs to and, if you want, a section such as Catering. Once the quote\'s status is Accepted, its amount counts as committed in that budget, and the budget name shows under the quote title.',
+      },
+      {
+        title: 'Work orders count as committed',
+        content: 'Work orders on the budget\'s Suppliers tab, including one created when you award a vendor quote, count as committed in their section unless they are declined or cancelled. A work order whose cost you are not allowed to see is counted without an amount, and the tracker says how many there are.',
+      },
+      {
+        title: 'Mark what you have paid',
+        content: 'Open Committed items. Each one is labelled Logged quote or Work order. Click Mark paid, enter the amount paid and the date paid, and save. Edit payment changes it, and Not paid removes it.',
+        tip: 'Amounts in a different currency from the budget are never converted. They are left out of every figure and listed below the tracker.',
+      },
+      {
+        title: 'Compare with the accepted budget',
+        content: 'When the budget is accepted, CueQuote keeps a copy of its total and its section totals. The tracker then shows the approved amount and date next to the planned total now, with the difference, and the By section table gains an Approved column so you can see which section moved.',
       },
     ],
   },

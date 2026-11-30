@@ -482,6 +482,20 @@
     "api": "API & Integrationen"
   },
   "posts": {
+    "cuequote-v179-whats-new": {
+      "title": "CueQuote 1.79: Veranstaltungsbudget vom Plan bis zur Zahlung verfolgen",
+      "excerpt": "Planer-Budgets verfolgen jetzt beauftragte und bezahlte Beträge, behalten den Zeitplan des Veranstaltungstags und lesen sich wie Budgets. Dazu Aufträge, die Sie senden, und ein Vergleich, den Sie teilen können.",
+      "readTime": "4 Min. Lesezeit",
+      "content": [
+        "Version 1.79 richtet sich vor allem an Veranstaltungsplaner. Ein Budgetplan blieb bisher in dem Moment stehen, in dem er gespeichert wurde: Der Zeitplan verschwand aus dem Blick, und die Ausgaben wurden anderswo verfolgt. Jetzt arbeitet das Budget vom ersten Plan bis zur letzten Zahlung mit.",
+        "[IMAGE:/blog/cuequote-v1-79-planner-budget-tracking.jpg|CueQuote 1.79: beauftragte und bezahlte Beträge verfolgen, Vergleich mit dem freigegebenen Budget, Veranstaltungszeitplan, Budget-Wortlaut, sendbare Aufträge und Export des Vergleichs]",
+        "Beauftragtes und Bezahltes verfolgen. Im Tab Plan zeigt ein Budget jetzt vier Zahlen: Geplant, Beauftragt, Bezahlt und Verbleibend, dazu eine Tabelle nach Bereich. Unter Erhaltene Angebote erfasste Angebote zählen als beauftragt, sobald sie angenommen und mit dem Budget und einem Bereich verknüpft sind, ebenso die Aufträge des Budgets. Jede Position markieren Sie mit Betrag und Datum als bezahlt. Beträge in einer anderen Währung werden separat aufgeführt und nie umgerechnet.",
+        "Sehen, was sich seit der Freigabe geändert hat. Wird ein Budget angenommen, speichert CueQuote eine Kopie der Gesamtsumme und der Bereichssummen. Der Tracker zeigt dann den freigegebenen Betrag und das Datum neben der heutigen Summe samt Differenz, sodass ein gewachsener Bereich sofort auffällt.",
+        "Zeitplan und Team behalten. Der Zeitplan des Veranstaltungstags und die empfohlenen Teamrollen aus dem KI-Plan bleiben nach dem Speichern im Tab Plan. Bearbeiten, ergänzen oder entfernen Sie Zeilen des Zeitplans und legen Sie fest, ob er im PDF und auf der Freigabeseite erscheint. Das empfohlene Team sehen nur Sie.",
+        "Budgets, die sich wie Budgets lesen. Neue Planer-Budgets starten nicht mehr mit den Vorgaben eines AV-Unternehmens wie Anzahlung oder Gerätebedingungen, und Freigabeseite, PDF und Kunden-E-Mails sprechen von einem Budgetplan statt von einem Angebot.",
+        "Außerdem in 1.79: Den Auftrag, der beim Vergeben eines Lieferantenangebots entsteht, senden Sie jetzt mit Senden, nach der üblichen Prüfung der Unterlagen. Auf der Angebotsvergleichsseite kopiert Teilen den Link und Exportieren lädt eine CSV-Datei herunter, und das Panel Zusammenfassung erklärt, wie der Wert-Score gewichtet ist. Wiederkehrende Angebote mit aktiviertem automatischem Versand gehen jetzt automatisch per E-Mail an den Kunden."
+      ]
+    },
     "cuequote-v160-whats-new": {
       "title": "CueQuote 1.60: Ausweis-Layouts und eine Druckdatei",
       "excerpt": "Wählen Sie, wie Ihre Crew-Ausweise aussehen, in Ihren Farben, und laden Sie eine Druckdatei für Ihre Druckerei herunter.",
@@ -2387,7 +2401,7 @@
       "step1": "Öffnen Sie das Budget, wechseln Sie zum Tab Dienstleister und klicken Sie auf „Angebote einholen“. Haken Sie die Lieferanten an, wählen Sie einen Bereich und die Positionen, legen Sie „Preis benötigt bis“ fest und klicken Sie auf „Anfrage senden“. Mengen und Termine gehen mit, Ihre Preise und der Name Ihres Kunden nicht",
       "step2": "Jeder Lieferant öffnet seinen Link, trägt je Position einen Stückpreis ein, kann eine Position als nicht lieferbar markieren, ergänzt Notizen und eine Vorlaufzeit und sendet ab. Bis zur Vergabe kann er ändern oder mit Begründung ablehnen",
       "step3": "Im Tab Dienstleister markiert die Liste Angebote die günstigste Summe und zeigt die Preise jedes Lieferanten Position für Position, und die Tabelle „Gegenüberstellung“ hebt den günstigsten Preis je Position hervor. Ein Strich bedeutet, dass der Lieferant die Position nicht liefern kann",
-      "step4": "Klicken Sie auf „Dieses Angebot vergeben“, um daraus einen Auftrag zu den Preisen des Lieferanten zu machen. An den Lieferanten geht ein Auftrag über „Arbeit vergeben“, und er nimmt ihn auf einem Link an oder lehnt ihn ab, der Ihren Kunden nie zeigt",
+      "step4": "Klicken Sie auf „Dieses Angebot vergeben“, um daraus einen Auftrag zu den Preisen des Lieferanten zu machen. Er steht zunächst auf Nicht gesendet: Klicken Sie auf Senden, CueQuote prüft die Unterlagen des Lieferanten und sendet den Link, und er nimmt den Auftrag auf einem Link an oder lehnt ihn ab, der Ihren Kunden nie zeigt",
       "tip": "Per E-Mail erhaltene Angebote erfassen Sie auf der Seite Erhaltene Angebote mit „Angebot hinzufügen“: Titel, Lieferant, Betrag, Währung, Eingangsdatum, Link zur Datei und Notizen. Auf app.cuequote.com/compare nutzt die Zusammenfassung eine feste Formel: Preis 40 %, Leistungsumfang 35 % und Zahlungsbedingungen 25 %"
     },
     "marketRateBudgets": {
@@ -2600,6 +2614,18 @@
       "step5": "Klicken Sie unter Ausweiskategorien oder in einem Auftrag oder einer Crew-Veranstaltung auf Druckdatei, lesen Sie die Hinweise und laden Sie das PDF herunter",
       "step6": "Senden Sie das PDF an Ihre Druckerei und bitten Sie vor der Auflage um einen gedruckten Proof",
       "tip": "Fragen Sie Ihren Designer nach den CMYK-Werten jeder Kategoriefarbe. Ohne sie wird die Bildschirmfarbe umgerechnet und der Druck weicht von dem ab, was Sie sehen."
+    },
+    "plannerBudgetTracking": {
+      "title": "Beauftragte und bezahlte Beträge im Budget verfolgen",
+      "content1": "Ein gespeichertes Planer-Budget verfolgt, was nach dem Plan passiert. Im Tab Plan zeigt der Budget-Tracker Geplant (die Planpositionen ohne optionale), Beauftragt (angenommene, mit dem Budget verknüpfte Angebote sowie seine Aufträge), Bezahlt (was Sie als bezahlt markiert haben) und Verbleibend (Zielbudget abzüglich des Beauftragten), dazu eine Tabelle nach Bereich.",
+      "content2": "Wird das Budget angenommen, speichert CueQuote eine Kopie der Gesamtsumme und der Bereichssummen, sodass der Tracker den freigegebenen Betrag neben der heutigen Summe samt Differenz zeigt. Auch der Zeitplan des Veranstaltungstags und die empfohlenen Teamrollen aus dem KI-Plan bleiben im Tab Plan: Der Zeitplan lässt sich bearbeiten und im PDF sowie auf der Freigabeseite zeigen, die Teamrollen sehen nur Sie. Beträge in einer anderen Währung als das Budget werden nie umgerechnet, sondern separat aufgeführt.",
+      "step1": "Öffnen Sie ein gespeichertes Planer-Budget; der Budget-Tracker steht im Panel im Tab Plan",
+      "step2": "Fügen Sie unter Erhaltene Angebote ein Angebot hinzu oder bearbeiten Sie es, und wählen Sie unter Budget das Budget und den Bereich",
+      "step3": "Setzen Sie den Status auf Angenommen, damit es als beauftragt zählt; Aufträge im Tab Lieferanten zählen, sofern sie nicht abgelehnt oder storniert sind",
+      "step4": "Öffnen Sie die beauftragten Positionen, klicken Sie auf Als bezahlt markieren und geben Sie Betrag und Datum ein",
+      "step5": "Lesen Sie in der Tabelle Nach Bereich Geplant, Beauftragt und Bezahlt je Bereich, nach der Annahme auch Freigegeben",
+      "step6": "Klicken Sie auf Zeitplan bearbeiten, um den Ablauf des Veranstaltungstags anzupassen, und setzen Sie Im PDF und auf der Freigabeseite zeigen, wenn die freigebende Person ihn sehen soll",
+      "tip": "Verbleibend erscheint nur, wenn das Budget einen Zielbetrag hat. Geben Sie jedem verknüpften Angebot einen Bereich, sonst zählt es nur in der Gesamtsumme."
     }
   },
   "changelog": {
