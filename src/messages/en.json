@@ -2406,22 +2406,22 @@
     "vendorManagement": {
       "title": "Vendor Management",
       "content1": "Manage your AV vendor relationships in one place. Add vendor companies with contact details, track their status, and maintain notes about past experiences and pricing.",
-      "content2": "The Vendors page is available in Planner mode. Use it to build your vendor network, send RFQ requests, and compare responses before selecting a vendor for your event.",
+      "content2": "The Vendors page is available in Planner mode. The vendors you add there are the ones you can ask for prices from a budget's Suppliers tab.",
       "step1": "Navigate to Vendors from the sidebar (available in Planner mode) and click 'Add Vendor' to create a new vendor record with company name, contact, email, and phone",
       "step2": "Set the vendor status (active, preferred, new) and add tags for easy filtering — e.g., 'audio specialist', 'nationwide', 'budget-friendly'",
       "step3": "Add relationship notes to track past experiences, pricing patterns, and reliability — these notes are private and never shared with the vendor",
-      "step4": "Send RFQ requests directly from the vendor profile and track response status (pending, received, declined)",
+      "step4": "Ask vendors for prices from a budget: open its Suppliers tab and click \"Get quotes\". Each request shows \"Not opened yet\", \"Opened, not yet priced\", a submitted price or \"Declined to quote\"",
       "tip": "Build relationships with at least 3 vendors per category so you always have competitive options for your clients"
     },
     "quoteComparison": {
       "title": "Quote Comparison",
-      "content1": "Compare quotes received from multiple AV vendors side by side. The comparison view shows pricing, scope, payment terms, and a value score calculated from price, scope and terms to help you make informed decisions.",
-      "content2": "Quotes are linked to your proposals — when a vendor responds to your RFQ, their quote appears in the Quotes section where you can review, compare, and select the best option.",
-      "step1": "Go to Quotes from the sidebar to see all received vendor quotes, organized by status (pending, received, accepted, declined)",
-      "step2": "Upload vendor quotes as PDFs or enter line items manually — the system tracks pricing, scope, and terms for each vendor response",
-      "step3": "Use the comparison view to see vendors side by side — pricing differences, payment terms, and cancellation policies are highlighted automatically",
-      "step4": "Select a vendor and mark their quote as accepted — the system updates your proposal with the confirmed pricing",
-      "tip": "Always compare at least 2-3 vendor quotes before selecting. The value score weighs price (40%), scope completeness (35%), and payment terms (25%)"
+      "content1": "Ask several vendors to price the same section of a planner budget, such as Catering or Production. Each vendor gets their own link with no login, enters a price for each line and submits. Their answers appear side by side with the lowest price on each line highlighted, and you get an in-app notification when a vendor answers or declines.",
+      "content2": "Quotes a vendor sends you outside CueQuote are logged on the Quotes page and tracked as Received, Reviewing, Accepted or Declined. That page is a log and does not compare quotes with your budget. To compare proposals made in CueQuote, paste their share links into app.cuequote.com/compare.",
+      "step1": "Open the budget, go to the Suppliers tab and click \"Get quotes\". Tick the vendors, choose a section and the lines to price, set \"Price needed by\" and click \"Send request\". Quantities and dates go out; your prices and your client's name do not",
+      "step2": "Each vendor opens their link, enters a unit price per line, can mark a line they cannot supply, adds notes and a lead time and submits. They can revise until you award the job, or decline with a reason",
+      "step3": "In the Suppliers tab, the Quotes list marks the lowest total and shows each vendor's prices line by line, and the \"Side by side\" table highlights the lowest price on each line. A dash means that vendor cannot supply the line",
+      "step4": "Click \"Award this quote\" to turn it into a work order at the vendor's prices. A work order goes to the vendor from \"Sub work out\", and they accept or decline it on a link that never shows your client",
+      "tip": "Quotes that arrive by email go on the Quotes page with \"Add Quote\": title, vendor, amount, currency, date received, a link to the file and notes. On app.cuequote.com/compare the Summary uses a fixed formula: price 40%, scope 35% and payment terms 25%"
     },
     "marketRateBudgets": {
       "title": "Market-Rate Budgets",

@@ -2375,22 +2375,22 @@
     "vendorManagement": {
       "title": "Gestion des fournisseurs",
       "content1": "Gérez vos relations avec les fournisseurs AV en un seul endroit. Ajoutez des entreprises avec leurs coordonnées, suivez leur statut et conservez des notes sur les expériences et les prix.",
-      "content2": "La page Fournisseurs est disponible en mode Planificateur. Utilisez-la pour construire votre réseau, envoyer des demandes de devis et comparer les réponses.",
+      "content2": "La page Fournisseurs est disponible en mode Planificateur. Les fournisseurs que vous y ajoutez sont ceux que vous pouvez solliciter depuis l'onglet Prestataires d'un budget.",
       "step1": "Accédez à Fournisseurs dans la barre latérale et cliquez sur 'Ajouter un fournisseur' pour créer un nouveau contact avec nom, email et téléphone",
       "step2": "Définissez le statut du fournisseur (actif, préféré, nouveau) et ajoutez des tags pour faciliter le filtrage",
       "step3": "Ajoutez des notes de relation pour suivre les expériences, les tendances de prix et la fiabilité — les notes sont privées",
-      "step4": "Envoyez des demandes de devis directement depuis le profil du fournisseur et suivez le statut des réponses",
+      "step4": "Les demandes de prix partent d'un budget : ouvrez son onglet Prestataires et cliquez sur « Demander des devis ». Chaque demande affiche « Pas encore ouvert », « Ouvert, pas encore chiffré », un prix envoyé ou « A refusé de chiffrer »",
       "tip": "Établissez des relations avec au moins 3 fournisseurs par catégorie pour avoir toujours des options compétitives"
     },
     "quoteComparison": {
       "title": "Comparaison de devis",
-      "content1": "Comparez les devis reçus de plusieurs fournisseurs AV côte à côte. La vue comparative affiche les prix, la portée, les conditions de paiement et un score de valeur calculé à partir du prix, de la portée et des conditions.",
-      "content2": "Les devis sont liés à vos propositions — lorsqu'un fournisseur répond à votre demande, son devis apparaît dans la section Devis pour examen et comparaison.",
-      "step1": "Accédez à Devis dans la barre latérale pour voir tous les devis reçus, organisés par statut",
-      "step2": "Téléchargez les devis fournisseurs en PDF ou saisissez les postes manuellement",
-      "step3": "Utilisez la vue comparative pour voir les fournisseurs côte à côte — les écarts de prix et les conditions sont automatiquement mis en évidence",
-      "step4": "Sélectionnez un fournisseur et marquez son devis comme accepté — le système met à jour votre proposition avec les prix confirmés",
-      "tip": "Comparez toujours au moins 2-3 devis avant de choisir"
+      "content1": "Demandez à plusieurs fournisseurs de chiffrer la même section d'un budget en mode Planificateur, par exemple Traiteur ou Production. Chaque fournisseur reçoit son propre lien sans connexion, saisit un prix pour chaque ligne et envoie. Les réponses s'affichent côte à côte avec le prix le plus bas de chaque ligne mis en évidence, et vous recevez une notification dans l'application quand un fournisseur répond ou refuse.",
+      "content2": "Les devis reçus hors de CueQuote s'enregistrent sur la page Devis reçus et se suivent comme Reçu, En cours d'examen, Accepté ou Refusé. Cette page est un registre et ne compare pas les devis avec votre budget. Pour comparer des propositions faites dans CueQuote, collez leurs liens de partage sur app.cuequote.com/compare.",
+      "step1": "Ouvrez le budget, allez dans l'onglet Prestataires et cliquez sur « Demander des devis ». Cochez les fournisseurs, choisissez une section et les lignes à chiffrer, indiquez « Prix attendu pour le » et cliquez sur « Envoyer la demande ». Les quantités et les dates partent, pas vos prix ni le nom de votre client",
+      "step2": "Chaque fournisseur ouvre son lien, saisit un prix unitaire par ligne, peut signaler une ligne qu'il ne peut pas fournir, ajoute des notes et un délai, puis envoie. Il peut modifier jusqu'à l'attribution ou refuser en indiquant une raison",
+      "step3": "Dans l'onglet Prestataires, la liste Devis signale le total le plus bas et montre les prix de chaque fournisseur ligne par ligne, et le tableau « Côte à côte » met en évidence le prix le plus bas de chaque ligne. Un tiret signifie que le fournisseur ne peut pas fournir la ligne",
+      "step4": "Cliquez sur « Attribuer ce devis » pour en faire un ordre de travail aux prix du fournisseur. Un ordre de travail part vers le fournisseur depuis « Sous-traiter », et il l'accepte ou le refuse sur un lien qui ne montre jamais votre client",
+      "tip": "Les devis reçus par e-mail s'ajoutent sur la page Devis reçus avec « Ajouter un devis » : titre, fournisseur, montant, devise, date de réception, lien vers le fichier et notes. Sur app.cuequote.com/compare, le Résumé utilise une formule fixe : prix 40 %, périmètre 35 % et conditions de paiement 25 %"
     },
     "marketRateBudgets": {
       "title": "Budgets aux prix du marché",

@@ -2350,22 +2350,22 @@
     "vendorManagement": {
       "title": "Zarządzanie dostawcami",
       "content1": "Zarządzaj relacjami z dostawcami AV w jednym miejscu. Dodawaj firmy dostawców z danymi kontaktowymi, śledź ich status i prowadź notatki o doświadczeniach i cenach.",
-      "content2": "Strona Dostawcy jest dostępna w trybie Planner. Wykorzystaj ją do budowania sieci dostawców, wysyłania zapytań ofertowych i porównywania odpowiedzi.",
+      "content2": "Strona Dostawcy jest dostępna w trybie Planner. Dostawców, których tu dodasz, możesz poprosić o wycenę z zakładki Podwykonawcy w budżecie.",
       "step1": "Przejdź do Dostawcy z paska bocznego (dostępne w trybie Planner) i kliknij 'Dodaj dostawcę' aby utworzyć nowy rekord z nazwą firmy, kontaktem, emailem i telefonem",
       "step2": "Ustaw status dostawcy (aktywny, preferowany, nowy) i dodaj tagi do łatwego filtrowania — np. 'specjalista audio', 'ogólnopolski', 'budżetowy'",
       "step3": "Dodaj notatki o relacji aby śledzić doświadczenia, wzorce cenowe i niezawodność — notatki są prywatne i nigdy nie są udostępniane dostawcy",
-      "step4": "Wysyłaj zapytania ofertowe bezpośrednio z profilu dostawcy i śledź status odpowiedzi (oczekujący, otrzymany, odrzucony)",
+      "step4": "O wycenę prosisz z budżetu: otwórz zakładkę Podwykonawcy i kliknij „Zbierz oferty”. Każde zapytanie ma status „Jeszcze nieotwarte”, „Otwarte, brak wyceny”, przesłaną cenę albo „Odmówiono wyceny”",
       "tip": "Zbuduj relacje z co najmniej 3 dostawcami na kategorię, aby zawsze mieć konkurencyjne opcje dla klientów"
     },
     "quoteComparison": {
       "title": "Porównywanie ofert",
-      "content1": "Porównuj oferty otrzymane od wielu dostawców AV obok siebie. Widok porównawczy pokazuje ceny, zakres, warunki płatności i wynik wartości liczony z ceny, zakresu i warunków.",
-      "content2": "Oferty są powiązane z Twoimi propozycjami — gdy dostawca odpowie na zapytanie, jego oferta pojawi się w sekcji Oferty do przeglądu i porównania.",
-      "step1": "Przejdź do Oferty z paska bocznego aby zobaczyć wszystkie otrzymane oferty dostawców, uporządkowane według statusu",
-      "step2": "Wgraj oferty dostawców jako PDF lub wprowadź pozycje ręcznie — system śledzi ceny, zakres i warunki dla każdej odpowiedzi",
-      "step3": "Użyj widoku porównawczego aby zobaczyć dostawców obok siebie — różnice cenowe i warunki są automatycznie podświetlone",
-      "step4": "Wybierz dostawcę i oznacz jego ofertę jako zaakceptowaną — system zaktualizuje Twoją propozycję potwierdzonymi cenami",
-      "tip": "Zawsze porównuj co najmniej 2-3 oferty dostawców przed wyborem. Ocena wartości uwzględnia cenę (40%), kompletność zakresu (35%) i warunki płatności (25%)"
+      "content1": "Poproś kilku dostawców o wycenę tej samej sekcji budżetu w trybie Planner, na przykład Catering lub Produkcja. Każdy dostawca dostaje własny link bez logowania, wpisuje cenę każdej pozycji i wysyła wycenę. Odpowiedzi pojawiają się obok siebie z wyróżnioną najniższą ceną w każdej pozycji, a gdy dostawca odpowie lub odmówi, dostajesz powiadomienie w aplikacji.",
+      "content2": "Oferty przysłane poza CueQuote zapisujesz na stronie Otrzymane oferty i oznaczasz jako Otrzymana, W trakcie przeglądu, Zaakceptowana lub Odrzucona. Ta strona to rejestr i nie porównuje ofert z budżetem. Aby porównać oferty przygotowane w CueQuote, wklej ich linki udostępniania na app.cuequote.com/compare.",
+      "step1": "Otwórz budżet, przejdź do zakładki Podwykonawcy i kliknij „Zbierz oferty”. Zaznacz dostawców, wybierz sekcję i pozycje do wyceny, ustaw „Wycena potrzebna do” i kliknij „Wyślij zapytanie”. Wysyłane są ilości i daty, bez Twoich cen i bez nazwy klienta",
+      "step2": "Dostawca otwiera swój link, wpisuje cenę jednostkową każdej pozycji, może oznaczyć pozycję, której nie zrealizuje, dodaje uwagi i czas realizacji, i wysyła wycenę. Może ją poprawiać do chwili przyznania zlecenia albo odmówić z podaniem powodu",
+      "step3": "W zakładce Podwykonawcy lista Oferty oznacza najniższą sumę i pokazuje ceny każdego dostawcy pozycja po pozycji, a tabela „Porównanie” wyróżnia najniższą cenę w każdej pozycji. Myślnik oznacza, że dostawca nie zrealizuje danej pozycji",
+      "step4": "Kliknij „Przyznaj tę ofertę”, aby zamienić ją w zlecenie po cenach dostawcy. Zlecenie trafia do dostawcy przez „Zleć podwykonawcy”, a dostawca akceptuje je lub odrzuca na linku, który nigdy nie pokazuje Twojego klienta",
+      "tip": "Oferty z e-maila dodajesz na stronie Otrzymane oferty przyciskiem „Dodaj ofertę”: tytuł, dostawca, kwota, waluta, data otrzymania, link do pliku i uwagi. Na app.cuequote.com/compare Podsumowanie używa stałego wzoru: cena 40%, zakres 35% i warunki płatności 25%"
     },
     "marketRateBudgets": {
       "title": "Budżety rynkowe",

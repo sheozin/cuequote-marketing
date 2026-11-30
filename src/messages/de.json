@@ -2373,22 +2373,22 @@
     "vendorManagement": {
       "title": "Lieferantenverwaltung",
       "content1": "Verwalten Sie Ihre AV-Lieferantenbeziehungen an einem Ort. Fügen Sie Lieferantenunternehmen mit Kontaktdaten hinzu, verfolgen Sie deren Status und führen Sie Notizen über Erfahrungen und Preise.",
-      "content2": "Die Lieferantenseite ist im Planer-Modus verfügbar. Nutzen Sie sie zum Aufbau Ihres Lieferantennetzwerks, zum Versenden von Angebotsanfragen und zum Vergleichen von Antworten.",
+      "content2": "Die Lieferantenseite ist im Planer-Modus verfügbar. Die Lieferanten, die Sie hier anlegen, können Sie über den Tab Dienstleister eines Budgets um einen Preis bitten.",
       "step1": "Navigieren Sie zu Lieferanten in der Seitenleiste und klicken Sie auf 'Lieferant hinzufügen' um einen neuen Datensatz mit Firmenname, Kontakt, E-Mail und Telefon anzulegen",
       "step2": "Setzen Sie den Lieferantenstatus (aktiv, bevorzugt, neu) und fügen Sie Tags zur einfachen Filterung hinzu",
       "step3": "Fügen Sie Beziehungsnotizen hinzu um Erfahrungen, Preismuster und Zuverlässigkeit zu verfolgen — Notizen sind privat",
-      "step4": "Senden Sie Angebotsanfragen direkt vom Lieferantenprofil und verfolgen Sie den Antwortstatus",
+      "step4": "Preise fragen Sie aus einem Budget an: Öffnen Sie dessen Tab Dienstleister und klicken Sie auf „Angebote einholen“. Jede Anfrage zeigt „Noch nicht geöffnet“, „Geöffnet, noch nicht kalkuliert“, einen abgegebenen Preis oder „Angebot abgelehnt“",
       "tip": "Bauen Sie Beziehungen zu mindestens 3 Lieferanten pro Kategorie auf, damit Sie immer wettbewerbsfähige Optionen haben"
     },
     "quoteComparison": {
       "title": "Angebotsvergleich",
-      "content1": "Vergleichen Sie Angebote von mehreren AV-Lieferanten nebeneinander. Die Vergleichsansicht zeigt Preise, Umfang, Zahlungsbedingungen und eine aus Preis, Umfang und Konditionen berechnete Wertbewertung.",
-      "content2": "Angebote sind mit Ihren Vorschlägen verknüpft — wenn ein Lieferant antwortet, erscheint sein Angebot im Bereich Angebote zur Überprüfung und zum Vergleich.",
-      "step1": "Gehen Sie zu Angebote in der Seitenleiste um alle erhaltenen Lieferantenangebote nach Status sortiert zu sehen",
-      "step2": "Laden Sie Lieferantenangebote als PDFs hoch oder geben Sie Positionen manuell ein",
-      "step3": "Nutzen Sie die Vergleichsansicht um Lieferanten nebeneinander zu sehen — Preisunterschiede und Bedingungen werden automatisch hervorgehoben",
-      "step4": "Wählen Sie einen Lieferanten und markieren Sie sein Angebot als akzeptiert — das System aktualisiert Ihren Vorschlag mit den bestätigten Preisen",
-      "tip": "Vergleichen Sie immer mindestens 2-3 Angebote bevor Sie sich entscheiden"
+      "content1": "Lassen Sie mehrere Lieferanten denselben Bereich eines Planer-Budgets kalkulieren, etwa Catering oder Produktion. Jeder Lieferant erhält einen eigenen Link ohne Anmeldung, trägt für jede Position einen Preis ein und sendet ab. Die Antworten erscheinen nebeneinander, der günstigste Preis je Position ist hervorgehoben, und Sie erhalten eine Benachrichtigung in der App, wenn ein Lieferant antwortet oder ablehnt.",
+      "content2": "Angebote, die ein Lieferant außerhalb von CueQuote schickt, erfassen Sie auf der Seite Erhaltene Angebote und führen sie als Erhalten, In Prüfung, Angenommen oder Abgelehnt. Diese Seite ist ein Register und vergleicht die Angebote nicht mit Ihrem Budget. Um in CueQuote erstellte Angebote zu vergleichen, fügen Sie deren Share-Links auf app.cuequote.com/compare ein.",
+      "step1": "Öffnen Sie das Budget, wechseln Sie zum Tab Dienstleister und klicken Sie auf „Angebote einholen“. Haken Sie die Lieferanten an, wählen Sie einen Bereich und die Positionen, legen Sie „Preis benötigt bis“ fest und klicken Sie auf „Anfrage senden“. Mengen und Termine gehen mit, Ihre Preise und der Name Ihres Kunden nicht",
+      "step2": "Jeder Lieferant öffnet seinen Link, trägt je Position einen Stückpreis ein, kann eine Position als nicht lieferbar markieren, ergänzt Notizen und eine Vorlaufzeit und sendet ab. Bis zur Vergabe kann er ändern oder mit Begründung ablehnen",
+      "step3": "Im Tab Dienstleister markiert die Liste Angebote die günstigste Summe und zeigt die Preise jedes Lieferanten Position für Position, und die Tabelle „Gegenüberstellung“ hebt den günstigsten Preis je Position hervor. Ein Strich bedeutet, dass der Lieferant die Position nicht liefern kann",
+      "step4": "Klicken Sie auf „Dieses Angebot vergeben“, um daraus einen Auftrag zu den Preisen des Lieferanten zu machen. An den Lieferanten geht ein Auftrag über „Arbeit vergeben“, und er nimmt ihn auf einem Link an oder lehnt ihn ab, der Ihren Kunden nie zeigt",
+      "tip": "Per E-Mail erhaltene Angebote erfassen Sie auf der Seite Erhaltene Angebote mit „Angebot hinzufügen“: Titel, Lieferant, Betrag, Währung, Eingangsdatum, Link zur Datei und Notizen. Auf app.cuequote.com/compare nutzt die Zusammenfassung eine feste Formel: Preis 40 %, Leistungsumfang 35 % und Zahlungsbedingungen 25 %"
     },
     "marketRateBudgets": {
       "title": "Marktpreisbudgets",
