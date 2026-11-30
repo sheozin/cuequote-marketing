@@ -48,7 +48,7 @@ export async function generateMetadata({
         'x-default': `https://cuequote.com${pagePath}`,
       },
     },
-    openGraph: { title, description },
+    openGraph: { title, description, url: `https://cuequote.com${localePath}${pagePath}`, type: 'article', siteName: 'CueQuote' },
     twitter: { card: 'summary_large_image', title, description },
   }
 }
