@@ -52,3 +52,34 @@ The global `globals.css` already applies `clamp(48px, 8vw, 120px)` to all `<sect
 - Articles defined in `src/app/[locale]/docs/page.tsx` ARTICLE_KEYS array
 - Content in `src/messages/*.json` under the `docs` section key
 - Each article needs: title, content1, content2, step1-N, tip
+
+## Working with the team
+
+CueQuote's agent team (app repo, Supabase rurazinghbfskuoeikwi) has department
+leaders. Changes to this site's page titles, meta descriptions, internal links
+and typos are the `site-fix` playbook: the SEO Specialist proposes, the Head of
+Growth reviews. In a session, **propose them to the team instead of asking the
+owner**. Blog and social posts already go through the Content Editor. Owner-list
+work (redesigns, spend, prices, offers, anything with no playbook) still goes to
+the owner. Full guide, with a tested curl example: "Working with the team" in
+`/Users/sheriff/av-proposal/CLAUDE.md`.
+
+1. Research first. A site-fix is refused without a research note under 30 days
+   old with 2+ distinct sources. Reuse a fresh one from `team_research_notes`,
+   or call `team-research` (1-2 min, about $0.35):
+   `POST https://rurazinghbfskuoeikwi.supabase.co/functions/v1/team-research`,
+   header `x-webhook-secret` (vault secret `WEBHOOK_SECRET`, never pasted into
+   files), body `{"question":"...","context":"..."}` -> `{note_id, sources}`.
+2. Propose with `brain-agent-api` `op: "propose"` (playbook `site-fix`,
+   headline, rationale, draft_body, research_note_id). From SQL, send it through
+   `net.http_post` with
+   `(SELECT decrypted_secret FROM vault.decrypted_secrets WHERE name = 'WEBHOOK_SECRET')`.
+3. draft_body format: a line `page: /path` (as Search Console reports it, no
+   locale), then exactly 10 lines `en title: ...`, `en meta: ...` for en, pl,
+   de, fr, ar (`unchanged` allowed). Code refuses any other spelling, a title
+   over 60 or a meta over 160 characters, an em-dash, a price, percentage or
+   promo code, and more than 1500 characters. Put the old text and the evidence
+   in `rationale`.
+4. Do not also edit the message files for a proposed change. site-fix runs in
+   shadow until it earns live mode; the owner decides how an approved live
+   site-fix reaches this repo.
