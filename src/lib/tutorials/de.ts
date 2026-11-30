@@ -865,7 +865,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Crew zu Veranstaltungen zuweisen',
-        content: 'Wechseln Sie in der Veranstaltungsansicht zum Tab Crew und klicken Sie auf „Crew-Mitglieder zuweisen". Wählen Sie Techniker aus der Liste verfügbarer Ressourcen, legen Sie die Rolle für diese konkrete Veranstaltung fest und geben Sie die geplanten Arbeitsstunden ein. Das System prüft Kalenderkonflikte in Echtzeit — ist ein Techniker zum gleichen Zeitpunkt bereits anderweitig eingeplant, werden Sie sofort informiert.',
+        content: 'Wechseln Sie in der Veranstaltungsansicht zum Tab Crew und klicken Sie auf „Crew-Mitglieder zuweisen". Wählen Sie Techniker aus der Liste verfügbarer Ressourcen, legen Sie die Rolle für diese konkrete Veranstaltung fest und geben Sie die geplanten Arbeitsstunden ein. Die Zuweisung warnt nicht vor überlappenden Terminen. Prüfen Sie deshalb vor dem Bestätigen im Crew-Kalender, ob der Techniker bereits eingeplant ist.',
         tip: 'Bestimmen Sie für jede Veranstaltung einen technischen Leiter — das verbessert die Kommunikation vor Ort und erleichtert die Logistikkoordination.',
       },
       {
@@ -874,7 +874,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Crew-Kalender einsehen',
-        content: 'Der Crew-Kalender zeigt alle Mitglieder auf einer gemeinsamen Zeitachse mit ihren eingetragenen Einsätzen. So erkennen Sie auf Anhieb, welche Techniker an einem bestimmten Datum verfügbar sind, und können die Arbeitsbelastung des gesamten Teams beurteilen. Die Ansicht ist besonders hilfreich bei der Planung mehrerer paralleler Veranstaltungen und der Optimierung des Personaleinsatzes.',
+        content: 'Der Mini-Crew-Kalender zeigt die aktuelle Woche von Montag bis Freitag für Ihre aktiven Crew-Mitglieder: Grün bedeutet, dass die Person an diesem Tag frei ist, ein farbiges Feld, dass sie eingeplant ist, mit einer Farbe pro Veranstaltung.',
       },
       {
         title: 'Was die Crew auf ihrem Link sieht',
@@ -987,7 +987,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'proposal-comparison',
     title: 'Angebotsvergleich',
-    description: 'Vergleichen Sie Lieferantenangebote anhand von Share-Tokens, Wertebewertungen, Positionsvergleichen, Konditionen und KI-Empfehlungen.',
+    description: 'Vergleichen Sie Angebote mehrerer Lieferanten nebeneinander: Positionen, Preise, Konditionen und eine Zusammenfassung des besten Werts, damit Sie schnell entscheiden.',
     duration: '4 Min.',
     difficulty: 'intermediate',
     category: 'Angebote',
@@ -1017,8 +1017,8 @@ export const TUTORIALS_DE: Tutorial[] = [
         content: 'Der Tab Konditionen stellt Zahlungspläne, Stornierungsrichtlinien, Haftungsausschlüsse und Angebotsgültigkeiten aller Lieferanten nebeneinander dar. Unterschiede werden automatisch gelb hervorgehoben, damit Sie keine wesentlichen Abweichungen in den Vertragsbedingungen übersehen.',
       },
       {
-        title: 'KI-Empfehlung nutzen',
-        content: 'Klicken Sie auf „KI-Analyse", um eine automatische Auswertung der gesammelten Angebote zu erhalten. Die KI identifiziert das stärkste Angebot nach Preis-Leistung, erkennt fehlende Positionen bei einzelnen Lieferanten, weist auf nicht standardkonforme Klauseln hin und formuliert eine Empfehlung mit Begründung. Die Analyse ist direkt in einen Entscheidungsbericht für Ihren Kunden kopierbar.',
+        title: 'Zusammenfassung lesen',
+        content: 'Unter den Konditionen nennt die Zusammenfassung das Angebot mit der höchsten Wertbewertung und vergleicht es mit dem nächsten nach Preis und Anzahl der Positionen. Die Wertbewertung ist eine feste Formel: Preis 40 %, Umfang 35 % und Zahlungsbedingungen 25 %. Mit „Prüfen und annehmen“ öffnen Sie dieses Angebot, wo es angenommen werden kann. „Teilen“ kopiert einen Link zu diesem Vergleich, „Exportieren“ lädt ihn als CSV-Datei herunter.',
       },
     ],
   },
@@ -1156,7 +1156,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       'Lieferantenzusammenfassungskarten und Wertkennzahlen lesen',
       'Positionen lieferantenübergreifend mit Günstigster-/Teuerster-Kennzeichnung vergleichen',
       'Zahlungskonditionen und Stornierungsregeln nebeneinander prüfen',
-      'KI-Empfehlungspanel für eine priorisierte Empfehlung nutzen',
+      'Die Zusammenfassung lesen und verstehen, wie die Wertbewertung gewichtet ist',
       'Lieferant auswählen und Veranstaltungsstatus aktualisieren',
     ],
     steps: [
@@ -1179,9 +1179,9 @@ export const TUTORIALS_DE: Tutorial[] = [
         content: 'Der Bereich Konditionen zeigt den Zahlungsplan jedes Lieferanten nebeneinander: Anzahlungsprozentsatz, Fälligkeitsdatum des Restbetrags und Stornierungsregeln. Ein Lieferant, der 100 % im Voraus verlangt, stellt ein Liquiditätsrisiko dar verglichen mit einem, der 30 % bei Auftragsbestätigung und 70 % zwei Wochen vor der Veranstaltung fordert. Beziehen Sie die Zahlungskonditionen in Ihre Gesamtbewertung ein — ein leicht höherer Preis mit besseren Konditionen kann für Ihren Kunden die bessere Wahl sein.',
       },
       {
-        title: 'KI-Empfehlung generieren',
-        content: 'Klicken Sie in der Vergleichs-Symbolleiste auf „KI-Empfehlung generieren". Die KI analysiert alle geladenen Angebote nach Preis, Umfang, Konditionen und Vollständigkeit und erstellt eine priorisierte Empfehlung mit Begründung. Sie zeigt, welcher Lieferant für Ihren spezifischen Veranstaltungskontext den besten Gesamtwert bietet, wo andere Angebote schwächeln und was Sie von jedem Lieferanten vor der Auftragsvergabe nachverhandeln sollten.',
-        tip: 'Nutzen Sie die KI-Empfehlung als Ausgangspunkt — sie ist ein schneller Weg, komplexe Daten zu verdichten. Wenden Sie stets Ihr eigenes Urteil an, basierend auf der Lieferantenbeziehung und der Bedeutung der Veranstaltung.',
+        title: 'Zusammenfassung lesen',
+        content: 'Die Zusammenfassung unter dem Vergleich nennt den Lieferanten mit der höchsten Wertbewertung und vergleicht ihn mit dem nächsten nach Preis und Anzahl der Positionen. Die Wertbewertung ist eine feste Formel: Preis 40 %, Umfang 35 % und Zahlungsbedingungen 25 %. Sie ist eine Berechnung, keine KI-Einschätzung.',
+        tip: 'Nutzen Sie die Zusammenfassung als Ausgangspunkt. Wenden Sie stets Ihr eigenes Urteil an, basierend auf der Lieferantenbeziehung und der Bedeutung der Veranstaltung.',
       },
       {
         title: 'Lieferant auswählen und Veranstaltung aktualisieren',

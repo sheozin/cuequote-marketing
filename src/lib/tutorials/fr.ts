@@ -865,7 +865,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Affecter l\'équipe aux événements',
-        content: 'Dans la vue événement, accédez à l\'onglet Équipe et cliquez sur « Affecter des membres ». Sélectionnez les techniciens dans la liste des ressources disponibles, précisez le rôle pour cet événement précis et indiquez les horaires de travail prévus. Le système vérifie les conflits de calendrier en temps réel — si un technicien est déjà occupé à la même date, vous en serez immédiatement informé.',
+        content: 'Dans la vue événement, accédez à l\'onglet Équipe et cliquez sur « Affecter des membres ». Sélectionnez les techniciens dans la liste des ressources disponibles, précisez le rôle pour cet événement précis et indiquez les horaires de travail prévus. L\'affectation ne signale pas les dates qui se chevauchent : vérifiez dans le calendrier d\'équipe que le technicien n\'est pas déjà pris avant de confirmer.',
         tip: 'Désignez un directeur technique pour chaque événement — cela améliore la communication sur site et facilite la coordination logistique.',
       },
       {
@@ -874,7 +874,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Consulter le calendrier d\'équipe',
-        content: 'Le calendrier de l\'équipe technique présente tous les membres sur un axe temporel commun avec leurs affectations enregistrées. Vous identifiez ainsi instantanément les techniciens disponibles à une date donnée et évaluez la charge de travail de l\'ensemble de l\'équipe. Cette vue est particulièrement utile pour planifier plusieurs événements simultanés et optimiser l\'utilisation des ressources humaines.',
+        content: 'Le mini calendrier d\'équipe affiche la semaine en cours, du lundi au vendredi, pour vos membres actifs : vert signifie que la personne est libre ce jour-là, une case colorée qu\'elle est affectée, avec une couleur par événement.',
       },
       {
         title: 'Ce que l\'équipe voit sur son lien',
@@ -987,7 +987,7 @@ export const TUTORIALS_FR: Tutorial[] = [
   {
     slug: 'proposal-comparison',
     title: 'Comparaison de devis',
-    description: 'Comparez les devis de fournisseurs via des jetons de partage, des scores de valeur, la comparaison ligne à ligne, les conditions et les recommandations IA.',
+    description: 'Comparez côte à côte les devis de plusieurs fournisseurs : postes, prix, conditions et un résumé de la meilleure valeur, pour décider vite.',
     duration: '4 min',
     difficulty: 'intermediate',
     category: 'Devis',
@@ -1017,8 +1017,8 @@ export const TUTORIALS_FR: Tutorial[] = [
         content: 'L\'onglet Conditions présente côte à côte les échéanciers de paiement, politiques d\'annulation, exclusions de responsabilité et dates d\'expiration des devis de tous les fournisseurs. Les différences sont automatiquement surlignées en jaune afin que vous ne manquiez aucun écart significatif dans les conditions contractuelles.',
       },
       {
-        title: 'Utiliser la recommandation IA',
-        content: 'Cliquez sur « Analyse IA » pour obtenir une évaluation automatique des devis collectés. L\'IA identifie la meilleure proposition en termes de valeur, détecte les postes manquants chez chaque fournisseur, signale les clauses non standard méritant attention et formule une recommandation argumentée. L\'analyse est prête à être copiée-collée dans un rapport décisionnel destiné à votre client.',
+        title: 'Lire le résumé',
+        content: 'Sous les conditions, le Résumé indique le devis ayant le meilleur score de valeur et le compare au suivant en prix et en nombre de postes. Le score de valeur est une formule fixe : prix 40 %, périmètre 35 % et conditions de paiement 25 %. Cliquez sur « Consulter et accepter » pour ouvrir ce devis, où il peut être accepté. « Partager » copie un lien vers cette comparaison et « Exporter » la télécharge en fichier CSV.',
       },
     ],
   },
@@ -1156,7 +1156,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       'Lire les fiches récapitulatives et les scores de valeur',
       'Comparer les postes entre prestataires avec les indicateurs Moins cher / Plus cher',
       'Examiner les conditions de paiement et les politiques d\'annulation côte à côte',
-      'Utiliser le panneau de recommandations IA pour obtenir un classement',
+      'Lire le résumé et comprendre la pondération du score de valeur',
       'Sélectionner un prestataire et mettre à jour le statut de l\'événement',
     ],
     steps: [
@@ -1179,9 +1179,9 @@ export const TUTORIALS_FR: Tutorial[] = [
         content: 'La section Conditions affiche l\'échéancier de paiement de chaque prestataire côte à côte : pourcentage d\'acompte, date d\'échéance du solde et politique d\'annulation. Un prestataire demandant 100 % à l\'avance représente un risque de trésorerie comparé à celui qui demande 30 % à l\'acceptation et 70 % deux semaines avant l\'événement. Intégrez les conditions de paiement dans votre évaluation globale — un prix légèrement plus élevé avec de meilleures conditions peut être plus avantageux pour votre client.',
       },
       {
-        title: 'Générer la recommandation IA',
-        content: 'Cliquez sur « Générer une recommandation IA » dans la barre d\'outils de comparaison. L\'IA analyse tous les devis chargés en termes de prix, périmètre, conditions et exhaustivité, puis produit un classement avec un texte explicatif. Elle indique quel prestataire offre la meilleure valeur globale pour votre événement spécifique, les points faibles de chaque offre, et ce qu\'il convient de renégocier avant d\'attribuer le contrat.',
-        tip: 'Utilisez la recommandation IA comme point de départ — c\'est un moyen rapide de synthétiser des données complexes. Appliquez toujours votre propre jugement en fonction de votre relation avec le prestataire et des enjeux de l\'événement.',
+        title: 'Lire le résumé',
+        content: 'Le Résumé sous la comparaison indique le prestataire ayant le meilleur score de valeur et le compare au suivant en prix et en nombre de postes. Le score de valeur est une formule fixe : prix 40 %, périmètre 35 % et conditions de paiement 25 %. C’est un calcul, pas un jugement de l’IA.',
+        tip: 'Utilisez le résumé comme point de départ. Appliquez toujours votre propre jugement selon la relation avec le prestataire et les enjeux de l’événement.',
       },
       {
         title: 'Sélectionner un prestataire et mettre à jour l\'événement',

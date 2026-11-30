@@ -823,7 +823,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Przypisz ekipę do wydarzeń',
-        content: 'W widoku wydarzenia przejdź do zakładki Ekipa i kliknij „Przypisz członków ekipy". Wybierz techników z listy dostępnych zasobów, określ rolę pełnioną na tym konkretnym wydarzeniu oraz zaplanowane godziny pracy. System sprawdza konflikty kalendarza w czasie rzeczywistym — jeśli technik jest już zajęty w danym terminie, zostaniesz o tym poinformowany.',
+        content: 'W widoku wydarzenia przejdź do zakładki Ekipa i kliknij „Przypisz członków ekipy". Wybierz techników z listy dostępnych zasobów, określ rolę pełnioną na tym konkretnym wydarzeniu oraz zaplanowane godziny pracy. Przypisanie nie ostrzega o nakładających się terminach, więc przed zatwierdzeniem sprawdź w kalendarzu ekipy, czy technik nie jest już zajęty.',
         tip: 'Wyznacz kierownika technicznego dla każdego wydarzenia — usprawni to komunikację na miejscu i ułatwi koordynację logistyki.',
       },
       {
@@ -832,7 +832,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Przeglądaj kalendarz ekipy',
-        content: 'Widok kalendarza ekipy technicznej prezentuje wszystkich członków na wspólnej osi czasu z zaznaczonymi ich przypisaniami. Pozwala to błyskawicznie zidentyfikować wolnych techników w danym terminie oraz ocenić obciążenie pracą całego zespołu. Widok jest przydatny przy planowaniu wielu równoległych wydarzeń i optymalizacji wykorzystania zasobów ludzkich.',
+        content: 'Mini kalendarz ekipy pokazuje bieżący tydzień, od poniedziałku do piątku, dla aktywnych członków ekipy: zielony oznacza, że osoba jest wolna tego dnia, a kolorowe pole, że jest przypisana, w jednym kolorze na wydarzenie.',
       },
       {
         title: 'Co widzi ekipa na swoim linku',
@@ -945,7 +945,7 @@ export const TUTORIALS_PL: Tutorial[] = [
   {
     slug: 'proposal-comparison',
     title: 'Porównanie ofert',
-    description: 'Porównuj oferty dostawców za pomocą tokenów udostępniania, ocen wartości, zestawień pozycji, warunków i rekomendacji AI.',
+    description: 'Porównuj oferty dostawców obok siebie: pozycje, ceny, warunki i podsumowanie najlepszej wartości, aby szybko podjąć decyzję.',
     duration: '4 min',
     difficulty: 'intermediate',
     category: 'Oferty',
@@ -975,8 +975,8 @@ export const TUTORIALS_PL: Tutorial[] = [
         content: 'Zakładka Warunki prezentuje obok siebie harmonogramy płatności, polityki anulowania, wyłączenia odpowiedzialności i terminy ważności ofert wszystkich dostawców. Różnice są automatycznie zaznaczane na żółto, dzięki czemu nie przegapisz istotnych rozbieżności w warunkach umownych.',
       },
       {
-        title: 'Skorzystaj z rekomendacji AI',
-        content: 'Kliknij „Analiza AI", aby otrzymać automatyczną ocenę zebranych ofert. AI wskazuje najmocniejszą propozycję pod kątem wartości, identyfikuje brakujące pozycje u poszczególnych dostawców, sygnalizuje niestandardowe warunki wymagające uwagi oraz formułuje rekomendację z uzasadnieniem. Analiza jest gotowa do skopiowania i wklejenia do raportu decyzyjnego dla klienta.',
+        title: 'Przeczytaj podsumowanie',
+        content: 'Pod warunkami Podsumowanie wskazuje ofertę z najwyższym wynikiem wartości i porównuje ją z kolejną pod względem ceny i liczby pozycji. Wynik wartości to stała formuła: cena 40%, zakres 35% i warunki płatności 25%. Kliknij „Przejrzyj i zaakceptuj”, aby otworzyć tę ofertę, gdzie można ją zaakceptować. „Udostępnij” kopiuje link do porównania, a „Eksportuj” pobiera je jako plik CSV.',
       },
     ],
   },
@@ -1114,7 +1114,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       'Odczytywanie kart dostawców i wskaźników wartości',
       'Porównywanie pozycji cenowych z oznaczeniami najtańszego i najdroższego',
       'Zestawienie warunków płatności i polityk anulowania',
-      'Korzystanie z panelu rekomendacji AI',
+      'Czytanie podsumowania i sposób liczenia wyniku wartości',
       'Wybór dostawcy i aktualizacja statusu wydarzenia',
     ],
     steps: [
@@ -1137,9 +1137,9 @@ export const TUTORIALS_PL: Tutorial[] = [
         content: 'Sekcja Warunki zestawia harmonogram płatności każdego dostawcy obok siebie: procent zaliczki, termin płatności salda i warunki anulowania. Dostawca żądający 100% płatności z góry to ryzyko dla płynności finansowej w porównaniu z tym, który prosi o 30% przy akceptacji i 70% na dwa tygodnie przed wydarzeniem. Uwzględnij warunki płatności w całościowej ocenie — nieznacznie wyższa cena z lepszymi warunkami może być korzystniejsza dla klienta.',
       },
       {
-        title: 'Wygeneruj rekomendację AI',
-        content: 'Kliknij „Generuj rekomendację AI" na pasku narzędzi porównania. AI analizuje wszystkie wczytane oferty pod kątem ceny, zakresu, warunków i kompletności, a następnie tworzy ranking z uzasadnieniem. Wskazuje, który dostawca oferuje najlepszą wartość dla Twojego konkretnego wydarzenia, gdzie inne oferty mają braki i co warto wynegocjować przed podpisaniem umowy.',
-        tip: 'Traktuj rekomendację AI jako punkt wyjścia do decyzji — to szybki sposób na syntezę złożonych danych. Zawsze stosuj własny osąd oparty na relacji z dostawcą i ważności wydarzenia.',
+        title: 'Przeczytaj podsumowanie',
+        content: 'Podsumowanie pod porównaniem wskazuje dostawcę z najwyższym wynikiem wartości i porównuje go z kolejnym pod względem ceny i liczby pozycji. Wynik wartości to stała formuła: cena 40%, zakres 35% i warunki płatności 25%. To obliczenie, a nie ocena AI.',
+        tip: 'Traktuj podsumowanie jako punkt wyjścia. Zawsze stosuj własny osąd oparty na relacji z dostawcą i stawce wydarzenia.',
       },
       {
         title: 'Wybierz dostawcę i zaktualizuj wydarzenie',

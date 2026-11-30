@@ -869,7 +869,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Assign crew to an event',
         content: 'Click "Assign to Event" on any crew member\'s card. Select a won proposal from the dropdown — the event dates auto-populate from the proposal. You can override the role for this specific event (e.g., assign your Sound Engineer as "Lead Tech" for a particular show). One crew member can be assigned to multiple non-overlapping events.',
-        tip: 'The assignment dialog shows any date conflicts before you confirm, so you can\'t accidentally double-book a person.',
+        tip: 'The assignment dialog does not warn about overlapping dates, so check the crew calendar for the person\'s existing bookings before you confirm.',
       },
       {
         title: 'Share a crew prep sheet',
@@ -877,7 +877,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'View the crew calendar',
-        content: 'The mini crew calendar in the sidebar shows weekly staffing status by event. Green indicates events that are fully staffed, amber means events that need more crew assigned. Click the "Events needing crew" widget at the top of the page to jump directly to upcoming events with open staffing gaps. Crew stats (total staff, total freelancers, events this month) appear in the summary header.',
+        content: 'The mini crew calendar shows this week, Monday to Friday, for your active crew: green means the person is free that day, and a coloured cell means they are assigned, one colour per event. Click the "Events needing crew" widget at the top of the page to jump directly to upcoming events with open staffing gaps. Crew stats (total staff, total freelancers, events this month) appear in the summary header.',
       },
       {
         title: 'What your crew see on their link',
@@ -990,7 +990,7 @@ export const TUTORIALS_EN: Tutorial[] = [
   {
     slug: 'proposal-comparison',
     title: 'Proposal Comparison',
-    description: 'Compare proposals from multiple vendors side by side — line items, pricing, terms, and an AI insight panel — so you can make the best decision fast.',
+    description: 'Compare proposals from multiple vendors side by side: line items, pricing, terms and a summary of the best value, so you can decide fast.',
     duration: '4 min',
     difficulty: 'intermediate',
     category: 'Proposals',
@@ -1001,7 +1001,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       'Reading vendor cards with value scores',
       'Comparing line items with cheapest/most expensive badges',
       'Comparing payment terms and cancellation policies',
-      'Using the AI insight panel to get a ranked recommendation',
+      'Reading the summary and how the value score is weighted',
     ],
     steps: [
       {
@@ -1023,8 +1023,8 @@ export const TUTORIALS_EN: Tutorial[] = [
         content: 'The Terms section shows payment terms side by side: deposit percentage, balance due date, validity period, and cancellation policy for each vendor. This is often where proposals diverge most — a cheaper quote with a 100% upfront deposit may be riskier than a slightly pricier one with 30% deposit on acceptance.',
       },
       {
-        title: 'Read the AI insight panel',
-        content: 'Click "Generate AI Insight" to get a ranked recommendation based on price, terms, and scope completeness. The AI panel explains its reasoning — which vendor offers the best overall value, where others fall short, and what to ask each vendor to revise before accepting. Use the suggested next steps to negotiate or move forward with your preferred option.',
+        title: 'Read the summary',
+        content: 'Below the terms, the Summary names the proposal with the highest value score and how it compares with the next one on price and number of items. The value score is a fixed formula: price 40%, scope 35% and payment terms 25%. Click Review and accept to open that proposal, where it can be accepted. Share copies a link to this comparison and Export downloads it as a CSV file.',
       },
     ],
   },
@@ -1166,7 +1166,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       'Reading the vendor summary cards and value scores',
       'Comparing line items across vendors with cheapest/most expensive flags',
       'Reviewing payment terms and cancellation policies side by side',
-      'Using the AI insight panel to get a ranked recommendation',
+      'Reading the summary and how the value score is weighted',
       'Selecting a vendor and moving an event forward',
     ],
     steps: [
@@ -1189,9 +1189,9 @@ export const TUTORIALS_EN: Tutorial[] = [
         content: 'The Terms section shows each vendor\'s payment schedule side by side: deposit percentage, balance due date, and cancellation policy. A vendor asking for 100% upfront represents a cash flow risk compared to one asking for 30% on acceptance and 70% two weeks before the event. Factor payment terms into your overall vendor evaluation — a slightly higher price with better terms can be a better deal for your client.',
       },
       {
-        title: 'Generate the AI insight',
-        content: 'Click "Generate AI Insight" in the comparison toolbar. The AI analyzes all loaded quotes across price, scope, terms, and completeness, then produces a ranked recommendation with explanatory text. It highlights which vendor offers the best overall value for your specific event context, where each vendor falls short, and what to ask them to revise before you award the contract.',
-        tip: 'Use the AI insight as a starting point for your decision — it\'s a fast way to synthesize complex data. Always apply your own judgement based on the vendor relationship and event stakes.',
+        title: 'Read the summary',
+        content: 'The Summary under the comparison names the vendor with the highest value score and how it compares with the next one on price and number of items. The value score is a fixed formula: price 40%, scope 35% and payment terms 25%. It is a calculation, not an AI judgement.',
+        tip: 'Treat the summary as a starting point. Always apply your own judgement based on the vendor relationship and event stakes.',
       },
       {
         title: 'Select a vendor and update the event',
