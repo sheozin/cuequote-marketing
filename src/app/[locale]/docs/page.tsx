@@ -199,14 +199,16 @@ const ARTICLE_KEYS = [
   },
   { id: 'costing-margins', key: 'costingMargins', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5', 'step6'] },
   // ── Event Planner ──
-  { id: 'vendor-management', key: 'vendorManagement', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4'] },
+  { id: 'vendor-management', key: 'vendorManagement', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5'] },
   { id: 'supplier-work-orders', key: 'supplierWorkOrders', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5'] },
   { id: 'supplier-quotes', key: 'supplierQuotes', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5'] },
   { id: 'supplier-compliance', key: 'supplierCompliance', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5'] },
   { id: 'quote-comparison', key: 'quoteComparison', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4'] },
   { id: 'market-rate-budgets', key: 'marketRateBudgets', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4'] },
   { id: 'planner-plan-checks', key: 'plannerPlanChecks', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4'] },
-  { id: 'planner-budget-tracking', key: 'plannerBudgetTracking', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5', 'step6'] },
+  { id: 'planner-budget-tracking', key: 'plannerBudgetTracking', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5', 'step6', 'step7', 'step8'] },
+  { id: 'planner-tasks', key: 'plannerTasks', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4'] },
+  { id: 'planner-cuedeck-handoff', key: 'plannerCuedeckHandoff', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3'] },
   // ── New features ──
   { id: 'feedback-support', key: 'feedbackSupport', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5'] },
   { id: 'catalog-suggestions', key: 'catalogSuggestions', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3'] },

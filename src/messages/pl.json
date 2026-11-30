@@ -482,6 +482,20 @@
     "api": "API i integracje"
   },
   "posts": {
+    "cuequote-v180-whats-new": {
+      "title": "CueQuote 1.80: harmonogramy płatności, zadania i przekazanie do CueDeck",
+      "excerpt": "Budżety Planera mają teraz harmonogram płatności i termin anulacji dla każdego dostawcy, listę zadań z przypomnieniami i link, który otwiera wydarzenie w CueDeck. Do tego słownictwo planera w całej aplikacji.",
+      "readTime": "4 min czytania",
+      "content": [
+        "Wersja 1.80 to dalszy ciąg pracy dla organizatorów wydarzeń. W 1.79 budżet nauczył się śledzić, co zakontraktowano i zapłacono. Teraz dochodzi to, co dalej: kiedy przypada każda płatność, co jeszcze trzeba zrobić i gdzie poprowadzić dzień wydarzenia.",
+        "[IMAGE:/blog/cuequote-v1-80-planner-payment-schedule-tasks.jpg|CueQuote 1.80: harmonogram płatności dla każdego dostawcy, terminy anulacji, lista zadań planera, przekazanie do CueDeck, słownictwo budżetu i termin na ofertę w briefie dla dostawcy]",
+        "Harmonogram płatności dla każdego dostawcy. Pod każdą zakontraktowaną pozycją w zakładce Plan dodaj raty jako stałą kwotę lub procent całości, każdą z terminem, i oznaczaj je jako zapłacone po kolei. Zapisz też termin anulacji. Tracker pokazuje teraz, co jest do zapłaty w ciągu 30 dni i co jest zaległe, a powiadomienia przypominają przed każdym niezapłaconym terminem, w dniu terminu i przed terminem anulacji.",
+        "Lista zadań w budżecie. Dodawaj zadania z terminem, osobą odpowiedzialną z zespołu i notatką albo jednym kliknięciem zamień wskazówkę z planu AI w zadanie. Zadania są pogrupowane na po terminie, w tym tygodniu, później i zrobione, a osoba odpowiedzialna dostaje przypomnienie dzień przed terminem i w dniu terminu.",
+        "Przekaż dzień wydarzenia do CueDeck. Karta pod panelem planera otwiera CueDeck Check-in z wypełnioną nazwą wydarzenia, datą, miejscem, miastem i liczbą uczestników, gotowe do rejestracji, obsługi check-in, identyfikatorów i scenariusza na żywo. Nic nie powstaje, dopóki nie potwierdzisz tego w CueDeck, a dane klienta i ceny nie opuszczają CueQuote.",
+        "Tryb Planera mówi językiem planera. Budżety są teraz w grupie Planowanie w pasku bocznym, a tytuły, przyciski i puste ekrany mówią o budżecie, nie o ofercie. Pierwsze kroki proszą o pierwszego dostawcę, kategorie dostawców odpowiadają sekcjom budżetu, zapisane oferty przyjmują każdą walutę obsługiwaną przez aplikację, a cztery nowe szablony szybkiego startu obejmują kongres lub walne zgromadzenie, wyjazd firmowy lub incentive, galę charytatywną i imprezę na koniec roku.",
+        "Także w 1.80: Kopiuj brief dla podwykonawcy pyta teraz o termin na ofertę, domyślnie za siedem dni, i kończy brief linią kontaktową z nazwą Twojej firmy i e-mailem."
+      ]
+    },
     "cuequote-v179-whats-new": {
       "title": "CueQuote 1.79: śledź budżet wydarzenia od planu do płatności",
       "excerpt": "Budżety w trybie Planera śledzą teraz kwoty zakontraktowane i zapłacone, zachowują harmonogram dnia wydarzenia i brzmią jak budżety. Do tego zlecenia, które można wysłać, i porównanie, które można udostępnić.",
@@ -2366,10 +2380,11 @@
       "content1": "Trzymaj dostawców, z którymi pracujesz, w jednym miejscu: dane kontaktowe, kategoria, ocena w gwiazdkach i prywatne uwagi.",
       "content2": "Strona Dostawcy jest dostępna w trybie Planner. Dostawców, których tu dodasz, możesz poprosić o wycenę z zakładki Podwykonawcy w budżecie.",
       "step1": "Kliknij „Dostawcy” w pasku bocznym (tryb Planner) i kliknij „Dodaj dostawcę”. Wypełnij pola Nazwa dostawcy, Osoba kontaktowa, E-mail, Telefon i Strona WWW; wymagana jest tylko nazwa",
-      "step2": "Wybierz Kategoria (AV / Produkcja, Catering, Obiekt, Fotografia lub Inne) i nadaj Ocena od jednej do pięciu gwiazdek. Przyciski kategorii i wyszukiwarka na stronie Dostawcy filtrują listę",
+      "step2": "Wybierz Kategorię. W trybie Planera kategorie to sekcje budżetu: Obiekt i teren, Catering, Produkcja, Aranżacja i branding, Obsługa medialna, Doświadczenie gości, Logistyka, Ekipa i obsługa, Transport i Pozostałe. Daj Ocenę od jednej do pięciu gwiazdek. Przyciski kategorii i wyszukiwarka na stronie Dostawcy filtrują listę",
       "step3": "W polu Uwagi zapisuj czas realizacji, minimalne zamówienia i wcześniejsze doświadczenia. Aby edytować później, kliknij ikonę ołówka w wierszu dostawcy. Uwagi są prywatne i nigdy nie trafiają do dostawcy",
       "step4": "O wycenę prosisz z budżetu: otwórz zakładkę Podwykonawcy i kliknij „Zbierz oferty”. Każde zapytanie ma status „Jeszcze nieotwarte”, „Otwarte, brak wyceny”, przesłaną cenę albo „Odmówiono wyceny”",
-      "tip": "Zbuduj relacje z co najmniej 3 dostawcami na kategorię, aby zawsze mieć konkurencyjne opcje dla klientów"
+      "step5": "W budżecie kliknij Kopiuj brief dla podwykonawcy, ustaw termin na ofertę (domyślnie siedem dni od dziś; pusta data pomija termin) i kliknij Kopiuj brief. Brief kończy się linią kontaktową z nazwą Twojej firmy i e-mailem",
+      "tip": "Współpracuj z co najmniej 3 dostawcami w każdej sekcji budżetu, aby zawsze mieć konkurencyjne opcje"
     },
     "quoteComparison": {
       "title": "Porównywanie ofert",
@@ -2385,7 +2400,7 @@
       "title": "Budżety rynkowe",
       "content1": "W trybie Planner AI generuje plany produkcji z szacunkami budżetowymi opartymi na cenach rynkowych zamiast stałych cen katalogowych. Każda pozycja zawiera zakres cenowy (min-max).",
       "content2": "Budżety rynkowe pomagają organizatorom wydarzeń ustalić realistyczne oczekiwania klientów przed uzyskaniem formalnych ofert od dostawców.",
-      "step1": "Utwórz nową propozycję w trybie Planner — opisz wydarzenie, w tym typ, liczbę uczestników, miejsce i wymagania produkcyjne",
+      "step1": "W trybie Planera kliknij Nowy budżet i opisz wydarzenie: typ, liczbę uczestników, obiekt i wymagania produkcyjne",
       "step2": "AI wygeneruje kompletny plan produkcji z zakresami budżetowymi (min-max) dla każdej kategorii: Audio, Oświetlenie, Video i Ekipa",
       "step3": "Przejrzyj rekomendacje dotyczące ekipy i harmonogram produkcji — AI sugeruje poziomy obsady na podstawie złożoności wydarzenia",
       "step4": "Użyj szacunku budżetowego do uzgodnienia z klientem, a następnie poproś dostawców o formalne oferty",
@@ -2467,7 +2482,7 @@
       "content1": "Gdy generujesz budżet produkcji w trybie Planista, AI CueQuote tworzy kompleksowy plan sprzętu i zespołu z cenami rynkowymi. Każda kategoria — Audio, Video, Lighting, Staging — pojawia się jako karta obramowana z kolorowym znaczkiem, liczbą elementów i zakresem budżetu, co ułatwia zrozumienie pełnego zakresu produkcji na pierwszy rzut oka.",
       "content2": "Dla wygody planisty, Audio, Video, Lighting i Staging są pogrupowane w jednej karcie 'AV & Technical'. Ten ujednolicony widok pomaga zobaczyć całkowity koszt techniczny produkcji przed skontaktowaniem się z dostawcami. AI zawiera również rekomendacje zespołu, harmonogram imprezy i praktyczne wskazówki dotyczące pracy z dostawcami AV.",
       "step1": "Przełącz się na tryb Planista z pulpitu — odblokuje to narzędzia do planowania produkcji imprezy dostosowane dla użytkowników nietechnicznych",
-      "step2": "Kliknij 'Generuj budżet produkcji' i opisz swoją imprezę: typ miejsca, liczbę uczestników oraz to, czego potrzebujesz (prezentacje, muzyka na żywo, streaming, interpretacja symultaniczna itp.). Wybierz szablon pasujący do typu imprezy, aby uzyskać lepsze wskazówki AI.",
+      "step2": "W pasku bocznym otwórz Budżety w grupie Planowanie i kliknij „Nowy budżet”. Opisz wydarzenie: rodzaj obiektu, liczbę uczestników i potrzeby (prezentacje, muzyka na żywo, streaming, tłumaczenie symultaniczne itp.) albo zacznij od typu szybkiego startu, np. Konferencja, Kongres lub walne zgromadzenie, Wyjazd firmowy lub incentive, Gala charytatywna czy Impreza na koniec roku. Następnie kliknij „Generuj budżet produkcji”.",
       "step3": "Przejrzyj budżet kategorii z listą sprzętu wygenerowaną przez AI. Karta 'AV & Technical' grupuje wszystkie potrzeby audio, wideo, oświetlenia i scenografii z razem z subtotalem i liczbą elementów. Kliknij kartę, aby rozwinąć i zobaczyć indywidualne elementy liniowe z opisami i zakresami budżetu.",
       "step4": "Użyj zakresów budżetu rynkowego i rekomendacji zespołu, gdy prosisz dostawców o oferty, i odwołaj się do harmonogramu imprezy, aby upewnić się, że dostawcy rozumieją plan montażu i rozmontowania. Zapisz lub wyeksportuj plan jako PDF, aby udostępnić interesariuszom.",
       "tip": "Zakresy budżetu rynkowego pomagają zarządzać oczekiwaniami klienta przed zwróceniem się do dostawców. Jeśli zakres wydaje się wysoki lub niski, dostosuj opis imprezy i regeneruj — więcej szczegółów zwykle daje dokładniejsze szacunki."
@@ -2510,10 +2525,10 @@
     "devWebhooks": "Webhooki",
     "plannerPlanChecks": {
       "title": "Kiedy plan sprawdza sam siebie",
-      "content1": "W trybie Planner rady zapisane podczas generowania planu zostają przy propozycji, zamiast pojawić się raz i zniknąć. Znajdziesz je nad pozycjami na zakładce Plan jako otwarte kwestie do rozstrzygnięcia — potwierdź zasilanie, sprawdź okno load-in — a każdą można odhaczyć albo oznaczyć jako nieistotną.",
+      "content1": "W trybie Planner rady zapisane podczas generowania planu zostają przy budżecie, zamiast pojawić się raz i zniknąć. Znajdziesz je nad pozycjami na zakładce Plan jako otwarte kwestie do rozstrzygnięcia — potwierdź zasilanie, sprawdź okno load-in — a każdą można odhaczyć albo oznaczyć jako nieistotną.",
       "content2": "Panel obserwuje też plan podczas edycji. Mówi, kiedy rada powstała przy innych liczbach, oznacza ceny mocno odbiegające od normy dla regionu Twojego wydarzenia i wypisuje wszystko, o co prosił załączony brief, a czego plan jeszcze nie obejmuje.",
-      "step1": "Ustaw Dni montażu i Dni demontażu w formularzu nowej propozycji. W trybie Planner są wyceniane jako zajętość obiektu i czas ekipy — to, za co organizator naprawdę płaci — a nie jako dodatkowe dni wynajmu sprzętu",
-      "step2": "Otwórz propozycję i przejdź przez notatki planowania na zakładce Plan, odhaczając każdą po potwierdzeniu jej z obiektem albo dostawcą",
+      "step1": "Ustaw Dni montażu i Dni demontażu w formularzu nowego budżetu. W trybie Planner są wyceniane jako zajętość obiektu i czas ekipy — to, za co organizator naprawdę płaci — a nie jako dodatkowe dni wynajmu sprzętu",
+      "step2": "Otwórz budżet i przejdź przez notatki planowania na zakładce Plan, odhaczając każdą po potwierdzeniu jej z obiektem albo dostawcą",
       "step3": "Jeśli później zmienisz liczbę gości, dni, budżet albo datę wydarzenia, panel poda dokładnie, co się zmieniło — będziesz wiedzieć, że rada jest wcześniejsza",
       "step4": "Przejrzyj oznaczone ceny i luki w zakresie — luka znika, gdy dodasz pozycję, która ją wypełnia, a oznaczenie ceny gaśnie, gdy stawka wróci do normy",
       "tip": "Widełki cenowe są celowo szerokie. Mają wyłapać brakujące zero albo stawkę dzienną wpisaną jako godzinowa — nie spierać się o 15%"
@@ -2602,7 +2617,28 @@
       "step4": "Otwórz zakontraktowane pozycje, kliknij Oznacz jako zapłacone i wpisz zapłaconą kwotę oraz datę",
       "step5": "Sprawdź tabelę Według sekcji: planowane, zakontraktowane i zapłacone dla każdej sekcji, a po akceptacji także zatwierdzone",
       "step6": "Kliknij Edytuj harmonogram, aby dopasować plan dnia wydarzenia, i zaznacz Pokaż w PDF i na stronie udostępnienia, jeśli osoba zatwierdzająca ma go zobaczyć",
+      "step7": "Pod zakontraktowaną pozycją kliknij Dodaj ratę, aby zbudować harmonogram płatności: nazwa, kwota lub % całości, termin i dni przypomnienia. Każdą ratę oznaczasz jako zapłaconą osobno",
+      "step8": "Kliknij Dodaj termin anulacji, aby zapisać ostatni dzień na anulację. Tracker pokazuje Do zapłaty w ciągu 30 dni i Zaległe, a przypomnienia pojawiają się w powiadomieniach przed każdym niezapłaconym terminem, w dniu terminu i przed terminem anulacji",
       "tip": "Pozostało pojawia się tylko wtedy, gdy budżet ma kwotę docelową. Przypisz każdej powiązanej ofercie sekcję, inaczej liczy się tylko w sumie."
+    },
+    "plannerTasks": {
+      "title": "Zadania w budżecie Planera",
+      "content1": "Każdy zapisany budżet w trybie Planera ma własną listę zadań w panelu planera w zakładce Plan. Zadanie ma tytuł, opcjonalny termin, osobę odpowiedzialną z Twojego zespołu (domyślnie Ty) i opcjonalną notatkę, a każdą wskazówkę z planu AI możesz jednym kliknięciem zamienić w zadanie.",
+      "content2": "Zadania są pogrupowane na Po terminie, W tym tygodniu, Później i Zrobione, a grupa Zrobione jest zwinięta. Dopóki zadanie nie jest zrobione, osoba odpowiedzialna dostaje przypomnienie w powiadomieniach dzień przed terminem i w dniu terminu. Przypomnienia o zadaniach nie są wysyłane e-mailem.",
+      "step1": "Otwórz zapisany budżet w trybie Planera i znajdź Zadania w panelu planera w zakładce Plan",
+      "step2": "Kliknij Dodaj zadanie, wpisz, co trzeba zrobić, opcjonalnie ustaw termin, osobę odpowiedzialną i notatkę, i kliknij Zapisz zadanie",
+      "step3": "Kliknij Zrób z tego zadanie przy wskazówce AI, aby dodać ją do listy, a potem edytuj zadanie, nadając mu termin i osobę odpowiedzialną",
+      "step4": "Oznaczaj zadania jako zrobione, gdy je kończysz; trafiają do zwiniętej grupy Zrobione",
+      "tip": "Każdemu zadaniu z terminem nadaj datę. Zadania bez terminu nie dostają przypomnień."
+    },
+    "plannerCuedeckHandoff": {
+      "title": "Przekazanie dnia wydarzenia do CueDeck",
+      "content1": "W trybie Planera edytor budżetu pokazuje pod panelem planera kartę Poprowadź dzień wydarzenia w CueDeck. CueDeck to nasz siostrzany produkt do rejestracji online, stanowiska i kiosku check-in, druku identyfikatorów i prowadzenia scenariusza na żywo z zegarem scenicznym.",
+      "content2": "Otwórz CueDeck przenosi Cię do CueDeck Check-in z nazwą, datą, miejscem, miastem i liczbą uczestników wydarzenia w linku. Po zalogowaniu lub rejestracji CueDeck wypełnia nimi okno nowego wydarzenia i nic nie powstaje, dopóki tego nie potwierdzisz. Twoje imię, e-mail, klient ani ceny nigdy nie są przekazywane.",
+      "step1": "Otwórz budżet w trybie Planera i uzupełnij nazwę wydarzenia, datę, miejsce, miasto i liczbę uczestników, aby mogły zostać przekazane",
+      "step2": "Kliknij Otwórz CueDeck na karcie pod panelem planera",
+      "step3": "Zaloguj się lub zarejestruj w CueDeck, sprawdź wypełnione dane wydarzenia i utwórz wydarzenie",
+      "tip": "Kliknij Ukryj, jeśli karta nie jest Ci potrzebna. W tej przeglądarce pozostanie ukryta."
     }
   },
   "changelog": {

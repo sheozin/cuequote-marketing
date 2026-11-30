@@ -1107,7 +1107,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     icon: '🏪',
     whatYouLearn: [
       'Ajouter des entreprises et des contacts à votre liste de prestataires AV',
-      'Classer les fournisseurs par catégorie (AV / Production, Restauration, Lieu, Photographie, Autre)',
+      'Classer les fournisseurs dans les mêmes sections que vos budgets, comme Lieu et site, Traiteur et Production',
       'Noter les fournisseurs et garder des notes internes',
       'Demander des devis aux fournisseurs depuis l\'onglet Prestataires d\'un budget',
       'Maintenir une liste de prestataires privilégiés organisée et à jour',
@@ -1115,7 +1115,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Accéder à la section Fournisseurs',
-        content: 'Cliquez sur « Fournisseurs » dans la barre latérale. Les cartes en haut comptent vos fournisseurs au total et par catégorie. En dessous, chaque fournisseur est une ligne avec nom, contact, e-mail, téléphone, catégorie et note en étoiles. Recherchez par nom, contact ou e-mail, ou filtrez la liste avec les boutons de catégorie : Tous, AV / Production, Restauration, Lieu, Photographie et Autre.',
+        content: 'Cliquez sur « Fournisseurs » dans la barre latérale. Les cartes en haut comptent vos fournisseurs au total et pour chaque section de budget utilisée. En dessous, chaque fournisseur est une ligne avec nom, contact, e-mail, téléphone, catégorie et note en étoiles. Recherchez par nom, contact ou e-mail, ou filtrez la liste avec les boutons de catégorie : Tous, puis les sections de budget Lieu et site, Traiteur, Production, Décor et branding, Couverture média, Expérience invités, Logistique, Équipe et personnel, Transport et Autres.',
       },
       {
         title: 'Ajouter un nouveau fournisseur',
@@ -1124,7 +1124,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Choisir une catégorie et une note',
-        content: 'Dans le même formulaire, choisissez une Catégorie : AV / Production, Restauration, Lieu, Photographie ou Autre. Elle alimente les boutons de catégorie et les compteurs de la page Fournisseurs. Cliquez sur les étoiles sous Évaluation pour donner d\'une à cinq étoiles ; cliquez à nouveau sur la même étoile pour l\'effacer. La note apparaît dans la liste.',
+        content: 'Dans le même formulaire, choisissez une Catégorie. En mode Planificateur, les catégories sont les sections de vos budgets, de Lieu et site à Autres : un traiteur va dans Traiteur, une société de sonorisation dans Production. Les fournisseurs enregistrés auparavant sous AV / Production apparaissent sous Production, et Photographie sous Couverture média. La catégorie alimente les boutons et les compteurs de la page Fournisseurs. Cliquez sur les étoiles sous Évaluation pour donner d\'une à cinq étoiles ; cliquez à nouveau sur la même étoile pour l\'effacer. La note apparaît dans la liste.',
       },
       {
         title: 'Ajouter des notes',
@@ -1139,6 +1139,10 @@ export const TUTORIALS_FR: Tutorial[] = [
         title: 'Suivre les demandes et les réponses',
         content: 'La liste Devis de l\'onglet Prestataires montre chaque demande : « Pas encore ouvert », « Ouvert, pas encore chiffré », un prix envoyé ou « A refusé de chiffrer ». Vous recevez une notification dans l\'application quand un fournisseur envoie un devis ou refuse. Les devis reçus par e-mail ou sous forme de fichier s\'enregistrent sur la page Devis reçus avec « Ajouter un devis » et se suivent comme Reçu, En cours d\'examen, Accepté ou Refusé.',
         tip: 'Sollicitez au moins 2-3 fournisseurs par section. La concurrence maintient des prix honnêtes et vous donne une alternative si votre fournisseur privilégié est indisponible.',
+      },
+      {
+        title: 'Envoyez un brief fournisseur',
+        content: 'Depuis un budget, cliquez sur Copier le brief fournisseur. Fixez la Date limite du devis, sept jours après aujourd\'hui par défaut, ou effacez la date pour l\'omettre, puis cliquez sur Copier le brief. Le brief indique la date de l\'événement, le lieu, le nombre de participants, la description et vos besoins, demande le devis avant votre date limite et se termine par une ligne de contact avec le nom de votre société et votre e-mail. Collez-le dans un e-mail ou un message à n\'importe quel fournisseur.',
       },
     ],
   },
@@ -1359,17 +1363,17 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Indiquez au plan le temps dont vous disposez pour monter et d\u00e9monter',
-        content: 'Dans le formulaire de nouvelle proposition, les jours de montage et de d\u00e9montage sont les jours o\u00f9 le lieu est \u00e0 vous avant et apr\u00e8s l\'\u00e9v\u00e9nement. En mode Planificateur, ils sont chiffr\u00e9s l\u00e0 o\u00f9 un organisateur paie r\u00e9ellement \u2014 occupation du lieu et temps des \u00e9quipes \u2014 et non comme des jours de location de mat\u00e9riel suppl\u00e9mentaires, d\'o\u00f9 l\'absence d\'option de tarif mat\u00e9riel \u00e0 c\u00f4t\u00e9. Si l\'\u00e9v\u00e9nement ne peut raisonnablement pas \u00eatre d\u00e9mont\u00e9 le dernier soir et que vous avez laiss\u00e9 le d\u00e9montage \u00e0 z\u00e9ro, le plan vous le signale.',
+        content: 'Dans le formulaire de nouveau budget, les jours de montage et de d\u00e9montage sont les jours o\u00f9 le lieu est \u00e0 vous avant et apr\u00e8s l\'\u00e9v\u00e9nement. En mode Planificateur, ils sont chiffr\u00e9s l\u00e0 o\u00f9 un organisateur paie r\u00e9ellement \u2014 occupation du lieu et temps des \u00e9quipes \u2014 et non comme des jours de location de mat\u00e9riel suppl\u00e9mentaires, d\'o\u00f9 l\'absence d\'option de tarif mat\u00e9riel \u00e0 c\u00f4t\u00e9. Si l\'\u00e9v\u00e9nement ne peut raisonnablement pas \u00eatre d\u00e9mont\u00e9 le dernier soir et que vous avez laiss\u00e9 le d\u00e9montage \u00e0 z\u00e9ro, le plan vous le signale.',
         tip: 'Demandez au lieu ses cr\u00e9neaux de load-in et de load-out avant de remplir ces champs. Une salle que vous n\'obtenez qu\'\u00e0 6h le jour J n\'a rien \u00e0 voir, budg\u00e9tairement, avec une salle disponible la veille au soir.',
       },
       {
         title: 'Lisez le plan par section, et nommez les sections vous-m\u00eame',
-        content: 'Ouvrez la proposition : l\'onglet Plan regroupe vos lignes comme un organisateur pense un budget \u2014 Lieu, Traiteur, Production, Personnel, Transport et ainsi de suite, dans cet ordre, avec Autre en dernier. Cliquez sur le titre d\'une section pour la renommer : \u00ab Traiteur \u00bb devient \u00ab Restauration \u00bb si c\'est le mot de votre client. Les noms que vous choisissez se retrouvent dans le PDF et dans le lien que vous partagez avec le client.',
+        content: 'Ouvrez le budget : l\'onglet Plan regroupe vos lignes comme un organisateur pense un budget \u2014 Lieu, Traiteur, Production, Personnel, Transport et ainsi de suite, dans cet ordre, avec Autre en dernier. Cliquez sur le titre d\'une section pour la renommer : \u00ab Traiteur \u00bb devient \u00ab Restauration \u00bb si c\'est le mot de votre client. Les noms que vous choisissez se retrouvent dans le PDF et dans le lien que vous partagez avec le client.',
         tip: 'Renommez les sections avant l\'envoi, pas apr\u00e8s. Le client lit vos mots, et les accorder \u00e0 sa propre feuille de budget \u00e9vite une s\u00e9rie de questions.',
       },
       {
         title: 'Gardez les notes de planification utiles pendant l\'\u00e9dition',
-        content: 'Ouvrez la proposition : les notes de planification se trouvent au-dessus de vos lignes dans l\'onglet Plan, comme des points \u00e0 trancher et non du texte \u00e0 faire d\u00e9filer. Cochez-en un une fois confirm\u00e9, ou marquez-le non applicable. Si vous changez ensuite le nombre de participants, de jours, le budget ou la date, le panneau nomme pr\u00e9cis\u00e9ment ce qui a boug\u00e9 \u2014 vous savez ainsi que le conseil reposait sur d\'autres chiffres.',
+        content: 'Ouvrez le budget : les notes de planification se trouvent au-dessus de vos lignes dans l\'onglet Plan, comme des points \u00e0 trancher et non du texte \u00e0 faire d\u00e9filer. Cochez-en un une fois confirm\u00e9, ou marquez-le non applicable. Si vous changez ensuite le nombre de participants, de jours, le budget ou la date, le panneau nomme pr\u00e9cis\u00e9ment ce qui a boug\u00e9 \u2014 vous savez ainsi que le conseil reposait sur d\'autres chiffres.',
         tip: 'Les notes sont les questions auxquelles l\'IA ne pouvait pas r\u00e9pondre \u00e0 votre place : alimentation \u00e9lectrique, cr\u00e9neau de load-in, autorisations. C\'est g\u00e9n\u00e9ralement l\u00e0 qu\'une estimation devient un vrai budget.',
       },
       {
@@ -1383,9 +1387,9 @@ export const TUTORIALS_FR: Tutorial[] = [
     slug: 'planner-budget-tracking',
     title: 'Suivre votre budget : déroulé, engagé et payé',
     description: 'Gardez le déroulé du jour J avec votre budget, liez-y les devis des prestataires, notez ce que vous avez payé et voyez ce qui a changé depuis son acceptation.',
-    duration: '5 min',
+    duration: '7 min',
     difficulty: 'intermediate',
-    category: 'Planner',
+    category: 'Planificateur',
     mode: 'planner',
     videoUrl: '',
     whatYouLearn: [
@@ -1394,6 +1398,8 @@ export const TUTORIALS_FR: Tutorial[] = [
       'Lier les devis saisis dans Devis reçus à un budget et une section',
       'Marquer un devis ou un bon de commande comme payé',
       'Comparer le budget actuel avec la version acceptée',
+      'Créer un échéancier de paiement avec des échéances et une date limite d\'annulation',
+      'Voir ce qui est à payer dans les 30 prochains jours et ce qui est en retard',
     ],
     steps: [
       {
@@ -1422,6 +1428,61 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Comparer avec le budget accepté',
         content: 'Quand le budget est accepté, CueQuote garde une copie de son total et des totaux par section. Le suivi affiche alors le montant approuvé et sa date à côté du total prévu actuel, avec l\'écart, et le tableau Par section gagne une colonne Approuvé pour voir quelle section a bougé.',
+      },
+      {
+        title: 'Créez un échéancier de paiement',
+        content: 'Sous chaque élément engagé se trouve un Échéancier de paiement. Cliquez sur Ajouter une échéance, donnez-lui un libellé comme Acompte, choisissez un montant ou un % du total, fixez la date d\'échéance et le nombre de jours avant lequel vous voulez un rappel, puis enregistrez. Chaque échéance se marque payée séparément, et l\'élément affiche le montant payé à ce jour et la prochaine échéance, ou celle qui est en retard.',
+        tip: 'Les échéances payées comptent dans Payé. Une échéance payée ne peut pas être supprimée tant que son paiement n\'est pas annulé.',
+      },
+      {
+        title: 'Ajoutez une date limite d\'annulation',
+        content: 'Cliquez sur Ajouter une date limite d\'annulation sur l\'élément, saisissez la dernière date à laquelle vous pouvez annuler, une note comme Annulation gratuite jusqu\'à cette date, et le nombre de jours avant lequel vous voulez un rappel. Une fois la date passée, l\'élément l\'indique.',
+      },
+      {
+        title: 'Suivez ce qui arrive à échéance',
+        content: 'Dès qu\'un élément a un échéancier, le suivi ajoute À payer dans les 30 prochains jours, et En retard quand un paiement est en retard. Les rappels arrivent dans les notifications avant chaque échéance non payée, le jour même, et avant chaque date limite d\'annulation. Ils sont envoyés à la personne qui a créé le budget, ou au propriétaire de l\'espace de travail.',
+        tip: 'À payer dans les 30 prochains jours et En retard ne comptent que les montants dans la devise du budget.',
+      },
+    ],
+  },
+  {
+    slug: 'planner-tasks',
+    title: 'Tâches du planificateur et passage à CueDeck',
+    description: 'Tenez une liste de tâches sur chaque budget, avec échéances, responsables et rappels, transformez les conseils de l\'IA en tâches et ouvrez votre événement dans CueDeck pour le jour J.',
+    duration: '4 min',
+    difficulty: 'beginner',
+    category: 'Planificateur',
+    mode: 'planner',
+    videoUrl: '',
+    whatYouLearn: [
+      'Ajouter une tâche avec une échéance, un responsable et une note',
+      'Transformer un conseil de l\'IA en tâche',
+      'Lire les groupes En retard, Cette semaine, Plus tard et Fait',
+      'Qui reçoit les rappels de tâches, et quand',
+      'Ouvrir CueDeck Check-in avec les détails de votre événement préremplis',
+    ],
+    steps: [
+      {
+        title: 'Ajoutez une tâche',
+        content: 'Ouvrez un budget planificateur enregistré. La liste Tâches se trouve dans le panneau planificateur de l\'onglet Plan. Cliquez sur Ajouter une tâche, écrivez ce qu\'il faut faire et, si vous voulez, fixez une échéance, un responsable de votre espace de travail et une note. Le responsable, c\'est vous, sauf si vous choisissez quelqu\'un d\'autre. Cliquez sur Enregistrer la tâche.',
+      },
+      {
+        title: 'Transformez un conseil en tâche',
+        content: 'Chaque conseil du plan IA a un bouton En faire une tâche. Cliquez dessus et le conseil est ajouté à la liste comme tâche sans échéance. Modifiez la tâche pour lui donner une date et un responsable.',
+        tip: 'Dès qu\'un conseil a sa tâche, son bouton disparaît, pour ne pas ajouter deux fois le même conseil.',
+      },
+      {
+        title: 'Avancez groupe par groupe',
+        content: 'Les tâches sont groupées en En retard, Cette semaine, Plus tard et Fait. Marquez une tâche comme faite quand elle est terminée : elle passe dans Fait, qui reste replié avec un compteur. Chaque tâche peut être modifiée ou supprimée.',
+      },
+      {
+        title: 'Rappels de tâches',
+        content: 'Le responsable d\'une tâche reçoit un rappel dans les notifications la veille de l\'échéance et le jour même, tant qu\'elle n\'est pas faite. Les rappels de tâches ne sont pas envoyés par e-mail.',
+      },
+      {
+        title: 'Confiez le jour J à CueDeck',
+        content: 'Sous le panneau planificateur, la carte Gérer le jour J avec CueDeck renvoie vers notre produit frère pour l\'inscription en ligne, l\'accueil et la borne d\'enregistrement, l\'impression des badges et un conducteur en direct. Cliquez sur Ouvrir CueDeck : CueDeck Check-in s\'ouvre et, une fois connecté, la fenêtre de nouvel événement est préremplie avec le nom, la date, le lieu, la ville et le nombre de participants de votre budget. Rien n\'est créé dans CueDeck tant que vous n\'y avez pas créé l\'événement vous-même.',
+        tip: 'Le lien ne contient que ces détails de l\'événement, jamais votre nom, votre client ni des prix. Cliquez sur Masquer pour retirer la carte dans ce navigateur.',
       },
     ],
   },
@@ -1569,17 +1630,17 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Basculer vers le mode Planificateur',
         content: 'Depuis votre tableau de bord, cliquez sur le sélecteur de mode en haut à droite et sélectionnez "Planificateur". Cela bascule votre interface du mode devis des sociétés AV au mode planification d\'événement. Le mode Planificateur utilise les tarifs du marché au lieu de votre catalogue, ce qui le rend idéal pour les professionnels des événements qui ont besoin de conseils budgétaires indépendants.',
-        tip: 'Vous pouvez basculer entre les modes à tout moment — vos devis et paramètres pour chaque mode sont conservés séparément.',
+        tip: 'Vous pouvez changer de mode à tout moment ; les budgets et réglages de chaque mode restent séparés.',
       },
       {
         title: 'Créer un nouveau budget de production',
-        content: 'Cliquez sur "Générer un budget de production" et décrivez votre événement en langage naturel. Incluez : le type d\'événement (conférence, gala, festival, etc.), le nom et le type du lieu, le nombre de participants attendus, la date et la durée, ainsi que les besoins AV spécifiques (présentations, musique live, diffusion, interprétation simultanée, branding). Plus vous fournissez de détails, plus le plan généré par l\'IA sera précis.',
+        content: 'Dans la barre latérale, Budgets se trouve sous Planification. Cliquez sur « Nouveau budget » et décrivez votre événement avec vos mots : type d\'événement (conférence, gala, festival, etc.), nom et type de lieu, nombre de participants attendu, date et durée, et vos besoins (présentations, musique live, streaming, interprétation simultanée, branding). Cliquez ensuite sur « Générer le budget de production ». Plus vous donnez de détails, plus le plan de l\'IA est précis.',
         tip: 'Vous pouvez coller un RFP ou un brief d\'événement directement dans la description — l\'IA extrait automatiquement les exigences clés.',
       },
       {
         title: 'Choisir un modèle',
-        content: 'Sélectionnez un modèle qui correspond à votre type d\'événement — Conférence, Gala, Événement d\'entreprise, Festival ou Personnalisé. Le modèle aide à guider l\'IA pour suggérer les équipements et rôles d\'équipe appropriés pour les événements similaires. Vous pouvez toujours ignorer la sélection de modèle et fournir votre propre description détaillée.',
-        tip: 'L\'utilisation d\'un modèle accélère généralement les résultats de 20% car l\'IA part d\'un cadre de référence plutôt que de tout déduire de votre description.',
+        content: 'Dans le démarrage rapide, choisissez le type le plus proche de votre événement : Conférence, Mariage, Lancement de produit, Dîner de gala, Atelier, Concert, Événement hybride, Exposition, Congrès ou AG, Séminaire ou voyage incentive, Soirée caritative ou Fête de fin d\'année. Le modèle remplit une description de départ, le nombre de participants et le nombre de jours, modifiables avant de générer. Vous pouvez aussi ignorer les modèles et écrire votre propre description.',
+        tip: 'Un modèle est un point de départ. Adaptez la description à votre événement avant de générer.',
       },
       {
         title: 'Examiner la carte AV & Technique',

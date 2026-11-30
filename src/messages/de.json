@@ -482,6 +482,20 @@
     "api": "API & Integrationen"
   },
   "posts": {
+    "cuequote-v180-whats-new": {
+      "title": "CueQuote 1.80: Zahlungspläne, Aufgaben und die Übergabe an CueDeck",
+      "excerpt": "Planer-Budgets enthalten jetzt für jeden Lieferanten einen Zahlungsplan und eine Stornofrist, eine Aufgabenliste mit Erinnerungen und einen Link, der Ihre Veranstaltung in CueDeck öffnet. Dazu durchgehend Planer-Begriffe.",
+      "readTime": "4 Min. Lesezeit",
+      "content": [
+        "Version 1.80 setzt die Arbeit für Eventplaner fort. Mit 1.79 hat ein Budget gelernt, Beauftragtes und Bezahltes zu verfolgen. Diese Version ergänzt, was danach kommt: wann jede Zahlung fällig ist, was noch zu tun ist und wo der Veranstaltungstag läuft.",
+        "[IMAGE:/blog/cuequote-v1-80-planner-payment-schedule-tasks.jpg|CueQuote 1.80: Zahlungsplan pro Lieferant, Stornofristen, Planer-Aufgabenliste, Übergabe an CueDeck, Budget-Begriffe und Angebotsfrist im Lieferanten-Briefing]",
+        "Ein Zahlungsplan für jeden Lieferanten. Fügen Sie unter jeder beauftragten Position im Tab Plan Raten als festen Betrag oder Prozentsatz der Summe hinzu, jeweils mit Fälligkeitsdatum, und markieren Sie sie einzeln als bezahlt. Halten Sie auch die Stornofrist fest. Der Tracker zeigt jetzt, was in den nächsten 30 Tagen fällig und was überfällig ist, und die Benachrichtigungen erinnern vor jedem unbezahlten Fälligkeitsdatum, am Tag selbst und vor einer Stornofrist.",
+        "Eine Aufgabenliste im Budget. Legen Sie Aufgaben mit Fälligkeit, einer verantwortlichen Person aus Ihrem Team und einer Notiz an, oder machen Sie mit einem Klick aus einem Tipp des KI-Plans eine Aufgabe. Aufgaben sind in überfällig, diese Woche fällig, später und erledigt gruppiert, und die verantwortliche Person wird am Vortag und am Fälligkeitstag erinnert.",
+        "Den Veranstaltungstag an CueDeck übergeben. Eine Karte unter dem Planer-Panel öffnet CueDeck Check-in mit vorausgefülltem Veranstaltungsnamen, Datum, Location, Stadt und Teilnehmerzahl, bereit für Registrierung, Check-in, Badges und einen Live-Ablaufplan. Angelegt wird erst, wenn Sie in CueDeck bestätigen, und Kunden- oder Preisdaten verlassen CueQuote nicht.",
+        "Der Planer-Modus spricht Planer-Sprache. Budgets stehen jetzt unter Planung in der Seitenleiste, und Titel, Schaltflächen und leere Ansichten sprechen von Budget statt Angebot. Der Einstieg fragt nach Ihrem ersten Dienstleister, Lieferantenkategorien entsprechen Ihren Budgetbereichen, erfasste Angebote akzeptieren jede Währung der App, und vier neue Schnellstart-Vorlagen decken Kongress oder Mitgliederversammlung, Offsite oder Incentive-Reise, Benefizveranstaltung und Jahresabschlussfeier ab.",
+        "Außerdem in 1.80: Lieferanten-Briefing kopieren fragt jetzt nach einer Angebotsfrist, standardmäßig in sieben Tagen, und schließt das Briefing mit einer Kontaktzeile mit Ihrem Firmennamen und Ihrer E-Mail."
+      ]
+    },
     "cuequote-v179-whats-new": {
       "title": "CueQuote 1.79: Veranstaltungsbudget vom Plan bis zur Zahlung verfolgen",
       "excerpt": "Planer-Budgets verfolgen jetzt beauftragte und bezahlte Beträge, behalten den Zeitplan des Veranstaltungstags und lesen sich wie Budgets. Dazu Aufträge, die Sie senden, und ein Vergleich, den Sie teilen können.",
@@ -2389,10 +2403,11 @@
       "content1": "Halten Sie die Lieferanten, mit denen Sie arbeiten, an einem Ort: Kontaktdaten, eine Kategorie, eine Sternebewertung und private Notizen.",
       "content2": "Die Lieferantenseite ist im Planer-Modus verfügbar. Die Lieferanten, die Sie hier anlegen, können Sie über den Tab Dienstleister eines Budgets um einen Preis bitten.",
       "step1": "Klicken Sie in der Seitenleiste auf „Lieferanten“ (Planer-Modus) und dann auf „Lieferant hinzufügen“. Füllen Sie Lieferantenname, Ansprechpartner, E-Mail, Telefon und Website aus; nur der Name ist Pflicht",
-      "step2": "Wählen Sie eine Kategorie (AV / Produktion, Catering, Veranstaltungsort, Fotografie oder Sonstiges) und vergeben Sie eine Bewertung von einem bis fünf Sternen. Die Kategorie-Schaltflächen und die Suche auf der Seite Lieferanten filtern die Liste",
+      "step2": "Wählen Sie eine Kategorie. Im Planer-Modus sind die Kategorien Ihre Budgetbereiche: Location & Gelände, Catering, Produktion, Ausstattung & Branding, Medienbetreuung, Gästeerlebnis, Logistik, Crew & Personal, Transport und Sonstiges. Vergeben Sie eine Bewertung von einem bis fünf Sternen. Die Kategorie-Schaltflächen und die Suche auf der Seite Lieferanten filtern die Liste",
       "step3": "Halten Sie unter Notizen Vorlaufzeiten, Mindestbestellungen und Erfahrungen fest. Zum späteren Bearbeiten klicken Sie auf das Stiftsymbol in der Zeile des Lieferanten. Notizen sind privat und werden nie mit dem Lieferanten geteilt",
       "step4": "Preise fragen Sie aus einem Budget an: Öffnen Sie dessen Tab Dienstleister und klicken Sie auf „Angebote einholen“. Jede Anfrage zeigt „Noch nicht geöffnet“, „Geöffnet, noch nicht kalkuliert“, einen abgegebenen Preis oder „Angebot abgelehnt“",
-      "tip": "Bauen Sie Beziehungen zu mindestens 3 Lieferanten pro Kategorie auf, damit Sie immer wettbewerbsfähige Optionen haben"
+      "step5": "Klicken Sie in einem Budget auf Lieferanten-Briefing kopieren, legen Sie eine Angebotsfrist fest (standardmäßig sieben Tage ab heute; ein leeres Datum lässt sie weg) und klicken Sie auf Briefing kopieren. Das Briefing endet mit einer Kontaktzeile mit Ihrem Firmennamen und Ihrer E-Mail",
+      "tip": "Bauen Sie Beziehungen zu mindestens 3 Lieferanten pro Budgetbereich auf, damit Sie immer Alternativen haben"
     },
     "quoteComparison": {
       "title": "Angebotsvergleich",
@@ -2408,7 +2423,7 @@
       "title": "Marktpreisbudgets",
       "content1": "Im Planer-Modus generiert die KI Produktionspläne mit Marktpreis-Budgetschätzungen anstelle fester Katalogpreise. Jede Position enthält eine Preisspanne (Min-Max).",
       "content2": "Marktpreisbudgets helfen Event-Planern, realistische Kundenerwartungen zu setzen, bevor formelle Lieferantenangebote eingeholt werden.",
-      "step1": "Erstellen Sie einen neuen Vorschlag im Planer-Modus — beschreiben Sie die Veranstaltung einschließlich Typ, Teilnehmerzahl, Veranstaltungsort und Produktionsanforderungen",
+      "step1": "Klicken Sie im Planer-Modus auf Neues Budget und beschreiben Sie Ihre Veranstaltung mit Art, Teilnehmerzahl, Location und Produktionsanforderungen",
       "step2": "Die KI generiert einen vollständigen Produktionsplan mit Budgetspannen für jede Kategorie: Audio, Beleuchtung, Video und Crew",
       "step3": "Überprüfen Sie die Crew-Empfehlungen und den Produktionszeitplan — die KI schlägt Personalstärken basierend auf der Veranstaltungskomplexität vor",
       "step4": "Nutzen Sie die Budgetschätzung zur Abstimmung mit Ihrem Kunden und fordern Sie dann formelle Lieferantenangebote an",
@@ -2490,7 +2505,7 @@
       "content1": "Wenn Sie ein Produktionsbudget im Planer-Modus generieren, erstellt die KI von CueQuote einen umfassenden Plan für Equipment und Team mit Marktpreisen. Jede Kategorie — Audio, Video, Lighting, Staging — wird als begrenzte Karte mit farbigem Badge, Elementzahl und Budgetspanne angezeigt, sodass Sie den vollständigen Produktionsumfang auf einen Blick verstehen.",
       "content2": "Für Planungszwecke werden Audio, Video, Lighting und Staging in einer einzigen Karte 'AV & Technical' zusammengefasst. Diese einheitliche Ansicht hilft Ihnen, die Gesamtkosten der technischen Produktion zu verstehen, bevor Sie Angebote von Lieferanten anfordern. Die KI enthält auch Team-Empfehlungen, einen Veranstaltungsablauf und praktische Tipps für die Zusammenarbeit mit AV-Lieferanten.",
       "step1": "Wechseln Sie vom Dashboard in den Planer-Modus — dies schaltet Veranstaltungsplanungs-Tools frei, die für nicht-technische Benutzer optimiert sind",
-      "step2": "Klicken Sie auf 'Produktionsbudget generieren' und beschreiben Sie Ihre Veranstaltung: Veranstaltungstyp, Teilnehmerzahl und benötigte Ausstattung (Präsentationen, Live-Musik, Streaming, Simultanübersetzung usw.). Wählen Sie eine Vorlage, die zu Ihrem Veranstaltungstyp passt, für bessere KI-Anleitungen.",
+      "step2": "Öffnen Sie in der Seitenleiste Budgets unter Planung und klicken Sie auf „Neues Budget“. Beschreiben Sie Ihre Veranstaltung: Art der Location, Teilnehmerzahl und was Sie brauchen (Präsentationen, Live-Musik, Streaming, Simultandolmetschen usw.), oder starten Sie mit einem Schnellstart-Typ wie Konferenz, Kongress oder Mitgliederversammlung, Offsite oder Incentive-Reise, Benefizveranstaltung oder Jahresabschlussfeier. Klicken Sie dann auf „Produktionsbudget erstellen“.",
       "step3": "Überprüfen Sie das kategorisierte Budget mit der von der KI generierten Ausrüstungsliste. Die Karte 'AV & Technical' fasst alle Audio-, Video-, Beleuchtungs- und Staging-Anforderungen zusammen mit einer Zwischensumme und Elementzahl. Klicken Sie auf die Karte, um sie zu erweitern und einzelne Positionen mit Beschreibungen und Budgetspannen anzuzeigen.",
       "step4": "Nutzen Sie die Budgetspannen und Team-Empfehlungen bei Angebotsanfragen an Lieferanten, und beziehen Sie sich auf den Veranstaltungsablauf, um sicherzustellen, dass Lieferanten die Aufbau- und Abbauplanung verstehen. Speichern oder exportieren Sie den Plan als PDF, um ihn mit Stakeholdern zu teilen.",
       "tip": "Die Marktpreis-Budgetspannen helfen Ihnen, Kundenerwartungen vor Lieferantenanfragen zu steuern. Wenn eine Spanne hoch oder niedrig erscheint, passen Sie die Veranstaltungsbeschreibung an und generieren Sie neu — mehr Details führen normalerweise zu genaueren Schätzungen."
@@ -2533,10 +2548,10 @@
     "devWebhooks": "Webhooks",
     "plannerPlanChecks": {
       "title": "Wenn der Plan sich selbst prüft",
-      "content1": "Im Planner-Modus bleiben die bei der Erstellung Ihres Plans geschriebenen Hinweise beim Angebot, statt einmal aufzutauchen und zu verschwinden. Sie stehen im Tab Plan über Ihren Positionen als offene Punkte zum Klären — Stromversorgung bestätigen, Load-in-Fenster prüfen — und lassen sich abhaken oder als nicht zutreffend markieren.",
+      "content1": "Im Planner-Modus bleiben die bei der Erstellung Ihres Plans geschriebenen Hinweise beim Budget, statt einmal aufzutauchen und zu verschwinden. Sie stehen im Tab Plan über Ihren Positionen als offene Punkte zum Klären — Stromversorgung bestätigen, Load-in-Fenster prüfen — und lassen sich abhaken oder als nicht zutreffend markieren.",
       "content2": "Das Panel beobachtet den Plan außerdem, während Sie ihn bearbeiten. Es sagt, wann die Hinweise auf anderen Zahlen beruhten, markiert Preise weit außerhalb der üblichen Spanne für die Region Ihrer Veranstaltung und listet alles auf, was Ihr angehängtes Briefing verlangt hat und der Plan noch nicht abdeckt.",
-      "step1": "Tragen Sie Aufbautage und Abbautage im Formular für ein neues Angebot ein. Im Planner-Modus werden sie als Hallenbelegung und Crew-Zeit kalkuliert — das, was ein Veranstalter tatsächlich zahlt — und nicht als zusätzliche Miettage für Technik",
-      "step2": "Öffnen Sie das Angebot und arbeiten Sie die Planungsnotizen im Tab Plan durch; haken Sie jede ab, sobald Sie sie mit Location oder Dienstleister bestätigt haben",
+      "step1": "Tragen Sie Aufbautage und Abbautage im Formular für ein neues Budget ein. Im Planner-Modus werden sie als Hallenbelegung und Crew-Zeit kalkuliert — das, was ein Veranstalter tatsächlich zahlt — und nicht als zusätzliche Miettage für Technik",
+      "step2": "Öffnen Sie das Budget und arbeiten Sie die Planungsnotizen im Tab Plan durch; haken Sie jede ab, sobald Sie sie mit Location oder Dienstleister bestätigt haben",
       "step3": "Ändern Sie danach Teilnehmerzahl, Tage, Budget oder Datum, benennt das Panel genau, was sich verschoben hat — so wissen Sie, dass der Hinweis älter ist",
       "step4": "Prüfen Sie die markierten Preise und die Lücken im Leistungsumfang — eine Lücke verschwindet, sobald Sie die passende Position ergänzen, und eine Preismarkierung erlischt, sobald der Satz wieder in der üblichen Spanne liegt",
       "tip": "Die Preisspannen sind bewusst weit. Sie sollen eine fehlende Null oder einen als Stundensatz eingetragenen Tagessatz abfangen — nicht über 15% streiten"
@@ -2625,7 +2640,28 @@
       "step4": "Öffnen Sie die beauftragten Positionen, klicken Sie auf Als bezahlt markieren und geben Sie Betrag und Datum ein",
       "step5": "Lesen Sie in der Tabelle Nach Bereich Geplant, Beauftragt und Bezahlt je Bereich, nach der Annahme auch Freigegeben",
       "step6": "Klicken Sie auf Zeitplan bearbeiten, um den Ablauf des Veranstaltungstags anzupassen, und setzen Sie Im PDF und auf der Freigabeseite zeigen, wenn die freigebende Person ihn sehen soll",
+      "step7": "Klicken Sie unter einer beauftragten Position auf Rate hinzufügen, um den Zahlungsplan aufzubauen: Bezeichnung, Betrag oder Prozent der Summe, Fälligkeitsdatum und Erinnerungstage. Jede Rate wird einzeln als bezahlt markiert",
+      "step8": "Mit Stornofrist hinzufügen halten Sie den letzten Stornotag fest. Der Tracker zeigt Fällig in den nächsten 30 Tagen und Überfällig, und Erinnerungen erscheinen in den Benachrichtigungen vor jedem unbezahlten Fälligkeitsdatum, am Tag selbst und vor der Stornofrist",
       "tip": "Verbleibend erscheint nur, wenn das Budget einen Zielbetrag hat. Geben Sie jedem verknüpften Angebot einen Bereich, sonst zählt es nur in der Gesamtsumme."
+    },
+    "plannerTasks": {
+      "title": "Aufgaben in einem Planer-Budget",
+      "content1": "Jedes gespeicherte Planer-Budget hat eine eigene Aufgabenliste im Planer-Panel im Tab Plan. Eine Aufgabe hat einen Titel, ein optionales Fälligkeitsdatum, eine verantwortliche Person aus Ihrem Workspace (standardmäßig Sie) und eine optionale Notiz, und jeder Tipp aus dem KI-Plan wird mit einem Klick zur Aufgabe.",
+      "content2": "Aufgaben sind in Überfällig, Diese Woche fällig, Später und Erledigt gruppiert, wobei Erledigt eingeklappt ist. Solange eine Aufgabe offen ist, bekommt die verantwortliche Person am Tag vor der Fälligkeit und am Fälligkeitstag eine Erinnerung in den Benachrichtigungen. Aufgabenerinnerungen werden nicht per E-Mail verschickt.",
+      "step1": "Öffnen Sie ein gespeichertes Planer-Budget und finden Sie Aufgaben im Planer-Panel im Tab Plan",
+      "step2": "Klicken Sie auf Aufgabe hinzufügen, schreiben Sie, was zu tun ist, legen Sie bei Bedarf Fälligkeit, Verantwortlichen und Notiz fest und klicken Sie auf Aufgabe speichern",
+      "step3": "Klicken Sie bei einem KI-Tipp auf Als Aufgabe übernehmen, um ihn zur Liste hinzuzufügen, und geben Sie ihm danach Datum und Verantwortlichen",
+      "step4": "Markieren Sie Aufgaben als erledigt, sobald sie fertig sind; sie wandern in die eingeklappte Gruppe Erledigt",
+      "tip": "Geben Sie jeder Aufgabe mit Frist ein Fälligkeitsdatum. Aufgaben ohne Datum erhalten keine Erinnerung."
+    },
+    "plannerCuedeckHandoff": {
+      "title": "Den Veranstaltungstag an CueDeck übergeben",
+      "content1": "Im Planer-Modus zeigt der Budget-Editor unter dem Planer-Panel die Karte Den Veranstaltungstag mit CueDeck steuern. CueDeck ist unser Schwesterprodukt für Online-Registrierung, Check-in-Schalter und Kiosk, Badge-Druck und einen Live-Ablaufplan mit Bühnentimer.",
+      "content2": "CueDeck öffnen führt Sie zu CueDeck Check-in, mit Name, Datum, Location, Stadt und Teilnehmerzahl Ihrer Veranstaltung im Link. Nach Anmeldung oder Registrierung füllt CueDeck damit den Dialog für eine neue Veranstaltung aus, und angelegt wird erst, wenn Sie dort bestätigen. Ihr Name, Ihre E-Mail, Ihr Kunde und Preise werden nie übermittelt.",
+      "step1": "Öffnen Sie ein Planer-Budget und tragen Sie Veranstaltungsname, Datum, Location, Stadt und Teilnehmerzahl ein, damit sie übergeben werden können",
+      "step2": "Klicken Sie auf der Karte unter dem Planer-Panel auf CueDeck öffnen",
+      "step3": "Melden Sie sich in CueDeck an oder registrieren Sie sich, prüfen Sie die vorausgefüllten Daten und legen Sie die Veranstaltung an",
+      "tip": "Brauchen Sie die Karte nicht, klicken Sie auf Ausblenden. In diesem Browser bleibt sie ausgeblendet."
     }
   },
   "changelog": {

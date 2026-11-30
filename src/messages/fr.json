@@ -482,6 +482,20 @@
     "api": "API et intégrations"
   },
   "posts": {
+    "cuequote-v180-whats-new": {
+      "title": "CueQuote 1.80 : échéanciers, tâches et passage à CueDeck",
+      "excerpt": "Les budgets planificateur gèrent désormais l'échéancier et la date limite d'annulation de chaque fournisseur, une liste de tâches avec rappels et un lien qui ouvre votre événement dans CueDeck. Et un vocabulaire de planificateur partout.",
+      "readTime": "4 min de lecture",
+      "content": [
+        "La version 1.80 poursuit le travail pour les organisateurs d'événements. Avec la 1.79, un budget a appris à suivre l'engagé et le payé. Cette version ajoute la suite : quand chaque paiement est dû, ce qui reste à faire et où se gère le jour J.",
+        "[IMAGE:/blog/cuequote-v1-80-planner-payment-schedule-tasks.jpg|CueQuote 1.80 : échéancier par fournisseur, dates limites d'annulation, liste de tâches du planificateur, passage à CueDeck, vocabulaire budget et date limite du devis dans le brief fournisseur]",
+        "Un échéancier pour chaque fournisseur. Sous chaque élément engagé de l'onglet Plan, ajoutez des échéances en montant fixe ou en pourcentage du total, chacune avec sa date, et marquez-les payées une à une. Notez aussi la date limite d'annulation. Le suivi affiche désormais ce qui est à payer dans les 30 prochains jours et ce qui est en retard, et les notifications vous rappellent chaque échéance non payée à l'avance, le jour même et avant une date limite d'annulation.",
+        "Une liste de tâches dans le budget. Ajoutez des tâches avec une échéance, un responsable de votre équipe et une note, ou transformez en un clic un conseil du plan IA en tâche. Les tâches sont groupées en retard, cette semaine, plus tard et fait, et le responsable reçoit un rappel la veille et le jour de l'échéance.",
+        "Confiez le jour J à CueDeck. Une carte sous le panneau planificateur ouvre CueDeck Check-in avec le nom de l'événement, la date, le lieu, la ville et le nombre de participants déjà remplis, prêt pour l'inscription, l'accueil, les badges et un conducteur en direct. Rien n'est créé tant que vous ne confirmez pas dans CueDeck, et aucune donnée client ni aucun prix ne quitte CueQuote.",
+        "Le mode Planificateur parle comme un planificateur. Les budgets se trouvent désormais sous Planification dans la barre latérale, et titres, boutons et écrans vides parlent de budget plutôt que de proposition. La prise en main demande votre premier prestataire, les catégories de fournisseurs suivent vos sections de budget, les devis saisis acceptent toutes les devises de l'application, et quatre nouveaux modèles de démarrage rapide couvrent un congrès ou une AG, un séminaire ou voyage incentive, une soirée caritative et une fête de fin d'année.",
+        "Aussi dans la 1.80 : Copier le brief fournisseur demande maintenant une date limite du devis, à sept jours par défaut, et termine le brief par une ligne de contact avec le nom de votre société et votre e-mail."
+      ]
+    },
     "cuequote-v179-whats-new": {
       "title": "CueQuote 1.79 : suivez le budget de votre événement du plan au paiement",
       "excerpt": "Les budgets planificateur suivent désormais les montants engagés et payés, gardent le déroulé du jour J et se lisent comme des budgets. Plus des bons de commande à envoyer et une comparaison à partager.",
@@ -2391,10 +2405,11 @@
       "content1": "Gardez les fournisseurs avec lesquels vous travaillez au même endroit : coordonnées, catégorie, note en étoiles et notes privées.",
       "content2": "La page Fournisseurs est disponible en mode Planificateur. Les fournisseurs que vous y ajoutez sont ceux que vous pouvez solliciter depuis l'onglet Prestataires d'un budget.",
       "step1": "Cliquez sur « Fournisseurs » dans la barre latérale (mode Planificateur) puis sur « Ajouter un fournisseur ». Remplissez Nom du fournisseur, Nom du contact, E-mail, Téléphone et Site web ; seul le nom est obligatoire",
-      "step2": "Choisissez une Catégorie (AV / Production, Restauration, Lieu, Photographie ou Autre) et donnez une Évaluation d'une à cinq étoiles. Les boutons de catégorie et la recherche de la page Fournisseurs filtrent la liste",
+      "step2": "Choisissez une Catégorie. En mode Planificateur, les catégories sont vos sections de budget : Lieu et site, Traiteur, Production, Décor et branding, Couverture média, Expérience invités, Logistique, Équipe et personnel, Transport et Autres. Donnez une note d'une à cinq étoiles. Les boutons de catégorie et la recherche de la page Fournisseurs filtrent la liste",
       "step3": "Utilisez Notes pour les délais, les minimums de commande et l'expérience passée. Pour modifier plus tard, cliquez sur l'icône crayon sur la ligne du fournisseur. Les notes sont privées et jamais partagées avec le fournisseur",
       "step4": "Les demandes de prix partent d'un budget : ouvrez son onglet Prestataires et cliquez sur « Demander des devis ». Chaque demande affiche « Pas encore ouvert », « Ouvert, pas encore chiffré », un prix envoyé ou « A refusé de chiffrer »",
-      "tip": "Établissez des relations avec au moins 3 fournisseurs par catégorie pour avoir toujours des options compétitives"
+      "step5": "Dans un budget, cliquez sur Copier le brief fournisseur, fixez une date limite du devis (sept jours après aujourd'hui par défaut ; une date vide l'omet) et cliquez sur Copier le brief. Le brief se termine par une ligne de contact avec le nom de votre société et votre e-mail",
+      "tip": "Travaillez avec au moins 3 fournisseurs par section de budget pour toujours avoir des options compétitives"
     },
     "quoteComparison": {
       "title": "Comparaison de devis",
@@ -2410,7 +2425,7 @@
       "title": "Budgets aux prix du marché",
       "content1": "En mode Planificateur, l'IA génère des plans de production avec des estimations budgétaires aux prix du marché au lieu de prix catalogue fixes. Chaque poste inclut une fourchette de prix (min-max).",
       "content2": "Les budgets aux prix du marché aident les organisateurs d'événements à définir des attentes réalistes avant d'obtenir des devis formels des fournisseurs.",
-      "step1": "Créez une nouvelle proposition en mode Planificateur — décrivez l'événement avec le type, le nombre de participants, le lieu et les besoins de production",
+      "step1": "En mode Planificateur, cliquez sur Nouveau budget et décrivez votre événement : type, nombre de participants, lieu et besoins de production",
       "step2": "L'IA génère un plan de production complet avec des fourchettes budgétaires pour chaque catégorie : Audio, Éclairage, Vidéo et Équipe",
       "step3": "Examinez les recommandations d'équipe et le calendrier de production — l'IA suggère des niveaux de personnel basés sur la complexité",
       "step4": "Utilisez l'estimation budgétaire pour vous aligner avec votre client, puis demandez des devis formels aux fournisseurs",
@@ -2492,7 +2507,7 @@
       "content1": "Quand vous générez un budget de production en mode Planificateur, l'IA de CueQuote crée un plan complet d'équipement et d'équipe aux tarifs du marché. Chaque catégorie — Audio, Vidéo, Éclairage, Scénographie — apparaît comme une carte délimitée avec un badge coloré, un nombre d'éléments et une fourchette budgétaire, ce qui vous permet de comprendre la portée complète de la production en un coup d'œil.",
       "content2": "Pour la facilité du planificateur, l'Audio, la Vidéo, l'Éclairage et la Scénographie sont regroupés dans une seule carte 'AV & Technique'. Cette vue unifiée vous aide à voir le coût technique complet de la production avant de contacter les fournisseurs. L'IA inclut également des recommandations d'équipe, un calendrier d'événement et des conseils pratiques pour travailler avec les fournisseurs AV.",
       "step1": "Passez au mode Planificateur depuis le tableau de bord — cela déverrouille les outils de planification de production d'événements adaptés aux utilisateurs non techniques",
-      "step2": "Cliquez sur 'Générer un budget de production' et décrivez votre événement : type de lieu, nombre de participants et ce dont vous avez besoin (présentations, musique en direct, diffusion, interprétation simultanée, etc.). Choisissez un modèle correspondant au type de votre événement pour des conseils d'IA plus appropriés.",
+      "step2": "Dans la barre latérale, ouvrez Budgets sous Planification et cliquez sur « Nouveau budget ». Décrivez votre événement : type de lieu, nombre de participants et besoins (présentations, musique live, streaming, interprétation simultanée, etc.), ou partez d'un type de démarrage rapide comme Conférence, Congrès ou AG, Séminaire ou voyage incentive, Soirée caritative ou Fête de fin d'année. Cliquez ensuite sur « Générer le budget de production ».",
       "step3": "Consultez le budget par catégorie avec la liste d'équipement générée par l'IA. La carte 'AV & Technique' regroupe tous les besoins en audio, vidéo, éclairage et scénographie avec un sous-total et un nombre d'éléments. Cliquez sur la carte pour la développer et voir les lignes individuelles avec descriptions et fourchettes budgétaires.",
       "step4": "Utilisez les fourchettes budgétaires du marché et les recommandations d'équipe quand vous demandez des devis aux fournisseurs, et référencez le calendrier d'événement pour vous assurer que les fournisseurs comprennent le calendrier de montage et de démontage. Enregistrez ou exportez le plan en PDF pour le partager avec les parties prenantes.",
       "tip": "Les fourchettes budgétaires aux tarifs du marché vous aident à gérer les attentes des clients avant de contacter les fournisseurs. Si une fourchette semble élevée ou basse, ajustez la description de votre événement et régénérez — plus de détails produisent généralement des estimations plus précises."
@@ -2535,10 +2550,10 @@
     "devWebhooks": "Webhooks",
     "plannerPlanChecks": {
       "title": "Quand le plan se vérifie lui-même",
-      "content1": "En mode Planificateur, les conseils rédigés pendant la génération de votre plan restent attachés à la proposition au lieu d'apparaître une fois puis de disparaître. Ils figurent au-dessus de vos lignes dans l'onglet Plan comme des points ouverts à trancher — confirmer l'alimentation électrique, vérifier le créneau de load-in — et chacun peut être coché ou marqué non applicable.",
+      "content1": "En mode Planificateur, les conseils rédigés pendant la génération de votre plan restent attachés au budget au lieu d'apparaître une fois puis de disparaître. Ils figurent au-dessus de vos lignes dans l'onglet Plan comme des points ouverts à trancher — confirmer l'alimentation électrique, vérifier le créneau de load-in — et chacun peut être coché ou marqué non applicable.",
       "content2": "Le panneau surveille aussi le plan pendant que vous l'éditez. Il indique quand le conseil reposait sur d'autres chiffres, signale les prix très éloignés de la fourchette normale pour la région de votre événement, et liste tout ce que votre brief joint demandait et que le plan ne couvre pas encore.",
-      "step1": "Renseignez les jours de montage et de démontage dans le formulaire de nouvelle proposition. En mode Planificateur, ils sont chiffrés comme occupation du lieu et temps des équipes — ce qu'un organisateur paie réellement — et non comme des jours de location de matériel supplémentaires",
-      "step2": "Ouvrez la proposition et parcourez les notes de planification dans l'onglet Plan, en cochant chacune dès que vous l'avez confirmée avec le lieu ou le prestataire",
+      "step1": "Renseignez les jours de montage et de démontage dans le formulaire de nouveau budget. En mode Planificateur, ils sont chiffrés comme occupation du lieu et temps des équipes — ce qu'un organisateur paie réellement — et non comme des jours de location de matériel supplémentaires",
+      "step2": "Ouvrez le budget et parcourez les notes de planification dans l'onglet Plan, en cochant chacune dès que vous l'avez confirmée avec le lieu ou le prestataire",
       "step3": "Si vous changez ensuite le nombre de participants, de jours, le budget ou la date, le panneau nomme précisément ce qui a bougé — vous savez ainsi que le conseil lui est antérieur",
       "step4": "Passez en revue les prix signalés et les manques de périmètre — un manque disparaît dès que vous ajoutez la ligne qui le comble, et un signalement de prix s'efface dès que le tarif revient dans la fourchette normale",
       "tip": "Les fourchettes de prix sont larges à dessein. Elles servent à attraper un zéro manquant ou un tarif journalier saisi comme horaire — pas à discuter 15%"
@@ -2627,7 +2642,28 @@
       "step4": "Ouvrez les éléments engagés, cliquez sur Marquer payé et saisissez le montant payé et la date",
       "step5": "Lisez le tableau Par section : prévu, engagé et payé par section, et approuvé une fois le budget accepté",
       "step6": "Cliquez sur Modifier le déroulé pour ajuster le programme du jour J, et cochez Afficher dans le PDF et sur la page de partage si la personne qui valide doit le voir",
+      "step7": "Sous un élément engagé, cliquez sur Ajouter une échéance pour construire son échéancier : libellé, montant ou % du total, date d'échéance et jours de rappel. Chaque échéance se marque payée séparément",
+      "step8": "Cliquez sur Ajouter une date limite d'annulation pour noter la dernière date d'annulation possible. Le suivi affiche À payer dans les 30 prochains jours et En retard, et les rappels arrivent dans les notifications avant chaque échéance non payée, le jour même et avant la date limite",
       "tip": "Restant n'apparaît que si le budget a un montant cible. Donnez une section à chaque devis lié, sinon il ne compte que dans le total."
+    },
+    "plannerTasks": {
+      "title": "Les tâches d'un budget planificateur",
+      "content1": "Chaque budget planificateur enregistré a sa propre liste de tâches dans le panneau planificateur de l'onglet Plan. Une tâche a un titre, une échéance facultative, un responsable de votre espace de travail (vous par défaut) et une note facultative, et chaque conseil du plan IA peut devenir une tâche en un clic.",
+      "content2": "Les tâches sont groupées en En retard, Cette semaine, Plus tard et Fait, Fait restant replié. Tant qu'une tâche n'est pas faite, son responsable reçoit un rappel dans les notifications la veille de l'échéance et le jour même. Les rappels de tâches ne sont pas envoyés par e-mail.",
+      "step1": "Ouvrez un budget planificateur enregistré et repérez Tâches dans le panneau planificateur de l'onglet Plan",
+      "step2": "Cliquez sur Ajouter une tâche, écrivez ce qu'il faut faire, fixez si besoin une échéance, un responsable et une note, puis cliquez sur Enregistrer la tâche",
+      "step3": "Cliquez sur En faire une tâche sur un conseil de l'IA pour l'ajouter à la liste, puis modifiez-la pour lui donner une date et un responsable",
+      "step4": "Marquez les tâches comme faites au fur et à mesure ; elles passent dans le groupe Fait, replié",
+      "tip": "Donnez une échéance à chaque tâche qui a une date limite. Les tâches sans échéance ne reçoivent pas de rappel."
+    },
+    "plannerCuedeckHandoff": {
+      "title": "Confier le jour J à CueDeck",
+      "content1": "En mode Planificateur, l'éditeur de budget affiche sous le panneau planificateur la carte Gérer le jour J avec CueDeck. CueDeck est notre produit frère pour l'inscription en ligne, l'accueil et la borne d'enregistrement, l'impression des badges et un conducteur en direct avec minuteur de scène.",
+      "content2": "Ouvrir CueDeck vous emmène vers CueDeck Check-in avec le nom, la date, le lieu, la ville et le nombre de participants de votre événement dans le lien. Après connexion ou inscription, CueDeck en préremplit la fenêtre de nouvel événement, et rien n'est créé tant que vous n'avez pas confirmé. Votre nom, votre e-mail, votre client et les prix ne sont jamais transmis.",
+      "step1": "Ouvrez un budget planificateur et renseignez le nom de l'événement, la date, le lieu, la ville et le nombre de participants pour qu'ils soient transmis",
+      "step2": "Cliquez sur Ouvrir CueDeck dans la carte sous le panneau planificateur",
+      "step3": "Connectez-vous ou inscrivez-vous sur CueDeck, vérifiez les détails préremplis et créez l'événement",
+      "tip": "Cliquez sur Masquer si vous n'avez pas besoin de la carte. Elle reste masquée dans ce navigateur."
     }
   },
   "changelog": {

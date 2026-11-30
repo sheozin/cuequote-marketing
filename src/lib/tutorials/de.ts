@@ -1107,7 +1107,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     icon: '🏪',
     whatYouLearn: [
       'Unternehmen und Kontakte zur Lieferantenliste hinzufügen',
-      'Lieferanten Kategorien zuordnen (AV / Produktion, Catering, Veranstaltungsort, Fotografie, Sonstiges)',
+      'Lieferanten denselben Bereichen zuordnen wie Ihre Budgets, etwa Location & Gelände, Catering und Produktion',
       'Lieferanten bewerten und interne Notizen festhalten',
       'Angebote bei Lieferanten über den Tab Dienstleister eines Budgets anfragen',
       'Die bevorzugte Lieferantenliste aktuell und übersichtlich halten',
@@ -1115,7 +1115,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Zum Bereich Lieferanten navigieren',
-        content: 'Klicken Sie in der Seitenleiste auf „Lieferanten“. Karten oben zählen Ihre Lieferanten insgesamt und pro Kategorie. Darunter steht jeder Lieferant in einer Zeile mit Name, Ansprechpartner, E-Mail, Telefon, Kategorie und Sternebewertung. Suchen Sie nach Name, Ansprechpartner oder E-Mail oder grenzen Sie die Liste mit den Kategorie-Schaltflächen ein: Alle, AV / Produktion, Catering, Veranstaltungsort, Fotografie und Sonstiges.',
+        content: 'Klicken Sie in der Seitenleiste auf „Lieferanten“. Karten oben zählen Ihre Lieferanten insgesamt und für jeden genutzten Budgetbereich. Darunter steht jeder Lieferant in einer Zeile mit Name, Ansprechpartner, E-Mail, Telefon, Kategorie und Sternebewertung. Suchen Sie nach Name, Ansprechpartner oder E-Mail oder grenzen Sie die Liste mit den Kategorie-Schaltflächen ein: Alle, dann die Budgetbereiche Location & Gelände, Catering, Produktion, Ausstattung & Branding, Medienbetreuung, Gästeerlebnis, Logistik, Crew & Personal, Transport und Sonstiges.',
       },
       {
         title: 'Neuen Lieferanten anlegen',
@@ -1124,7 +1124,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Kategorie und Bewertung festlegen',
-        content: 'Wählen Sie im selben Formular eine Kategorie: AV / Produktion, Catering, Veranstaltungsort, Fotografie oder Sonstiges. Danach richten sich die Kategorie-Schaltflächen und Zähler auf der Seite Lieferanten. Klicken Sie unter Bewertung auf die Sterne, um einen bis fünf Sterne zu vergeben; ein erneuter Klick auf denselben Stern entfernt die Bewertung. Die Bewertung erscheint in der Liste.',
+        content: 'Wählen Sie im selben Formular eine Kategorie. Im Planer-Modus sind die Kategorien die Bereiche, in die Ihre Budgets gegliedert sind, von Location & Gelände bis Sonstiges: Ein Caterer gehört zu Catering, eine Tontechnikfirma zu Produktion. Früher unter AV / Produktion gespeicherte Lieferanten erscheinen unter Produktion, Fotografie unter Medienbetreuung. Danach richten sich die Schaltflächen und Zähler auf der Seite Lieferanten. Klicken Sie unter Bewertung auf die Sterne, um einen bis fünf Sterne zu vergeben; ein erneuter Klick auf denselben Stern entfernt die Bewertung. Die Bewertung erscheint in der Liste.',
       },
       {
         title: 'Notizen hinterlegen',
@@ -1139,6 +1139,10 @@ export const TUTORIALS_DE: Tutorial[] = [
         title: 'Anfragen und Antworten verfolgen',
         content: 'Die Liste Angebote im Tab Dienstleister zeigt jede Anfrage: „Noch nicht geöffnet“, „Geöffnet, noch nicht kalkuliert“, einen abgegebenen Preis oder „Angebot abgelehnt“. Sie erhalten eine Benachrichtigung in der App, wenn ein Lieferant ein Angebot abgibt oder ablehnt. Angebote, die per E-Mail oder als Datei kommen, erfassen Sie auf der Seite Erhaltene Angebote mit „Angebot hinzufügen“ und führen sie als Erhalten, In Prüfung, Angenommen oder Abgelehnt.',
         tip: 'Fragen Sie mindestens 2-3 Lieferanten pro Bereich an. Wettbewerb hält Preise fair und gibt Ihnen eine Alternative, wenn Ihr bevorzugter Lieferant nicht verfügbar ist.',
+      },
+      {
+        title: 'Ein Lieferanten-Briefing senden',
+        content: 'Klicken Sie in einem Budget auf Lieferanten-Briefing kopieren. Legen Sie die Angebotsfrist fest, standardmäßig sieben Tage ab heute, oder leeren Sie das Datum, um sie wegzulassen, und klicken Sie auf Briefing kopieren. Das Briefing nennt Veranstaltungsdatum, Location, Teilnehmerzahl, Beschreibung und was Sie brauchen, bittet um das Angebot bis zu Ihrer Frist und endet mit einer Kontaktzeile mit Ihrem Firmennamen und Ihrer E-Mail. Fügen Sie es in eine E-Mail oder Nachricht an einen beliebigen Lieferanten ein.',
       },
     ],
   },
@@ -1321,7 +1325,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     description: 'Lesen und nutzen Sie den KI-generierten Budgetplan im Planner-Modus.',
     duration: '7 Min.',
     difficulty: 'beginner',
-    category: 'Planner',
+    category: 'Planer',
     mode: 'planner',
     videoUrl: '',
     whatYouLearn: [
@@ -1359,17 +1363,17 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Sagen Sie dem Plan, wie lange Sie zum Auf- und Abbau haben',
-        content: 'Im Formular f\u00fcr ein neues Angebot sind Aufbautage und Abbautage die Tage, an denen die Location vor und nach der Veranstaltung Ihnen geh\u00f6rt. Im Planner-Modus werden sie dort kalkuliert, wo ein Veranstalter tats\u00e4chlich zahlt \u2014 Hallenbelegung und Crew-Zeit \u2014 und nicht als zus\u00e4tzliche Miettage f\u00fcr Technik; deshalb steht daneben auch keine Ger\u00e4tesatz-Option. L\u00e4sst sich die Veranstaltung realistisch nicht am letzten Abend r\u00e4umen und haben Sie den Abbau auf null gelassen, weist der Plan darauf hin.',
+        content: 'Im Formular f\u00fcr ein neues Budget sind Aufbautage und Abbautage die Tage, an denen die Location vor und nach der Veranstaltung Ihnen geh\u00f6rt. Im Planner-Modus werden sie dort kalkuliert, wo ein Veranstalter tats\u00e4chlich zahlt \u2014 Hallenbelegung und Crew-Zeit \u2014 und nicht als zus\u00e4tzliche Miettage f\u00fcr Technik; deshalb steht daneben auch keine Ger\u00e4tesatz-Option. L\u00e4sst sich die Veranstaltung realistisch nicht am letzten Abend r\u00e4umen und haben Sie den Abbau auf null gelassen, weist der Plan darauf hin.',
         tip: 'Fragen Sie vorher die Location nach den Load-in- und Load-out-Fenstern. Ein Raum, den Sie erst um 6 Uhr am Showtag bekommen, ist ein ganz anderes Budget als einer, den Sie am Vorabend haben.',
       },
       {
         title: 'Lesen Sie den Plan nach Abschnitten \u2014 und benennen Sie sie selbst',
-        content: '\u00d6ffnen Sie das Angebot: Der Tab Plan gruppiert Ihre Positionen so, wie ein Veranstalter \u00fcber ein Budget denkt \u2014 Location, Catering, Produktion, Personal, Transport und so weiter, in dieser Reihenfolge, mit Sonstiges am Ende. Klicken Sie auf einen Abschnittstitel, um ihn umzubenennen: Aus \u201eCatering\u201c wird \u201eSpeisen & Getr\u00e4nke\u201c, wenn Ihr Kunde es so nennt. Die gew\u00e4hlten Namen erscheinen im PDF und in dem Link, den Sie mit dem Kunden teilen.',
+        content: '\u00d6ffnen Sie das Budget: Der Tab Plan gruppiert Ihre Positionen so, wie ein Veranstalter \u00fcber ein Budget denkt \u2014 Location, Catering, Produktion, Personal, Transport und so weiter, in dieser Reihenfolge, mit Sonstiges am Ende. Klicken Sie auf einen Abschnittstitel, um ihn umzubenennen: Aus \u201eCatering\u201c wird \u201eSpeisen & Getr\u00e4nke\u201c, wenn Ihr Kunde es so nennt. Die gew\u00e4hlten Namen erscheinen im PDF und in dem Link, den Sie mit dem Kunden teilen.',
         tip: 'Benennen Sie Abschnitte vor dem Versand um, nicht danach. Der Kunde liest Ihre Formulierung, und wenn sie zur Sprache seiner eigenen Budgettabelle passt, spart das eine R\u00fcckfragerunde.',
       },
       {
         title: 'Halten Sie die Planungsnotizen beim Bearbeiten in Gebrauch',
-        content: '\u00d6ffnen Sie das Angebot, und die Planungsnotizen stehen im Tab Plan \u00fcber Ihren Positionen \u2014 als Punkte zum Kl\u00e4ren, nicht als Text zum \u00dcberscrollen. Haken Sie einen Punkt ab, sobald Sie ihn best\u00e4tigt haben, oder markieren Sie ihn als nicht zutreffend. \u00c4ndern Sie danach Teilnehmerzahl, Tage, Budget oder Datum, benennt das Panel genau, was sich verschoben hat \u2014 so wissen Sie, dass der Rat auf anderen Zahlen beruhte.',
+        content: '\u00d6ffnen Sie das Budget, und die Planungsnotizen stehen im Tab Plan \u00fcber Ihren Positionen \u2014 als Punkte zum Kl\u00e4ren, nicht als Text zum \u00dcberscrollen. Haken Sie einen Punkt ab, sobald Sie ihn best\u00e4tigt haben, oder markieren Sie ihn als nicht zutreffend. \u00c4ndern Sie danach Teilnehmerzahl, Tage, Budget oder Datum, benennt das Panel genau, was sich verschoben hat \u2014 so wissen Sie, dass der Rat auf anderen Zahlen beruhte.',
         tip: 'Die Notizen sind die Fragen, die die KI nicht f\u00fcr Sie beantworten konnte: Stromversorgung, Load-in-Fenster, Genehmigungen. Genau dort wird aus einer Sch\u00e4tzung ein echtes Budget.',
       },
       {
@@ -1383,9 +1387,9 @@ export const TUTORIALS_DE: Tutorial[] = [
     slug: 'planner-budget-tracking',
     title: 'Budget verfolgen: Zeitplan, beauftragt und bezahlt',
     description: 'Behalten Sie den Ablauf des Veranstaltungstags beim Budget, verknüpfen Sie Angebote von Dienstleistern damit, erfassen Sie Zahlungen und sehen Sie, was sich seit der Annahme geändert hat.',
-    duration: '5 min',
+    duration: '7 min',
     difficulty: 'intermediate',
-    category: 'Planner',
+    category: 'Planer',
     mode: 'planner',
     videoUrl: '',
     whatYouLearn: [
@@ -1394,6 +1398,8 @@ export const TUTORIALS_DE: Tutorial[] = [
       'Unter Erhaltene Angebote erfasste Angebote mit einem Budget und Bereich verknüpfen',
       'Ein Angebot oder einen Auftrag als bezahlt markieren',
       'Das Budget heute mit der angenommenen Fassung vergleichen',
+      'Einen Zahlungsplan mit Raten und einer Stornofrist anlegen',
+      'Sehen, was in den nächsten 30 Tagen fällig und was überfällig ist',
     ],
     steps: [
       {
@@ -1422,6 +1428,61 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Mit dem angenommenen Budget vergleichen',
         content: 'Wenn das Budget angenommen wird, speichert CueQuote eine Kopie der Gesamtsumme und der Bereichssummen. Der Tracker zeigt dann den freigegebenen Betrag und das Datum neben der heutigen geplanten Summe mit der Differenz, und die Tabelle Nach Bereich erhält eine Spalte Freigegeben, damit Sie sehen, welcher Bereich sich verändert hat.',
+      },
+      {
+        title: 'Einen Zahlungsplan anlegen',
+        content: 'Unter jeder beauftragten Position gibt es einen Zahlungsplan. Klicken Sie auf Rate hinzufügen, geben Sie eine Bezeichnung wie Anzahlung ein, wählen Sie einen Betrag oder einen Prozentsatz der Summe, legen Sie das Fälligkeitsdatum fest und wie viele Tage vorher Sie erinnert werden möchten, und speichern Sie. Jede Rate wird einzeln als bezahlt markiert, und die Position zeigt, was bisher bezahlt ist, sowie die nächste fällige oder die überfällige Rate.',
+        tip: 'Bezahlte Raten zählen zu Bezahlt. Eine bezahlte Rate lässt sich erst entfernen, wenn Sie ihre Zahlung zurücknehmen.',
+      },
+      {
+        title: 'Eine Stornofrist eintragen',
+        content: 'Klicken Sie bei der Position auf Stornofrist hinzufügen, geben Sie den letzten Tag ein, an dem Sie stornieren können, eine Notiz wie Kostenlose Stornierung bis zu diesem Datum und wie viele Tage vorher Sie erinnert werden möchten. Ist das Datum vorbei, zeigt die Position das an.',
+      },
+      {
+        title: 'Fälligkeiten im Blick behalten',
+        content: 'Sobald eine Position einen Zahlungsplan hat, zeigt der Tracker zusätzlich Fällig in den nächsten 30 Tagen und, wenn eine Zahlung zu spät ist, Überfällig. Erinnerungen erscheinen in den Benachrichtigungen vor jedem unbezahlten Fälligkeitsdatum, am Tag selbst und vor jeder Stornofrist. Sie gehen an die Person, die das Budget angelegt hat, sonst an den Inhaber des Workspace.',
+        tip: 'Fällig in den nächsten 30 Tagen und Überfällig zählen nur Beträge in der Währung des Budgets.',
+      },
+    ],
+  },
+  {
+    slug: 'planner-tasks',
+    title: 'Planer-Aufgaben und die Übergabe an CueDeck',
+    description: 'Führen Sie zu jedem Budget eine Aufgabenliste mit Fälligkeiten, Verantwortlichen und Erinnerungen, machen Sie aus KI-Tipps Aufgaben und öffnen Sie Ihre Veranstaltung für den Veranstaltungstag in CueDeck.',
+    duration: '4 min',
+    difficulty: 'beginner',
+    category: 'Planer',
+    mode: 'planner',
+    videoUrl: '',
+    whatYouLearn: [
+      'Eine Aufgabe mit Fälligkeit, Verantwortlichem und Notiz anlegen',
+      'Einen KI-Tipp als Aufgabe übernehmen',
+      'Die Gruppen Überfällig, Diese Woche fällig, Später und Erledigt lesen',
+      'Wer Aufgabenerinnerungen bekommt und wann',
+      'CueDeck Check-in mit vorausgefüllten Veranstaltungsdaten öffnen',
+    ],
+    steps: [
+      {
+        title: 'Eine Aufgabe anlegen',
+        content: 'Öffnen Sie ein gespeichertes Planer-Budget. Die Liste Aufgaben steht im Planer-Panel im Tab Plan. Klicken Sie auf Aufgabe hinzufügen, schreiben Sie, was zu tun ist, und legen Sie bei Bedarf ein Fälligkeitsdatum, eine verantwortliche Person aus Ihrem Workspace und eine Notiz fest. Verantwortlich sind Sie, sofern Sie niemand anderen wählen. Klicken Sie auf Aufgabe speichern.',
+      },
+      {
+        title: 'Einen Tipp als Aufgabe übernehmen',
+        content: 'Jeder Tipp aus dem KI-Plan hat die Schaltfläche Als Aufgabe übernehmen. Ein Klick fügt den Tipp als Aufgabe ohne Fälligkeit zur Liste hinzu. Bearbeiten Sie die Aufgabe, um Datum und Verantwortlichen festzulegen.',
+        tip: 'Hat ein Tipp bereits eine Aufgabe, verschwindet seine Schaltfläche, sodass derselbe Tipp nicht doppelt hinzugefügt wird.',
+      },
+      {
+        title: 'Die Gruppen abarbeiten',
+        content: 'Aufgaben sind in Überfällig, Diese Woche fällig, Später und Erledigt gruppiert. Markieren Sie eine Aufgabe als erledigt, sobald sie fertig ist; sie wandert dann nach Erledigt, das eingeklappt bleibt und die Anzahl zeigt. Jede Aufgabe lässt sich bearbeiten oder löschen.',
+      },
+      {
+        title: 'Erinnerungen an Aufgaben',
+        content: 'Die verantwortliche Person bekommt eine Erinnerung in den Benachrichtigungen am Tag vor der Fälligkeit und am Fälligkeitstag, solange die Aufgabe nicht erledigt ist. Aufgabenerinnerungen werden nicht per E-Mail verschickt.',
+      },
+      {
+        title: 'Den Veranstaltungstag an CueDeck übergeben',
+        content: 'Unter dem Planer-Panel verweist die Karte Den Veranstaltungstag mit CueDeck steuern auf unser Schwesterprodukt für Online-Registrierung, Check-in-Schalter und Kiosk, Badge-Druck und einen Live-Ablaufplan. Klicken Sie auf CueDeck öffnen: CueDeck Check-in öffnet sich, und nach der Anmeldung ist der Dialog für eine neue Veranstaltung mit Name, Datum, Location, Stadt und Teilnehmerzahl aus Ihrem Budget vorausgefüllt. In CueDeck wird nichts angelegt, bis Sie die Veranstaltung dort selbst erstellen.',
+        tip: 'Der Link enthält nur diese Veranstaltungsdaten, nie Ihren Namen, Ihren Kunden oder Preise. Mit Ausblenden entfernen Sie die Karte in diesem Browser.',
       },
     ],
   },
@@ -1569,17 +1630,17 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Wechsel in den Planer-Modus',
         content: 'Klicken Sie im Dashboard auf den Modusschalter oben rechts und wählen Sie "Planer". Dies wechselt Ihre Oberfläche vom AV-Unternehmens-Angebotsmodus zum Veranstaltungsplanungsmodus. Der Planer-Modus verwendet Marktpreise statt Ihres Katalogs und ist ideal für Veranstaltungsprofis, die unabhängige Budgetanleitungen benötigen.',
-        tip: 'Sie können jederzeit zwischen den Modi wechseln — Ihre Angebote und Einstellungen für jeden Modus werden separat gespeichert.',
+        tip: 'Sie können jederzeit zwischen den Modi wechseln; Budgets und Einstellungen jedes Modus bleiben getrennt.',
       },
       {
         title: 'Neues Produktionsbudget erstellen',
-        content: 'Klicken Sie auf "Produktionsbudget generieren" und beschreiben Sie Ihre Veranstaltung in natürlicher Sprache. Geben Sie an: Veranstaltungstyp (Konferenz, Gala, Festival usw.), Ortsname und -typ, erwartete Besucherzahl, Datum und Dauer sowie spezifische AV-Anforderungen (Präsentationen, Live-Musik, Streaming, Simultanübersetzung, Branding). Je mehr Details Sie angeben, desto genauer ist der KI-generierte Plan.',
+        content: 'In der Seitenleiste steht Budgets unter Planung. Klicken Sie auf „Neues Budget“ und beschreiben Sie Ihre Veranstaltung in eigenen Worten: Art der Veranstaltung (Konferenz, Gala, Festival usw.), Name und Art der Location, erwartete Teilnehmerzahl, Datum und Dauer und was Sie brauchen (Präsentationen, Live-Musik, Streaming, Simultandolmetschen, Branding). Klicken Sie dann auf „Produktionsbudget erstellen“. Je mehr Details, desto genauer der KI-Plan.',
         tip: 'Sie können eine RFP oder ein Veranstaltungs-Brief direkt in die Beschreibung einfügen — die KI extrahiert die Schlüsselanforderungen automatisch.',
       },
       {
         title: 'Wählen Sie eine Vorlage',
-        content: 'Wählen Sie eine Vorlage, die Ihrem Veranstaltungstyp entspricht — Konferenz, Gala, Unternehmensveranstaltung, Festival oder Benutzerdefiniert. Die Vorlage hilft, die KI anzuleiten, um angemessene Geräte und Teamrollen für ähnliche Veranstaltungen vorzuschlagen. Sie können die Vorlagenauswahl immer überspringen und Ihre eigene detaillierte Beschreibung angeben.',
-        tip: 'Die Verwendung einer Vorlage beschleunigt die Ergebnisse normalerweise um 20%, da die KI mit einem Bezugsrahmen startet, anstatt alles aus Ihrer Beschreibung abzuleiten.',
+        content: 'Wählen Sie im Schnellstart den Veranstaltungstyp, der Ihrer Veranstaltung am nächsten kommt: Konferenz, Hochzeit, Produktvorstellung, Galadinner, Workshop, Konzert, Hybridveranstaltung, Ausstellung, Kongress oder Mitgliederversammlung, Offsite oder Incentive-Reise, Benefizveranstaltung oder Jahresabschlussfeier. Die Vorlage füllt eine erste Beschreibung, die Teilnehmerzahl und die Anzahl der Tage aus, die Sie vor dem Erstellen ändern können. Sie können die Vorlagen auch überspringen und selbst beschreiben.',
+        tip: 'Eine Vorlage ist ein Ausgangspunkt. Passen Sie die Beschreibung vor dem Erstellen an Ihre Veranstaltung an.',
       },
       {
         title: 'Überprüfen Sie die AV-Karte',

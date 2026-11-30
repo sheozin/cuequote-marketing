@@ -1065,7 +1065,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     icon: '🏪',
     whatYouLearn: [
       'Dodawanie firm i kontaktów do listy dostawców AV',
-      'Przypisywanie dostawców do kategorii (AV / Produkcja, Catering, Obiekt, Fotografia, Inne)',
+      'Przypisywanie dostawców do tych samych sekcji co w budżetach, na przykład Obiekt i teren, Catering i Produkcja',
       'Ocenianie dostawców i zapisywanie wewnętrznych uwag',
       'Zapytania ofertowe do dostawców z zakładki Podwykonawcy w budżecie',
       'Utrzymywanie uporządkowanej listy preferowanych dostawców',
@@ -1073,7 +1073,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Przejdź do sekcji Dostawcy',
-        content: 'Kliknij „Dostawcy” w pasku bocznym. Karty na górze pokazują liczbę dostawców łącznie i w każdej kategorii. Pod nimi każdy dostawca to wiersz z nazwą, osobą kontaktową, e-mailem, telefonem, kategorią i oceną w gwiazdkach. Szukaj po nazwie, osobie kontaktowej lub e-mailu albo zawęź listę przyciskami kategorii: Wszystkie, AV / Produkcja, Catering, Obiekt, Fotografia i Inne.',
+        content: 'Kliknij „Dostawcy” w pasku bocznym. Karty na górze pokazują liczbę dostawców łącznie i w każdej używanej sekcji budżetu. Pod nimi każdy dostawca to wiersz z nazwą, osobą kontaktową, e-mailem, telefonem, kategorią i oceną w gwiazdkach. Szukaj po nazwie, osobie kontaktowej lub e-mailu albo zawęź listę przyciskami kategorii: Wszystkie, a dalej sekcje budżetu Obiekt i teren, Catering, Produkcja, Aranżacja i branding, Obsługa medialna, Doświadczenie gości, Logistyka, Ekipa i obsługa, Transport i Pozostałe.',
       },
       {
         title: 'Dodaj nowego dostawcę',
@@ -1082,7 +1082,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Ustaw kategorię i ocenę',
-        content: 'W tym samym formularzu wybierz Kategoria: AV / Produkcja, Catering, Obiekt, Fotografia lub Inne. Od niej zależą przyciski kategorii i liczniki na stronie Dostawcy. Kliknij gwiazdki w polu Ocena, aby dać od jednej do pięciu gwiazdek; ponowne kliknięcie tej samej gwiazdki usuwa ocenę. Ocena jest widoczna na liście.',
+        content: 'W tym samym formularzu wybierz Kategoria. W trybie Planera kategorie to sekcje, na które dzielą się Twoje budżety, od Obiekt i teren po Pozostałe, więc firma cateringowa trafia do Catering, a firma nagłośnieniowa do Produkcja. Dostawcy zapisani wcześniej jako AV / Produkcja są widoczni w Produkcja, a Fotografia w Obsługa medialna. Od kategorii zależą przyciski i liczniki na stronie Dostawcy. Kliknij gwiazdki w polu Ocena, aby dać od jednej do pięciu gwiazdek; ponowne kliknięcie tej samej gwiazdki usuwa ocenę. Ocena jest widoczna na liście.',
       },
       {
         title: 'Dodaj uwagi',
@@ -1097,6 +1097,10 @@ export const TUTORIALS_PL: Tutorial[] = [
         title: 'Śledź zapytania i odpowiedzi',
         content: 'Lista Oferty w zakładce Podwykonawcy pokazuje każde zapytanie: „Jeszcze nieotwarte”, „Otwarte, brak wyceny”, przesłaną cenę albo „Odmówiono wyceny”. Dostajesz powiadomienie w aplikacji, gdy dostawca wyśle wycenę lub odmówi. Oferty, które przychodzą e-mailem lub jako plik, zapisujesz na stronie Otrzymane oferty przyciskiem „Dodaj ofertę” i oznaczasz jako Otrzymana, W trakcie przeglądu, Zaakceptowana lub Odrzucona.',
         tip: 'Pytaj co najmniej 2-3 dostawców o każdą sekcję. Konkurencja pilnuje uczciwych cen i daje Ci alternatywę, gdy preferowany dostawca jest niedostępny.',
+      },
+      {
+        title: 'Wyślij brief dostawcy',
+        content: 'W budżecie kliknij Kopiuj brief dla podwykonawcy. Ustaw Termin na ofertę, domyślnie siedem dni od dziś, albo wyczyść datę, aby go pominąć, i kliknij Kopiuj brief. Brief zawiera datę wydarzenia, miejsce, liczbę uczestników, opis i listę potrzeb, prosi o ofertę do Twojego terminu i kończy się linią kontaktową z nazwą Twojej firmy i Twoim e-mailem. Wklej go do e-maila lub wiadomości do dowolnego dostawcy.',
       },
     ],
   },
@@ -1316,17 +1320,17 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Powiedz planowi, ile masz czasu na monta\u017c i demonta\u017c',
-        content: 'W formularzu nowej propozycji Dni monta\u017cu i Dni demonta\u017cu to dni, w kt\u00f3rych obiekt jest Tw\u00f3j przed wydarzeniem i po nim. W trybie Planner s\u0105 wyceniane tam, gdzie organizator naprawd\u0119 p\u0142aci \u2014 zaj\u0119to\u015b\u0107 obiektu i czas ekipy \u2014 a nie jako dodatkowe dni wynajmu sprz\u0119tu, dlatego nie ma przy nich opcji stawki za sprz\u0119t. Je\u015bli wydarzenia realnie nie da si\u0119 sprz\u0105tn\u0105\u0107 ostatniego wieczoru, a demonta\u017c zostawi\u0142e\u015b na zero, plan to zg\u0142osi.',
+        content: 'W formularzu nowego budżetu Dni monta\u017cu i Dni demonta\u017cu to dni, w kt\u00f3rych obiekt jest Tw\u00f3j przed wydarzeniem i po nim. W trybie Planner s\u0105 wyceniane tam, gdzie organizator naprawd\u0119 p\u0142aci \u2014 zaj\u0119to\u015b\u0107 obiektu i czas ekipy \u2014 a nie jako dodatkowe dni wynajmu sprz\u0119tu, dlatego nie ma przy nich opcji stawki za sprz\u0119t. Je\u015bli wydarzenia realnie nie da si\u0119 sprz\u0105tn\u0105\u0107 ostatniego wieczoru, a demonta\u017c zostawi\u0142e\u015b na zero, plan to zg\u0142osi.',
         tip: 'Zanim to wype\u0142nisz, zapytaj obiekt o okna load-in i load-out. Sala dost\u0119pna dopiero o 6 rano w dniu show to zupe\u0142nie inny bud\u017cet ni\u017c taka, kt\u00f3r\u0105 masz od poprzedniego wieczoru.',
       },
       {
         title: 'Czytaj plan sekcjami i nazwij je po swojemu',
-        content: 'Otw\u00f3rz propozycj\u0119 \u2014 zak\u0142adka Plan grupuje pozycje tak, jak organizator my\u015bli o bud\u017cecie: Miejsce, Catering, Produkcja, Obs\u0142uga, Transport i tak dalej, w tej kolejno\u015bci, z sekcj\u0105 Inne na ko\u0144cu. Kliknij tytu\u0142 sekcji, aby zmieni\u0107 nazw\u0119: \u201eCatering\u201d stanie si\u0119 \u201eJedzenie i napoje\u201d, je\u015bli tak nazywa to Tw\u00f3j klient. Wybrane nazwy trafiaj\u0105 do PDF i do linku, kt\u00f3ry wysy\u0142asz klientowi.',
+        content: 'Otw\u00f3rz bud\u017cet \u2014 zak\u0142adka Plan grupuje pozycje tak, jak organizator my\u015bli o bud\u017cecie: Miejsce, Catering, Produkcja, Obs\u0142uga, Transport i tak dalej, w tej kolejno\u015bci, z sekcj\u0105 Inne na ko\u0144cu. Kliknij tytu\u0142 sekcji, aby zmieni\u0107 nazw\u0119: \u201eCatering\u201d stanie si\u0119 \u201eJedzenie i napoje\u201d, je\u015bli tak nazywa to Tw\u00f3j klient. Wybrane nazwy trafiaj\u0105 do PDF i do linku, kt\u00f3ry wysy\u0142asz klientowi.',
         tip: 'Zmieniaj nazwy sekcji przed wys\u0142aniem, nie po. Klient czyta Twoje s\u0142ownictwo, a dopasowanie go do jego w\u0142asnego arkusza bud\u017cetu oszcz\u0119dza rund\u0119 pyta\u0144.',
       },
       {
         title: 'Utrzymuj notatki planowania w u\u017cyciu podczas edycji',
-        content: 'Otw\u00f3rz propozycj\u0119, a notatki planowania znajdziesz nad pozycjami na zak\u0142adce Plan \u2014 jako rzeczy do rozstrzygni\u0119cia, nie tekst do przewini\u0119cia. Odhacz notatk\u0119, gdy j\u0105 potwierdzisz, albo oznacz jako nieistotn\u0105. Je\u015bli p\u00f3\u017aniej zmienisz liczb\u0119 go\u015bci, liczb\u0119 dni, bud\u017cet albo dat\u0119, panel poda dok\u0142adnie, co si\u0119 zmieni\u0142o \u2014 \u017ceby\u015b wiedzia\u0142, \u017ce rada powsta\u0142a przy innych liczbach.',
+        content: 'Otw\u00f3rz bud\u017cet, a notatki planowania znajdziesz nad pozycjami na zak\u0142adce Plan \u2014 jako rzeczy do rozstrzygni\u0119cia, nie tekst do przewini\u0119cia. Odhacz notatk\u0119, gdy j\u0105 potwierdzisz, albo oznacz jako nieistotn\u0105. Je\u015bli p\u00f3\u017aniej zmienisz liczb\u0119 go\u015bci, liczb\u0119 dni, bud\u017cet albo dat\u0119, panel poda dok\u0142adnie, co si\u0119 zmieni\u0142o \u2014 \u017ceby\u015b wiedzia\u0142, \u017ce rada powsta\u0142a przy innych liczbach.',
         tip: 'Notatki to pytania, na kt\u00f3re AI nie mog\u0142a odpowiedzie\u0107 za Ciebie: zasilanie, okno load-in, pozwolenia. To zwykle w nich szacunek zamienia si\u0119 w prawdziwy bud\u017cet.',
       },
       {
@@ -1340,7 +1344,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     slug: 'planner-budget-tracking',
     title: 'Śledzenie budżetu: harmonogram, zakontraktowane i zapłacone',
     description: 'Zachowaj harmonogram dnia wydarzenia w budżecie, powiąż z nim oferty dostawców, oznaczaj płatności i sprawdzaj, co zmieniło się od akceptacji.',
-    duration: '5 min',
+    duration: '7 min',
     difficulty: 'intermediate',
     category: 'Planner',
     mode: 'planner',
@@ -1351,6 +1355,8 @@ export const TUTORIALS_PL: Tutorial[] = [
       'Powiązanie ofert zapisanych w Otrzymanych ofertach z budżetem i sekcją',
       'Oznaczanie oferty lub zlecenia jako zapłaconego',
       'Porównanie obecnego budżetu z wersją zaakceptowaną',
+      'Ustalanie harmonogramu płatności z ratami i terminem anulacji',
+      'Sprawdzanie, co jest do zapłaty w ciągu 30 dni, a co jest zaległe',
     ],
     steps: [
       {
@@ -1379,6 +1385,61 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Porównaj z zaakceptowanym budżetem',
         content: 'Gdy budżet zostanie zaakceptowany, CueQuote zapisuje kopię jego sumy i sum sekcji. Tracker pokazuje wtedy zatwierdzoną kwotę i datę obok obecnej sumy planowanej, wraz z różnicą, a tabela Według sekcji dostaje kolumnę Zatwierdzone, więc widać, która sekcja się zmieniła.',
+      },
+      {
+        title: 'Ustal harmonogram płatności',
+        content: 'Pod każdą zakontraktowaną pozycją jest Harmonogram płatności. Kliknij Dodaj ratę, nadaj jej nazwę, na przykład Zaliczka, wybierz kwotę lub % całości, ustaw termin płatności i ile dni wcześniej chcesz dostać przypomnienie, i zapisz. Każdą ratę oznaczasz jako zapłaconą osobno, a pozycja pokazuje, ile dotąd zapłacono, oraz najbliższą ratę do zapłaty albo tę, która jest zaległa.',
+        tip: 'Zapłacone raty wliczają się do wartości Zapłacone. Zapłaconej raty nie można usunąć, dopóki nie cofniesz jej płatności.',
+      },
+      {
+        title: 'Dodaj termin anulacji',
+        content: 'Kliknij Dodaj termin anulacji przy pozycji, wpisz ostatni dzień, w którym możesz anulować, notatkę, na przykład Bezpłatna anulacja do tej daty, oraz ile dni wcześniej chcesz dostać przypomnienie. Gdy termin minie, pozycja to pokazuje.',
+      },
+      {
+        title: 'Pilnuj terminów',
+        content: 'Gdy pozycja ma harmonogram, tracker dodaje wartość Do zapłaty w ciągu 30 dni, a gdy płatność jest spóźniona, także Zaległe. Przypomnienia pojawiają się w powiadomieniach przed każdym niezapłaconym terminem, w sam dzień terminu i przed każdym terminem anulacji. Dostaje je osoba, która utworzyła budżet, albo właściciel konta firmy.',
+        tip: 'Do zapłaty w ciągu 30 dni i Zaległe liczą tylko kwoty w walucie budżetu.',
+      },
+    ],
+  },
+  {
+    slug: 'planner-tasks',
+    title: 'Zadania Planera i przekazanie do CueDeck',
+    description: 'Prowadź listę zadań przy każdym budżecie, z terminami, osobami odpowiedzialnymi i przypomnieniami, zamieniaj wskazówki AI w zadania i otwieraj wydarzenie w CueDeck na dzień wydarzenia.',
+    duration: '4 min',
+    difficulty: 'beginner',
+    category: 'Planner',
+    mode: 'planner',
+    videoUrl: '',
+    whatYouLearn: [
+      'Dodawanie zadania z terminem, osobą odpowiedzialną i notatką',
+      'Zamiana wskazówki AI w zadanie',
+      'Odczyt grup Po terminie, W tym tygodniu, Później i Zrobione',
+      'Kto dostaje przypomnienia o zadaniach i kiedy',
+      'Otwieranie CueDeck Check-in z wypełnionymi danymi wydarzenia',
+    ],
+    steps: [
+      {
+        title: 'Dodaj zadanie',
+        content: 'Otwórz zapisany budżet w trybie Planera. Lista Zadania jest w panelu planera w zakładce Plan. Kliknij Dodaj zadanie, wpisz, co trzeba zrobić, i opcjonalnie ustaw termin, osobę odpowiedzialną z Twojego zespołu oraz notatkę. Odpowiedzialny to Ty, chyba że wybierzesz kogoś innego. Kliknij Zapisz zadanie.',
+      },
+      {
+        title: 'Zamień wskazówkę w zadanie',
+        content: 'Każda wskazówka z planu AI ma przycisk Zrób z tego zadanie. Kliknij go, a wskazówka trafi na listę jako zadanie bez terminu. Edytuj zadanie, aby nadać mu termin i osobę odpowiedzialną.',
+        tip: 'Gdy wskazówka ma już zadanie, jej przycisk znika, więc tej samej wskazówki nie dodasz dwa razy.',
+      },
+      {
+        title: 'Pracuj według grup',
+        content: 'Zadania są pogrupowane na Po terminie, W tym tygodniu, Później i Zrobione. Oznacz zadanie jako zrobione, gdy je skończysz, a trafi do grupy Zrobione, która pozostaje zwinięta i pokazuje liczbę zadań. Każde zadanie można edytować lub usunąć.',
+      },
+      {
+        title: 'Przypomnienia o zadaniach',
+        content: 'Osoba odpowiedzialna za zadanie dostaje przypomnienie w powiadomieniach dzień przed terminem i w dniu terminu, dopóki zadanie nie jest zrobione. Przypomnienia o zadaniach nie są wysyłane e-mailem.',
+      },
+      {
+        title: 'Przekaż dzień wydarzenia do CueDeck',
+        content: 'Pod panelem planera karta Poprowadź dzień wydarzenia w CueDeck wskazuje nasz siostrzany produkt do rejestracji online, stanowiska i kiosku check-in, druku identyfikatorów i prowadzenia scenariusza na żywo. Kliknij Otwórz CueDeck: otworzy się CueDeck Check-in, a po zalogowaniu okno nowego wydarzenia będzie wypełnione nazwą, datą, miejscem, miastem i liczbą uczestników z Twojego budżetu. W CueDeck nic nie powstaje, dopóki sam nie utworzysz tam wydarzenia.',
+        tip: 'W linku są tylko te dane wydarzenia, nigdy Twoje imię, klient ani ceny. Kliknij Ukryj, aby usunąć kartę w tej przeglądarce.',
       },
     ],
   },
@@ -1526,17 +1587,17 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Przełącz się do trybu Planista',
         content: 'Z pulpitu kliknij przycisk przełączania trybu w prawym górnym rogu i wybierz „Planista". To przełącza interfejs z trybu ofert AV Company na tryb planowania produkcji imprezy. Tryb Planista używa cen rynkowych zamiast Twojego katalogu, co idealnie nadaje się dla profesjonalistów ds. imprez, którzy potrzebują niezależnych wskazówek budżetowych.',
-        tip: 'Możesz przełączać się między trybami w dowolnym momencie — Twoje oferty i ustawienia dla każdego trybu są przechowywane osobno.',
+        tip: 'Możesz przełączać tryby w dowolnym momencie; budżety i ustawienia każdego trybu są przechowywane osobno.',
       },
       {
         title: 'Utwórz nowy budżet produkcji',
-        content: 'Kliknij „Generuj budżet produkcji" i opisz imprezę naturalnym językiem. Uwzględnij: typ imprezy (konferencja, gala, festiwal itp.), nazwę i typ miejsca, spodziewaną liczbę uczestników, datę i czas trwania oraz specyficzne potrzeby AV (prezentacje, muzyka na żywo, streaming, interpretacja symultaniczna, branding). Im więcej szczegółów podasz, tym bardziej dokładny będzie plan wygenerowany przez AI.',
+        content: 'W pasku bocznym Budżety są w grupie Planowanie. Kliknij „Nowy budżet” i opisz wydarzenie własnymi słowami. Podaj typ wydarzenia (konferencja, gala, festiwal itp.), nazwę i rodzaj obiektu, przewidywaną liczbę uczestników, datę i czas trwania oraz potrzeby (prezentacje, muzyka na żywo, streaming, tłumaczenie symultaniczne, branding). Następnie kliknij „Generuj budżet produkcji”. Im więcej szczegółów, tym dokładniejszy plan AI.',
         tip: 'Możesz wkleić RFP lub breif imprezy bezpośrednio w opis — AI automatycznie wyodrębnia kluczowe wymagania.',
       },
       {
         title: 'Wybierz szablon',
-        content: 'Wybierz szablon odpowiadający typowi Twojej imprezy — Konferencja, Gala, Impreza korporacyjna, Festiwal lub Niestandardowy. Szablon pomaga kierować AI do sugerowania odpowiedniego sprzętu i ról zespołu dla podobnych imprez. Zawsze możesz pominąć wybór szablonu i podać swój własny szczegółowy opis.',
-        tip: 'Używanie szablonu często przyspiesza wyniki o 20%, ponieważ AI zaczyna od ramy odniesienia zamiast wnioskować wszystko z opisu.',
+        content: 'W sekcji szybkiego startu wybierz typ wydarzenia najbliższy Twojemu: Konferencja, Wesele, Premiera produktu, Gala, Warsztaty, Koncert, Wydarzenie hybrydowe, Wystawa, Kongres lub walne zgromadzenie, Wyjazd firmowy lub incentive, Gala charytatywna albo Impreza na koniec roku. Szablon wypełnia wstępny opis, liczbę uczestników i liczbę dni, które możesz zmienić przed generowaniem. Możesz też pominąć szablony i napisać własny opis.',
+        tip: 'Szablon to punkt wyjścia. Przed generowaniem dopasuj opis do swojego wydarzenia.',
       },
       {
         title: 'Przeglądaj kartę AV & Technical',

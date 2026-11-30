@@ -482,6 +482,20 @@
     "api": "API & integrations"
   },
   "posts": {
+    "cuequote-v180-whats-new": {
+      "title": "CueQuote 1.80: Payment Schedules, Tasks and a Handoff to CueDeck",
+      "excerpt": "Planner budgets now hold each vendor's payment schedule and cancellation deadline, a task list with reminders, and a link that opens your event in CueDeck. Plus planner wording throughout.",
+      "readTime": "4 min read",
+      "content": [
+        "Version 1.80 continues the work for event planners. In 1.79 a budget learned to track what you have committed and paid. This release adds what comes next: when each payment is due, what still needs doing, and where the event day runs.",
+        "[IMAGE:/blog/cuequote-v1-80-planner-payment-schedule-tasks.jpg|CueQuote 1.80: payment schedule per vendor, cancellation deadlines, planner task list, CueDeck handoff, budget wording and a quote deadline in the vendor brief]",
+        "A payment schedule for every vendor. Under each committed item on the Plan tab, add instalments as a fixed amount or a percentage of the total, each with a due date, and mark them paid one by one. Record the cancellation deadline too. The tracker now shows what is due in the next 30 days and what is overdue, and the notification bell reminds you before each unpaid due date, on the day and before a cancellation deadline.",
+        "A task list on the budget. Add tasks with a due date, an owner from your team and a note, or turn any tip from the AI plan into a task with one click. Tasks are grouped into overdue, due this week, later and done, and the owner gets a reminder the day before and on the due date.",
+        "Hand the event day to CueDeck. A card under the planner panel opens CueDeck check-in with the event name, date, venue, city and headcount already filled in, ready for registration, the check-in desk, badges and a live run of show. Nothing is created until you confirm it in CueDeck, and no client or pricing data leaves CueQuote.",
+        "Planner mode speaks planner. Budgets now sit under Planning in the sidebar, and titles, buttons and empty states say budget rather than proposal. Getting Started asks for your first vendor, vendor categories match your budget sections, logged quotes accept every currency the app supports, and four new quick-start templates cover a congress or AGM, an offsite or incentive, a fundraiser and an end-of-year party.",
+        "Also in 1.80: Copy Vendor Brief now asks for a quote deadline, seven days out by default, and ends the brief with a contact line with your company name and email."
+      ]
+    },
     "cuequote-v179-whats-new": {
       "title": "CueQuote 1.79: Track Your Event Budget From Plan to Payment",
       "excerpt": "Planner budgets now track committed and paid spend, keep the event-day timeline and read like budgets. Plus work orders you can send and a comparison you can share.",
@@ -2422,10 +2436,11 @@
       "content1": "Keep the vendors you work with in one place: contact details, a category, a star rating and private notes.",
       "content2": "The Vendors page is available in Planner mode. The vendors you add there are the ones you can ask for prices from a budget's Suppliers tab.",
       "step1": "Click \"Vendors\" in the sidebar (Planner mode) and click \"Add Vendor\". Fill in Vendor Name, Contact Name, Email, Phone and Website; only the name is required",
-      "step2": "Choose a Category (AV / Production, Catering, Venue, Photography or Other) and give a Rating of one to five stars. The category buttons and search on the Vendors page filter the list",
+      "step2": "Choose a Category. In Planner mode the categories are your budget sections: Venue & Site, Catering, Production, Styling & Branding, Media Coverage, Guest Experience, Logistics, Crew & Staffing, Transport and Other. Give a Rating of one to five stars. The category buttons and search on the Vendors page filter the list",
       "step3": "Use Notes for lead times, minimum orders and past experience. Click the pencil icon on a vendor's row to edit later. Notes are private and never shared with the vendor",
       "step4": "Ask vendors for prices from a budget: open its Suppliers tab and click \"Get quotes\". Each request shows \"Not opened yet\", \"Opened, not yet priced\", a submitted price or \"Declined to quote\"",
-      "tip": "Build relationships with at least 3 vendors per category so you always have competitive options for your clients"
+      "step5": "In a budget, click Copy Vendor Brief, set a quote deadline (seven days from today by default, or leave the date empty to omit it) and click Copy brief. The brief ends with a contact line with your company name and email",
+      "tip": "Build relationships with at least 3 vendors per budget section so you always have competitive options"
     },
     "quoteComparison": {
       "title": "Quote Comparison",
@@ -2441,7 +2456,7 @@
       "title": "Market-Rate Budgets",
       "content1": "When using CueQuote in Planner mode, the AI generates production plans with market-rate budget estimates instead of fixed catalog prices. Each line item includes a low-high price range based on current market data.",
       "content2": "Market-rate budgets help event planners set realistic client expectations before getting formal vendor quotes. The AI also provides crew recommendations, production timeline, and practical tips.",
-      "step1": "Create a new proposal in Planner mode — describe your event including type, attendee count, venue, and production requirements",
+      "step1": "Click New Budget in Planner mode and describe your event, including type, attendee count, venue and production requirements",
       "step2": "The AI generates a complete production plan with budget ranges (low-high) for each category: Audio, Lighting, Video, and Crew",
       "step3": "Review the crew recommendations and production timeline — the AI suggests staffing levels and setup schedules based on event complexity",
       "step4": "Use the budget estimate to align with your client, then request formal quotes from vendors to get final pricing",
@@ -2523,7 +2538,7 @@
       "content1": "When you generate a production budget in Planner mode, CueQuote's AI creates a comprehensive equipment and crew plan with market-rate pricing. Each category — Audio, Video, Lighting, Staging — appears as a bordered card with a colored badge, item count, and budget range, making it easy to understand the full production scope at a glance.",
       "content2": "For planner convenience, Audio, Video, Lighting, and Staging are grouped together under a single 'AV & Technical' card in the results. This unified view helps you see the complete technical production cost before contacting vendors. The AI also includes crew recommendations, event timeline, and practical tips for working with AV vendors.",
       "step1": "Switch to Planner mode from the dashboard — this unlocks event production planning tools tailored for non-technical users",
-      "step2": "Click 'Generate Production Budget' and describe your event: venue type, attendee count, and what you need (presentations, live music, streaming, simultaneous interpretation, etc.). Choose a template that matches your event type for better AI guidance.",
+      "step2": "In the sidebar, open Budgets under Planning and click 'New Budget'. Describe your event: venue type, attendee count, and what you need (presentations, live music, streaming, simultaneous interpretation, etc.), or start from a quick start event type such as Conference, Congress or AGM, Offsite or Incentive, Fundraiser or End-of-Year Party. Then click 'Generate Production Budget'.",
       "step3": "Review the categorized budget with the AI-generated equipment list. The 'AV & Technical' card groups all audio, video, lighting, and staging needs together with a subtotal and item count. Click the card to expand and see individual line items with descriptions and budget ranges.",
       "step4": "Use the budget ranges and crew recommendations when requesting quotes from vendors, and reference the Event Timeline to ensure vendors understand the setup and strike schedule. Save or export the plan as a PDF to share with stakeholders.",
       "tip": "The market-rate budget ranges help you manage client expectations before going to vendors. If a range seems high or low, adjust your event description and regenerate — more detail typically produces more accurate estimates."
@@ -2566,10 +2581,10 @@
     "devWebhooks": "Webhooks",
     "plannerPlanChecks": {
       "title": "When the Plan Checks Itself",
-      "content1": "In Planner mode, the advice written while your plan was generated stays with the proposal instead of appearing once and vanishing. It sits above your line items on the Plan tab as open questions to resolve — confirm the power supply, check the load-in window — and each one can be ticked off or marked not applicable.",
+      "content1": "In Planner mode, the advice written while your plan was generated stays with the budget instead of appearing once and vanishing. It sits above your line items on the Plan tab as open questions to resolve — confirm the power supply, check the load-in window — and each one can be ticked off or marked not applicable.",
       "content2": "The panel also watches the plan as you edit it. It says when the advice was written against different numbers, flags prices that are far outside the normal band for your event's region, and lists anything your attached brief asked for that the plan does not yet cover.",
-      "step1": "Set Setup days and Strike days on the new-proposal form. In Planner mode they are priced as venue occupancy and crew time — what an organizer actually pays — not as extra days of equipment rental",
-      "step2": "Open the proposal and work through the planning notes on the Plan tab, ticking off each one as you confirm it with the venue or the vendor",
+      "step1": "Set Setup days and Strike days on the new budget form. In Planner mode they are priced as venue occupancy and crew time — what an organizer actually pays — not as extra days of equipment rental",
+      "step2": "Open the budget and work through the planning notes on the Plan tab, ticking off each one as you confirm it with the venue or the vendor",
       "step3": "If you change the headcount, days, budget or event date afterwards, the panel names exactly what moved so you know the advice predates it",
       "step4": "Review the flagged prices and the scope gaps — a gap disappears as soon as you add the line that fills it, and a price flag clears once the rate is inside the normal band",
       "tip": "The price bands are wide on purpose. They are there to catch a missing zero or a day rate typed as an hourly one — not to argue about 15%"
@@ -2658,7 +2673,28 @@
       "step4": "Open Committed items, click Mark paid and enter the amount paid and the date",
       "step5": "Read the By section table for planned, committed and paid per section, plus approved once the budget has been accepted",
       "step6": "Click Edit timeline to adjust the event-day schedule, and tick Show on PDF and share page if your approver should see it",
+      "step7": "Under a committed item, click Add instalment to build its payment schedule: a label, an amount or a % of the total, a due date and reminder days. Each instalment is marked paid on its own",
+      "step8": "Click Add cancellation deadline to record the last date you can cancel. The tracker shows Due in the next 30 days and Overdue, and reminders arrive in the notification bell before each unpaid due date, on the day and before the deadline",
       "tip": "Remaining appears only when the budget has a target amount. Give every linked quote a section, otherwise it counts in the total only."
+    },
+    "plannerTasks": {
+      "title": "Tasks on a planner budget",
+      "content1": "Each saved planner budget has its own task list in the planner panel on the Plan tab. A task has a title, an optional due date, an owner from your workspace (you by default) and an optional note, and every tip from the AI plan can become a task with one click.",
+      "content2": "Tasks are grouped into Overdue, Due this week, Later and Done, with Done collapsed. While a task is not done, its owner gets a reminder in the notification bell the day before it is due and on the due date. Task reminders are not emailed.",
+      "step1": "Open a saved planner budget and find Tasks in the planner panel on the Plan tab",
+      "step2": "Click Add task, write what needs doing, set a due date, owner and note if you want, and click Save task",
+      "step3": "Click Make it a task on any AI tip to add it to the list, then edit it to give it a date and an owner",
+      "step4": "Mark tasks done as you finish them; they move to the collapsed Done group",
+      "tip": "Give every task with a deadline a due date. Tasks without one get no reminder."
+    },
+    "plannerCuedeckHandoff": {
+      "title": "Handing the event day to CueDeck",
+      "content1": "In Planner mode, the budget editor shows a card under the planner panel: Run the event day with CueDeck. CueDeck is our sister product for online registration, the check-in desk and kiosk, badge printing and a live run of show with a stage timer.",
+      "content2": "Open CueDeck takes you to CueDeck check-in with your event's name, date, venue, city and number of attendees in the link. After you sign in or sign up, CueDeck fills its New event dialog with them, and nothing is created until you confirm there. Your name, your email, your client and any prices are never sent.",
+      "step1": "Open a planner budget and fill in the event name, date, venue, city and attendees so they can be passed on",
+      "step2": "Click Open CueDeck on the card under the planner panel",
+      "step3": "Sign in or sign up in CueDeck, check the prefilled event details and create the event",
+      "tip": "Click Hide this if you do not need the card. It stays hidden in that browser."
     }
   },
   "changelog": {

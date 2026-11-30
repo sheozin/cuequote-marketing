@@ -1117,7 +1117,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     icon: '🏪',
     whatYouLearn: [
       'Adding vendor companies and contacts to your vendor list',
-      'Sorting vendors into categories (AV / Production, Catering, Venue, Photography, Other)',
+      'Sorting vendors into the same sections your budgets use, such as Venue & Site, Catering and Production',
       'Rating vendors and keeping internal notes on them',
       'Requesting quotes from vendors from a budget\'s Suppliers tab',
       'Keeping your preferred vendor list organized and up to date',
@@ -1125,7 +1125,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Navigate to Vendors',
-        content: 'Click "Vendors" in the sidebar. Cards at the top count your vendors in total and per category. Below them each vendor is a row with name, contact, email, phone, category and star rating. Search by name, contact or email, or narrow the list with the category buttons: All, AV / Production, Catering, Venue, Photography and Other.',
+        content: 'Click "Vendors" in the sidebar. Cards at the top count your vendors in total and for each budget section you use. Below them each vendor is a row with name, contact, email, phone, category and star rating. Search by name, contact or email, or narrow the list with the category buttons: All, then the budget sections Venue & Site, Catering, Production, Styling & Branding, Media Coverage, Guest Experience, Logistics, Crew & Staffing, Transport and Other.',
       },
       {
         title: 'Add a new vendor',
@@ -1134,7 +1134,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Set a category and rating',
-        content: 'In the same form, choose a Category: AV / Production, Catering, Venue, Photography or Other. It drives the category buttons and counts on the Vendors page. Click the stars under Rating to give the vendor one to five stars; click the same star again to clear it. The rating shows in the list.',
+        content: 'In the same form, choose a Category. In Planner mode the categories are the sections your budgets are grouped into, from Venue & Site to Other, so a caterer goes under Catering and a sound company under Production. Vendors saved earlier as AV / Production show under Production, and Photography under Media Coverage. The category drives the buttons and counts on the Vendors page. Click the stars under Rating to give the vendor one to five stars; click the same star again to clear it. The rating shows in the list.',
       },
       {
         title: 'Add notes',
@@ -1149,6 +1149,10 @@ export const TUTORIALS_EN: Tutorial[] = [
         title: 'Track vendor requests and responses',
         content: 'The Quotes list in the Suppliers tab shows every request: "Not opened yet", "Opened, not yet priced", a submitted price, or "Declined to quote". You get an in-app notification when a vendor submits a quote or declines. Quotes that reach you by email or as a file are logged on the Quotes page with "Add Quote" and tracked as Received, Reviewing, Accepted or Declined.',
         tip: 'Ask at least 2-3 vendors per section. Competition keeps pricing honest and gives you a fallback if your preferred vendor is unavailable.',
+      },
+      {
+        title: 'Send a vendor brief',
+        content: 'From a budget, click Copy Vendor Brief. Set a Quote deadline, seven days from today by default, or clear the date to leave it out, then click Copy brief. The brief lists the event date, venue, attendees, description and what you need, asks for the quote by your deadline and ends with a contact line with your company name and your email. Paste it into an email or a message to any vendor.',
       },
     ],
   },
@@ -1369,17 +1373,17 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Tell the plan how long you have to build and clear',
-        content: 'On the new-proposal form, Setup days and Strike days are the days the venue is yours before and after the event. In Planner mode they are priced where an organizer actually pays \u2014 venue occupancy and crew time \u2014 rather than as extra days of equipment rental, which is why there is no equipment-rate option beside them. If the event realistically cannot be cleared on the final night and you have left strike at zero, the plan says so.',
+        content: 'On the new budget form, Setup days and Strike days are the days the venue is yours before and after the event. In Planner mode they are priced where an organizer actually pays \u2014 venue occupancy and crew time \u2014 rather than as extra days of equipment rental, which is why there is no equipment-rate option beside them. If the event realistically cannot be cleared on the final night and you have left strike at zero, the plan says so.',
         tip: 'Ask the venue for the load-in and load-out windows before filling these in. A room you only get at 6am on show day is a very different budget from one you have the night before.',
       },
       {
         title: 'Read the plan by section, and name the sections yourself',
-        content: 'Open the proposal and the Plan tab groups your lines the way an organizer thinks about a budget \u2014 Venue, Catering, Production, Staffing, Transport and so on, in that order, with Other last. Click any section title to rename it: \u201cCatering\u201d becomes \u201cFood & Beverage\u201d if that is what your client calls it. The names you choose carry through to the PDF and to the link you share with the client.',
+        content: 'Open the budget and the Plan tab groups your lines the way an organizer thinks about a budget \u2014 Venue, Catering, Production, Staffing, Transport and so on, in that order, with Other last. Click any section title to rename it: \u201cCatering\u201d becomes \u201cFood & Beverage\u201d if that is what your client calls it. The names you choose carry through to the PDF and to the link you share with the client.',
         tip: 'Rename sections before you send, not after. The client reads your wording, and matching the language of their own budget sheet saves a round of questions.',
       },
       {
         title: 'Keep the planning notes working while you edit',
-        content: 'Open the proposal and the planning notes sit above your line items on the Plan tab, as things to resolve rather than text to scroll past. Tick one off once you have confirmed it, or mark it not applicable. If you then change the headcount, the number of days, the budget or the event date, the panel names exactly what moved \u2014 so you know the advice was written against different numbers.',
+        content: 'Open the budget and the planning notes sit above your line items on the Plan tab, as things to resolve rather than text to scroll past. Tick one off once you have confirmed it, or mark it not applicable. If you then change the headcount, the number of days, the budget or the event date, the panel names exactly what moved \u2014 so you know the advice was written against different numbers.',
         tip: 'The notes are the questions the AI could not answer for you: power supply, load-in window, permits. Resolving them is usually where an estimate turns into a real budget.',
       },
       {
@@ -1393,7 +1397,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     slug: 'planner-budget-tracking',
     title: 'Tracking Your Budget: Timeline, Committed and Paid',
     description: 'Keep the event-day timeline with your budget, link vendor quotes to it, mark what you have paid and see what changed since it was accepted.',
-    duration: '5 min',
+    duration: '7 min',
     difficulty: 'intermediate',
     category: 'Planner',
     mode: 'planner',
@@ -1404,6 +1408,8 @@ export const TUTORIALS_EN: Tutorial[] = [
       'Linking quotes you log on the Quotes page to a budget and a section',
       'Marking a quote or work order as paid',
       'Comparing the budget now with the version that was accepted',
+      'Setting a payment schedule with instalments and a cancellation deadline',
+      'Seeing what is due in the next 30 days and what is overdue',
     ],
     steps: [
       {
@@ -1432,6 +1438,61 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Compare with the accepted budget',
         content: 'When the budget is accepted, CueQuote keeps a copy of its total and its section totals. The tracker then shows the approved amount and date next to the planned total now, with the difference, and the By section table gains an Approved column so you can see which section moved.',
+      },
+      {
+        title: 'Set a payment schedule',
+        content: 'Under each committed item there is a Payment schedule. Click Add instalment, give it a label such as Deposit, choose an amount or a % of the total, set the due date and how many days before it you want a reminder, and save. Each instalment is marked paid on its own, and the item shows Paid so far and the next instalment due, or the one that is overdue.',
+        tip: 'Paid instalments count in Paid. A paid instalment cannot be removed until you clear its payment.',
+      },
+      {
+        title: 'Add a cancellation deadline',
+        content: 'Click Add cancellation deadline on the item, enter the last date you can cancel, a note such as Free cancellation until this date, and how many days before it you want a reminder. Once the date has passed, the item says so.',
+      },
+      {
+        title: 'Watch what is due',
+        content: 'Once an item has a schedule, the tracker adds Due in the next 30 days, and Overdue when a payment is late. Reminders arrive in the notification bell before each unpaid due date, on the day itself, and before each cancellation deadline. They go to the person who created the budget, or to the workspace owner.',
+        tip: 'Due in the next 30 days and Overdue count only amounts in the budget\'s currency.',
+      },
+    ],
+  },
+  {
+    slug: 'planner-tasks',
+    title: 'Planner Tasks and the CueDeck Handoff',
+    description: 'Keep a task list on each budget with due dates, owners and reminders, turn AI tips into tasks, and open your event in CueDeck for the event day.',
+    duration: '4 min',
+    difficulty: 'beginner',
+    category: 'Planner',
+    mode: 'planner',
+    videoUrl: '',
+    whatYouLearn: [
+      'Adding a task with a due date, an owner and a note',
+      'Turning an AI tip into a task',
+      'Reading the Overdue, Due this week, Later and Done groups',
+      'Who gets task reminders, and when',
+      'Opening CueDeck check-in with your event details filled in',
+    ],
+    steps: [
+      {
+        title: 'Add a task',
+        content: 'Open a saved planner budget. The Tasks list sits in the planner panel on the Plan tab. Click Add task, write what needs doing and, if you want, set a due date, an owner from your workspace and a note. The owner is you unless you choose someone else. Click Save task.',
+      },
+      {
+        title: 'Turn a tip into a task',
+        content: 'Each tip from the AI plan has a Make it a task button. Click it and the tip is added to the list as a task without a due date. Edit the task to give it a date and an owner.',
+        tip: 'Once a tip has a task, its button disappears, so the same tip is not added twice.',
+      },
+      {
+        title: 'Work through the groups',
+        content: 'Tasks are grouped into Overdue, Due this week, Later and Done. Mark a task done when it is finished and it moves to Done, which stays collapsed with a count. Each task can be edited or deleted.',
+      },
+      {
+        title: 'Task reminders',
+        content: 'The owner of a task gets a reminder in the notification bell the day before it is due and on the due date, as long as it is not done. Task reminders are not emailed.',
+      },
+      {
+        title: 'Hand the event day to CueDeck',
+        content: 'Below the planner panel, the card Run the event day with CueDeck points to our sister product for online registration, the check-in desk and kiosk, badge printing and a live run of show. Click Open CueDeck: it opens CueDeck check-in and, once you are signed in, its New event dialog is filled in with the event name, date, venue, city and number of attendees from your budget. Nothing is created in CueDeck until you click Create event there.',
+        tip: 'Only those event details go in the link, never your name, your client or any prices. Click Hide this to remove the card in this browser.',
       },
     ],
   },
@@ -1579,17 +1640,17 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Switch to Planner mode',
         content: 'From your dashboard, click the mode toggle in the top right and select "Planner". This switches your interface from AV Company proposal mode to event production planning mode. Planner mode uses market-rate pricing instead of your catalog, making it ideal for event professionals who need independent budget guidance.',
-        tip: 'You can switch between modes at any time — your proposals and settings for each mode are kept separate.',
+        tip: 'You can switch between modes at any time; your budgets and settings for each mode are kept separate.',
       },
       {
         title: 'Create a new production budget',
-        content: 'Click "Generate Production Budget" and describe your event in natural language. Include: event type (conference, gala, festival, etc.), venue name and type, expected attendee count, date and duration, and specific AV needs (presentations, live music, streaming, simultaneous interpretation, branding). The more detail you provide, the more accurate the AI-generated plan.',
+        content: 'In the sidebar, Budgets sits under Planning. Click "New Budget" and describe your event in natural language. Include: event type (conference, gala, festival, etc.), venue name and type, expected attendee count, date and duration, and what you need (presentations, live music, streaming, simultaneous interpretation, branding). Then click "Generate Production Budget". The more detail you provide, the more accurate the AI-generated plan.',
         tip: 'You can paste an RFP or event brief directly into the description — the AI extracts the key requirements automatically.',
       },
       {
         title: 'Choose a template',
-        content: 'Select a template that matches your event type — Conference, Gala, Corporate Event, Festival, or Custom. The template helps guide the AI to suggest appropriate equipment and crew roles for similar events. You can always skip template selection and provide your own detailed description.',
-        tip: 'Using a template often produces results 20% faster because the AI starts with a reference frame instead of inferring everything from your description.',
+        content: 'Under the quick start event types, pick the one closest to your event: Conference, Wedding, Product Launch, Gala Dinner, Workshop, Concert, Hybrid Event, Exhibition, Congress or AGM, Offsite or Incentive, Fundraiser or End-of-Year Party. A template fills in a starting description, attendee count and number of days, which you can edit before you generate. You can also skip the templates and write your own description.',
+        tip: 'A template is a starting point. Edit the description so it matches your event before you generate.',
       },
       {
         title: 'Review the AV & Technical card',
