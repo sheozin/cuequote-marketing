@@ -1006,8 +1006,8 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Add proposals to compare',
-        content: 'Go to Comparison from the sidebar and click "Add Proposal". Paste a CueQuote share URL or a raw share token from any vendor using CueQuote. You can add up to 4 proposals at once — from different vendors competing for the same event, or your own alternative versions. The comparison tool works entirely via share tokens, so no login is required from the other vendors.',
-        tip: 'If you\'re comparing your own proposals (e.g., two versions you created), just open each proposal, copy the share link, and paste both here.',
+        content: 'Comparison has no entry in the sidebar. Open app.cuequote.com/compare, or click "Compare with another proposal" at the bottom of a proposal\'s share page, which opens the comparison with that proposal already added. Paste another CueQuote share link, or just its token, into "Paste another share link..." and click "Add" or press Enter. Each proposal appears as a pill with the company name; click its x to remove it. Everything works from share links, so nobody needs to log in.',
+        tip: 'To compare two of your own proposals, copy each one\'s share link and paste both here.',
       },
       {
         title: 'Review vendor cards',
@@ -1117,29 +1117,29 @@ export const TUTORIALS_EN: Tutorial[] = [
     icon: '🏪',
     whatYouLearn: [
       'Adding vendor companies and contacts to your vendor list',
-      'Categorizing vendors by speciality (Audio, Video, Lighting, Full-Service)',
-      'Tracking relationship notes and past interactions',
+      'Sorting vendors into categories (AV / Production, Catering, Venue, Photography, Other)',
+      'Rating vendors and keeping internal notes on them',
       'Requesting quotes from vendors from a budget\'s Suppliers tab',
       'Keeping your preferred vendor list organized and up to date',
     ],
     steps: [
       {
         title: 'Navigate to Vendors',
-        content: 'Click "Vendors" in the sidebar. This is your AV supplier address book — a centralized list of every vendor you\'ve worked with or want to work with. Each vendor card shows the company name, primary contact, speciality, location, and a quick badge indicating whether they are an active, preferred, or new vendor.',
+        content: 'Click "Vendors" in the sidebar. Cards at the top count your vendors in total and per category. Below them each vendor is a row with name, contact, email, phone, category and star rating. Search by name, contact or email, or narrow the list with the category buttons: All, AV / Production, Catering, Venue, Photography and Other.',
       },
       {
         title: 'Add a new vendor',
-        content: 'Click "Add Vendor" and fill in the company details: name, website, city and country, and their AV speciality (Audio, Video, Lighting, Simultaneous Interpretation, Full-Service AV, or Other). Add the primary contact person\'s name, email, and phone number. You can add multiple contacts per vendor — useful for large suppliers where you deal with different people for sales and technical queries.',
-        tip: 'Add vendors as you discover them, even before you\'ve worked with them. A broad vendor list gives you more options when sourcing for unusual or high-spec events.',
+        content: 'Click "Add Vendor" and fill in Vendor Name, Contact Name, Email, Phone and Website. Only the name is required, and each vendor has one contact. Add the email if you want quote requests sent to them: without one, CueQuote tells you to send their link by hand.',
+        tip: 'Add vendors as you discover them, even before you have worked with them. A broad list gives you more options when sourcing for unusual events.',
       },
       {
-        title: 'Set vendor status and tags',
-        content: 'Assign a status to each vendor: Preferred (vendors you actively recommend or use regularly), Active (vendors you\'ve worked with and would use again), Prospect (vendors you\'re evaluating), or Inactive (vendors you\'ve stopped working with). Add tags such as "outdoor specialist", "LED walls", or "rigging" to help filter vendors quickly when sourcing for specific event requirements.',
+        title: 'Set a category and rating',
+        content: 'In the same form, choose a Category: AV / Production, Catering, Venue, Photography or Other. It drives the category buttons and counts on the Vendors page. Click the stars under Rating to give the vendor one to five stars; click the same star again to clear it. The rating shows in the list.',
       },
       {
-        title: 'Add relationship notes',
-        content: 'Click on any vendor to open their detail view. Use the Notes section to log important relationship context: lead times they typically need, minimum order values, preferred communication channels, pricing tendencies, or any past issues to be aware of. Notes are internal only — vendors never see them. They\'re invaluable when a colleague is sourcing from a vendor you know well.',
-        tip: 'Note the vendor\'s typical response time to quote requests. This helps you decide when to reach out based on your event timeline.',
+        title: 'Add notes',
+        content: 'Use the Notes box in the form for what your team should know: usual lead times, minimum order values, how they like to be contacted, past issues. To change notes or any other detail later, click the pencil icon on the vendor\'s row. Notes are internal; vendors never see them.',
+        tip: 'Note the vendor\'s typical response time to quote requests. It helps you decide how early to ask.',
       },
       {
         title: 'Request a quote from a vendor',

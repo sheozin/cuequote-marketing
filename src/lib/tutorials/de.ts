@@ -1001,8 +1001,8 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Angebote zum Vergleich hinzufügen',
-        content: 'Gehen Sie zum Bereich Angebotsvergleich und klicken Sie auf „Angebot hinzufügen". Fügen Sie den Share-Token oder -Link eines Lieferantenangebots ein — CueQuote ruft die Angebotsdaten automatisch ab und fügt sie der Vergleichstabelle hinzu. Sie können bis zu 5 Angebote gleichzeitig hinzufügen. Jedes hinzugefügte Angebot wird auf Vollständigkeit und erforderliche Abschnitte validiert.',
-        tip: 'Bitten Sie Lieferanten, ihre Angebote direkt über CueQuote zu teilen — Share-Tokens stellen sicher, dass Sie die aktuellen Dokumentversionen vergleichen.',
+        content: 'Der Vergleich hat keinen Eintrag in der Seitenleiste. Öffnen Sie app.cuequote.com/compare oder klicken Sie unten auf der Freigabeseite eines Angebots auf „Mit einem anderen Angebot vergleichen“: Der Vergleich öffnet sich mit diesem Angebot bereits darin. Fügen Sie einen weiteren CueQuote-Freigabelink oder nur dessen Token in „Weiteren Share-Link einfügen...“ ein und klicken Sie auf „Hinzufügen“ oder drücken Sie Enter. Jedes Angebot erscheint als Chip mit dem Firmennamen; mit dem x entfernen Sie es. Alles läuft über Freigabelinks, niemand muss sich anmelden.',
+        tip: 'Um zwei eigene Angebote zu vergleichen, kopieren Sie den Freigabelink von jedem und fügen Sie beide hier ein.',
       },
       {
         title: 'Lieferantenkarten einsehen',
@@ -1107,29 +1107,29 @@ export const TUTORIALS_DE: Tutorial[] = [
     icon: '🏪',
     whatYouLearn: [
       'Unternehmen und Kontakte zur Lieferantenliste hinzufügen',
-      'Lieferanten nach Spezialisierung kategorisieren (Audio, Video, Licht, Full-Service)',
-      'Beziehungsnotizen und Verlauf hinterlegen',
+      'Lieferanten Kategorien zuordnen (AV / Produktion, Catering, Veranstaltungsort, Fotografie, Sonstiges)',
+      'Lieferanten bewerten und interne Notizen festhalten',
       'Angebote bei Lieferanten über den Tab Dienstleister eines Budgets anfragen',
       'Die bevorzugte Lieferantenliste aktuell und übersichtlich halten',
     ],
     steps: [
       {
         title: 'Zum Bereich Lieferanten navigieren',
-        content: 'Klicken Sie in der Seitenleiste auf „Lieferanten". Das ist Ihr AV-Adressbuch — eine zentrale Liste aller Lieferanten, mit denen Sie zusammenarbeiten oder arbeiten möchten. Jede Lieferantenkarte zeigt Firmenname, Hauptansprechpartner, Spezialisierung, Standort und ein Statusbadge: aktiv, bevorzugt oder neu.',
+        content: 'Klicken Sie in der Seitenleiste auf „Lieferanten“. Karten oben zählen Ihre Lieferanten insgesamt und pro Kategorie. Darunter steht jeder Lieferant in einer Zeile mit Name, Ansprechpartner, E-Mail, Telefon, Kategorie und Sternebewertung. Suchen Sie nach Name, Ansprechpartner oder E-Mail oder grenzen Sie die Liste mit den Kategorie-Schaltflächen ein: Alle, AV / Produktion, Catering, Veranstaltungsort, Fotografie und Sonstiges.',
       },
       {
         title: 'Neuen Lieferanten anlegen',
-        content: 'Klicken Sie auf „Lieferant hinzufügen" und tragen Sie die Firmendaten ein: Name, Website, Stadt und Land sowie AV-Spezialisierung (Audio, Video, Licht, Simultandolmetschen, Full-Service AV oder Sonstiges). Hinterlegen Sie die Daten des Hauptansprechpartners: Name, E-Mail und Telefonnummer. Sie können mehrere Kontakte pro Lieferant anlegen — hilfreich bei großen Dienstleistern, bei denen verschiedene Personen Vertrieb und technischen Support übernehmen.',
-        tip: 'Erfassen Sie Lieferanten laufend, auch bevor Sie mit ihnen zusammengearbeitet haben. Eine breite Lieferantenliste gibt Ihnen mehr Optionen bei speziellen oder technisch anspruchsvollen Veranstaltungen.',
+        content: 'Klicken Sie auf „Lieferant hinzufügen“ und füllen Sie Lieferantenname, Ansprechpartner, E-Mail, Telefon und Website aus. Nur der Name ist Pflicht, und jeder Lieferant hat einen Ansprechpartner. Tragen Sie die E-Mail ein, wenn Sie Angebotsanfragen an ihn senden möchten: Ohne sie weist CueQuote Sie darauf hin, den Link selbst zu schicken.',
+        tip: 'Legen Sie Lieferanten an, sobald Sie sie entdecken, auch vor der ersten Zusammenarbeit. Eine breite Liste gibt Ihnen bei ungewöhnlichen Veranstaltungen mehr Auswahl.',
       },
       {
-        title: 'Status und Tags setzen',
-        content: 'Weisen Sie jedem Lieferanten einen Status zu: Bevorzugt (Lieferanten, die Sie aktiv empfehlen oder regelmäßig nutzen), Aktiv (bewährt, würden Sie wieder beauftragen), Interessent (in Prüfung) oder Inaktiv (Zusammenarbeit eingestellt). Vergeben Sie Tags wie „Outdoor-Spezialist", „LED-Wände" oder „Rigging", um Lieferanten bei der Beschaffung für bestimmte Anforderungen schnell zu filtern.',
+        title: 'Kategorie und Bewertung festlegen',
+        content: 'Wählen Sie im selben Formular eine Kategorie: AV / Produktion, Catering, Veranstaltungsort, Fotografie oder Sonstiges. Danach richten sich die Kategorie-Schaltflächen und Zähler auf der Seite Lieferanten. Klicken Sie unter Bewertung auf die Sterne, um einen bis fünf Sterne zu vergeben; ein erneuter Klick auf denselben Stern entfernt die Bewertung. Die Bewertung erscheint in der Liste.',
       },
       {
-        title: 'Beziehungsnotizen hinterlegen',
-        content: 'Klicken Sie auf einen Lieferanten, um die Detailansicht zu öffnen. Nutzen Sie den Bereich Notizen für wichtige Kontextinformationen: typische Vorlaufzeiten, Mindestbestellwerte, bevorzugte Kommunikationswege, Preistendenzen oder bekannte Probleme. Notizen sind intern und für Lieferanten niemals sichtbar. Sie sind unverzichtbar, wenn ein Kollege einen Lieferanten anfragen möchte, den Sie gut kennen.',
-        tip: 'Notieren Sie die typische Antwortzeit des Lieferanten auf Angebotsanfragen. Das hilft Ihnen, den richtigen Anfragezeitpunkt je nach Veranstaltungsplanung zu wählen.',
+        title: 'Notizen hinterlegen',
+        content: 'Nutzen Sie das Feld Notizen für alles, was Ihr Team wissen sollte: übliche Vorlaufzeiten, Mindestbestellwerte, bevorzugter Kontaktweg, frühere Probleme. Um Notizen oder andere Angaben später zu ändern, klicken Sie auf das Stiftsymbol in der Zeile des Lieferanten. Notizen sind intern; Lieferanten sehen sie nie.',
+        tip: 'Notieren Sie, wie schnell der Lieferant üblicherweise auf Angebotsanfragen antwortet. So wissen Sie, wie früh Sie anfragen sollten.',
       },
       {
         title: 'Angebot beim Lieferanten anfragen',

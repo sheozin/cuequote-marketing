@@ -959,8 +959,8 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Dodaj oferty do porównania',
-        content: 'Przejdź do sekcji Porównanie ofert i kliknij „Dodaj ofertę". Wklej token udostępniania lub link do oferty dostawcy — CueQuote automatycznie pobiera dane oferty i dodaje ją do zestawienia. Możesz dodać do 5 ofert równocześnie. Każda dodana oferta jest walidowana pod kątem kompletności i wymaganych sekcji.',
-        tip: 'Poproś dostawców o udostępnienie ofert bezpośrednio przez CueQuote — tokeny udostępniania gwarantują, że porównujesz aktualne wersje dokumentów.',
+        content: 'Porównanie nie ma pozycji w pasku bocznym. Otwórz app.cuequote.com/compare albo kliknij „Porównaj z inną ofertą” na dole strony udostępnionej oferty: porównanie otworzy się z tą ofertą już dodaną. Wklej kolejny link do oferty CueQuote lub sam token w pole „Wklej kolejny link do oferty...” i kliknij „Dodaj” albo naciśnij Enter. Każda oferta pojawia się jako etykieta z nazwą firmy; kliknij jej x, aby ją usunąć. Wszystko działa na linkach udostępniania, więc nikt nie musi się logować.',
+        tip: 'Aby porównać dwie własne oferty, skopiuj link udostępniania każdej z nich i wklej oba tutaj.',
       },
       {
         title: 'Przeglądaj karty dostawców',
@@ -1065,29 +1065,29 @@ export const TUTORIALS_PL: Tutorial[] = [
     icon: '🏪',
     whatYouLearn: [
       'Dodawanie firm i kontaktów do listy dostawców AV',
-      'Kategoryzowanie dostawców według specjalizacji (Audio, Video, Oświetlenie, Full-Service)',
-      'Zapisywanie notatek i historii współpracy',
+      'Przypisywanie dostawców do kategorii (AV / Produkcja, Catering, Obiekt, Fotografia, Inne)',
+      'Ocenianie dostawców i zapisywanie wewnętrznych uwag',
       'Zapytania ofertowe do dostawców z zakładki Podwykonawcy w budżecie',
       'Utrzymywanie uporządkowanej listy preferowanych dostawców',
     ],
     steps: [
       {
         title: 'Przejdź do sekcji Dostawcy',
-        content: 'Kliknij „Dostawcy" w pasku bocznym. To Twoja książka adresowa firm AV — centralny rejestr wszystkich dostawców, z którymi współpracujesz lub planujesz współpracować. Każda karta dostawcy wyświetla nazwę firmy, główny kontakt, specjalizację, lokalizację i oznaczenie statusu: aktywny, preferowany lub nowy.',
+        content: 'Kliknij „Dostawcy” w pasku bocznym. Karty na górze pokazują liczbę dostawców łącznie i w każdej kategorii. Pod nimi każdy dostawca to wiersz z nazwą, osobą kontaktową, e-mailem, telefonem, kategorią i oceną w gwiazdkach. Szukaj po nazwie, osobie kontaktowej lub e-mailu albo zawęź listę przyciskami kategorii: Wszystkie, AV / Produkcja, Catering, Obiekt, Fotografia i Inne.',
       },
       {
         title: 'Dodaj nowego dostawcę',
-        content: 'Kliknij „Dodaj dostawcę" i uzupełnij dane firmy: nazwę, stronę internetową, miasto i kraj oraz specjalizację AV (Audio, Video, Oświetlenie, Tłumaczenie symultaniczne, Full-Service AV lub Inne). Dodaj dane głównej osoby kontaktowej: imię i nazwisko, adres e-mail i numer telefonu. Możesz dodać wiele kontaktów na jednego dostawcę — przydatne w przypadku dużych firm, gdzie sprzedaż i wsparcie techniczne obsługują różne osoby.',
-        tip: 'Dodawaj dostawców na bieżąco, nawet zanim zaczniesz z nimi współpracować. Szersza lista daje Ci więcej opcji przy pozyskiwaniu sprzętu na niestandardowe lub wymagające technicznie wydarzenia.',
+        content: 'Kliknij „Dodaj dostawcę” i wypełnij pola Nazwa dostawcy, Osoba kontaktowa, E-mail, Telefon i Strona WWW. Wymagana jest tylko nazwa, a każdy dostawca ma jedną osobę kontaktową. Podaj e-mail, jeśli chcesz wysyłać mu zapytania ofertowe: bez niego CueQuote poprosi Cię o ręczne przesłanie linku.',
+        tip: 'Dodawaj dostawców na bieżąco, nawet zanim zaczniesz z nimi współpracować. Szersza lista daje więcej opcji przy nietypowych wydarzeniach.',
       },
       {
-        title: 'Ustaw status i tagi dostawcy',
-        content: 'Przypisz każdemu dostawcy status: Preferowany (aktywnie polecani lub regularnie używani), Aktywny (sprawdzeni w praktyce), Kandydat (w trakcie oceny) lub Nieaktywny (z którymi przestałeś współpracować). Dodaj tagi, np. „outdoor", „ściany LED" lub „rigging", aby szybko filtrować dostawców według wymagań konkretnego wydarzenia.',
+        title: 'Ustaw kategorię i ocenę',
+        content: 'W tym samym formularzu wybierz Kategoria: AV / Produkcja, Catering, Obiekt, Fotografia lub Inne. Od niej zależą przyciski kategorii i liczniki na stronie Dostawcy. Kliknij gwiazdki w polu Ocena, aby dać od jednej do pięciu gwiazdek; ponowne kliknięcie tej samej gwiazdki usuwa ocenę. Ocena jest widoczna na liście.',
       },
       {
-        title: 'Zapisuj notatki o relacji',
-        content: 'Kliknij na dowolnego dostawcę, aby otworzyć jego widok szczegółowy. W sekcji Notatki zapisuj istotny kontekst: czas potrzebny na przygotowanie oferty, minimalna wartość zamówienia, preferowany kanał komunikacji, tendencje cenowe lub wcześniejsze problemy. Notatki są widoczne wyłącznie wewnętrznie — dostawcy nigdy ich nie widzą. Są nieocenione, gdy kolega pozyskuje sprzęt od dostawcy, którego dobrze znasz.',
-        tip: 'Zanotuj typowy czas odpowiedzi dostawcy na zapytanie ofertowe. To pomaga ocenić, kiedy wysłać zapytanie w zależności od harmonogramu wydarzenia.',
+        title: 'Dodaj uwagi',
+        content: 'W polu Uwagi zapisz to, co powinien wiedzieć Twój zespół: typowy czas realizacji, minimalną wartość zamówienia, preferowany sposób kontaktu, wcześniejsze problemy. Aby później zmienić uwagi lub inne dane, kliknij ikonę ołówka w wierszu dostawcy. Uwagi są wewnętrzne; dostawcy nigdy ich nie widzą.',
+        tip: 'Zanotuj, jak szybko dostawca zwykle odpowiada na zapytania ofertowe. To pomaga zdecydować, jak wcześnie pytać.',
       },
       {
         title: 'Wyślij zapytanie ofertowe',

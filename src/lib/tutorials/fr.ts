@@ -1001,8 +1001,8 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ajouter des devis à comparer',
-        content: 'Accédez à la section Comparaison de devis et cliquez sur « Ajouter un devis ». Collez le jeton de partage ou le lien d\'un devis fournisseur — CueQuote récupère automatiquement les données du devis et l\'ajoute au tableau comparatif. Vous pouvez ajouter jusqu\'à 5 devis simultanément. Chaque devis ajouté est validé en termes de complétude et de sections requises.',
-        tip: 'Demandez aux fournisseurs de partager leurs devis directement via CueQuote — les jetons de partage garantissent que vous comparez les versions actuelles des documents.',
+        content: 'La comparaison n\'a pas d\'entrée dans la barre latérale. Ouvrez app.cuequote.com/compare, ou cliquez sur « Comparer avec un autre devis » en bas de la page de partage d\'un devis : la comparaison s\'ouvre avec ce devis déjà ajouté. Collez un autre lien de partage CueQuote, ou seulement son jeton, dans « Coller un autre lien de partage... » puis cliquez sur « Ajouter » ou appuyez sur Entrée. Chaque devis apparaît sous forme de pastille avec le nom de l\'entreprise ; cliquez sur son x pour le retirer. Tout fonctionne avec des liens de partage, personne n\'a besoin de se connecter.',
+        tip: 'Pour comparer deux de vos propres devis, copiez le lien de partage de chacun et collez-les ici.',
       },
       {
         title: 'Consulter les fiches fournisseurs',
@@ -1107,29 +1107,29 @@ export const TUTORIALS_FR: Tutorial[] = [
     icon: '🏪',
     whatYouLearn: [
       'Ajouter des entreprises et des contacts à votre liste de prestataires AV',
-      'Catégoriser les prestataires par spécialité (Son, Vidéo, Éclairage, Clé en main)',
-      'Consigner des notes et l\'historique des collaborations',
+      'Classer les fournisseurs par catégorie (AV / Production, Restauration, Lieu, Photographie, Autre)',
+      'Noter les fournisseurs et garder des notes internes',
       'Demander des devis aux fournisseurs depuis l\'onglet Prestataires d\'un budget',
       'Maintenir une liste de prestataires privilégiés organisée et à jour',
     ],
     steps: [
       {
-        title: 'Accéder à la section Prestataires',
-        content: 'Cliquez sur « Prestataires » dans la barre latérale. Il s\'agit de votre carnet d\'adresses AV — une liste centralisée de tous les prestataires avec lesquels vous travaillez ou souhaitez travailler. Chaque fiche prestataire affiche le nom de l\'entreprise, le contact principal, la spécialité, la localisation et un badge de statut : actif, privilégié ou nouveau.',
+        title: 'Accéder à la section Fournisseurs',
+        content: 'Cliquez sur « Fournisseurs » dans la barre latérale. Les cartes en haut comptent vos fournisseurs au total et par catégorie. En dessous, chaque fournisseur est une ligne avec nom, contact, e-mail, téléphone, catégorie et note en étoiles. Recherchez par nom, contact ou e-mail, ou filtrez la liste avec les boutons de catégorie : Tous, AV / Production, Restauration, Lieu, Photographie et Autre.',
       },
       {
-        title: 'Ajouter un nouveau prestataire',
-        content: 'Cliquez sur « Ajouter un prestataire » et renseignez les coordonnées de l\'entreprise : nom, site web, ville et pays, et spécialité AV (Son, Vidéo, Éclairage, Interprétation simultanée, AV clé en main ou Autre). Ajoutez les informations du contact principal : nom, e-mail et téléphone. Vous pouvez ajouter plusieurs contacts par prestataire — utile pour les grandes sociétés où les équipes commerciales et techniques sont distinctes.',
-        tip: 'Ajoutez les prestataires au fil du temps, même avant d\'avoir travaillé avec eux. Une liste étendue vous offre plus d\'options pour sourcer des événements atypiques ou à fortes exigences techniques.',
+        title: 'Ajouter un nouveau fournisseur',
+        content: 'Cliquez sur « Ajouter un fournisseur » et remplissez Nom du fournisseur, Nom du contact, E-mail, Téléphone et Site web. Seul le nom est obligatoire, et chaque fournisseur a un seul contact. Ajoutez l\'e-mail si vous voulez lui envoyer des demandes de devis : sans lui, CueQuote vous indique d\'envoyer le lien vous-même.',
+        tip: 'Ajoutez les fournisseurs dès que vous les découvrez, même avant d\'avoir travaillé avec eux. Une liste large vous donne plus de choix pour les événements inhabituels.',
       },
       {
-        title: 'Définir le statut et les étiquettes du prestataire',
-        content: 'Attribuez un statut à chaque prestataire : Privilégié (prestataires que vous recommandez activement ou utilisez régulièrement), Actif (prestataires éprouvés que vous seriez prêt à remandater), Prospect (en cours d\'évaluation) ou Inactif (collaboration arrêtée). Ajoutez des étiquettes comme « outdoor », « murs LED » ou « rigging » pour filtrer rapidement les prestataires selon les exigences d\'un événement précis.',
+        title: 'Choisir une catégorie et une note',
+        content: 'Dans le même formulaire, choisissez une Catégorie : AV / Production, Restauration, Lieu, Photographie ou Autre. Elle alimente les boutons de catégorie et les compteurs de la page Fournisseurs. Cliquez sur les étoiles sous Évaluation pour donner d\'une à cinq étoiles ; cliquez à nouveau sur la même étoile pour l\'effacer. La note apparaît dans la liste.',
       },
       {
-        title: 'Consigner des notes sur la relation',
-        content: 'Cliquez sur un prestataire pour ouvrir sa vue détaillée. Utilisez la section Notes pour consigner le contexte important : délais de préparation habituels, montants minimum de commande, canaux de communication préférés, tendances tarifaires ou problèmes passés à connaître. Les notes sont strictement internes — les prestataires ne les voient jamais. Elles sont précieuses quand un collègue sollicite un prestataire que vous connaissez bien.',
-        tip: 'Notez le délai de réponse habituel du prestataire aux demandes de devis. Cela vous aide à déterminer quand envoyer votre demande en fonction du calendrier de l\'événement.',
+        title: 'Ajouter des notes',
+        content: 'Utilisez le champ Notes pour ce que votre équipe doit savoir : délais habituels, montants minimum de commande, moyen de contact préféré, problèmes passés. Pour modifier les notes ou tout autre détail plus tard, cliquez sur l\'icône crayon sur la ligne du fournisseur. Les notes sont internes ; les fournisseurs ne les voient jamais.',
+        tip: 'Notez le délai de réponse habituel du fournisseur aux demandes de devis. Cela vous aide à savoir quand le solliciter.',
       },
       {
         title: 'Envoyer une demande de devis',
