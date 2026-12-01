@@ -512,7 +512,11 @@ export default async function HomePage() {
           </div>
 
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 24 }}>
-            {publishedPosts().slice(0, 3).map(({ slug, date }) => (
+            {/* The comparison article is pinned first: it earns the most search
+                impressions on the site, and "newest 3" never showed it. */}
+            {publishedPosts()
+              .sort((a, b) => Number(b.slug === "best-av-proposal-software-2026") - Number(a.slug === "best-av-proposal-software-2026"))
+              .slice(0, 3).map(({ slug, date }) => (
               <Link key={slug} href={`/blog/${slug}`} style={{ textDecoration: "none", cursor: "pointer" }}>
                 <article style={{ background: "#fff", border: "1px solid #e5e7eb", borderRadius: 16, padding: 28, height: "100%" }}>
                   <div style={{ fontSize: 12, color: "#10b981", fontWeight: 600, marginBottom: 12 }}>
