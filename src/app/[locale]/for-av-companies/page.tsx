@@ -10,6 +10,7 @@ import {
   HelpCircle, ChevronDown, RefreshCw,
 } from "lucide-react";
 import { getTranslations, getLocale } from "next-intl/server";
+import { jsonLd } from "@/lib/json-ld";
 
 const APP_URL = "https://app.cuequote.com";
 
@@ -91,6 +92,20 @@ export default async function ForAvCompaniesPage() {
     { qKey: "faq3Q" as const, aKey: "faq3A" as const },
     { qKey: "faq4Q" as const, aKey: "faq4A" as const },
     { qKey: "faq5Q" as const, aKey: "faq5A" as const },
+    { qKey: "faq6Q" as const, aKey: "faq6A" as const },
+    { qKey: "faq7Q" as const, aKey: "faq7A" as const },
+    { qKey: "faq8Q" as const, aKey: "faq8A" as const },
+    { qKey: "faq9Q" as const, aKey: "faq9A" as const },
+  ];
+
+  // "AV quoting" searches had no page of their own (Search Console, Oct-Nov
+  // 2026: av quoting, av quoting software, av estimating software). This page
+  // is that page rather than a new thin one.
+  const quoting = [
+    { titleKey: "quoting1Title" as const, descKey: "quoting1Desc" as const },
+    { titleKey: "quoting2Title" as const, descKey: "quoting2Desc" as const },
+    { titleKey: "quoting3Title" as const, descKey: "quoting3Desc" as const },
+    { titleKey: "quoting4Title" as const, descKey: "quoting4Desc" as const },
   ];
 
   return (
@@ -225,6 +240,36 @@ export default async function ForAvCompaniesPage() {
         <style>{`
           @media (max-width: 768px) {
             .av-steps-grid { grid-template-columns: 1fr !important; }
+          }
+        `}</style>
+      </section>
+
+      {/* ── AV quoting and estimating ─────────────────────────────────────── */}
+      <section style={{ padding: "96px 24px", background: "#fff" }}>
+        <div style={{ maxWidth: 900, margin: "0 auto" }}>
+          <div style={{ textAlign: "center", marginBottom: 48 }}>
+            <p style={{ fontSize: 12, fontWeight: 700, color: "#10b981", textTransform: "uppercase", letterSpacing: 1.5, marginBottom: 12 }}>
+              {t("quotingLabel")}
+            </p>
+            <h2 style={{ fontFamily: "var(--font-dm-sans)", fontWeight: 800, fontSize: 36, color: "#08172E", marginBottom: 12 }}>
+              {t("quotingTitle")}
+            </h2>
+            <p style={{ fontSize: 18, color: "#6b7280", lineHeight: 1.7, maxWidth: 720, margin: "0 auto" }}>{t("quotingIntro")}</p>
+          </div>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 24 }} className="av-quoting-grid">
+            {quoting.map(({ titleKey, descKey }) => (
+              <div key={titleKey} style={{ background: "#f9fafb", border: "1px solid #e5e7eb", borderRadius: 16, padding: 28 }}>
+                <h3 style={{ fontFamily: "var(--font-dm-sans)", fontWeight: 700, fontSize: 18, color: "#08172E", marginBottom: 8 }}>
+                  {t(titleKey)}
+                </h3>
+                <p style={{ fontSize: 15, color: "#6b7280", lineHeight: 1.6 }}>{t(descKey)}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <style>{`
+          @media (max-width: 768px) {
+            .av-quoting-grid { grid-template-columns: 1fr !important; gap: 16px !important; }
           }
         `}</style>
       </section>
@@ -495,6 +540,16 @@ export default async function ForAvCompaniesPage() {
           </div>
         </div>
       </section>
+
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faqs.map(({ qKey, aKey }) => ({
+          "@type": "Question",
+          name: t(qKey),
+          acceptedAnswer: { "@type": "Answer", text: t(aKey) },
+        })),
+      }) }} />
 
       {/* ── Bottom CTA ─────────────────────────────────────────────────────── */}
       <section style={{
