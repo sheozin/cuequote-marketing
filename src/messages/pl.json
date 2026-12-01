@@ -595,8 +595,8 @@
       ]
     },
     "conference-cost-realistic-budget": {
-      "title": "Ile kosztuje organizacja konferencji w 2026? Realny budżet krok po kroku",
-      "excerpt": "Konkretne widełki cenowe w PLN dla każdej kategorii kosztów konferencji — od 50 do 500 uczestników. Bez marketingowych ogólników, same liczby.",
+      "title": "Ile kosztuje konferencja? Realny budżet",
+      "excerpt": "Realne widełki kosztów dla każdej pozycji budżetu konferencji, od sali i cateringu po technikę AV, prelegentów i obsługę, dla 50 do 500 osób.",
       "readTime": "10 min czytania",
       "content": [
         "Pytanie 'ile kosztuje konferencja' pada na każdym spotkaniu budżetowym — i prawie nigdy nie pada na nie konkretna odpowiedź. Branżowe raporty mówią 'to zależy', agencje eventowe wolą rozmawiać o 'indywidualnej wycenie', a internet jest pełen artykułów z amerykańskimi cenami, które nijak się mają do polskiej rzeczywistości. Ten przewodnik zawiera realne widełki cenowe w PLN na rok 2026, oparte na danych z polskiego rynku eventowego.",
@@ -693,8 +693,8 @@
       ]
     },
     "how-much-does-av-cost-for-events": {
-      "title": "Ile kosztuje AV na event? Kompletny przewodnik cenowy na 2026 rok",
-      "excerpt": "Ceny produkcji audiowizualnej na wydarzenia bywają nieprzejrzyste. Niezależnie od tego, czy planujesz spotkanie zarządu na 50 osób, czy konferencję na 500 uczestników, zrozumienie realnych kosztów nagłośnienia, ekranów LED, oświetlenia i ekipy pozwoli Ci trafnie zaplanować budżet.",
+      "title": "Ile kosztuje AV na event? Przewodnik 2026",
+      "excerpt": "Ile naprawdę kosztuje technika AV na event w 2026: typowe widełki dla nagłośnienia, ekranów LED, oświetlenia i ekipy, od 50 do 500 uczestników.",
       "readTime": "8 min czytania",
       "content": [
         "Produkcja audiowizualna to jedna z największych i najtrudniejszych do przewidzenia pozycji w budżecie każdego eventu. Organizator konferencji korporacyjnej, który nigdy wcześniej nie zamawiał usług AV, może otrzymać wyceny od 12 000 do 120 000 zł za pozornie ten sam event — i bez wiedzy branżowej nie ma możliwości ocenić, która kwota jest rozsądna. Ten przewodnik rozkłada realne koszty AV według wielkości wydarzenia i kategorii sprzętu, abyś mógł ustalić realistyczny budżet jeszcze przed wysłaniem zapytań ofertowych.",
@@ -828,6 +828,7 @@
         "Termin realizacji oferty ma w środowisku korporacyjnym szczególne znaczenie. Event menedżer zbierający oferty od kilku firm AV zazwyczaj wyznacza deadline — i firmy, które nie odpowiadają na czas, automatycznie wypadają z gry. Szybkość nie oznacza tu bylejakości: klient oczekuje dokładnej, kompletnej propozycji w wyznaczonym czasie. Narzędzia do automatyzacji wyceny, takie jak CueQuote, dają realną przewagę w spełnieniu tego wymagania bez kompromisów jakościowych.",
         "Prezentacja ceny w ofercie korporacyjnej wymaga szczególnej uwagi. Cena netto, cena brutto, stawka VAT — wszystkie trzy liczby powinny być wyraźnie widoczne. Firmy korporacyjne rozliczają VAT jako podatek naliczony, więc patrzą na wartość netto. Ale osoba odpowiedzialna za płatność faktur może patrzeć na kwotę brutto. Dwuznaczność w tym zakresie to niepotrzebne tarcia przy zamknięciu transakcji.",
         "Follow-up po wysłaniu oferty korporacyjnej powinien być inny niż w przypadku klientów prywatnych. Event menedżer w korporacji ma zwykle wiele projektów równocześnie i może potrzebować tygodnia lub dwóch na zebranie wszystkich ofert i przejście przez procedury wewnętrzne. Zbyt agresywny follow-up po 24 godzinach może być odebrany jako brak rozumienia realiów korporacyjnych. Jeden follow-up po 3-5 dniach roboczych to bezpieczny standard — z otwartym pytaniem, czy jest coś do wyjaśnienia lub uzupełnienia.",
+        "Jeśli wciąż wybierasz narzędzie do przygotowywania takich ofert, nasze <a href=\"/pl/blog/best-av-proposal-software-2026\">porównanie oprogramowania do ofert AV</a> zestawia najważniejsze opcje obok siebie.",
         "Długoterminowa relacja z klientem korporacyjnym to prawdziwy cel. Firmy AV, które raz dobrze obsłużą event korporacyjny, mają realną szansę na regularną współpracę przez lata. Korporacje organizują eventy cyklicznie — konferencje roczne, eventy integracyjne, szkolenia, launche — i preferują pracę ze sprawdzonymi dostawcami, którzy znają ich wymagania i standardy. Pierwsza dobrze wykonana oferta to nie tylko jedno zlecenie; to inwestycja w potencjalnie wieloletnią relację."
       ]
     },
@@ -866,6 +867,7 @@
         "Logistyka sprzętu przy wielodniowych projektach to osobna pozycja budżetowa. Transport sprzętu do obiektu i z powrotem, czas załadunku i rozładunku, magazynowanie sprzętu w obiekcie między dniami konferencji (jeśli sprzęt jest zbyt duży do codziennego transportu) — te elementy muszą być uwzględnione w wycenie. Dla projektów poza miastem dochodzą koszty noclegu dla ekipy i diety. Firmy AV, które tych kosztów nie uwzględniają, realizują projekty outside ze stratą lub z mocno skompresowaną marżą.",
         "Budżet rezerwy technicznej to element, który odróżnia doświadczone firmy AV od tych, które uczą się na kosztownych błędach. Przy wielodniowym projekcie z dziesiątkami urządzeń statystycznie coś się zepsuje lub będzie wymagać wymiany. Sprzęt zapasowy dla kluczowych elementów — mikrofony bezprzewodowe, projektor, interfejs audio — powinien być fizycznie obecny na miejscu. Koszt tego sprzętu zapasowego powinien być wliczony w wycenę jako pozycja lub wbudowany w stawki za sprzęt jako element kalkulacji ryzyka.",
         "Dokumentacja posprojektowa to coś, o czym organizatorzy konferencji rzadko myślą przy zlecaniu, ale co bardzo doceniają po fakcie. Raport techniczny z konferencji, lista użytego sprzętu, nagrania z sesji, pliki konferencji przygotowane do archiwum — to usługi dodatkowe, które firma AV może zaoferować jako rozszerzenie podstawowego serwisu. Wymienianie ich w ofercie jako opcjonalnych dodatków pokazuje zakres kompetencji firmy i może zwiększyć wartość całego zlecenia.",
+        "Jeśli wciąż wybierasz narzędzie do przygotowywania takich ofert, nasze <a href=\"/pl/blog/best-av-proposal-software-2026\">porównanie oprogramowania do ofert AV</a> zestawia najważniejsze opcje obok siebie.",
         "CueQuote szczególnie dobrze sprawdza się przy wycenach wielodniowych, bo obsługuje automatyczne mnożenie stawek dziennych przez liczbę dni konferencji i oddzielne rozliczanie opłat jednorazowych, takich jak transport i rigging. Zamiast ręcznie przeliczać każdą pozycję i pilnować, żeby transport nie został pomnożony przez trzy, system robi to automatycznie na podstawie typów jednostek ustawionych w katalogu sprzętu. Przy projektach o kilkudziesięciu pozycjach ta automatyzacja eliminuje klasyczne błędy cenowe."
       ]
     },
@@ -991,7 +993,7 @@
     },
     "best-av-proposal-software-2026": {
       "title": "Najlepsze oprogramowanie do ofert AV w 2026 roku",
-      "excerpt": "Przegląd najlepszych narzędzi do tworzenia ofert AV — od prostych szablonów po zaawansowane platformy z AI. Porównujemy CueQuote, Jetbuilt, D-Tools, XTEN-AV, Portal.io i QuoteAV.",
+      "excerpt": "Uczciwe porównanie CueQuote, Jetbuilt, D-Tools, XTEN-AV, Portal.io i QuoteAV: ceny, szybkość, funkcje AI i które narzędzie pasuje do jakiej firmy AV.",
       "readTime": "8 min czytania",
       "content": [
         "Branża AV dojrzała na tyle, że tworzenie ofert w Excelu czy Wordzie przestało być standardem. Firmy eventowe i integratorzy AV coraz częściej sięgają po dedykowane oprogramowanie, które przyspiesza wycenę, eliminuje błędy i robi lepsze wrażenie na kliencie. Ale które narzędzie wybrać? W 2026 roku rynek oferuje kilka solidnych opcji — różniących się ceną, filozofią i grupą docelową.",
@@ -1234,8 +1236,8 @@
       ]
     },
     "av-invoice-from-proposal": {
-      "title": "Jak tworzyć profesjonalne faktury AV z ofert",
-      "excerpt": "Najlepsze narzędzie do fakturowania AV eliminuje podwójne wprowadzanie danych. Dowiedz się, jak przekształcać zaakceptowane oferty w markowe faktury jednym kliknięciem — bez osobnego oprogramowania.",
+      "title": "Fakturowanie AV: faktura prosto z oferty",
+      "excerpt": "Zamień zaakceptowaną ofertę AV w numerowaną fakturę z Twoją marką jednym kliknięciem. Bez przepisywania pozycji i bez osobnego programu do faktur.",
       "readTime": "5 min czytania",
       "content": [
         "Jest pewna szczególna frustracja, którą zna każda firma wynajmu AV: poświęcasz czas na przygotowanie szczegółowej oferty z 30 lub 40 pozycjami, klient akceptuje, a potem musisz wystawić fakturę. Więc otwierasz program księgowy lub szablon faktury i zaczynasz przepisywać każdą pozycję — te same nazwy sprzętu, te same ilości, te same stawki, tę samą strukturę kategorii. To żmudne, podatne na błędy i całkowicie zbędne. A jednak większość firm AV robi to przy każdym projekcie, ponieważ ich narzędzie ofertowe i narzędzie do fakturowania nie komunikują się ze sobą.",
