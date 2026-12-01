@@ -9,6 +9,7 @@ import {
   Building2, Award, Heart, HelpCircle, ChevronDown,
 } from "lucide-react";
 import { getTranslations, getLocale } from "next-intl/server";
+import { jsonLd } from "@/lib/json-ld";
 
 const APP_URL = "https://app.cuequote.com";
 
@@ -90,6 +91,19 @@ export default async function ForEventPlannersPage() {
     { qKey: "faq3Q" as const, aKey: "faq3A" as const },
     { qKey: "faq4Q" as const, aKey: "faq4A" as const },
     { qKey: "faq5Q" as const, aKey: "faq5A" as const },
+    { qKey: "faq6Q" as const, aKey: "faq6A" as const },
+    { qKey: "faq7Q" as const, aKey: "faq7A" as const },
+    { qKey: "faq8Q" as const, aKey: "faq8A" as const },
+  ];
+
+  // Planners search for a quote ("event production company quote", "corporate
+  // event production quote": Search Console, Oct-Nov 2026). This section says how
+  // to get quotes that compare, using what the planner tools really do.
+  const quoteSteps = [
+    { titleKey: "quotes1Title" as const, descKey: "quotes1Desc" as const },
+    { titleKey: "quotes2Title" as const, descKey: "quotes2Desc" as const },
+    { titleKey: "quotes3Title" as const, descKey: "quotes3Desc" as const },
+    { titleKey: "quotes4Title" as const, descKey: "quotes4Desc" as const },
   ];
 
   return (
@@ -227,6 +241,36 @@ export default async function ForEventPlannersPage() {
           }
           @media (max-width: 480px) {
             .planner-steps-grid { grid-template-columns: 1fr !important; }
+          }
+        `}</style>
+      </section>
+
+      {/* ── Getting production quotes ─────────────────────────────────────── */}
+      <section style={{ padding: "96px 24px", background: "#fff" }}>
+        <div style={{ maxWidth: 900, margin: "0 auto" }}>
+          <div style={{ textAlign: "center", marginBottom: 48 }}>
+            <p style={{ fontSize: 12, fontWeight: 700, color: "#10b981", textTransform: "uppercase", letterSpacing: 1.5, marginBottom: 12 }}>
+              {t("quotesLabel")}
+            </p>
+            <h2 style={{ fontFamily: "var(--font-dm-sans)", fontWeight: 800, fontSize: 36, color: "#08172E", marginBottom: 12 }}>
+              {t("quotesTitle")}
+            </h2>
+            <p style={{ fontSize: 18, color: "#6b7280", lineHeight: 1.7, maxWidth: 720, margin: "0 auto" }}>{t("quotesIntro")}</p>
+          </div>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 24 }} className="planner-quotes-grid">
+            {quoteSteps.map(({ titleKey, descKey }) => (
+              <div key={titleKey} style={{ background: "#f9fafb", border: "1px solid #e5e7eb", borderRadius: 16, padding: 28 }}>
+                <h3 style={{ fontFamily: "var(--font-dm-sans)", fontWeight: 700, fontSize: 18, color: "#08172E", marginBottom: 8 }}>
+                  {t(titleKey)}
+                </h3>
+                <p style={{ fontSize: 15, color: "#6b7280", lineHeight: 1.6 }}>{t(descKey)}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <style>{`
+          @media (max-width: 768px) {
+            .planner-quotes-grid { grid-template-columns: 1fr !important; gap: 16px !important; }
           }
         `}</style>
       </section>
@@ -479,6 +523,16 @@ export default async function ForEventPlannersPage() {
           </div>
         </div>
       </section>
+
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faqs.map(({ qKey, aKey }) => ({
+          "@type": "Question",
+          name: t(qKey),
+          acceptedAnswer: { "@type": "Answer", text: t(aKey) },
+        })),
+      }) }} />
 
       {/* ── Bottom CTA ─────────────────────────────────────────────────────── */}
       <section style={{
