@@ -1,0 +1,101 @@
+name: Site Fix Publish
+
+# Publishes page titles and meta descriptions the app's agent team approved
+# (site-fix playbook: SEO Specialist proposes, Head of Growth and any affected
+# department review, code checks the text, owner veto window passes). Also
+# applies reverts the app requests when a 4/8-week Search Console check finds
+# the page did clearly worse. scripts/apply-site-fixes.mjs may change only
+# <namespace>.metaTitle/metaDescription of the named page; nothing is pushed
+# unless translations, typecheck and build pass. The app's site-fix-sync then
+# confirms the text on cuequote.com and alerts if it does not appear.
+
+on:
+  schedule:
+    - cron: '47 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: site-fix-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    name: Publish approved site fixes
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+
+      - name: Setup Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+
+      # Exits non-zero if the feed is unreachable or a job is unsafe, so a
+      # problem is a red run (and the app reports the site-fix stuck).
+      - name: Fetch and write approved site fixes
+        id: apply
+        run: node scripts/apply-site-fixes.mjs
+
+      - name: Detect changes
+        id: changes
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git status --short
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check translations
+        if: steps.changes.outputs.changed == 'true'
+        run: npm run check-translations
+
+      - name: Typecheck
+        if: steps.changes.outputs.changed == 'true'
+        run: npx tsc --noEmit
+
+      - name: Build
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: https://placeholder.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: placeholder-anon-key
+        run: npm run build
+
+      - name: Commit and push
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          SUMMARY: ${{ steps.apply.outputs.summary }}
+        run: |
+          if [ -z "$SUMMARY" ]; then
+            echo "Files changed but the script reported nothing written" >&2
+            git status --short >&2
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/messages/en.json src/messages/pl.json src/messages/de.json src/messages/fr.json src/messages/ar.json
+          if [ -n "$(git status --porcelain --untracked-files=no -- . ':!src/messages')" ]; then
+            echo "Unexpected changes outside the message files; refusing to commit" >&2
+            git status --short >&2
+            exit 1
+          fi
+          git commit -m "Site fix: ${SUMMARY}"
+          # blog-publish (:17) also pushes main; rebase onto it if it moved.
+          for i in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          echo "push failed 3 times" >&2
+          exit 1

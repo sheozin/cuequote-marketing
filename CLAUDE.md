@@ -76,10 +76,20 @@ the owner. Full guide, with a tested curl example: "Working with the team" in
    `(SELECT decrypted_secret FROM vault.decrypted_secrets WHERE name = 'WEBHOOK_SECRET')`.
 3. draft_body format: a line `page: /path` (as Search Console reports it, no
    locale), then exactly 10 lines `en title: ...`, `en meta: ...` for en, pl,
-   de, fr, ar (`unchanged` allowed). Code refuses any other spelling, a title
-   over 60 or a meta over 160 characters, an em-dash, a price, percentage or
+   de, fr, ar (`unchanged` allowed). Titles leave out " | CueQuote": the
+   layout adds it to every page but the home page, and the 60-character limit
+   counts it (so 49 for the draft). Code refuses any other spelling, a page
+   site-fix may not change (allowed: /, /about, /pricing, /docs, /tutorials,
+   /for-av-companies, /for-event-planners, /av-cost-calculator, /features,
+   /contact, /changelog; never /blog or the legal pages), a title over 60 as
+   shown or a meta over 160 characters, an em-dash, a price, percentage or
    promo code, and more than 1500 characters. Put the old text and the evidence
    in `rationale`.
-4. Do not also edit the message files for a proposed change. site-fix runs in
-   shadow until it earns live mode; the owner decides how an approved live
-   site-fix reaches this repo.
+4. Do not also edit the message files for a proposed change. An approved live
+   site-fix is published with no human review: `.github/workflows/site-fix-publish.yml`
+   (hourly :47) runs `scripts/apply-site-fixes.mjs`, which writes only
+   `<namespace>.metaTitle/metaDescription` of the page whose page.tsx reads that
+   namespace, then checks translations, types and build before pushing. The
+   app's site-fix-sync confirms the live text, and undoes the change if Search
+   Console shows a clear loss at 4 or 8 weeks. site-fix runs in shadow (no
+   publishing) until it earns live mode.
