@@ -3226,7 +3226,8 @@
       },
       "invoice": {
         "title": "Clients and invoicing",
-        "subtitle": "From accepted proposal to paid invoice without retyping anything."
+        "subtitle": "From accepted proposal to paid invoice without retyping anything.",
+        "guide": "How AV invoicing from a proposal works"
       },
       "suppliers": {
         "title": "Suppliers and subhire",

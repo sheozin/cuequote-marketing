@@ -3193,7 +3193,8 @@
       },
       "invoice": {
         "title": "Kunden und Rechnungen",
-        "subtitle": "Vom angenommenen Angebot zur bezahlten Rechnung, ohne etwas abzutippen."
+        "subtitle": "Vom angenommenen Angebot zur bezahlten Rechnung, ohne etwas abzutippen.",
+        "guide": "So funktioniert die AV-Rechnung aus dem Angebot"
       },
       "suppliers": {
         "title": "Lieferanten und Zumiete",

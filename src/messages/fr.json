@@ -3195,7 +3195,8 @@
       },
       "invoice": {
         "title": "Clients et facturation",
-        "subtitle": "Du devis accepté à la facture payée, sans rien ressaisir."
+        "subtitle": "Du devis accepté à la facture payée, sans rien ressaisir.",
+        "guide": "Comment fonctionne la facturation AV depuis le devis"
       },
       "suppliers": {
         "title": "Fournisseurs et sous-location",

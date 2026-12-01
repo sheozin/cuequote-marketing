@@ -3170,7 +3170,8 @@
       },
       "invoice": {
         "title": "Klienci i faktury",
-        "subtitle": "Od zaakceptowanej oferty do opłaconej faktury bez przepisywania."
+        "subtitle": "Od zaakceptowanej oferty do opłaconej faktury bez przepisywania.",
+        "guide": "Jak działa fakturowanie AV z oferty"
       },
       "suppliers": {
         "title": "Dostawcy i podnajem",

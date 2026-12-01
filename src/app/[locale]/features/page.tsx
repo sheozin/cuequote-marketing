@@ -25,6 +25,12 @@ const SECTIONS = [
   { key: "team", ids: ["team"] },
 ] as const;
 
+// A section's own guide on the blog. The invoicing article ranks 3 to 7 for
+// "av invoicing tool" (Search Console, Oct-Nov 2026) and no product page linked it.
+const GUIDES: Partial<Record<(typeof SECTIONS)[number]["key"], string>> = {
+  invoice: "/blog/av-invoice-from-proposal",
+};
+
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("featuresPage");
   const locale = await getLocale();
@@ -117,6 +123,11 @@ export default async function FeaturesPage() {
                   {t(`sections.${key}.title`)}
                 </h2>
                 <p style={{ fontSize: 18, color: "#6b7280", maxWidth: 640, margin: "0 auto" }}>{t(`sections.${key}.subtitle`)}</p>
+                {GUIDES[key] && (
+                  <p style={{ marginTop: 12, fontSize: 15 }}>
+                    <Link href={GUIDES[key]!} style={{ color: "#059669", fontWeight: 600 }}>{t(`sections.${key}.guide`)}</Link>
+                  </p>
+                )}
               </div>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 340px), 1fr))", gap: 28 }}>
                 {ids.map((id) => {
