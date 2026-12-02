@@ -2129,6 +2129,47 @@
         "Copy the structure, not the numbers: replace every range with your own rate and every bracket with your details. If you want the skeleton as a document, the <a href=\"/blog/av-proposal-template-guide\">AV proposal template guide</a> explains each section and includes a free Word download.",
         "If you build proposals like this every week, CueQuote produces this structure from your own catalog and rates, with your logo and terms, and shows you when the client opens it. You can start on the free plan at cuequote.com."
       ]
+    },
+    "read-compare-event-production-company-quote": {
+      "title": "How to Read and Compare an Event Production Company Quote",
+      "excerpt": "A good event production company quote lists each item with quantity and days, says what is excluded and sets out deposit, validity and cancellation terms.",
+      "readTime": "5 min read",
+      "content": [
+        "An event production company quote is the document you sign before anyone loads a truck, so it has to say exactly what you are buying, for which days and on what terms. This guide explains what a complete quote contains, how to compare quotes from different companies on the same brief, which terms deserve as much attention as the equipment, and how production companies can lay out their own quotes so clients can approve them quickly.",
+        "## What an event production company quote should contain",
+        "Whatever the size of the event, a complete quote is built from the same parts. If one of them is missing, ask for it before you start comparing prices.",
+        "- Event details: dates, venue and room, attendee count, show days, and the setup and strike days the crew will need.",
+        "- A short scope summary in plain language that says what the company is responsible for, such as sound, projection, lighting, staging or streaming.",
+        "- Line items grouped by department, each with a description, quantity, number of days and unit price, so you can see what every line is for.",
+        "- Crew lines by role, for example sound engineer, video operator, lighting technician and stage crew, rather than one vague line called technical support.",
+        "- Transport, delivery and any venue charges the company expects to pass on, or a clear note that these are excluded.",
+        "- Optional extras shown apart from the main total, so you can add them without reworking the whole quote.",
+        "- Inclusions and exclusions, tax shown separately, any discount shown openly, a valid-until date, payment terms and cancellation terms.",
+        "## Read the scope before you read the prices",
+        "Start by holding the quote against your brief. The attendee count, the room and the running order decide what kit is needed, so check that the quote describes the event you actually have. If your agenda has a panel session, the quote should cover a microphone for every panellist and the moderator, plus one or two handhelds for audience questions. If you have breakout rooms, each needs its own lines: usually a screen or display, and for larger breakouts a pair of compact speakers, a small mixer and a couple of microphones. If you plan to record or stream, look for cameras, a vision mixer, an encoder and the person running them, and check who provides the internet line.",
+        "## Check crew, setup and strike time",
+        "Crew and time are where quotes differ most and where surprises appear on the day. A conference with a stage, wireless microphones, slides and video playback normally needs someone on sound and someone on playback and screens for the whole show, with stage crew to handle microphone changes between sessions. If a quote lists a single technician for all of that, ask who covers each job and who takes over during breaks.",
+        "Then look at the clock. A morning keynote in a hotel ballroom usually means building and testing the day before, so check that a setup day appears and that the venue has actually given you access then. Ask how overtime is charged if the room is released late or the event overruns, and check that strike time matches when the venue needs the room cleared. For multi-day events, ask for the day rate and the number of days on each line, so you can see what one extra day would add.",
+        "## Compare quotes line by line, not by total",
+        "Two quotes for the same brief can look far apart simply because one company has included things the other has left out. Before you compare totals, sort each quote into the same departments and look for these common differences:",
+        "- Screens and projection: whether screen size and projector brightness suit the room and its daylight, and whether presenters get a confidence monitor.",
+        "- Microphones: whether the count matches your speakers, and whether spares and fresh batteries are allowed for.",
+        "- Playback: whether there is a backup laptop or a second playback source for presentations.",
+        "- Power and rigging: whether the venue charges separately for power, rigging points or a house technician, and who pays for them.",
+        "- Streaming and recording: whether the connection, encoding and editing are included or left to you.",
+        "Ask each company the same follow-up questions in writing and keep their answers with the quotes. A cheaper quote that grows once the gaps are filled was never the cheaper quote.",
+        "## The terms matter as much as the equipment",
+        "A quote is also the start of a contract. Read how large the deposit is, when it falls due and when the remaining balance must be paid. Check the valid-until date, because the price usually stands only until then, and equipment is rarely reserved for you before the booking is confirmed. Ask what happens if you cancel or reduce the scope at different points before the event, and get that scale in writing. Finally, look at who covers damage and insurance, and whether changes after confirmation are charged at the quoted rates.",
+        "## How production companies can make quotes easy to approve",
+        "If you write quotes rather than receive them, everything above is a checklist for your own document. CueQuote, a product of AVE Events in Warsaw, is one way to lay a quote out like this. In its proposal editor every line has a name, description, category, quantity, days and unit price, and a line's total is quantity times unit price times days, so a three-day hire keeps the day rate visible. A discount can sit on a single line, and any line can be marked optional so the client sees it as an add-on that is not counted in the main total.",
+        "[IMAGE:/blog/read-compare-event-production-company-quote-app-proposal-editor.jpg|The CueQuote proposal editor with a two-day conference quote, equipment grouped by department with quantity, days and price on each line.]",
+        "The proposal also holds the event details, a client-facing scope summary, a valid-until date and an issue date. On the Terms tab you keep what is included, what is not included, your terms and conditions and the payment terms, with a deposit set as a percentage or a fixed amount and, if you need one, a schedule of payments due on acceptance or a set number of days before or after the event. New proposals start with your company's default inclusions, exclusions, terms and deposit settings, so you are not retyping them for every client.",
+        "[IMAGE:/blog/read-compare-event-production-company-quote-app-proposal-terms.jpg|The Terms tab of a proposal showing what is included, what is not included, payment terms and terms and conditions.]",
+        "When you send it, the client opens a share link showing the event details, scope summary, items grouped by category with prices, optional add-ons, totals, deposit and payment terms, and your terms and conditions. They can comment on a line, request revisions, download a PDF, and accept or decline online, and you can see when the link has been opened.",
+        "[IMAGE:/blog/read-compare-event-production-company-quote-client-proposal-page.jpg|The online proposal a client opens from the share link, with event details, equipment by department and Accept and Decline buttons.]",
+        "## Try it on your next quote",
+        "Whether you are buying or writing an event production company quote, the test is the same: could someone who was not on the call understand what is included, what is not, how it is priced and what happens if plans change? If you write quotes and want a structure that answers those questions, you can try CueQuote on its Free plan. It lets you build proposals, download the PDF and send a limited number of proposals to clients; these carry CueQuote branding and can still be accepted online."
+      ]
     }
   },
   "tutorials": {
