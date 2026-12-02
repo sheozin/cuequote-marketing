@@ -341,8 +341,8 @@
     "noCreditCard": "No credit card required"
   },
   "about": {
-    "metaTitle": "About",
-    "metaDescription": "The story behind CueQuote.",
+    "metaTitle": "About Us: Built by AV Production People",
+    "metaDescription": "CueQuote is built by AVE Events, a production company running conferences and live shows across Europe and the Middle East. The tool we wished existed.",
     "title": "About CueQuote",
     "subtitle": "Built by event industry veterans, for production companies and event planners.",
     "badge": "Our Story",
@@ -3224,8 +3224,8 @@
     "faq8A": "Compare it with other vendors' prices for the same lines, and with a typical range for your region. A big gap usually comes from scope rather than margin: an extra camera, a larger screen, more crew hours or overtime. CueQuote shows a range for each line of your plan and puts vendors' answers side by side."
   },
   "avCalculator": {
-    "metaTitle": "AV Cost Calculator — Estimate Your Event AV Budget",
-    "metaDescription": "Free AV cost calculator for events. Get a budget range by audio, video, lighting, staging and crew — an orientation range for planning, not a quote.",
+    "metaTitle": "AV Cost Calculator: Estimate Your Event AV Budget",
+    "metaDescription": "AV cost calculator for events. Get a budget range by audio, video, lighting, staging and crew. An orientation range for planning, not a quote.",
     "badge": "Free tool",
     "h1": "What will the AV for your event actually cost?",
     "intro": "Set your attendee count and what you need on stage, and get a realistic budget range broken down by audio, video, lighting, staging and crew. Built from 2026 market day-rates, not guesswork.",

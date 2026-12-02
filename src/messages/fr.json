@@ -341,8 +341,8 @@
     "noCreditCard": "Aucune carte de crédit requise"
   },
   "about": {
-    "metaTitle": "À propos",
-    "metaDescription": "L'histoire derrière CueQuote.",
+    "metaTitle": "À propos : conçu par des pros de la production AV",
+    "metaDescription": "CueQuote est développé par AVE Events, société de production de conférences et de spectacles en Europe et au Moyen-Orient. L'outil qui nous manquait.",
     "title": "À propos de CueQuote",
     "subtitle": "Créé par des vétérans de l'industrie événementielle, pour les sociétés de production et les organisateurs d'événements.",
     "badge": "Notre histoire",
@@ -3193,7 +3193,7 @@
     "faq8A": "Comparez-le aux prix d'autres prestataires pour les mêmes lignes et à une fourchette typique pour votre région. Un gros écart vient généralement du périmètre plutôt que de la marge : une caméra de plus, un écran plus grand, plus d'heures de personnel ou des heures supplémentaires. CueQuote affiche une fourchette pour chaque ligne de votre plan et met les réponses des prestataires côte à côte."
   },
   "avCalculator": {
-    "metaTitle": "Calculateur de coût AV — estimez le budget technique de votre événement",
+    "metaTitle": "Calculateur de coût AV : budget technique",
     "metaDescription": "Calculateur gratuit de coût AV pour événements. Indiquez le nombre de participants, les jours et vos besoins de production pour obtenir une fourchette réaliste de budget matériel et équipe, basée sur les tarifs 2026.",
     "badge": "Outil gratuit",
     "h1": "Combien va réellement coûter la technique de votre événement ?",
