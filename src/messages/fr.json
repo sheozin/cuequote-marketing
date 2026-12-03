@@ -2185,7 +2185,7 @@
     "modeBoth": "AV + Planificateur"
   },
   "docs": {
-    "metaTitle": "Documentation CueQuote — Guide de démarrage du logiciel de devis AV",
+    "metaTitle": "Documentation : guide du logiciel de devis AV",
     "metaDescription": "Documentation complète du logiciel de devis AV CueQuote. Apprenez à créer des devis AV professionnels, gérer les catalogues d'équipement, envoyer des PDF brandés et planifier des événements.",
     "badge": "Documentation",
     "heading": "Premiers pas avec",
@@ -3087,8 +3087,8 @@
     "faq9A": "Laissez la mise en forme au logiciel. Chaque devis CueQuote part avec votre logo, vos couleurs et vos conditions, chiffré depuis le même catalogue, et vous êtes prévenu quand le client l'ouvre. Une seule personne peut ainsi chiffrer et relancer plusieurs événements par semaine."
   },
   "plannerPage": {
-    "metaTitle": "CueQuote pour les organisateurs — Planification de production événementielle IA",
-    "metaDescription": "Décrivez votre événement en langage simple. Obtenez un plan de production détaillé avec équipements, équipe et budget en moins de 2 minutes. Aucune connaissance technique requise.",
+    "metaTitle": "Comparez vos devis de production ligne par ligne",
+    "metaDescription": "Planifiez votre AV, envoyez le même brief à chaque prestataire et comparez les devis de production ligne par ligne, sans connaissances techniques.",
     "badge": "Pour les organisateurs d'événements",
     "heroTitle": "Planifiez votre production événementielle et obtenez des devis AV comparables",
     "heroSubtitle": "Decrivez votre evenement en langage simple. CueQuote reflechit a la production — equipement, equipe, planning, budget — comme un directeur de production experimente.",

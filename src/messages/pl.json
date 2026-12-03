@@ -2160,7 +2160,7 @@
     "modeBoth": "AV + Planer"
   },
   "docs": {
-    "metaTitle": "Dokumentacja CueQuote — Oprogramowanie do ofert AV: przewodnik dla początkujących",
+    "metaTitle": "Dokumentacja: oprogramowanie do ofert AV",
     "metaDescription": "Kompletna dokumentacja oprogramowania do ofert AV CueQuote. Dowiedz się, jak tworzyć profesjonalne oferty AV, zarządzać katalogami sprzętu, wysyłać brandowane PDF-y i planować wydarzenia.",
     "badge": "Dokumentacja",
     "heading": "Pierwsze kroki z",
@@ -3062,8 +3062,8 @@
     "faq9A": "Zostaw formatowanie programowi. Każda oferta CueQuote wychodzi z Twoim logo, kolorami i warunkami, wyceniona z tego samego katalogu, a Ty dostajesz powiadomienie, gdy klient ją otworzy. Dzięki temu jedna osoba może wyceniać i pilnować kilku eventów tygodniowo."
   },
   "plannerPage": {
-    "metaTitle": "CueQuote dla organizatorów eventów — Planowanie produkcji z AI",
-    "metaDescription": "Opisz swój event prostym językiem. Uzyskaj szczegółowy plan produkcji ze sprzętem, ekipą i budżetem w mniej niż 2 minuty. Bez wiedzy technicznej.",
+    "metaTitle": "Porównuj wyceny produkcji eventu po pozycjach",
+    "metaDescription": "Zaplanuj AV, wyślij wszystkim dostawcom ten sam brief i porównuj wyceny produkcji eventu pozycja po pozycji. Bez wiedzy technicznej.",
     "badge": "Dla organizatorów eventów",
     "heroTitle": "Zaplanuj produkcję eventu i zbierz wyceny AV, które da się porównać",
     "heroSubtitle": "Opisz wydarzenie prostym jezykiem. CueQuote przemysli produkcje — sprzet, ekipe, harmonogram, budzet.",

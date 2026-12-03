@@ -2216,7 +2216,7 @@
     "modeBoth": "AV + Planner"
   },
   "docs": {
-    "metaTitle": "CueQuote Documentation — AV Proposal Software Getting Started Guide",
+    "metaTitle": "Documentation: AV Proposal Software Guide",
     "metaDescription": "Complete documentation for CueQuote AV proposal software. Learn how to create professional AV proposals, manage equipment catalogs, send branded PDFs, and plan events.",
     "badge": "Documentation",
     "heading": "Getting Started with",
@@ -3118,8 +3118,8 @@
     "faq9A": "Let the software do the formatting. Every CueQuote proposal goes out with your logo, colours and terms, priced from the same catalog, and you are notified when the client opens it, so one person can quote and follow up on several events a week."
   },
   "plannerPage": {
-    "metaTitle": "CueQuote for Event Planners — AI Event Production Planning",
-    "metaDescription": "Describe your event in plain English. Get a detailed production plan with equipment, crew, and budget in under 2 minutes. No technical knowledge required.",
+    "metaTitle": "Compare Event Production Quotes Line by Line",
+    "metaDescription": "Plan your AV, send every vendor the same brief and compare event production quotes line by line. No AV knowledge needed.",
     "badge": "For Event Planners & Organizers",
     "heroTitle": "Plan your event production and get AV quotes you can compare",
     "heroSubtitle": "Describe your event in plain English. CueQuote thinks through the production — equipment, crew, timeline, budget — like an experienced production manager would.",
