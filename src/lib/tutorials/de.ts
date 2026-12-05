@@ -1079,7 +1079,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Kostensichtbarkeit konfigurieren',
-        content: "Gehen Sie zu Einstellungen → Tab Angebote und suchen Sie den Abschnitt „Kostensichtbarkeit\". Sie legen fest, welche Teamrollen auf das Margenpanel im Angebots-Editor zugreifen dürfen (Owner, Admin, Sales oder Viewer). Kosten und Margen werden niemals in das PDF exportiert oder auf der Share-Seite angezeigt: Sie sind ausschließlich ein internes Analysetool Ihres Unternehmens. Dieselbe Einstellung legt fest, wer die Tagessätze der Crew sieht.",
+        content: "Gehen Sie zu Einstellungen → Tab Angebote und suchen Sie den Abschnitt „Kostensichtbarkeit\". Wählen Sie „Nur Inhaber & Admin\" oder „Inhaber, Admin & Vertrieb\", um festzulegen, wer Kosten und Margen im Angebots-Editor sieht. Kosten und Margen werden niemals in das PDF exportiert oder auf der Share-Seite angezeigt: Sie sind ausschließlich ein internes Analysetool Ihres Unternehmens. Dieselbe Einstellung legt fest, wer die Tagessätze der Crew sieht.",
         tip: 'Beschränken Sie die Kostensichtbarkeit auf die Rollen Owner und Admin, wenn Sie möchten, dass das Vertriebsteam sich auf den Angebotswert konzentriert und nicht auf die Margen.',
       },
       {

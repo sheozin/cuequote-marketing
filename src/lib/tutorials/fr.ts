@@ -1079,7 +1079,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Configurer la visibilité des coûts',
-        content: "Accédez à Paramètres → onglet Devis et trouvez la section « Visibilité des coûts ». Vous définissez quels rôles de l'équipe peuvent accéder au panneau de marges dans l'éditeur de devis (Owner, Admin, Sales ou Viewer). Les coûts et marges ne sont jamais exportés dans le PDF ni affichés sur la page de partage : ce sont des outils analytiques strictement internes à votre entreprise. Le même réglage décide qui voit les tarifs journaliers de l'équipe.",
+        content: "Accédez à Paramètres → onglet Devis et trouvez la section « Visibilité des coûts ». Choisissez « Propriétaire & Admin uniquement » ou « Propriétaire, Admin & Commercial » pour définir qui voit les coûts et les marges dans l'éditeur de devis. Les coûts et marges ne sont jamais exportés dans le PDF ni affichés sur la page de partage : ce sont des outils analytiques strictement internes à votre entreprise. Le même réglage décide qui voit les tarifs journaliers de l'équipe.",
         tip: 'Limitez la visibilité des coûts aux rôles Owner et Admin si vous souhaitez que l\'équipe commerciale se concentre sur la valeur du devis plutôt que sur les marges.',
       },
       {

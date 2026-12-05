@@ -1089,7 +1089,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Configure cost visibility',
-        content: "Go to Settings → Costing & Margins. The visibility toggle controls who sees cost data inside the editor: \"Owner & Admin only\" restricts it to those roles, while \"Include Sales\" lets the Sales role see costs and margins too. Cost prices are never shown on client-facing share pages or PDFs; this setting only affects internal team visibility. The same setting decides who sees crew day rates.",
+        content: "Go to Settings → Proposals tab, section Costing & Margins. The Cost Visibility setting controls who sees cost data inside the editor: \"Owner & Admin only\" restricts it to those roles, while \"Owner, Admin & Sales\" lets the Sales role see costs and margins too. Cost prices are never shown on client-facing share pages or PDFs; this setting only affects internal team visibility. The same setting decides who sees crew day rates.",
         tip: 'Start with "Owner & Admin only" if your sales team is new. You can open it up to the full team once everyone understands how margin targets work.',
       },
       {

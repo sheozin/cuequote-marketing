@@ -1037,7 +1037,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Konfiguruj widoczność kosztów',
-        content: "Przejdź do Ustawień → zakładka Oferty i znajdź sekcję „Widoczność kosztów\". Możesz określić, które role zespołu mają dostęp do panelu marż w edytorze oferty (Owner, Admin, Sales lub Viewer). Koszty i marże nigdy nie są eksportowane do PDF ani widoczne na stronie udostępniania: są wyłącznie wewnętrznym narzędziem analitycznym Twojej firmy. To samo ustawienie decyduje, kto widzi stawki dzienne ekipy.",
+        content: "Przejdź do Ustawień → zakładka Oferty i znajdź sekcję „Widoczność kosztów\". Wybierz „Tylko właściciel i administrator\" albo „Właściciel, administrator i sprzedaż\", aby określić, kto widzi koszty i marże w edytorze oferty. Koszty i marże nigdy nie są eksportowane do PDF ani widoczne na stronie udostępniania: są wyłącznie wewnętrznym narzędziem analitycznym Twojej firmy. To samo ustawienie decyduje, kto widzi stawki dzienne ekipy.",
         tip: 'Ogranicz widoczność kosztów do ról Owner i Admin, jeśli chcesz, aby handlowcy skupiali się na wartości oferty, a nie na marżach.',
       },
       {
