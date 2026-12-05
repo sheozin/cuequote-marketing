@@ -549,11 +549,16 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Create an invoice from a proposal',
-        content: "Open any proposal that has been sent or accepted and click \"Create Invoice\" in the header. Choose \"Create Deposit Invoice\" for the deposit you set (a percentage or a fixed amount), \"Create Balance Invoice\" for everything after it, or a proforma. If the proposal has a payment schedule, each later payment gets its own button, such as \"Create invoice for payment 2 of 3\", and that invoice is titled with the payment it bills, so the client knows which part they are paying. CueQuote copies the client details and pricing from the proposal. A deposit invoice is one line, such as \"Deposit 50% of proposal:\" followed by the proposal title, instead of every item at half price, and the Summary shows \"Total contract value\" with \"This deposit (50%)\" beside it. Other invoices copy every line item.",
+        content: "Open any proposal that has been sent or accepted and click \"Create Invoice\" in the header. Choose \"Create Deposit Invoice\" for the deposit you set (a percentage or a fixed amount), \"Create Balance Invoice\" for everything after it, or a proforma. If the proposal has a payment schedule, each later payment gets its own button, such as \"Create invoice for payment 2 of 3\", and that invoice is titled with the payment it bills, so the client knows which part they are paying. CueQuote copies the client details and pricing from the proposal. Deposit, balance and payment invoices are each one line naming the share and the proposal, such as \"Deposit 50% of proposal:\", \"Balance 50% of proposal:\" or \"Payment 2 of 3, 30% of proposal:\" followed by the proposal title, instead of every item at a reduced price. The Summary places that share inside the whole job: \"Total contract value\", then \"Less deposit received\" (\"Less deposit invoiced, not yet received\" while the deposit is unpaid) or \"Less earlier payments\", then \"This balance\" or \"Payment 2 of 3\" with its percentage. A payment in the middle of a schedule also shows \"Less later payments, invoiced separately\". Only \"Create Full Invoice (100%)\" copies every line item.",
+      },
+      {
+        title: "Avoid billing the client twice",
+        content: "If the proposal already has invoices, \"Create Full Invoice (100%)\" first shows a warning: \"This proposal already has invoices\". It lists every invoice already raised and the amount \"Still to invoice\", and offers the invoice for what is left first: \"Create Balance Invoice\", or the next payment, such as \"Create invoice for payment 2 of 3\". \"Create full invoice anyway\" is still there when you really mean it. Issuing the invoice from a proforma whose proposal is already invoiced shows the same list under \"Invoices already raised on this proposal\", with \"Issue the invoice anyway\".",
+        tip: "Replacing earlier invoices with one full invoice? Cancel or correct them first, so the client is never billed twice.",
       },
       {
         title: 'Review and customize the invoice',
-        content: 'The invoice editor opens with pre-filled data from the proposal. Review the invoice number (auto-generated as INV-0001, INV-0002...), issue date, due date, and line items. You can edit any field, add or remove items, and adjust quantities or prices. Fill in "Sale Date" only if it differs from the issue date. An invoice you start from scratch with "New Invoice" opens at the standard VAT rate of your company\'s country, adjusted for the client in the same way as proposals.',
+        content: "The invoice editor opens with pre-filled data from the proposal. Review the invoice number (auto-generated as INV-0001, INV-0002...), issue date, due date, and line items. You can edit any field, add or remove items, and adjust quantities or prices. Fill in \"Sale Date\" only if it differs from the issue date. An invoice you start from scratch with \"New Invoice\" opens at the standard VAT rate of your company's country, adjusted for the client in the same way as proposals. For companies in Poland, a Sale Date that differs from the issue date is also sent to KSeF.",
       },
       {
         title: 'Select a payment method',
@@ -575,7 +580,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Raise a proforma when there is no proposal',
-        content: "A proforma requests payment without being a tax invoice, which is what you want for a deposit on work agreed by phone. Click New Proforma on the Invoices page and fill it in exactly like an invoice. It takes its own PI- number so your INV- series stays gapless, it refuses payments, and it is never filed to KSeF. When the client confirms, Convert to invoice issues a real invoice with the next number in your series and today's date, and keeps the proforma linked to it.",
+        content: "A proforma requests payment without being a tax invoice, which is what you want for a deposit on work agreed by phone. Click New Proforma on the Invoices page and fill it in exactly like an invoice. It takes its own PI- number so your INV- series stays gapless, it refuses payments, and it is never filed to KSeF. When the client confirms, Convert to invoice issues a real invoice with the next number in your series and today's date, and keeps the proforma linked to it. If its proposal already has invoices, CueQuote lists them before it issues the invoice, so the client is not billed twice.",
         tip: 'Convert on confirmation, not when you send it. The tax point is the client agreeing, and converting early puts a number into your series for work that may not happen.',
       },
       {
@@ -859,7 +864,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Add crew members',
-        content: 'Go to Crew from the sidebar and click "Add Crew Member". Enter their name, type (Staff or Freelancer), primary role (e.g., Sound Engineer, Lighting Tech, AV Technician), and skills. For freelancers, add their day rate — this feeds into your internal cost tracking without appearing on client-facing documents. Staff members have a fixed salary and no per-day rate.',
+        content: "Go to Crew from the sidebar and click \"Add Crew Member\". Enter their name, type (Staff or Freelancer), primary role (e.g., Sound Engineer, Lighting Tech, AV Technician), and skills. For freelancers, add their day rate. It is a cost, never a price: a labour line priced per day or per person with no cost entered takes the day rate of the active crew members whose role matches the line name, in the proposal currency, and shows in \"Show Costs & Margins\". The client price never changes. Day rates are hidden from members who may not see costs: they see a dash, and cannot copy crew links or email crew contracts. Staff members have a fixed salary and no per-day rate.",
         tip: 'Add skills as comma-separated tags (e.g., "FOH mixing, RF coordination, Dante networking"). This helps when filtering crew by capability for specialist events.',
       },
       {
@@ -1084,7 +1089,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Configure cost visibility',
-        content: 'Go to Settings → Costing & Margins. The visibility toggle controls who sees cost data inside the editor: "Owner & Admin only" restricts it to those roles, while "Include Sales" lets the Sales role see costs and margins too. Cost prices are never shown on client-facing share pages or PDFs — this setting only affects internal team visibility.',
+        content: "Go to Settings → Costing & Margins. The visibility toggle controls who sees cost data inside the editor: \"Owner & Admin only\" restricts it to those roles, while \"Include Sales\" lets the Sales role see costs and margins too. Cost prices are never shown on client-facing share pages or PDFs; this setting only affects internal team visibility. The same setting decides who sees crew day rates.",
         tip: 'Start with "Owner & Admin only" if your sales team is new. You can open it up to the full team once everyone understands how margin targets work.',
       },
       {
@@ -1093,7 +1098,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Add cost prices',
-        content: 'Cost prices can be set in two places. In the Catalog, edit any item and fill in the "Cost Price" field for sub-hired or purchased equipment. In the proposal editor, turn on the cost toggle (the eye icon next to the line items table) — a "Cost" column appears beside each line item where you can enter or override the cost for that specific job. Leave cost empty for equipment you own outright.',
+        content: "Cost prices can be set in two places. In the Catalog, edit any item and fill in the \"Cost Price\" field for sub-hired or purchased equipment. In the proposal editor, turn on the cost toggle (the eye icon next to the line items table): a \"Cost\" column appears beside each line item where you can enter or override the cost for that specific job. Leave cost empty for equipment you own outright. Labour lines fill themselves from your crew: a line priced per day or per person with no cost takes the \"Day Rate\" of the active crew members whose role matches its name, in the proposal currency. The most specific role wins, and with several people it takes the median. A cost you type, or the catalog item's cost, always comes first, and the client price is never changed.",
         tip: 'Sub-hired equipment almost always needs a cost price. Enter the supplier\'s rate so the margin panel reflects your true profit after paying them.',
       },
       {

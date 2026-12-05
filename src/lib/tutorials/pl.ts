@@ -520,11 +520,16 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Utwórz fakturę z oferty',
-        content: "Otwórz dowolną ofertę, która została wysłana lub zaakceptowana, i kliknij „Utwórz fakturę” w nagłówku. Wybierz „Utwórz fakturę zaliczkową” dla ustawionej zaliczki (procentowej lub w stałej kwocie), „Utwórz fakturę końcową” dla całej reszty albo fakturę proforma. Jeśli oferta ma harmonogram płatności, każda kolejna płatność ma własny przycisk, np. „Utwórz fakturę za płatność 2 z 3”, a faktura nosi w tytule płatność, której dotyczy, więc klient wie, którą część opłaca. CueQuote kopiuje z oferty dane klienta i ceny. Faktura zaliczkowa ma jedną pozycję, np. „Zaliczka 50% na poczet oferty:” z tytułem oferty, zamiast wszystkich pozycji za połowę ceny, a w Podsumowaniu obok „Całkowita wartość zlecenia” widać „Ta zaliczka (50%)”. Pozostałe faktury kopiują wszystkie pozycje.",
+        content: "Otwórz dowolną ofertę, która została wysłana lub zaakceptowana, i kliknij „Utwórz fakturę” w nagłówku. Wybierz „Utwórz fakturę zaliczkową” dla ustawionej zaliczki (procentowej lub w stałej kwocie), „Utwórz fakturę końcową” dla całej reszty albo fakturę proforma. Jeśli oferta ma harmonogram płatności, każda kolejna płatność ma własny przycisk, np. „Utwórz fakturę za płatność 2 z 3”, a faktura nosi w tytule płatność, której dotyczy, więc klient wie, którą część opłaca. CueQuote kopiuje z oferty dane klienta i ceny. Faktury zaliczkowe, końcowe i za kolejne płatności mają po jednej pozycji z nazwą części i oferty, np. „Zaliczka 50% na poczet oferty:”, „Płatność końcowa 50% na poczet oferty:” lub „Płatność 2 z 3, 30% na poczet oferty:” z tytułem oferty, zamiast wszystkich pozycji po obniżonej cenie. Podsumowanie pokazuje tę część na tle całego zlecenia: „Całkowita wartość zlecenia”, potem „Minus otrzymana zaliczka” („Minus zaliczka zafakturowana, jeszcze nieotrzymana”, dopóki zaliczka nie wpłynie) lub „Minus wcześniejsze płatności”, a na końcu „Ta płatność końcowa” albo „Płatność 2 z 3” z procentem. Płatność w środku harmonogramu pokazuje też „Minus późniejsze płatności, fakturowane osobno”. Wszystkie pozycje kopiuje tylko „Utwórz fakturę na całość (100%)”.",
+      },
+      {
+        title: "Nie obciążaj klienta dwa razy",
+        content: "Jeśli oferta ma już faktury, „Utwórz fakturę na całość (100%)” najpierw pokazuje ostrzeżenie: „Ta oferta ma już faktury”. Widać w nim każdą wystawioną fakturę i kwotę „Pozostało do zafakturowania”, a na pierwszym miejscu proponowana jest faktura na resztę: „Utwórz fakturę końcową” albo kolejna płatność, np. „Utwórz fakturę za płatność 2 z 3”. Opcja „Mimo to utwórz fakturę na całość” nadal jest dostępna, gdy naprawdę jej potrzebujesz. Wystawienie faktury z pro formy, której oferta jest już zafakturowana, pokazuje tę samą listę pod nagłówkiem „Faktury już wystawione do tej oferty”, z przyciskiem „Wystaw fakturę mimo to”.",
+        tip: "Zastępujesz wcześniejsze faktury jedną fakturą na całość? Najpierw je anuluj lub skoryguj, aby klient nigdy nie zapłacił dwa razy.",
       },
       {
         title: 'Przejrzyj i dostosuj fakturę',
-        content: 'Edytor faktury otwiera się z danymi wstępnie wypełnionymi z oferty. Sprawdź numer faktury (generowany automatycznie jako INV-0001, INV-0002...), datę wystawienia, termin płatności i pozycje. Możesz edytować dowolne pole, dodawać lub usuwać pozycje oraz zmieniać ilości i ceny. Pole „Data sprzedaży” wypełnij tylko wtedy, gdy różni się od daty wystawienia. Faktura tworzona od zera przyciskiem „Nowa faktura” startuje ze standardową stawką VAT kraju Twojej firmy, dostosowaną do klienta tak samo jak w ofertach.',
+        content: "Edytor faktury otwiera się z danymi wstępnie wypełnionymi z oferty. Sprawdź numer faktury (generowany automatycznie jako INV-0001, INV-0002...), datę wystawienia, termin płatności i pozycje. Możesz edytować dowolne pole, dodawać lub usuwać pozycje oraz zmieniać ilości i ceny. Pole „Data sprzedaży” wypełnij tylko wtedy, gdy różni się od daty wystawienia. Faktura tworzona od zera przyciskiem „Nowa faktura” startuje ze standardową stawką VAT kraju Twojej firmy, dostosowaną do klienta tak samo jak w ofertach. W przypadku firm z Polski „Data sprzedaży” różna od daty wystawienia jest też wysyłana do KSeF.",
       },
       {
         title: 'Wybierz metodę płatności',
@@ -546,7 +551,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wystaw pro formę, gdy nie ma oferty',
-        content: 'Pro forma prosi o zapłatę, nie będąc fakturą podatkową, co jest tym, czego potrzebujesz przy zaliczce za pracę uzgodnioną przez telefon. Kliknij Nowa pro forma na stronie Faktury i wypełnij ją dokładnie jak fakturę. Dostaje własny numer PI-, więc seria INV- pozostaje bez luk, odmawia płatności i nigdy nie trafia do KSeF. Gdy klient potwierdzi, Konwertuj na fakturę wystawia prawdziwą fakturę z kolejnym numerem serii i dzisiejszą datą, zachowując powiązanie z pro formą.',
+        content: "Pro forma prosi o zapłatę, nie będąc fakturą podatkową, co jest tym, czego potrzebujesz przy zaliczce za pracę uzgodnioną przez telefon. Kliknij Nowa pro forma na stronie Faktury i wypełnij ją dokładnie jak fakturę. Dostaje własny numer PI-, więc seria INV- pozostaje bez luk, odmawia płatności i nigdy nie trafia do KSeF. Gdy klient potwierdzi, Konwertuj na fakturę wystawia prawdziwą fakturę z kolejnym numerem serii i dzisiejszą datą, zachowując powiązanie z pro formą. Jeśli oferta tej pro formy ma już faktury, CueQuote pokazuje je przed wystawieniem faktury, aby klient nie został obciążony dwa razy.",
         tip: 'Konwertuj przy potwierdzeniu, nie przy wysyłce. Obowiązek podatkowy powstaje, gdy klient się zgodzi, a zbyt wczesna konwersja wprowadza do serii numer za pracę, która może się nie odbyć.',
       },
       {
@@ -814,7 +819,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Dodaj członków ekipy',
-        content: 'Przejdź do sekcji Ekipa z paska bocznego i kliknij „Dodaj członka ekipy". Uzupełnij imię i nazwisko, specjalizację (Technik dźwięku, Technik oświetlenia, Realizator wideo, Kierownik techniczny, Kierowca itd.), stawkę dzienną lub godzinową, dane kontaktowe oraz typ zatrudnienia (Etatowy lub Freelancer). Możesz też dodać notatki z certyfikatami lub specjalnymi umiejętnościami.',
+        content: "Przejdź do sekcji Ekipa z paska bocznego i kliknij „Dodaj członka ekipy\". Uzupełnij imię i nazwisko, specjalizację (Technik dźwięku, Technik oświetlenia, Realizator wideo, Kierownik techniczny, Kierowca itd.), stawkę dzienną lub godzinową, dane kontaktowe oraz typ zatrudnienia (Etatowy lub Freelancer). Możesz też dodać notatki z certyfikatami lub specjalnymi umiejętnościami. Stawka dzienna to koszt, nigdy cena: pozycja robocizny liczona za dzień lub za osobę, bez wpisanego kosztu, dostaje stawkę dzienną aktywnych członków ekipy, których rola pasuje do nazwy pozycji, w walucie oferty, i pojawia się w „Pokaż koszty i marże”. Cena dla klienta się nie zmienia. Członkowie zespołu, którzy nie mogą widzieć kosztów, zamiast stawki widzą kreskę i nie mogą kopiować linków dla ekipy ani wysyłać umów e-mailem.",
         tip: 'Dodaj prywatny numer telefonu każdego technika — przyda się przy nagłych zmianach obsady tuż przed wydarzeniem.',
       },
       {
@@ -1032,7 +1037,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Konfiguruj widoczność kosztów',
-        content: 'Przejdź do Ustawień → zakładka Oferty i znajdź sekcję „Widoczność kosztów". Możesz określić, które role zespołu mają dostęp do panelu marż w edytorze oferty (Owner, Admin, Sales lub Viewer). Koszty i marże nigdy nie są eksportowane do PDF ani widoczne na stronie udostępniania — są wyłącznie wewnętrznym narzędziem analitycznym Twojej firmy.',
+        content: "Przejdź do Ustawień → zakładka Oferty i znajdź sekcję „Widoczność kosztów\". Możesz określić, które role zespołu mają dostęp do panelu marż w edytorze oferty (Owner, Admin, Sales lub Viewer). Koszty i marże nigdy nie są eksportowane do PDF ani widoczne na stronie udostępniania: są wyłącznie wewnętrznym narzędziem analitycznym Twojej firmy. To samo ustawienie decyduje, kto widzi stawki dzienne ekipy.",
         tip: 'Ogranicz widoczność kosztów do ról Owner i Admin, jeśli chcesz, aby handlowcy skupiali się na wartości oferty, a nie na marżach.',
       },
       {
@@ -1041,7 +1046,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dodaj ceny kosztowe',
-        content: 'Ceny kosztowe możesz dodawać na dwóch poziomach: w katalogu sprzętu (jako domyślny koszt dla danej pozycji) oraz bezpośrednio w edytorze oferty dla konkretnej pozycji. Kliknij ikonę kosztów przy dowolnej pozycji oferty, aby wprowadzić lub edytować cenę kosztową. Cena kosztowa jest automatycznie przenoszona z katalogu przy dodaniu pozycji — możesz ją nadpisać dla konkretnej wyceny.',
+        content: "Ceny kosztowe możesz dodawać na dwóch poziomach: w katalogu sprzętu (jako domyślny koszt dla danej pozycji) oraz bezpośrednio w edytorze oferty dla konkretnej pozycji. Kliknij ikonę kosztów przy dowolnej pozycji oferty, aby wprowadzić lub edytować cenę kosztową. Cena kosztowa jest automatycznie przenoszona z katalogu przy dodaniu pozycji; możesz ją nadpisać dla konkretnej wyceny. Pozycje robocizny wypełniają się z ekipy: pozycja liczona za dzień lub za osobę, bez kosztu, dostaje „Stawka dzienna” aktywnych członków ekipy, których rola pasuje do jej nazwy, w walucie oferty. Wygrywa najbardziej szczegółowa rola, a przy kilku osobach brana jest mediana. Koszt wpisany ręcznie lub koszt z pozycji katalogu ma zawsze pierwszeństwo, a cena dla klienta nigdy się nie zmienia.",
         tip: 'Dla sprzętu własnego zostaw koszt pusty lub wpisz amortyzację. Dla sprzętu podnajmowanego wpisz zawsze aktualną stawkę dostawcy.',
       },
       {
