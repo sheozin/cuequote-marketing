@@ -102,7 +102,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Potwierdź przed uruchomieniem AI',
-        content: 'Zanim CueQuote wygeneruje ofertę, pokaże okno potwierdzenia: „To wykorzysta 1 z X Twoich ofert AI w tym miesiącu. Zostało Ci Y w planie <plan>”. Każdy plan ma miesięczny limit AI — Free: 3, Starter: 10, Pro: 40, Business: 120. Każda generacja (w tym ponowne próby) zmniejsza ten limit, więc sprawdź dokładnie opis przed potwierdzeniem. W planach bez limitu okno jest pomijane.',
+        content: 'Zanim CueQuote wygeneruje ofertę, pokaże okno potwierdzenia: „To wykorzysta 1 z X Twoich ofert AI w tym miesiącu. Zostało Ci Y w planie <plan>”. Każdy plan ma miesięczny limit AI. Free: 3, Starter: 10, Pro: 40, Business: 120. Każda generacja (w tym ponowne próby) zmniejsza ten limit, więc sprawdź dokładnie opis przed potwierdzeniem. W planach bez limitu okno jest pomijane. Na planie Free, po wykorzystaniu 3 generowań AI, przycisk „Zbuduj z katalogu” nadal otwiera pustą ofertę, którą wypełniasz pozycjami z katalogu, o ile nie utworzono jeszcze 3 ofert przysługujących w tym miesiącu. Jeśli wygenerowanej oferty nie uda się zapisać, CueQuote przechowuje ją w przeglądarce przez 24 godziny: otwórz ponownie „Nowa oferta”, aby ją zapisać bez zużywania kolejnej generacji.',
         tip: 'Poświęcenie 30 dodatkowych sekund na doprecyzowanie opisu zwykle oszczędza cały slot — AI nagradza konkret, a zmarnowana generacja to pełna oferta z Twojego miesięcznego limitu.',
       },
       {
@@ -520,11 +520,11 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Utwórz fakturę z oferty',
-        content: "Otwórz dowolną ofertę, która została wysłana lub zaakceptowana, i kliknij „Utwórz fakturę” w nagłówku. Wybierz „Utwórz fakturę zaliczkową” dla ustawionej zaliczki (procentowej lub w stałej kwocie), „Utwórz fakturę końcową” dla całej reszty albo fakturę proforma. Jeśli oferta ma harmonogram płatności, każda kolejna płatność ma własny przycisk, np. „Utwórz fakturę za płatność 2 z 3”, a faktura nosi w tytule płatność, której dotyczy, więc klient wie, którą część opłaca. CueQuote kopiuje z oferty wszystkie pozycje, dane klienta i ceny.",
+        content: "Otwórz dowolną ofertę, która została wysłana lub zaakceptowana, i kliknij „Utwórz fakturę” w nagłówku. Wybierz „Utwórz fakturę zaliczkową” dla ustawionej zaliczki (procentowej lub w stałej kwocie), „Utwórz fakturę końcową” dla całej reszty albo fakturę proforma. Jeśli oferta ma harmonogram płatności, każda kolejna płatność ma własny przycisk, np. „Utwórz fakturę za płatność 2 z 3”, a faktura nosi w tytule płatność, której dotyczy, więc klient wie, którą część opłaca. CueQuote kopiuje z oferty dane klienta i ceny. Faktura zaliczkowa ma jedną pozycję, np. „Zaliczka 50% na poczet oferty:” z tytułem oferty, zamiast wszystkich pozycji za połowę ceny, a w Podsumowaniu obok „Całkowita wartość zlecenia” widać „Ta zaliczka (50%)”. Pozostałe faktury kopiują wszystkie pozycje.",
       },
       {
         title: 'Przejrzyj i dostosuj fakturę',
-        content: 'Edytor faktury otwiera się z danymi wstępnie wypełnionymi z oferty. Sprawdź numer faktury (generowany automatycznie jako INV-0001, INV-0002...), datę wystawienia, termin płatności i pozycje. Możesz edytować dowolne pole, dodawać lub usuwać pozycje oraz zmieniać ilości i ceny.',
+        content: 'Edytor faktury otwiera się z danymi wstępnie wypełnionymi z oferty. Sprawdź numer faktury (generowany automatycznie jako INV-0001, INV-0002...), datę wystawienia, termin płatności i pozycje. Możesz edytować dowolne pole, dodawać lub usuwać pozycje oraz zmieniać ilości i ceny. Pole „Data sprzedaży” wypełnij tylko wtedy, gdy różni się od daty wystawienia. Faktura tworzona od zera przyciskiem „Nowa faktura” startuje ze standardową stawką VAT kraju Twojej firmy, dostosowaną do klienta tak samo jak w ofertach.',
       },
       {
         title: 'Wybierz metodę płatności',
@@ -536,7 +536,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wyślij i śledź fakturę',
-        content: 'Kliknij „Wyślij", aby wysłać fakturę e-mailem do klienta z załączonym PDF. CueQuote automatycznie dodaje spersonalizowane powitanie z imieniem klienta. Status faktury zmienia się ze Szkic na Wysłana. Po otrzymaniu płatności kliknij „Oznacz jako opłaconą". Możesz też rejestrować płatności częściowe.',
+        content: 'Kliknij „Wyślij", aby wysłać fakturę e-mailem do klienta z załączonym PDF. CueQuote automatycznie dodaje spersonalizowane powitanie z imieniem klienta. Status faktury zmienia się ze Szkic na Wysłana, a CueQuote pokazuje, na jakie adresy ją wysłano, i potwierdza, że PDF był załączony. Aby odnotować fakturę dostarczoną w inny sposób, otwórz menu z trzema kropkami przy szkicu na liście faktur i wybierz „Oznacz jako wysłaną (bez e-maila)”: status zmieni się na Wysłana, a żaden e-mail nie zostanie wysłany. Po otrzymaniu płatności kliknij „Oznacz jako opłaconą". Możesz też rejestrować płatności częściowe.',
         tip: 'Dodaj notatkę z prośbą, aby klienci podawali numer faktury jako tytuł przelewu — to bardzo ułatwia uzgadnianie płatności.',
       },
       {

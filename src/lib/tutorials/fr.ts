@@ -102,7 +102,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Confirmez avant que l\'IA se lance',
-        content: 'Avant que CueQuote ne génère votre devis, une boîte de dialogue de confirmation s\'affiche : « Cela utilisera 1 de vos X devis IA ce mois-ci. Il vous en reste Y sur votre plan <plan>. » Chaque plan dispose d\'un quota mensuel d\'IA — Free : 3, Starter : 10, Pro : 40, Business : 120. Chaque génération (y compris les relances) est décomptée de ce quota, vérifiez donc bien votre description avant de confirmer. Sur les plans illimités, cette boîte de dialogue est ignorée.',
+        content: 'Avant que CueQuote ne génère votre devis, une boîte de dialogue de confirmation s\'affiche : « Cela utilisera 1 de vos X devis IA ce mois-ci. Il vous en reste Y sur votre plan <plan>. » Chaque plan dispose d\'un quota mensuel d\'IA. Free : 3, Starter : 10, Pro : 40, Business : 120. Chaque génération (y compris les relances) est décomptée de ce quota, vérifiez donc bien votre description avant de confirmer. Sur les plans illimités, cette boîte de dialogue est ignorée. Avec le forfait Free, une fois les 3 générations IA utilisées, « Créer depuis le catalogue » ouvre toujours un devis vide que vous remplissez depuis votre catalogue, tant que vous n\'avez pas encore créé les 3 devis inclus ce mois-ci. Si un devis généré ne s\'enregistre pas, CueQuote le conserve dans votre navigateur pendant 24 heures : rouvrez « Nouveau devis » pour l\'enregistrer sans utiliser une autre génération.',
         tip: 'Passer 30 secondes de plus à affiner votre description vous fait généralement économiser un créneau entier — l\'IA récompense la précision, et une génération gaspillée vous coûte un devis complet sur votre plafond mensuel.',
       },
       {
@@ -548,11 +548,11 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Créez une facture à partir d\'un devis',
-        content: "Ouvrez n'importe quel devis envoyé ou accepté et cliquez sur « Créer une facture » dans l'en-tête. Choisissez « Créer une facture d'acompte » pour l'acompte défini (pourcentage ou montant fixe), « Créer la facture de solde » pour tout le reste, ou une facture proforma. Si le devis comporte un échéancier, chaque paiement suivant a son propre bouton, par exemple « Créer la facture du paiement 2 sur 3 », et la facture porte dans son titre le paiement qu'elle réclame, pour que le client sache quelle part il règle. CueQuote copie toutes les lignes, les coordonnées du client et les prix depuis le devis.",
+        content: "Ouvrez n'importe quel devis envoyé ou accepté et cliquez sur « Créer une facture » dans l'en-tête. Choisissez « Créer une facture d'acompte » pour l'acompte défini (pourcentage ou montant fixe), « Créer la facture de solde » pour tout le reste, ou une facture proforma. Si le devis comporte un échéancier, chaque paiement suivant a son propre bouton, par exemple « Créer la facture du paiement 2 sur 3 », et la facture porte dans son titre le paiement qu'elle réclame, pour que le client sache quelle part il règle. CueQuote copie les coordonnées du client et les prix depuis le devis. Une facture d'acompte tient en une seule ligne, par exemple « Acompte de 50 % sur la proposition : » suivi du titre du devis, au lieu de chaque article à moitié prix, et le Récapitulatif affiche « Valeur totale du contrat » avec « Cet acompte (50%) » à côté. Les autres factures copient toutes les lignes.",
       },
       {
         title: 'Vérifiez et personnalisez la facture',
-        content: 'L\'éditeur de facture s\'ouvre avec les données pré-remplies du devis. Vérifiez le numéro de facture (généré automatiquement en INV-0001, INV-0002...), la date d\'émission, la date d\'échéance et les postes. Vous pouvez modifier n\'importe quel champ, ajouter ou supprimer des articles, et ajuster les quantités ou les prix.',
+        content: 'L\'éditeur de facture s\'ouvre avec les données pré-remplies du devis. Vérifiez le numéro de facture (généré automatiquement en INV-0001, INV-0002...), la date d\'émission, la date d\'échéance et les postes. Vous pouvez modifier n\'importe quel champ, ajouter ou supprimer des articles, et ajuster les quantités ou les prix. Ne renseignez « Date de vente » que si elle diffère de la date d\'émission. Une facture créée de zéro avec « Nouvelle facture » démarre au taux de TVA standard du pays de votre entreprise, ajusté pour le client comme pour les devis.',
       },
       {
         title: 'Sélectionnez un mode de paiement',
@@ -564,7 +564,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Envoyez et suivez la facture',
-        content: 'Cliquez sur « Envoyer » pour envoyer la facture par e-mail à votre client avec le PDF en pièce jointe. CueQuote ajoute automatiquement un message personnalisé adressé au nom de votre client. Le statut de la facture passe de Brouillon à Envoyé. Une fois le paiement reçu, cliquez sur « Marquer comme payé » pour l\'enregistrer. Vous pouvez aussi enregistrer des paiements partiels.',
+        content: 'Cliquez sur « Envoyer » pour envoyer la facture par e-mail à votre client avec le PDF en pièce jointe. CueQuote ajoute automatiquement un message personnalisé adressé au nom de votre client. Le statut de la facture passe de Brouillon à Envoyé, et CueQuote affiche les destinataires et confirme que le PDF était joint. Pour enregistrer une facture remise autrement, ouvrez le menu à trois points à côté du brouillon dans votre liste de factures et choisissez « Marquer comme envoyée (sans e-mail) » : le statut passe à Envoyé et aucun e-mail n\'est envoyé. Une fois le paiement reçu, cliquez sur « Marquer comme payé » pour l\'enregistrer. Vous pouvez aussi enregistrer des paiements partiels.',
         tip: 'Ajoutez une note demandant aux clients d\'indiquer le numéro de facture comme référence de paiement — cela facilite grandement le rapprochement.',
       },
       {

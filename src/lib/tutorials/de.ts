@@ -102,7 +102,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Bestätigen, bevor die KI startet',
-        content: 'Bevor CueQuote Ihr Angebot generiert, erscheint ein Bestätigungsdialog: "Dies verbraucht 1 Ihrer X KI-Angebote in diesem Monat. Sie haben Y verbleibend in Ihrem <Plan>-Tarif." Jeder Tarif hat ein monatliches KI-Kontingent — Free: 3, Starter: 10, Pro: 40, Business: 120. Jede Generierung (einschließlich Wiederholungen) wird auf dieses Kontingent angerechnet, prüfen Sie daher Ihre Beschreibung vor der Bestätigung doppelt. Bei unbegrenzten Tarifen wird der Dialog übersprungen.',
+        content: 'Bevor CueQuote Ihr Angebot generiert, erscheint ein Bestätigungsdialog: "Dies verbraucht 1 Ihrer X KI-Angebote in diesem Monat. Sie haben Y verbleibend in Ihrem <Plan>-Tarif." Jeder Tarif hat ein monatliches KI-Kontingent. Free: 3, Starter: 10, Pro: 40, Business: 120. Jede Generierung (einschließlich Wiederholungen) wird auf dieses Kontingent angerechnet, prüfen Sie daher Ihre Beschreibung vor der Bestätigung doppelt. Bei unbegrenzten Tarifen wird der Dialog übersprungen. Im Free-Tarif öffnet „Aus dem Katalog erstellen“ auch nach den 3 KI-Generierungen noch ein leeres Angebot, das Sie aus Ihrem Katalog füllen, solange Sie die 3 im Monat enthaltenen Angebote noch nicht erstellt haben. Lässt sich ein generiertes Angebot nicht speichern, hebt CueQuote es 24 Stunden lang in Ihrem Browser auf: Öffnen Sie erneut „Neues Angebot“, um es ohne weitere Generierung zu speichern.',
         tip: '30 zusätzliche Sekunden für eine präzisere Beschreibung sparen meist einen ganzen Slot — die KI belohnt Genauigkeit, und eine verschwendete Generierung kostet Sie ein komplettes Angebot aus Ihrem Monatskontingent.',
       },
       {
@@ -548,11 +548,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Rechnung aus einem Angebot erstellen',
-        content: "Öffnen Sie ein gesendetes oder angenommenes Angebot und klicken Sie im Kopfbereich auf „Rechnung erstellen“. Wählen Sie „Anzahlungsrechnung erstellen“ für die festgelegte Anzahlung (Prozentsatz oder fester Betrag), „Restbetragsrechnung erstellen“ für alles danach oder eine Proforma-Rechnung. Hat das Angebot einen Zahlungsplan, erhält jede spätere Zahlung eine eigene Schaltfläche, etwa „Rechnung für Zahlung 2 von 3 erstellen“, und die Rechnung trägt die abgerechnete Zahlung im Titel, damit der Kunde weiß, welchen Teil er bezahlt. CueQuote übernimmt alle Positionen, Kundendaten und Preise aus dem Angebot.",
+        content: "Öffnen Sie ein gesendetes oder angenommenes Angebot und klicken Sie im Kopfbereich auf „Rechnung erstellen“. Wählen Sie „Anzahlungsrechnung erstellen“ für die festgelegte Anzahlung (Prozentsatz oder fester Betrag), „Restbetragsrechnung erstellen“ für alles danach oder eine Proforma-Rechnung. Hat das Angebot einen Zahlungsplan, erhält jede spätere Zahlung eine eigene Schaltfläche, etwa „Rechnung für Zahlung 2 von 3 erstellen“, und die Rechnung trägt die abgerechnete Zahlung im Titel, damit der Kunde weiß, welchen Teil er bezahlt. CueQuote übernimmt Kundendaten und Preise aus dem Angebot. Eine Anzahlungsrechnung hat eine einzige Position, etwa „Anzahlung 50 % auf das Angebot:“ gefolgt vom Angebotstitel, statt jeder Position zum halben Preis, und die Zusammenfassung zeigt „Gesamter Auftragswert“ mit „Diese Anzahlung (50%)“ daneben. Andere Rechnungen übernehmen alle Positionen.",
       },
       {
         title: 'Rechnung prüfen und anpassen',
-        content: 'Der Rechnungseditor öffnet sich mit vorausgefüllten Daten aus dem Angebot. Prüfen Sie die Rechnungsnummer (automatisch generiert als INV-0001, INV-0002...), Ausstellungsdatum, Fälligkeitsdatum und Positionen. Sie können jedes Feld bearbeiten, Artikel hinzufügen oder entfernen sowie Mengen oder Preise anpassen.',
+        content: 'Der Rechnungseditor öffnet sich mit vorausgefüllten Daten aus dem Angebot. Prüfen Sie die Rechnungsnummer (automatisch generiert als INV-0001, INV-0002...), Ausstellungsdatum, Fälligkeitsdatum und Positionen. Sie können jedes Feld bearbeiten, Artikel hinzufügen oder entfernen sowie Mengen oder Preise anpassen. Füllen Sie „Leistungsdatum“ nur aus, wenn es vom Ausstellungsdatum abweicht. Eine Rechnung, die Sie mit „Neue Rechnung“ von Grund auf erstellen, beginnt mit dem Standard-Mehrwertsteuersatz des Landes Ihres Unternehmens, für den Kunden genauso angepasst wie bei Angeboten.',
       },
       {
         title: 'Zahlungsmethode auswählen',
@@ -564,7 +564,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Rechnung senden und nachverfolgen',
-        content: 'Klicken Sie auf „Senden", um die Rechnung per E-Mail an Ihren Kunden zu versenden — mit dem PDF im Anhang. CueQuote ergänzt automatisch eine personalisierte Begrüßung mit dem Namen Ihres Kunden. Der Rechnungsstatus wechselt von Entwurf auf Gesendet. Sobald Sie die Zahlung erhalten, klicken Sie auf „Als bezahlt markieren", um sie zu erfassen. Sie können auch Teilzahlungen erfassen.',
+        content: 'Klicken Sie auf „Senden", um die Rechnung per E-Mail an Ihren Kunden zu versenden, mit dem PDF im Anhang. CueQuote ergänzt automatisch eine personalisierte Begrüßung mit dem Namen Ihres Kunden. Der Rechnungsstatus wechselt von Entwurf auf Gesendet, und CueQuote zeigt, an wen die Rechnung ging, und bestätigt, dass das PDF angehängt war. Um eine auf anderem Weg zugestellte Rechnung zu erfassen, öffnen Sie in Ihrer Rechnungsliste das Drei-Punkte-Menü neben dem Entwurf und wählen „Als gesendet markieren (ohne E-Mail)“: Der Status wechselt auf Gesendet, und es wird keine E-Mail verschickt. Sobald Sie die Zahlung erhalten, klicken Sie auf „Als bezahlt markieren", um sie zu erfassen. Sie können auch Teilzahlungen erfassen.',
         tip: 'Bitten Sie Ihre Kunden in einer Notiz, die Rechnungsnummer als Zahlungsreferenz anzugeben — das erleichtert den Abgleich erheblich.',
       },
       {

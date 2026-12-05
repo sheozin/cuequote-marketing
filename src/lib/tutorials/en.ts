@@ -102,7 +102,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Confirm before the AI runs',
-        content: 'Before CueQuote generates your proposal, it shows a confirmation dialog: "This will use 1 of your X AI proposals this month. You have Y remaining on your <plan> plan." Each plan has a monthly AI quota — Free: 3, Starter: 10, Pro: 40, Business: 120. Every generation (including retries) counts against that quota, so double-check your description before confirming. On unlimited plans the dialog is skipped.',
+        content: 'Before CueQuote generates your proposal, it shows a confirmation dialog: "This will use 1 of your X AI proposals this month. You have Y remaining on your <plan> plan." Each plan has a monthly AI quota. Free: 3, Starter: 10, Pro: 40, Business: 120. Every generation (including retries) counts against that quota, so double-check your description before confirming. On unlimited plans the dialog is skipped. On the Free plan, once the 3 AI generations are used, "Build from catalog" still opens an empty proposal that you fill from your catalog, as long as you have not yet created the 3 proposals included this month. If a generated proposal does not save, CueQuote keeps it in your browser for 24 hours: open "New Proposal" again to save it without using another generation.',
         tip: 'Spending 30 extra seconds tightening your description usually saves a whole slot — the AI rewards specificity, and a wasted generation costs you a full proposal from your monthly cap.',
       },
       {
@@ -549,11 +549,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Create an invoice from a proposal',
-        content: "Open any proposal that has been sent or accepted and click \"Create Invoice\" in the header. Choose \"Create Deposit Invoice\" for the deposit you set (a percentage or a fixed amount), \"Create Balance Invoice\" for everything after it, or a proforma. If the proposal has a payment schedule, each later payment gets its own button, such as \"Create invoice for payment 2 of 3\", and that invoice is titled with the payment it bills, so the client knows which part they are paying. CueQuote copies all line items, client details, and pricing from the proposal.",
+        content: "Open any proposal that has been sent or accepted and click \"Create Invoice\" in the header. Choose \"Create Deposit Invoice\" for the deposit you set (a percentage or a fixed amount), \"Create Balance Invoice\" for everything after it, or a proforma. If the proposal has a payment schedule, each later payment gets its own button, such as \"Create invoice for payment 2 of 3\", and that invoice is titled with the payment it bills, so the client knows which part they are paying. CueQuote copies the client details and pricing from the proposal. A deposit invoice is one line, such as \"Deposit 50% of proposal:\" followed by the proposal title, instead of every item at half price, and the Summary shows \"Total contract value\" with \"This deposit (50%)\" beside it. Other invoices copy every line item.",
       },
       {
         title: 'Review and customize the invoice',
-        content: 'The invoice editor opens with pre-filled data from the proposal. Review the invoice number (auto-generated as INV-0001, INV-0002...), issue date, due date, and line items. You can edit any field, add or remove items, and adjust quantities or prices.',
+        content: 'The invoice editor opens with pre-filled data from the proposal. Review the invoice number (auto-generated as INV-0001, INV-0002...), issue date, due date, and line items. You can edit any field, add or remove items, and adjust quantities or prices. Fill in "Sale Date" only if it differs from the issue date. An invoice you start from scratch with "New Invoice" opens at the standard VAT rate of your company\'s country, adjusted for the client in the same way as proposals.',
       },
       {
         title: 'Select a payment method',
@@ -565,7 +565,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Send and track the invoice',
-        content: 'Click "Send" to email the invoice to your client with the PDF attached. CueQuote automatically adds a personalized greeting addressed to your client by name. The invoice status changes from Draft to Sent. Once you receive payment, click "Mark as Paid" to record it. You can also record partial payments.',
+        content: 'Click "Send" to email the invoice to your client with the PDF attached. CueQuote automatically adds a personalized greeting addressed to your client by name. The invoice status changes from Draft to Sent, and CueQuote shows who it was emailed to and confirms the PDF was attached. To record an invoice you delivered another way, open the three-dot menu next to the draft in your Invoices list and choose "Mark as sent (no email)": the status changes to Sent and nothing is emailed. Once you receive payment, click "Mark as Paid" to record it. You can also record partial payments.',
         tip: 'Add a note asking clients to include the invoice number as the payment reference — this makes reconciliation much easier.',
       },
       {
