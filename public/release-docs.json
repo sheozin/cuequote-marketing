@@ -1,0 +1,6 @@
+{
+  "1.82.0": {
+    "docs": { "invoicing": "Still to invoice" },
+    "tutorials": ["Avoid billing the client twice"]
+  }
+}

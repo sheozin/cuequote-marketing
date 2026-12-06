@@ -29,6 +29,10 @@ When adding new i18n keys:
 - Add to sitemap (automatic via blog-posts.ts)
 - **The build refuses a new post without 1+ image and an approval** (`scripts/check-blog-posts.mjs`, runs in `npm run build`, so on Vercel too). Posts from the app's blog team are approved by the Content Editor automatically. For a post written in a session (release posts included), show Sherif the finished post with its images, and only after a yes run `--owner-approved`. Never add a slug to `baseline`, and never record an approval Sherif did not give.
 
+## Release docs and em-dashes (locked)
+
+`npm run build` also runs `check-translations` and `scripts/check-content.mjs`: no new em-dashes, and every feature release listed in `public/release-docs.json` must really be in the docs and tutorials. The app will not deploy a feature release (1.83.0) until it is listed there on the live site, so push this repo before the app.
+
 ## Changelog
 
 - Entries come from Supabase `cms_changelog` table (project `rurazinghbfskuoeikwi`)
