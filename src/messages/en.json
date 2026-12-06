@@ -372,7 +372,9 @@
     "testimonialsSubtitle": "See what AV companies and event planners say about CueQuote",
     "whyDifferentSub": "Built from real-world event production experience, not a generic template.",
     "ctaTitle": "Ready to transform how you work?",
-    "ctaSub": "Join event professionals who work faster with CueQuote."
+    "ctaSub": "Join event professionals who work faster with CueQuote.",
+    "statEventsQuoted": "Events quoted",
+    "statCountries": "Countries served"
   },
   "contact": {
     "metaTitle": "Contact",

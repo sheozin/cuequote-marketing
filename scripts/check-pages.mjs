@@ -3,7 +3,9 @@
  * Page rules, read from the finished pages (owner, 6 Dec 2026): starts the
  * built site and opens every sitemap page in English and Polish. Each needs a title (60
  * characters or less), a description (160 or less), a canonical link, a sharing
- * title and image, and a twitter card. Last step of `npm run build`.
+ * title and image, a twitter card, and no raw text key on show. Last step of `npm run build`,
+ * except on Vercel, whose build output `next start` cannot serve. It therefore
+ * blocks in .githooks/pre-push and in the GitHub workflows, not at the deploy.
  * page-baseline.json lists the old pages that break a length limit; they are
  * allowed until someone fixes them. Never add a page to it.
  */
@@ -11,6 +13,8 @@ import fs from 'node:fs'
 import { spawn } from 'node:child_process'
 
 const OLD = new Set(JSON.parse(fs.readFileSync(new URL('./page-baseline.json', import.meta.url), 'utf8')))
+
+if (process.env.VERCEL) { console.log('Page check: skipped on Vercel (runs before the push)'); process.exit(0) }
 
 const PORT = 4399
 const SITE = `http://localhost:${PORT}`
@@ -26,6 +30,7 @@ const paths = [...xml.matchAll(/<loc>https:\/\/cuequote\.com([^<]*)<\/loc>/g)].m
 if (paths.length < 100) { console.error(`Page check: only ${paths.length} pages in the sitemap, the check itself is broken`); stop(1) }
 
 const decode = (s) => s?.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+const RAW_KEY = new RegExp(`>\\s*((?:${Object.keys(JSON.parse(fs.readFileSync('src/messages/en.json', 'utf8'))).join('|')})\\.[a-zA-Z0-9_.]+)\\s*<`)
 const problems = []
 async function check(p) {
   const r = await fetch(SITE + p)
@@ -34,6 +39,8 @@ async function check(p) {
   const get = (re) => decode(h.match(re)?.[1])
   const title = get(/<title>([^<]*)<\/title>/)
   const desc = get(/<meta name="description" content="([^"]*)"/)
+  const raw = h.match(RAW_KEY)
+  if (raw) problems.push(`${p}: shows the text key "${raw[1]}" instead of a text (missing in src/messages)`)
   if (!title) problems.push(`${p}: no title`)
   else if (title.length > 60 && !OLD.has(`${p} title`)) problems.push(`${p}: title is ${title.length} characters: ${title}`)
   if (!desc) problems.push(`${p}: no description`)

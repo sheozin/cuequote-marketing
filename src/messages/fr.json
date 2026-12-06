@@ -372,7 +372,9 @@
     "testimonialsSubtitle": "Découvrez ce que les entreprises AV et les organisateurs disent de CueQuote",
     "whyDifferentSub": "Construit à partir d'une expérience réelle en production événementielle, pas d'un modèle générique.",
     "ctaTitle": "Prêt à transformer votre façon de travailler ?",
-    "ctaSub": "Rejoignez les professionnels de l'événementiel qui travaillent plus vite avec CueQuote."
+    "ctaSub": "Rejoignez les professionnels de l'événementiel qui travaillent plus vite avec CueQuote.",
+    "statEventsQuoted": "Événements chiffrés",
+    "statCountries": "Pays couverts"
   },
   "contact": {
     "metaTitle": "Contact",
