@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useMemo } from 'react'
+import { textDir } from "@/lib/text-dir";
 import { Link } from '@/i18n/navigation'
 import { ArrowRight, ChevronDown } from 'lucide-react'
 import SubscribeForm from './SubscribeForm'
@@ -164,10 +165,10 @@ export function BlogGrid({ posts, categories, locale, labels }: Props) {
                         }}>
                           {post.category}
                         </span>
-                        <span dir="auto" style={{ fontSize: 12, color: '#b0b8c4' }}>{post.readTime}</span>
+                        <span dir={textDir(post.readTime)} style={{ fontSize: 12, color: '#b0b8c4' }}>{post.readTime}</span>
                       </div>
 
-                      <h2 dir="auto" style={{
+                      <h2 dir={textDir(post.title)} style={{
                         fontFamily: 'var(--font-dm-sans)', fontWeight: 700, fontSize: 18,
                         color: '#08172E', lineHeight: 1.35,
                         display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden',
@@ -175,7 +176,7 @@ export function BlogGrid({ posts, categories, locale, labels }: Props) {
                         {post.title}
                       </h2>
 
-                      <p dir="auto" style={{
+                      <p dir={textDir(post.excerpt)} style={{
                         fontSize: 14, color: '#6b7280', lineHeight: 1.65, flex: 1,
                         display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden',
                       }}>

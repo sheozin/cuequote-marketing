@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { textDir } from "@/lib/text-dir";
 import { Link } from "@/i18n/navigation";
 import Nav from "../../../components/Nav";
 import Footer from "../../../components/Footer";
@@ -167,14 +168,14 @@ export default async function BlogPage() {
                   </span>
                 </div>
 
-                <h2 dir="auto" style={{
+                <h2 dir={textDir(tp(`${featured.slug}.title`))} style={{
                   fontFamily: "var(--font-dm-sans)", fontWeight: 800, fontSize: 32,
                   color: "#08172E", lineHeight: 1.2, marginBottom: 16, letterSpacing: -0.5, maxWidth: 580,
                 }}>
                   {tp(`${featured.slug}.title`)}
                 </h2>
 
-                <p dir="auto" style={{
+                <p dir={textDir(tp(`${featured.slug}.excerpt`))} style={{
                   fontSize: 16, color: "#6b7280", lineHeight: 1.7, marginBottom: 24, maxWidth: 540,
                   display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden",
                 }}>
@@ -185,7 +186,7 @@ export default async function BlogPage() {
                   <span style={{ fontSize: 13, color: "#6b7280", fontWeight: 500 }}>
                     {new Date(featured.date).toLocaleDateString(locale, { month: "long", day: "numeric", year: "numeric" })}
                   </span>
-                  <span dir="auto" style={{ fontSize: 13, color: "#6b7280" }}>{tp(`${featured.slug}.readTime`)}</span>
+                  <span dir={textDir(tp(`${featured.slug}.readTime`))} style={{ fontSize: 13, color: "#6b7280" }}>{tp(`${featured.slug}.readTime`)}</span>
                   <span style={{
                     display: "inline-flex", alignItems: "center", gap: 6,
                     fontSize: 14, fontWeight: 700, color: featuredCat.text,
@@ -261,10 +262,10 @@ export default async function BlogPage() {
                       }}>
                         {catLabel(post.category)}
                       </span>
-                      <span dir="auto" style={{ fontSize: 12, color: "#b0b8c4" }}>{tp(`${post.slug}.readTime`)}</span>
+                      <span dir={textDir(tp(`${post.slug}.readTime`))} style={{ fontSize: 12, color: "#b0b8c4" }}>{tp(`${post.slug}.readTime`)}</span>
                     </div>
 
-                    <h3 dir="auto" style={{
+                    <h3 dir={textDir(tp(`${post.slug}.title`))} style={{
                       fontFamily: "var(--font-dm-sans)", fontWeight: 700, fontSize: 20,
                       color: "#08172E", lineHeight: 1.3,
                       display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden",
@@ -272,7 +273,7 @@ export default async function BlogPage() {
                       {tp(`${post.slug}.title`)}
                     </h3>
 
-                    <p dir="auto" style={{
+                    <p dir={textDir(tp(`${post.slug}.excerpt`))} style={{
                       fontSize: 14, color: "#6b7280", lineHeight: 1.65, flex: 1,
                       display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden",
                     }}>
