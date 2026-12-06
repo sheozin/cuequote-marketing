@@ -9,6 +9,7 @@ import SubscribeForm from './SubscribeForm'
 interface Post {
   slug: string
   category: string
+  categoryLabel: string
   date: string
   title: string
   excerpt: string
@@ -163,7 +164,7 @@ export function BlogGrid({ posts, categories, locale, labels }: Props) {
                           fontSize: 11, fontWeight: 700, color: cat.text,
                           background: cat.bg, padding: '3px 10px', borderRadius: 100, letterSpacing: 0.3,
                         }}>
-                          {post.category}
+                          {post.categoryLabel}
                         </span>
                         <span dir={textDir(post.readTime)} style={{ fontSize: 12, color: '#b0b8c4' }}>{post.readTime}</span>
                       </div>

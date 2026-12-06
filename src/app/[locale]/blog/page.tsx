@@ -101,6 +101,7 @@ export default async function BlogPage() {
   const gridPostsData = gridPosts.map((post) => ({
     slug: post.slug,
     category: post.category,
+    categoryLabel: catLabel(post.category),
     date: post.date,
     title: tp(`${post.slug}.title`),
     excerpt: tp(`${post.slug}.excerpt`),
@@ -176,7 +177,7 @@ export default async function BlogPage() {
                 </h2>
 
                 <p dir={textDir(tp(`${featured.slug}.excerpt`))} style={{
-                  fontSize: 16, color: "#6b7280", lineHeight: 1.7, marginBottom: 24, maxWidth: 540,
+                  fontSize: 16, color: "#6b7280", lineHeight: 1.7, marginBottom: 24, maxWidth: 580,
                   display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden",
                 }}>
                   {tp(`${featured.slug}.excerpt`)}
