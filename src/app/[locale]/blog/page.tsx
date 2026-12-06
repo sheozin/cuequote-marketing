@@ -3,7 +3,8 @@ import { Link } from "@/i18n/navigation";
 import Nav from "../../../components/Nav";
 import Footer from "../../../components/Footer";
 import { BlogGrid } from "../../../components/BlogGrid";
-import { ArrowRight } from "lucide-react";
+import Image from "next/image";
+import { ArrowRight, BookOpen } from "lucide-react";
 import { publishedPosts } from "../../../lib/blog-posts";
 import { getTranslations, getLocale } from "next-intl/server";
 import { jsonLd } from "@/lib/json-ld";
@@ -55,14 +56,6 @@ const CATEGORY_COLORS: Record<string, { bg: string; text: string; border: string
   "Product Updates": { bg: "#fce7f3", text: "#ec4899", border: "#ec4899" },
 };
 
-const CATEGORY_EMOJI: Record<string, string> = {
-  Guides: "\uD83D\uDCD6",
-  Industry: "\uD83C\uDFED",
-  Technology: "\u26A1",
-  Business: "\uD83D\uDCBC",
-  "Product Updates": "\uD83D\uDE80",
-};
-
 export default async function BlogPage() {
   const t = await getTranslations("blog");
 
@@ -82,6 +75,9 @@ export default async function BlogPage() {
 
   const posts = publishedPosts();
   const featured = posts[0];
+  // The featured post's first screen: "[IMAGE:/path|alt]" in its content.
+  const featuredImage = (tp.raw(`${featured.slug}.content`) as string[])
+    .map((c) => c.match(/^\[IMAGE:(\/[^\]|]+)\|?([^\]]*)\]$/)).find(Boolean);
   const latestPosts = posts.slice(1, 4);
   const gridPosts = posts.slice(4);
   const featuredCat = CATEGORY_COLORS[featured.category] || CATEGORY_COLORS.Guides;
@@ -164,7 +160,7 @@ export default async function BlogPage() {
               className="blog-featured-card"
               style={{
                 borderRadius: 24, padding: "56px 52px",
-                display: "grid", gridTemplateColumns: "1fr 200px", gap: 48, alignItems: "center",
+                display: "grid", gridTemplateColumns: featuredImage ? "1fr 400px" : "1fr 200px", gap: 48, alignItems: "center",
                 transition: "box-shadow 0.3s ease, transform 0.2s ease", cursor: "pointer",
                 background: `linear-gradient(135deg, ${featuredCat.bg} 0%, #fff 60%)`,
                 border: "1px solid #e5e7eb", position: "relative", overflow: "hidden",
@@ -220,16 +216,24 @@ export default async function BlogPage() {
                 </div>
               </div>
 
-              <div style={{
-                width: 160, height: 160, borderRadius: 24,
-                background: `linear-gradient(135deg, ${featuredCat.bg}, ${featuredCat.border}30)`,
-                display: "flex", alignItems: "center", justifyContent: "center",
-                flexShrink: 0, border: `1px solid ${featuredCat.border}20`,
-              }}>
-                <span style={{ fontSize: 56 }}>
-                  {CATEGORY_EMOJI[featured.category] || "\uD83D\uDCD6"}
-                </span>
-              </div>
+              {featuredImage ? (
+                <div className="blog-featured-image" style={{
+                  position: "relative", aspectRatio: "4 / 3", borderRadius: 16, overflow: "hidden",
+                  border: "1px solid #e5e7eb", boxShadow: "0 8px 24px rgba(8,23,46,0.10)", background: "#fff",
+                }}>
+                  <Image src={featuredImage[1]} alt={featuredImage[2]} fill
+                    sizes="(max-width: 768px) 100vw, 400px" style={{ objectFit: "cover", objectPosition: "top" }} />
+                </div>
+              ) : (
+                <div className="blog-featured-icon" style={{
+                  width: 160, height: 160, borderRadius: 24,
+                  background: `linear-gradient(135deg, ${featuredCat.bg}, ${featuredCat.border}30)`,
+                  display: "flex", alignItems: "center", justifyContent: "center",
+                  flexShrink: 0, border: `1px solid ${featuredCat.border}20`,
+                }}>
+                  <BookOpen size={56} color={featuredCat.text} aria-hidden />
+                </div>
+              )}
             </article>
           </Link>
         </div>
@@ -386,7 +390,7 @@ export default async function BlogPage() {
             grid-template-columns: 1fr !important;
             padding: 36px 28px !important;
           }
-          .blog-featured-card > div:last-child {
+          .blog-featured-icon {
             display: none !important;
           }
           .blog-grid, .blog-latest-grid {

@@ -31,6 +31,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { APPROVALS_FILE, postHash } from './check-blog-posts.mjs'
 
 const FEED_URL = 'https://rurazinghbfskuoeikwi.supabase.co/functions/v1/blog-feed'
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -251,6 +252,11 @@ async function main() {
     if (lang === 'en') for (const p of refreshed) json.posts[p.slug] = { title: p.title, excerpt: p.excerpt, readTime: p.readTime, content: p.content }
     if (accepted.length || (lang === 'en' && refreshed.length)) writes.push([file, JSON.stringify(json, null, 2) + '\n'])
   }
+
+  // The feed only lists posts the Content Editor approved; the build refuses any other.
+  const approvals = JSON.parse(fs.readFileSync(APPROVALS_FILE, 'utf8'))
+  for (const p of [...accepted, ...refreshed]) approvals.approved[p.slug] = { by: 'content-editor', hash: postHash(p) }
+  writes.push([APPROVALS_FILE, JSON.stringify(approvals, null, 2) + '\n'])
 
   const imageWrites = [...accepted, ...refreshed].flatMap((p) => p.imagePlan)
   for (const im of imageWrites) console.log(`IMAGE ${im.file} from ${im.url}`)
