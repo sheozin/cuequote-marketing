@@ -164,10 +164,10 @@ export function BlogGrid({ posts, categories, locale, labels }: Props) {
                         }}>
                           {post.category}
                         </span>
-                        <span style={{ fontSize: 12, color: '#b0b8c4' }}>{post.readTime}</span>
+                        <span dir="auto" style={{ fontSize: 12, color: '#b0b8c4' }}>{post.readTime}</span>
                       </div>
 
-                      <h2 style={{
+                      <h2 dir="auto" style={{
                         fontFamily: 'var(--font-dm-sans)', fontWeight: 700, fontSize: 18,
                         color: '#08172E', lineHeight: 1.35,
                         display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden',
@@ -175,7 +175,7 @@ export function BlogGrid({ posts, categories, locale, labels }: Props) {
                         {post.title}
                       </h2>
 
-                      <p style={{
+                      <p dir="auto" style={{
                         fontSize: 14, color: '#6b7280', lineHeight: 1.65, flex: 1,
                         display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden',
                       }}>

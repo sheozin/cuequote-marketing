@@ -416,10 +416,10 @@ export function AvCostCalculator({
         .avcalc-hint { font-size: 12px; color: #6b7280; line-height: 1.5; }
         .avcalc-bdline {
           display: flex; justify-content: space-between; gap: 14px;
-          padding: 3px 0 3px 14px; font-size: 12.5px; color: #6b7280;
+          padding: 3px 0 3px 14px; font-size: 12.5px; color: #cbd5e1;
         }
         .avcalc-bdlinefig { white-space: nowrap; font-variant-numeric: tabular-nums; }
-        .avcalc-bdqty { opacity: .62; }
+        .avcalc-bdqty { opacity: .8; }
         .avcalc-fxnote {
           margin: 12px 0 0; font-size: 11.5px; color: #9ca3af; line-height: 1.5;
         }
