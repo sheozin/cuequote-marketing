@@ -2,7 +2,12 @@
 # The full build with every content check. The page crawl (check-pages.mjs)
 # cannot run on Vercel, so this and the GitHub workflows are where it blocks.
 echo "Building the site and checking every page before push..."
-npm run build > /tmp/cuequote-site-build.log 2>&1 && exit 0
-grep -E "BLOCKED|FAILED|^  - |rror" /tmp/cuequote-site-build.log | head -40
-echo "Push refused. Full log: /tmp/cuequote-site-build.log"
-exit 1
+npm run build > /tmp/cuequote-site-build.log 2>&1 || {
+  grep -E "BLOCKED|FAILED|^  - |rror" /tmp/cuequote-site-build.log | head -40
+  echo "Push refused. Full log: /tmp/cuequote-site-build.log"
+  exit 1
+}
+# The Code Reviewer and the Design Reviewer (they live in the app repo). Up to 10 minutes.
+case "$(git symbolic-ref --short HEAD 2>/dev/null)" in
+  main) (cd ../av-proposal && node scripts/review-change.mjs "$OLDPWD") || exit 1 ;;
+esac

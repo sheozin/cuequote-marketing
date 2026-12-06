@@ -33,6 +33,10 @@ When adding new i18n keys:
 
 `npm run build` also runs `check-translations` and `scripts/check-content.mjs`: no em-dashes, images of 600 KB or less with descriptive names, tutorial videos that exist, page titles (60), descriptions (160) and sharing images (`scripts/check-pages.mjs`), and every feature release listed in `public/release-docs.json` must really be in the docs and tutorials. The app will not deploy a feature release (1.83.0) until it is listed there on the live site, so push this repo before the app.
 
+## Code Reviewer and Design Reviewer (locked)
+
+A push to main builds the site and runs both reviewers: **give `git push` a 600000 ms timeout**. Vercel refuses code they have not passed. A new look waits for Sherif's Approve. Rules: the section of the same name in `/Users/sheriff/av-proposal/CLAUDE.md`.
+
 ## Changelog
 
 - Entries come from Supabase `cms_changelog` table (project `rurazinghbfskuoeikwi`)
