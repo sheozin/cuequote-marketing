@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
 import Nav from "../../../components/Nav";
 import Footer from "../../../components/Footer";
+import { BlogCover } from "../../../components/BlogCover";
 import { BlogGrid } from "../../../components/BlogGrid";
 import Image from "next/image";
 import { ArrowRight, BookOpen } from "lucide-react";
@@ -124,29 +125,7 @@ export default async function BlogPage() {
       <main>
       <script type="application/ld+json" suppressHydrationWarning>{structuredData}</script>
 
-      {/* ── Hero header ──────────────────────────────────────────── */}
-      <section style={{ padding: "120px 24px 0", background: "#fff" }}>
-        <div style={{ maxWidth: 1120, margin: "0 auto" }}>
-          <div style={{
-            display: "inline-block", fontSize: 12, fontWeight: 600, color: "#10b981",
-            background: "#ecfdf5", padding: "5px 14px", borderRadius: 20, marginBottom: 20,
-            letterSpacing: 0.5, textTransform: "uppercase",
-          }}>
-            {t("badge")}
-          </div>
-
-          <h1 style={{
-            fontFamily: "var(--font-dm-sans)", fontWeight: 800, fontSize: 48,
-            color: "#08172E", marginBottom: 14, lineHeight: 1.1, letterSpacing: -1.5,
-            maxWidth: 600,
-          }}>
-            {t("heading")}
-          </h1>
-          <p style={{ fontSize: 18, color: "#6b7280", marginBottom: 0, maxWidth: 540, lineHeight: 1.6 }}>
-            {t("headingSubtitle")}
-          </p>
-        </div>
-      </section>
+      <BlogCover title={t("heading")} subtitle={t("headingSubtitle")} />
 
       {/* ── Featured post (magazine-style) ────────────────────────── */}
       <section style={{ padding: "48px 24px 0" }}>
