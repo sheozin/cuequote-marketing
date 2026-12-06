@@ -13,7 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const localePath = locale === 'en' ? '' : `/${locale}`;
   const pagePath = '/contact';
   const title = t("metaTitle", { defaultValue: "Contact" });
-  const description = t("metaDescription", { defaultValue: "Get in touch with the CueQuote team. We'd love to hear from you — whether you have a question, feedback, or want to explore a partnership." });
+  const description = t("metaDescription", { defaultValue: "Get in touch with the CueQuote team. We'd love to hear from you, whether you have a question, feedback, or want to explore a partnership." });
   return {
     title,
     description,

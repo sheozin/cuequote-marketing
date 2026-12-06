@@ -12,7 +12,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const localePath = locale === 'en' ? '' : `/${locale}`;
   const pagePath = '/tutorials';
-  const title = t("metaTitle", { defaultValue: "Tutorials — Learn CueQuote" });
+  const title = t("metaTitle", { defaultValue: "Tutorials: Learn CueQuote" });
   const description = t("metaDescription", { defaultValue: "Step-by-step video guides to master CueQuote's event proposal automation features." });
   return {
     title,
@@ -192,7 +192,7 @@ export default async function TutorialsPage() {
                 {t("completeWalkthrough", { defaultValue: "Complete Product Walkthrough" })}
               </h2>
               <p style={{ color: "#6b7280", fontSize: 14, margin: "6px 0 0", maxWidth: 500 }}>
-                {t("walkthroughDesc", { defaultValue: "See every feature end-to-end — from signup to a fully priced, professional event proposal in under 5 minutes." })}
+                {t("walkthroughDesc", { defaultValue: "See every feature end-to-end, from signup to a fully priced, professional event proposal in under 5 minutes." })}
               </p>
             </div>
             <a

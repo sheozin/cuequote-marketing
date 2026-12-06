@@ -10,7 +10,7 @@ import { getLocale } from "next-intl/server";
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const localePath = locale === "en" ? "" : `/${locale}`;
-  const title = "Website Quote Form — CueQuote";
+  const title = "Website Quote Form";
   const description =
     "Put an instant AV quote form on your own website. One script tag: visitors get a budget range in a minute, you get the lead and a costed draft proposal.";
   return {
@@ -30,6 +30,7 @@ export async function generateMetadata(): Promise<Metadata> {
       url: `https://cuequote.com${localePath}/docs/widget`,
       siteName: "CueQuote",
       type: "article",
+      images: [{ url: "https://cuequote.com/og-image.png", width: 1200, height: 630, alt: title }],
     },
   };
 }
@@ -92,7 +93,7 @@ export default async function WidgetDocsPage() {
         </h1>
         <p style={{ ...P, fontSize: 17 }}>
           Most AV websites say &ldquo;contact us for a quote&rdquo;. Yours can give a real budget range
-          while the visitor is still reading the page — priced from your own equipment rates. You get
+          while the visitor is still reading the page, priced from your own equipment rates. You get
           their details and a fully costed draft proposal waiting in CueQuote.
         </p>
         <p style={P}>
@@ -102,7 +103,7 @@ export default async function WidgetDocsPage() {
         <H2 id="setup">Setting it up</H2>
         <p style={P}>
           In CueQuote, go to <strong>Settings → Website quote form</strong> and choose{" "}
-          <strong>Set up the form</strong>. Give it a name and list the domains it will run on — both{" "}
+          <strong>Set up the form</strong>. Give it a name and list the domains it will run on: both{" "}
           <span style={{ fontFamily: MONO }}>yourcompany.com</span> and{" "}
           <span style={{ fontFamily: MONO }}>www.yourcompany.com</span> if you use both.
         </p>
@@ -138,15 +139,15 @@ export default async function WidgetDocsPage() {
           your layout. It is responsive and stacks to one column on phones.
         </p>
 
-        <H2 id="what-visitors-see">What visitors see — and what they don&apos;t</H2>
+        <H2 id="what-visitors-see">What visitors see, and what they don&apos;t</H2>
         <p style={P}>
           The visitor describes their event, enters guest count, date, name and email, and gets a{" "}
-          <strong>total budget range plus a breakdown by category</strong> — audio, lighting, video,
+          <strong>total budget range plus a breakdown by category</strong>: audio, lighting, video,
           staging, crew.
         </p>
         <p style={P}>
           <strong>They never see your unit prices.</strong> No per-item rates, no equipment list, no line
-          items — only ranges. Your rate card stays yours, which is why this is safe to put on a public
+          items, only ranges. Your rate card stays yours, which is why this is safe to put on a public
           page where competitors can see it.
         </p>
         <p style={P}>
@@ -160,7 +161,7 @@ export default async function WidgetDocsPage() {
           their description, plus a button straight to the draft.
         </p>
         <p style={P}>
-          In CueQuote you will find a <strong>fully costed draft proposal</strong> — the complete equipment
+          In CueQuote you will find a <strong>fully costed draft proposal</strong>: the complete equipment
           list at your real prices, with the client already created and attached. Review it, adjust
           anything, and send. The slow part of answering an enquiry is already done.
         </p>
@@ -178,7 +179,7 @@ export default async function WidgetDocsPage() {
           </tbody>
         </table>
         <p style={P}>
-          The key in your HTML is <strong>publishable</strong> — it is meant to be visible, and it can only
+          The key in your HTML is <strong>publishable</strong>. It is meant to be visible, and it can only
           do this one thing. Never put a <span style={{ fontFamily: MONO }}>cq_live_</span> API key on a
           public page; the widget refuses one outright.
         </p>
@@ -192,7 +193,7 @@ export default async function WidgetDocsPage() {
             <tr><th style={TH}>You see</th><th style={TH}>Fix</th></tr>
           </thead>
           <tbody>
-            <tr><td style={TD}>&ldquo;This key is not enabled for …&rdquo;</td><td style={TD}>The domain is not on the key&apos;s list. Add it in Settings — and add the www version too if your site uses it.</td></tr>
+            <tr><td style={TD}>&ldquo;This key is not enabled for …&rdquo;</td><td style={TD}>The domain is not on the key&apos;s list. Add it in Settings, and add the www version too if your site uses it.</td></tr>
             <tr><td style={TD}>Nothing appears at all</td><td style={TD}>Check the browser console. If it says the key must be publishable, you have pasted an API key instead of a widget key.</td></tr>
             <tr><td style={TD}>&ldquo;This widget is not ready yet&rdquo;</td><td style={TD}>Your equipment catalogue is empty. Pricing comes from your own rates, so add equipment first.</td></tr>
             <tr><td style={TD}>&ldquo;Reached its quote limit for today&rdquo;</td><td style={TD}>25 quotes used in 24 hours. It resets on a rolling basis; contact us to raise it.</td></tr>

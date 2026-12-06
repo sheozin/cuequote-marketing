@@ -19,11 +19,11 @@ const BASE_URL = "https://cuequote.com";
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "CueQuote — The AI Platform for Event Professionals",
+    default: "CueQuote: The AI Platform for Event Professionals",
     template: "%s | CueQuote",
   },
   description:
-    "Your second brain for event proposals. CueQuote knows your equipment, prices, and clients — describe the event and get a proposal your client trusts.",
+    "Your second brain for event proposals. CueQuote knows your equipment, prices, and clients. Describe the event and get a proposal your client trusts.",
   keywords: [
     "event proposal software", "AI proposal generator", "event planning tool", "AV proposal software",
     "production planning", "event equipment quote", "proposal automation",
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
   authors: [{ name: "CueQuote" }],
   creator: "CueQuote",
   openGraph: {
-    title: "CueQuote — The AI Platform for Event Professionals",
-    description: "Your second brain for event proposals. CueQuote knows your equipment, prices, and clients — describe the event and get a proposal your client trusts.",
+    title: "CueQuote: The AI Platform for Event Professionals",
+    description: "Your second brain for event proposals. CueQuote knows your equipment, prices, and clients. Describe the event and get a proposal your client trusts.",
     url: BASE_URL,
     siteName: "CueQuote",
     type: "website",
@@ -40,8 +40,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "CueQuote — The AI Platform for Event Professionals",
-    description: "Your second brain for event proposals. CueQuote knows your equipment, prices, and clients — describe the event and get a proposal your client trusts.",
+    title: "CueQuote: The AI Platform for Event Professionals",
+    description: "Your second brain for event proposals. CueQuote knows your equipment, prices, and clients. Describe the event and get a proposal your client trusts.",
   },
   robots: {
     index: true,
@@ -74,7 +74,7 @@ const jsonLdString = jsonLd({
       logo: { "@type": "ImageObject", url: `${BASE_URL}/logo.svg` },
       foundingDate: "2026",
       sameAs: ["https://www.facebook.com/cuequote", "https://www.instagram.com/cue.quote/"],
-      description: "The AI platform for event professionals — proposals, production planning, and more.",
+      description: "The AI platform for event professionals: proposals, production planning, and more.",
     },
     {
       "@type": "WebSite",

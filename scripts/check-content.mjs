@@ -3,33 +3,23 @@
  * Content rules as a lock (owner, 6 Dec 2026). Runs in `npm run build`, so
  * Vercel will not deploy a push that breaks them.
  *
- * 1. No new em-dash in the message files or tutorials. The counts below are
- *    what existed on 6 Dec; lower them when old text is cleaned, never raise them.
+ * 1. No em-dash in the message files or tutorials (all cleaned on 6 Dec).
  * 2. public/release-docs.json, which the app's release check reads before a
  *    feature release may deploy. Per version:
  *      "docs": { "<docs article key>": "<a phrase from its English text about the feature>" }
  *      "tutorials": ["<a phrase from the English tutorials about the feature>"]
  *    or "none: <reason>" in place of either. The phrase must really be there,
  *    and a docs article must exist in all 5 languages.
+ * 3. Images in public/: 600 KB or less, and a lowercase descriptive name with
+ *    hyphens, never a camera or screenshot id. OLD_BIG may only get shorter.
  */
+import path from 'node:path'
 import fs from 'node:fs'
 
-const EM_DASHES = {
-  'src/messages/en.json': 1002,
-  'src/lib/tutorials/en.ts': 134,
-  'src/messages/pl.json': 1091,
-  'src/lib/tutorials/pl.ts': 127,
-  'src/messages/de.json': 1022,
-  'src/lib/tutorials/de.ts': 124,
-  'src/messages/fr.json': 895,
-  'src/lib/tutorials/fr.ts': 119,
-  'src/messages/ar.json': 795,
-  'src/lib/tutorials/ar.ts': 121,
-}
 const problems = []
-for (const [f, max] of Object.entries(EM_DASHES)) {
-  const n = fs.readFileSync(f, 'utf8').split('—').length - 1
-  if (n > max) problems.push(`${f} has ${n - max} new em-dash(es): use a colon, a comma or two sentences`)
+for (const f of ['en', 'pl', 'de', 'fr', 'ar'].flatMap((l) => [`src/messages/${l}.json`, `src/lib/tutorials/${l}.ts`])) {
+  const n = fs.readFileSync(f, 'utf8').split('\u2014').length - 1
+  if (n) problems.push(`${f} has ${n} em-dash(es): use a colon, a comma or two sentences`)
 }
 
 const docs = Object.fromEntries(['en', 'pl', 'de', 'fr', 'ar'].map((l) => [l, JSON.parse(fs.readFileSync(`src/messages/${l}.json`, 'utf8')).docs]))
@@ -52,8 +42,18 @@ for (const [version, r] of Object.entries(JSON.parse(fs.readFileSync('public/rel
   }
 }
 
+const OLD_BIG = ['screenshots/planner-06-editor-full.png', 'screenshots/13-proposal-pdf.png', 'screenshots/12-proposal-editor-full.png']
+const images = fs.readdirSync('public', { recursive: true }).filter((f) => /\.(png|jpe?g|webp|gif|avif)$/i.test(f))
+if (images.length < 50) problems.push(`found only ${images.length} images in public/: the check itself is broken`)
+for (const f of images) {
+  const size = fs.statSync(path.join('public', f)).size
+  if (size > 600_000 && !OLD_BIG.includes(f)) problems.push(`public/${f} is ${Math.round(size / 1000)} KB: compress it to 600 KB or less`)
+  const name = path.basename(f)
+  if (!/^[a-z0-9]+([-._][a-z0-9]+)*$/.test(name) || /^(img|dsc|pxl|image|photo|untitled|screen-?shot)[-_.]?\d*[-_.]/.test(name) || /^\d+\.\w+$/.test(name)) problems.push(`public/${f}: give it a descriptive lowercase name with hyphens`)
+}
+
 if (problems.length) {
   console.error(`Content check FAILED, the site will not deploy:\n  - ${problems.join('\n  - ')}`)
   process.exit(1)
 }
-console.log('Content check: no new em-dashes, release docs are in place')
+console.log('Content check: em-dashes, release docs and images pass')

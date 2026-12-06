@@ -19,17 +19,17 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Start from the cost calculator (optional)',
-        content: 'If you are not sure what your event should cost, open the AV cost calculator on cuequote.com first. Choose the country where the event takes place, set the attendee count and days, and pick your video, lighting and staging. When the estimate looks right, click "Continue with this estimate" — your configuration travels with you through signup and your first proposal opens already filled in.',
+        content: 'If you are not sure what your event should cost, open the AV cost calculator on cuequote.com first. Choose the country where the event takes place, set the attendee count and days, and pick your video, lighting and staging. When the estimate looks right, click "Continue with this estimate". Your configuration travels with you through signup and your first proposal opens already filled in.',
         tip: 'Equipment and crew are priced separately by market, so the estimate reflects where your event actually is rather than a single global average.',
       },
       {
         title: 'Sign up for CueQuote',
-        content: 'Go to app.cuequote.com and click "Create account". Enter your full name, email address, and a password (minimum 8 characters). You\'ll receive a confirmation email — click the link to verify your account. The confirmation screen will automatically redirect you once verified.',
+        content: 'Go to app.cuequote.com and click "Create account". Enter your full name, email address, and a password (minimum 8 characters). You\'ll receive a confirmation email. Click the link to verify your account. The confirmation screen will automatically redirect you once verified.',
         tip: 'Use your work email so clients see a professional sender when you share proposals.',
       },
       {
         title: 'Complete company onboarding',
-        content: 'After verifying your email, you\'ll be guided through a 3-step onboarding: Company Details (name, country, address, VAT number), Branding (pick your brand color — this colors your entire PDF), and Currency (your default currency for proposals). Fill in as much as you can — all of this appears on your proposals.',
+        content: 'After verifying your email, you\'ll be guided through a 3-step onboarding: Company Details (name, country, address, VAT number), Branding (pick your brand color; this colors your entire PDF), and Currency (your default currency for proposals). Fill in as much as you can. All of this appears on your proposals.',
       },
       {
         title: 'Upload your company logo',
@@ -43,7 +43,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Create your first proposal',
-        content: 'Click "New Proposal" in the sidebar or the button on the dashboard. Describe your event in natural language — for example: "Corporate conference for 200 attendees with PA system, 6 lapel mics, 2 handhelds, LED wall 3x2m, and basic stage lighting." Add the event date, venue, and attendee count. Click "Generate Proposal" and watch the AI build your equipment list in real-time.',
+        content: 'Click "New Proposal" in the sidebar or the button on the dashboard. Describe your event in natural language, for example: "Corporate conference for 200 attendees with PA system, 6 lapel mics, 2 handhelds, LED wall 3x2m, and basic stage lighting." Add the event date, venue, and attendee count. Click "Generate Proposal" and watch the AI build your equipment list in real-time.',
       },
       {
         title: 'Review and customize',
@@ -79,36 +79,36 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Write a detailed event description',
-        content: 'The more detail you provide, the better the AI\'s output. Include: the type of event (conference, gala, festival), specific equipment requirements (e.g., "6 Sennheiser EW-D lapel microphones"), room size or layout details, and any special requirements (streaming, simultaneous interpretation, outdoor setup). The AI follows AV industry scoping rules — it automatically adds mixing consoles when mics are specified, video switchers for multi-source setups, and truss for overhead lighting.',
+        content: 'The more detail you provide, the better the AI\'s output. Include: the type of event (conference, gala, festival), specific equipment requirements (e.g., "6 Sennheiser EW-D lapel microphones"), room size or layout details, and any special requirements (streaming, simultaneous interpretation, outdoor setup). The AI follows AV industry scoping rules: it automatically adds mixing consoles when mics are specified, video switchers for multi-source setups, and truss for overhead lighting.',
         tip: 'You can paste a client\'s brief directly into the description field. The AI extracts what it needs.',
       },
       {
         title: 'Fill in event details',
-        content: 'Below the description, set the event date, venue name/city, expected attendees, and duration in days. These details help the AI make smarter decisions — multi-day events get labor multiplied by days, large events (500+ attendees) get additional safety considerations, and the venue helps determine transport requirements.',
+        content: 'Below the description, set the event date, venue name/city, expected attendees, and duration in days. These details help the AI make smarter decisions: multi-day events get labor multiplied by days, large events (500+ attendees) get additional safety considerations, and the venue helps determine transport requirements.',
       },
       {
         title: 'Attach requirement files',
         content: 'Upload PDF technical riders, Excel equipment lists, Word event briefs, or venue floor plan images alongside your event description. CueQuote extracts the text and feeds it to the AI as additional context, producing more accurate proposals.',
-        tip: 'Combine a short written description with an attached rider for best results — the AI merges both sources.',
+        tip: 'Combine a short written description with an attached rider for best results; the AI merges both sources.',
       },
       {
         title: 'Select a client',
         content: 'Choose an existing client or skip this step. If you select a client, their type (Direct, Agency, Venue, Corporate) influences the AI-generated payment terms. Agency clients get NET-30 terms automatically, while corporate clients get the standard 50% deposit.',
-        tip: 'Creating clients first means their details auto-populate on the PDF — name, contact person, email, phone.',
+        tip: 'Creating clients first means their details auto-populate on the PDF: name, contact person, email, phone.',
       },
       {
         title: 'Choose the currency',
-        content: 'Select the currency for this proposal from the dropdown (EUR, USD, GBP, PLN, AED, EGP, CHF). This can differ from your company default — useful when quoting international clients.',
+        content: 'Select the currency for this proposal from the dropdown (EUR, USD, GBP, PLN, AED, EGP, CHF). This can differ from your company default, useful when quoting international clients.',
       },
       {
         title: 'Confirm before the AI runs',
         content: 'Before CueQuote generates your proposal, it shows a confirmation dialog: "This will use 1 of your X AI proposals this month. You have Y remaining on your <plan> plan." Each plan has a monthly AI quota. Free: 3, Starter: 10, Pro: 40, Business: 120. Every generation (including retries) counts against that quota, so double-check your description before confirming. On unlimited plans the dialog is skipped. On the Free plan, once the 3 AI generations are used, "Build from catalog" still opens an empty proposal that you fill from your catalog, as long as you have not yet created the 3 proposals included this month. If a generated proposal does not save, CueQuote keeps it in your browser for 24 hours: open "New Proposal" again to save it without using another generation.',
-        tip: 'Spending 30 extra seconds tightening your description usually saves a whole slot — the AI rewards specificity, and a wasted generation costs you a full proposal from your monthly cap.',
+        tip: 'Spending 30 extra seconds tightening your description usually saves a whole slot; the AI rewards specificity, and a wasted generation costs you a full proposal from your monthly cap.',
       },
       {
         title: 'Watch the AI generate',
         content: 'Click "Generate Proposal" and watch the AI stream equipment line items in real-time. Items appear organized by category with quantities, units, and prices. The AI uses your catalog items and prices when available, and suggests market-rate prices for items not in your catalog (marked with estimated pricing). A running total updates as items stream in.',
-        tip: 'The AI uses Claude Haiku for simple events (under 50 attendees, single day) and Claude Sonnet for complex ones — optimizing cost without sacrificing quality.',
+        tip: 'The AI uses Claude Haiku for simple events (under 50 attendees, single day) and Claude Sonnet for complex ones, optimizing cost without sacrificing quality.',
       },
       {
         title: 'Review the generated proposal',
@@ -137,20 +137,20 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Go to Settings',
-        content: 'Click "Settings" in the sidebar to open your company settings page. Scroll down to the "Proposal Branding" section — this is where you control how every PDF looks.',
+        content: 'Click "Settings" in the sidebar to open your company settings page. Scroll down to the "Proposal Branding" section. This is where you control how every PDF looks.',
       },
       {
         title: 'Set your brand color',
-        content: 'Click the color picker or type a hex code directly. Your brand color drives the entire PDF design — the accent stripe at the top, section title bars, category badges, total investment highlight, bullet point colors, and the acceptance box border. Choose a color that represents your company.',
+        content: 'Click the color picker or type a hex code directly. Your brand color drives the entire PDF design: the accent stripe at the top, section title bars, category badges, total investment highlight, bullet point colors, and the acceptance box border. Choose a color that represents your company.',
         tip: 'Test with a medium-saturation color. Very light colors may not be visible, and very dark colors can look heavy.',
       },
       {
         title: 'Choose a PDF template',
-        content: 'Four template cards are shown with mini previews. Modern: light hero with cards and zebra-striped tables — clean and professional. Bold: dark hero section with strong brand color emphasis. Classic: traditional letterhead style with no hero block — formal and understated. Minimal: ultra-clean with thin lines and maximum whitespace.',
+        content: 'Four template cards are shown with mini previews. Modern: light hero with cards and zebra-striped tables, clean and professional. Bold: dark hero section with strong brand color emphasis. Classic: traditional letterhead style with no hero block, formal and understated. Minimal: ultra-clean with thin lines and maximum whitespace.',
       },
       {
         title: 'Understand each template',
-        content: 'Modern works for most AV companies — it balances professionalism with visual appeal. Bold is great when your brand color is distinctive and you want to make an impression. Classic suits corporate clients who prefer traditional document formatting. Minimal works well for high-end boutique AV companies.',
+        content: 'Modern works for most AV companies; it balances professionalism with visual appeal. Bold is great when your brand color is distinctive and you want to make an impression. Classic suits corporate clients who prefer traditional document formatting. Minimal works well for high-end boutique AV companies.',
       },
       {
         title: 'Save and preview',
@@ -192,11 +192,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Add your first item',
         content: 'Click "Add Item" (or the "+" button). Fill in the item name (e.g., "Sennheiser EW-D Lapel Microphone"), select a category (Audio), choose the default unit (pcs, day, set, sqm, meter, event, trip), and enter your default rental price. This is the price the AI will use when it includes this item in a proposal.',
-        tip: 'Use specific model names. "Sennheiser EW-D Lapel" is better than "Wireless Mic" — it shows clients you have quality gear.',
+        tip: 'Use specific model names. "Sennheiser EW-D Lapel" is better than "Wireless Mic"; it shows clients you have quality gear.',
       },
       {
         title: 'Understand categories',
-        content: 'CueQuote has 10 equipment categories: Audio, Video, Lighting, Simultaneous Interpretation, Streaming, Digital Signage, Staging, Labor, Transport, and Other. Categories determine how items are grouped in proposals and PDFs. The AI uses category-specific scoping rules — for example, it automatically adds a mixing console when microphones are in the Audio category.',
+        content: 'CueQuote has 10 equipment categories: Audio, Video, Lighting, Simultaneous Interpretation, Streaming, Digital Signage, Staging, Labor, Transport, and Other. Categories determine how items are grouped in proposals and PDFs. The AI uses category-specific scoping rules; for example, it automatically adds a mixing console when microphones are in the Audio category.',
       },
       {
         title: 'Set accurate default prices',
@@ -204,7 +204,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Track costs and margins',
-        content: 'For items you sub-hire from other suppliers, add your cost price in the catalog. The proposal editor shows an internal margin panel with Revenue, Cost, Profit, and Margin % — never visible to clients. Leave cost empty for your own equipment.',
+        content: 'For items you sub-hire from other suppliers, add your cost price in the catalog. The proposal editor shows an internal margin panel with Revenue, Cost, Profit, and Margin %, never visible to clients. Leave cost empty for your own equipment.',
       },
       {
         title: 'Import from a spreadsheet',
@@ -216,7 +216,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'How the catalog feeds AI generation',
-        content: 'When you create a proposal, the AI receives your entire active catalog as context. It matches equipment from the event description to your catalog items, using your exact names and prices. If the event requires something not in your catalog, the AI adds it with a [CUSTOM] prefix and an estimated price — you can then update the price manually.',
+        content: 'When you create a proposal, the AI receives your entire active catalog as context. It matches equipment from the event description to your catalog items, using your exact names and prices. If the event requires something not in your catalog, the AI adds it with a [CUSTOM] prefix and an estimated price. You can then update the price manually.',
         tip: 'A catalog with 50-100 items covers most AV needs. Start with your core gear and expand over time.',
       },
     ],
@@ -242,11 +242,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Add a new client',
-        content: 'Click "Add Client" and fill in: client/company name, contact person name, email address, phone number, and any notes. All of this information appears on the proposal PDF in the "Prepared For" section — so make sure it\'s accurate.',
+        content: 'Click "Add Client" and fill in: client/company name, contact person name, email address, phone number, and any notes. All of this information appears on the proposal PDF in the "Prepared For" section, so make sure it\'s accurate.',
       },
       {
         title: 'Choose the right client type',
-        content: 'Select one of four types: Direct (end clients booking your services directly), Agency (event agencies who manage the client relationship), Venue (hotels or venues with in-house AV needs), or Corporate (companies with recurring event programs). Client type is not just a label — it affects how the AI generates payment terms.',
+        content: 'Select one of four types: Direct (end clients booking your services directly), Agency (event agencies who manage the client relationship), Venue (hotels or venues with in-house AV needs), or Corporate (companies with recurring event programs). Client type is not just a label: it affects how the AI generates payment terms.',
         tip: 'Agency clients automatically get NET-30 payment terms (0% deposit, 30-day balance) because agencies typically pay on invoice. Corporate clients get the standard 50% deposit.',
       },
       {
@@ -255,11 +255,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'View client proposal history',
-        content: 'Click on any client to see all proposals associated with them. This gives you a quick overview of your relationship — how many proposals sent, their statuses (draft, sent, won, lost), and total value. Useful when a returning client asks for a new quote.',
+        content: 'Click on any client to see all proposals associated with them. This gives you a quick overview of your relationship: how many proposals sent, their statuses (draft, sent, won, lost), and total value. Useful when a returning client asks for a new quote.',
       },
       {
         title: 'Edit client details',
-        content: 'Click the edit button on any client card to update their information. Changes apply to all future proposals — existing proposals keep the details they had at the time of creation. This ensures your sent proposals remain accurate even if client contact info changes.',
+        content: 'Click the edit button on any client card to update their information. Changes apply to all future proposals; existing proposals keep the details they had at the time of creation. This ensures your sent proposals remain accurate even if client contact info changes.',
       },
     ],
   },
@@ -285,11 +285,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Edit inclusions',
-        content: 'The "What\'s Included" section lists everything covered by your proposal. Each item is a text input — edit directly by clicking. Remove items with the X button, add new ones with "+ Add inclusion". Common inclusions: equipment listed above, professional setup and teardown, on-site technical support, equipment insurance.',
+        content: 'The "What\'s Included" section lists everything covered by your proposal. Each item is a text input. Edit directly by clicking. Remove items with the X button, add new ones with "+ Add inclusion". Common inclusions: equipment listed above, professional setup and teardown, on-site technical support, equipment insurance.',
       },
       {
         title: 'Edit exclusions',
-        content: 'The "What\'s Not Included" section clarifies what\'s outside scope. This prevents disputes later. Common exclusions: venue fees and permits, power connections beyond standard, content creation (graphics, video), changes requested less than 48 hours before event. The AI adds context-specific exclusions — outdoor events get "Generator rental", international events get "Customs and import duties".',
+        content: 'The "What\'s Not Included" section clarifies what\'s outside scope. This prevents disputes later. Common exclusions: venue fees and permits, power connections beyond standard, content creation (graphics, video), changes requested less than 48 hours before event. The AI adds context-specific exclusions: outdoor events get "Generator rental", international events get "Customs and import duties".',
         tip: 'Clear exclusions are as important as inclusions. They protect you from scope creep and set correct client expectations.',
       },
       {
@@ -299,11 +299,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Setup & strike day pricing',
         content: 'Configure how equipment is charged on setup and strike days. Choose 0% (free), 50% (half rate), or 100% (full rate) in Settings. Each proposal can override the default. Labor is always full rate for all days.',
-        tip: 'Most AV companies charge 50% for setup/strike days — clients expect it, and it covers your gear being tied up without full show usage.',
+        tip: 'Most AV companies charge 50% for setup/strike days; clients expect it, and it covers your gear being tied up without full show usage.',
       },
       {
         title: 'Edit Terms & Conditions',
-        content: 'The T&C section is an accordion — click any section title to expand and edit. Default sections include Validity, Payment Terms, Cancellation Policy, Equipment & Damages, and Availability. You can edit the title and full text of each section, add new sections, or remove ones you don\'t need.',
+        content: 'The T&C section is an accordion. Click any section title to expand and edit. Default sections include Validity, Payment Terms, Cancellation Policy, Equipment & Damages, and Availability. You can edit the title and full text of each section, add new sections, or remove ones you don\'t need.',
       },
       {
         title: 'Use the {company_name} placeholder',
@@ -315,7 +315,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Watch for smart warnings',
-        content: 'Yellow warning banners appear at the top of the Terms tab when something might need attention. Warnings include: 0% deposit on proposals over 5,000 (risky), empty inclusions (may cause disputes), missing T&C (unprofessional), and venue location differing from your company address (consider international terms). These are informational — you can dismiss them if they don\'t apply.',
+        content: 'Yellow warning banners appear at the top of the Terms tab when something might need attention. Warnings include: 0% deposit on proposals over 5,000 (risky), empty inclusions (may cause disputes), missing T&C (unprofessional), and venue location differing from your company address (consider international terms). These are informational; you can dismiss them if they don\'t apply.',
       },
     ],
   },
@@ -341,13 +341,13 @@ export const TUTORIALS_EN: Tutorial[] = [
         tip: 'On the Free plan you can send 3 proposals, by email or link, with the CueQuote watermark. Sending the same proposal again is free.',
       },
       {
-        title: 'Personalized greeting — auto-filled',
+        title: 'Personalized greeting, auto-filled',
         content: 'CueQuote automatically fills in a personalized greeting addressed to your client by name, referencing the proposal title. It tells the client to review and respond using the link, and signs off with your company name. You can edit or clear this message before sending. The email also includes your company logo, proposal details, total price, and a prominent "View Proposal" button.',
         tip: 'Make sure your client records have a contact name for the best personalization. You can always tweak the message before hitting Send.',
       },
       {
         title: 'Send or copy link',
-        content: 'Click "Send" to deliver the email, or click the link icon to copy the share URL. The share link works without login — anyone with the link can view the proposal. Use the copy link option for WhatsApp, Slack, or other messaging channels.',
+        content: 'Click "Send" to deliver the email, or click the link icon to copy the share URL. The share link works without login; anyone with the link can view the proposal. Use the copy link option for WhatsApp, Slack, or other messaging channels.',
         tip: 'The proposal status changes to "Sent" automatically when you send via email.',
       },
       {
@@ -411,7 +411,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Compare plans',
-        content: 'Four plans are available: Free (3 proposals/month, basic PDF), Starter at 29 per month (10 AI generations/month, unlimited proposals, full branding, client management), Pro at 79 per month (40 AI generations/month, unlimited proposals, custom templates, analytics), and Business at 179 per month (120 AI generations/month, unlimited proposals, API access, dedicated support). Toggle between monthly and annual billing — annual saves 20%.',
+        content: 'Four plans are available: Free (3 proposals/month, basic PDF), Starter at 29 per month (10 AI generations/month, unlimited proposals, full branding, client management), Pro at 79 per month (40 AI generations/month, unlimited proposals, custom templates, analytics), and Business at 179 per month (120 AI generations/month, unlimited proposals, API access, dedicated support). Toggle between monthly and annual billing; annual saves 20%.',
         tip: 'Starter and up send proposals and invoices to clients without limits and without the CueQuote watermark. The Free plan includes 3 proposal sends with the watermark.',
       },
       {
@@ -429,7 +429,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Download invoices',
-        content: 'In the Stripe portal, click on any past payment to view and download the invoice PDF. Invoices include your company name, address, VAT number, and payment details — ready for your accounting department.',
+        content: 'In the Stripe portal, click on any past payment to view and download the invoice PDF. Invoices include your company name, address, VAT number, and payment details, ready for your accounting department.',
       },
       {
         title: 'Buy credit packs',
@@ -463,11 +463,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'What clients see',
-        content: 'Inside the portal, clients see a dashboard listing all proposals and invoices you\'ve shared with them. Each entry shows the title, date, status, and total amount. Clients can open any proposal to review it, accept or decline, download the PDF, and view invoices — all from one place.',
+        content: 'Inside the portal, clients see a dashboard listing all proposals and invoices you\'ve shared with them. Each entry shows the title, date, status, and total amount. Clients can open any proposal to review it, accept or decline, download the PDF, and view invoices, all from one place.',
       },
       {
         title: 'Managing client access',
-        content: 'In your CueQuote dashboard, go to Clients and select a client to see their portal status. You can resend the invitation, reset their password, or revoke access entirely. Revoking access disables their login immediately — they can no longer view proposals or invoices until you restore access.',
+        content: 'In your CueQuote dashboard, go to Clients and select a client to see their portal status. You can resend the invitation, reset their password, or revoke access entirely. Revoking access disables their login immediately; they can no longer view proposals or invoices until you restore access.',
       },
     ],
   },
@@ -489,20 +489,20 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Record a payment',
-        content: 'Open any invoice and look at the Summary sidebar on the right. Below "Amount Due", click the green "Record Payment" button. Enter the amount received, select the date, choose a payment method (bank transfer, cash, card, check, or other), and optionally add a reference number. Click "Save Payment" — the invoice automatically updates to "partial" status if the amount is less than the total, or "paid" if fully covered.',
+        content: 'Open any invoice and look at the Summary sidebar on the right. Below "Amount Due", click the green "Record Payment" button. Enter the amount received, select the date, choose a payment method (bank transfer, cash, card, check, or other), and optionally add a reference number. Click "Save Payment". The invoice automatically updates to "partial" status if the amount is less than the total, or "paid" if fully covered.',
         tip: 'You can record multiple partial payments over time. Each one is tracked separately in the Payment History section below the notes.',
       },
       {
         title: 'View payment history',
-        content: 'Scroll down below the Notes section to see the Payment History card. Each recorded payment shows the amount, date, payment method badge, and reference notes. The total of all payments is displayed at the bottom. You can delete individual payment records if entered incorrectly — click the trash icon next to any payment.',
+        content: 'Scroll down below the Notes section to see the Payment History card. Each recorded payment shows the amount, date, payment method badge, and reference notes. The total of all payments is displayed at the bottom. You can delete individual payment records if entered incorrectly. Click the trash icon next to any payment.',
       },
       {
         title: 'Revert a paid invoice',
-        content: 'If you accidentally marked an invoice as paid, look at the Summary sidebar — below the green "Paid" badge, there\'s an "Undo — mark as unpaid" link. Click it and confirm. The invoice will revert to its correct status based on actual recorded payments: "partial" if some payments exist, "sent" if it was previously sent, or "draft" otherwise.',
+        content: 'If you accidentally marked an invoice as paid, look at the Summary sidebar: below the green "Paid" badge, there\'s an "Undo - mark as unpaid" link. Click it and confirm. The invoice will revert to its correct status based on actual recorded payments: "partial" if some payments exist, "sent" if it was previously sent, or "draft" otherwise.',
       },
       {
         title: 'Change invoice status',
-        content: 'Click the colored status badge next to the invoice number (e.g., "Draft", "Sent"). A dropdown appears with all available statuses: Draft, Sent, Viewed, Partial, Paid, Overdue, and Cancelled. Select the new status — it saves immediately. When you change to "Sent", the sent timestamp is recorded automatically.',
+        content: 'Click the colored status badge next to the invoice number (e.g., "Draft", "Sent"). A dropdown appears with all available statuses: Draft, Sent, Viewed, Partial, Paid, Overdue, and Cancelled. Select the new status; it saves immediately. When you change to "Sent", the sent timestamp is recorded automatically.',
         tip: 'Use this to manually mark invoices as "Overdue" or to revert a status if needed.',
       },
       {
@@ -545,7 +545,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Add your payment methods',
         content: 'Go to Settings → Payments tab. Click "Add Payment Method" and enter your bank details (account name, bank, IBAN, SWIFT) or PayPal email. These details will appear on every invoice you send. You can add multiple methods and set one as default.',
-        tip: 'Add at least one bank account — most B2B clients prefer bank transfer for AV equipment payments.',
+        tip: 'Add at least one bank account; most B2B clients prefer bank transfer for AV equipment payments.',
       },
       {
         title: 'Create an invoice from a proposal',
@@ -571,11 +571,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Send and track the invoice',
         content: 'Click "Send" to email the invoice to your client with the PDF attached. CueQuote automatically adds a personalized greeting addressed to your client by name. The invoice status changes from Draft to Sent, and CueQuote shows who it was emailed to and confirms the PDF was attached. To record an invoice you delivered another way, open the three-dot menu next to the draft in your Invoices list and choose "Mark as sent (no email)": the status changes to Sent and nothing is emailed. Once you receive payment, click "Mark as Paid" to record it. You can also record partial payments.',
-        tip: 'Add a note asking clients to include the invoice number as the payment reference — this makes reconciliation much easier.',
+        tip: 'Add a note asking clients to include the invoice number as the payment reference; this makes reconciliation much easier.',
       },
       {
         title: 'Setup & strike day pricing',
-        content: 'CueQuote separates event days from setup (installation) and strike (teardown) days. Equipment is charged at a configurable rate for setup/strike days — 0% (included free), 50% (half rate), or 100% (full rate). Labor is always charged at full rate for all days. Set your company default in Settings > Proposals.',
+        content: 'CueQuote separates event days from setup (installation) and strike (teardown) days. Equipment is charged at a configurable rate for setup/strike days: 0% (included free), 50% (half rate), or 100% (full rate). Labor is always charged at full rate for all days. Set your company default in Settings > Proposals.',
         tip: 'In Poland, 50% equipment rate on setup days is standard. In the Gulf and MENA, 100% is typical. Set your default once and forget.',
       },
       {
@@ -613,7 +613,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Invite a new member',
         content: 'Click "Invite Member" and enter the person\'s email address. Select a role: Owner (full access including billing), Admin (full access except billing), Sales (create proposals, manage clients and catalog), or Viewer (read-only dashboard access). The Warehouse role appears in this list once you turn it on in Settings, Features.',
-        tip: 'Use the Sales role for your quoting team — they can create proposals and manage clients but can\'t change billing or company settings.',
+        tip: 'Use the Sales role for your quoting team; they can create proposals and manage clients but can\'t change billing or company settings.',
       },
       {
         title: 'Team member joins',
@@ -657,7 +657,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Create a template from scratch',
         content: 'Click "New Template" and configure the event type, name, description, and attendee range. You can optionally add line items with quantities and prices to create a full template.',
-        tip: 'Start with your most common event type — conferences, gala dinners, or product launches. Each template saves you 5-10 minutes per proposal.',
+        tip: 'Start with your most common event type: conferences, gala dinners, or product launches. Each template saves you 5-10 minutes per proposal.',
       },
       {
         title: 'Save a proposal as a template',
@@ -669,7 +669,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Scope-only vs full templates',
-        content: 'Scope-only templates pre-fill the event description but still use AI to generate the equipment list. Full templates include pre-configured line items and skip AI generation — click "Use Template" for an instant proposal with no AI cost.',
+        content: 'Scope-only templates pre-fill the event description but still use AI to generate the equipment list. Full templates include pre-configured line items and skip AI generation; click "Use Template" for an instant proposal with no AI cost.',
         tip: 'Use full templates for events you quote identically every time (e.g., a standard conference room setup). Use scope-only templates when the description is similar but equipment varies.',
       },
     ],
@@ -692,7 +692,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Enable Smart Suggestions',
-        content: 'Open any proposal and look at the tab bar (Equipment | Terms & Details | Risk Plan). On the right side, you\'ll see a lightbulb "Smart" toggle button. Click it to turn suggestions on — it turns amber when active. Your preference is saved automatically, so it stays on/off across all proposals.',
+        content: 'Open any proposal and look at the tab bar (Equipment | Terms & Details | Risk Plan). On the right side, you\'ll see a lightbulb "Smart" toggle button. Click it to turn suggestions on; it turns amber when active. Your preference is saved automatically, so it stays on/off across all proposals.',
         tip: 'Smart Suggestions need at least 3 sent proposals with similar items to generate meaningful recommendations. The more proposals you create, the smarter it gets.',
       },
       {
@@ -702,11 +702,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Check repricing alerts',
         content: 'Switch to the "Repricing" tab. This flags items in your current proposal that are priced more than 15% above or below your usual rate. Each alert shows your current price vs. historical average, plus the min-max range from past proposals. A red arrow means you\'re charging more than usual; green means less. Click "Use Avg" to apply your historical average price.',
-        tip: 'This is especially useful when reusing items across proposals — it catches accidental price changes or outdated rates.',
+        tip: 'This is especially useful when reusing items across proposals; it catches accidental price changes or outdated rates.',
       },
       {
         title: 'Fill catalog gaps',
-        content: 'The "Add to Catalog" tab shows items you\'ve used in 2 or more proposals but never added to your equipment catalog. Each entry shows how many times you\'ve used it and the average pricing. Click "Add to Catalog" to create a catalog entry with the average price pre-filled — next time, you can pick it from your catalog instead of typing it manually.',
+        content: 'The "Add to Catalog" tab shows items you\'ve used in 2 or more proposals but never added to your equipment catalog. Each entry shows how many times you\'ve used it and the average pricing. Click "Add to Catalog" to create a catalog entry with the average price pre-filled; next time, you can pick it from your catalog instead of typing it manually.',
       },
     ],
   },
@@ -869,16 +869,16 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Filter and manage your roster',
-        content: 'The Crew page shows all members in a searchable list. Use the type filter to see only Staff or only Freelancers, or filter by skill to find the right person for a job. Toggle the "Active only" switch to hide inactive members — useful for seasonal freelancers you work with intermittently. Inactive crew can be reactivated anytime.',
+        content: 'The Crew page shows all members in a searchable list. Use the type filter to see only Staff or only Freelancers, or filter by skill to find the right person for a job. Toggle the "Active only" switch to hide inactive members, useful for seasonal freelancers you work with intermittently. Inactive crew can be reactivated anytime.',
       },
       {
         title: 'Assign crew to an event',
-        content: 'Click "Assign to Event" on any crew member\'s card. Select a won proposal from the dropdown — the event dates auto-populate from the proposal. You can override the role for this specific event (e.g., assign your Sound Engineer as "Lead Tech" for a particular show). One crew member can be assigned to multiple non-overlapping events.',
+        content: 'Click "Assign to Event" on any crew member\'s card. Select a won proposal from the dropdown; the event dates auto-populate from the proposal. You can override the role for this specific event (e.g., assign your Sound Engineer as "Lead Tech" for a particular show). One crew member can be assigned to multiple non-overlapping events.',
         tip: 'The assignment dialog does not warn about overlapping dates, so check the crew calendar for the person\'s existing bookings before you confirm.',
       },
       {
         title: 'Share a crew prep sheet',
-        content: 'Open any event from the Crew calendar and click "Share Prep Sheet". A unique public link is generated that you can send to your crew. The prep sheet shows the event name, date, venue, schedule, and the full equipment list from the proposal — but no prices are visible. It\'s designed to brief your team without exposing your commercial terms.',
+        content: 'Open any event from the Crew calendar and click "Share Prep Sheet". A unique public link is generated that you can send to your crew. The prep sheet shows the event name, date, venue, schedule, and the full equipment list from the proposal, but no prices are visible. It\'s designed to brief your team without exposing your commercial terms.',
       },
       {
         title: 'View the crew calendar',
@@ -1016,16 +1016,16 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Review vendor cards',
-        content: 'Each vendor gets a summary card showing their company name, total price, currency, validity date, and a value score. The value score is a composite rating based on price competitiveness, completeness of inclusions, and payment terms flexibility. The card with the lowest total is highlighted — useful for quick budget comparisons at a glance.',
+        content: 'Each vendor gets a summary card showing their company name, total price, currency, validity date, and a value score. The value score is a composite rating based on price competitiveness, completeness of inclusions, and payment terms flexibility. The card with the lowest total is highlighted, useful for quick budget comparisons at a glance.',
       },
       {
         title: 'Compare line items',
-        content: 'Scroll to the line item comparison table. Items are grouped by category (Audio, Video, Lighting, etc.) and cross-matched across vendors. The cheapest price for each item gets a green "Cheapest" badge; the most expensive gets an amber "Most Expensive" badge. Items that a vendor hasn\'t included appear as a dash — helping you spot scope gaps between proposals.',
+        content: 'Scroll to the line item comparison table. Items are grouped by category (Audio, Video, Lighting, etc.) and cross-matched across vendors. The cheapest price for each item gets a green "Cheapest" badge; the most expensive gets an amber "Most Expensive" badge. Items that a vendor hasn\'t included appear as a dash, helping you spot scope gaps between proposals.',
         tip: 'A vendor with a lower total but several dashes may be cheaper because they\'ve omitted items, not because they\'re more efficient. Check the gaps carefully.',
       },
       {
         title: 'Compare terms',
-        content: 'The Terms section shows payment terms side by side: deposit percentage, balance due date, validity period, and cancellation policy for each vendor. This is often where proposals diverge most — a cheaper quote with a 100% upfront deposit may be riskier than a slightly pricier one with 30% deposit on acceptance.',
+        content: 'The Terms section shows payment terms side by side: deposit percentage, balance due date, validity period, and cancellation policy for each vendor. This is often where proposals diverge most; a cheaper quote with a 100% upfront deposit may be riskier than a slightly pricier one with 30% deposit on acceptance.',
       },
       {
         title: 'Read the summary',
@@ -1036,7 +1036,7 @@ export const TUTORIALS_EN: Tutorial[] = [
   {
     slug: 'proposal-comments',
     title: 'Proposal Comments & Activity',
-    description: 'Clients can leave comments on shared proposals, request revisions on specific line items, and get replies from you — all tracked in real time.',
+    description: 'Clients can leave comments on shared proposals, request revisions on specific line items, and get replies from you, all tracked in real time.',
     duration: '3 min',
     difficulty: 'beginner',
     category: 'Proposals',
@@ -1053,15 +1053,15 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Client leaves a comment',
         content: 'When a client opens a shared proposal, they\'ll see a "Comments" panel at the bottom of the page. They can type a message and optionally reference a specific line item by clicking the item name before submitting. The comment is timestamped and attributed to their name, and you\'re notified immediately.',
-        tip: 'Clients don\'t need a CueQuote account to leave comments — the share link gives them access to the comment panel automatically.',
+        tip: 'Clients don\'t need a CueQuote account to leave comments; the share link gives them access to the comment panel automatically.',
       },
       {
         title: 'Revision requests',
-        content: 'When leaving a comment, clients can check "Flag as revision request". This marks the comment with a pending status and signals to you that a change is expected before they\'ll accept. Revision requests are visually distinct from general comments — they appear with an amber indicator so nothing gets missed in a busy thread.',
+        content: 'When leaving a comment, clients can check "Flag as revision request". This marks the comment with a pending status and signals to you that a change is expected before they\'ll accept. Revision requests are visually distinct from general comments; they appear with an amber indicator so nothing gets missed in a busy thread.',
       },
       {
         title: 'Reply from the editor',
-        content: 'Open the proposal in your editor and click the "Comments" tab. All client comments appear here in chronological order. Type your reply in the text field below any comment and press Send. Replies are visible to the client the next time they view the share page — the comment thread updates in near real time via polling.',
+        content: 'Open the proposal in your editor and click the "Comments" tab. All client comments appear here in chronological order. Type your reply in the text field below any comment and press Send. Replies are visible to the client the next time they view the share page; the comment thread updates in near real time via polling.',
         tip: 'A red badge on the Comments tab shows how many unread or unresolved comments are waiting. It resets once you\'ve opened the tab.',
       },
       {
@@ -1073,7 +1073,7 @@ export const TUTORIALS_EN: Tutorial[] = [
   {
     slug: 'costing-margins',
     title: 'Costing & Margins',
-    description: 'Track cost prices, set margin targets, and monitor profitability per proposal — all invisible to clients.',
+    description: 'Track cost prices, set margin targets, and monitor profitability per proposal, all invisible to clients.',
     duration: '5 min',
     difficulty: 'advanced',
     category: 'Setup',
@@ -1094,7 +1094,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Set margin targets',
-        content: 'Enter your default target margin percentage in the "Default Margin Target" field — this is the minimum profit margin you want across all proposals. Below it, you can add per-category overrides: for example, Labor at 40%, Sub-hired Video at 20%, and owned Audio at 60%. Category overrides take precedence over the default when the margin summary runs its calculations.',
+        content: 'Enter your default target margin percentage in the "Default Margin Target" field; this is the minimum profit margin you want across all proposals. Below it, you can add per-category overrides: for example, Labor at 40%, Sub-hired Video at 20%, and owned Audio at 60%. Category overrides take precedence over the default when the margin summary runs its calculations.',
       },
       {
         title: 'Add cost prices',
@@ -1107,7 +1107,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Track profit from the dashboard',
-        content: 'The dashboard profit summary widget shows aggregate revenue, cost, and profit for the current month across all won proposals. Use it for a quick financial health check without opening individual proposals. The widget respects the same visibility settings — Sales role members see it only if "Include Sales" is enabled in Costing & Margins settings.',
+        content: 'The dashboard profit summary widget shows aggregate revenue, cost, and profit for the current month across all won proposals. Use it for a quick financial health check without opening individual proposals. The widget respects the same visibility settings; Sales role members see it only if "Include Sales" is enabled in Costing & Margins settings.',
       },
     ],
   },
@@ -1233,16 +1233,16 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Create an event and request a budget estimate',
-        content: 'From the planner dashboard, click "New Event" and fill in the basic details: event name, type (conference, gala, product launch, etc.), date, venue name and city, and expected attendee count. Once the event is created, go to the Budget tab and click "Generate Budget Estimate". Describe your AV requirements in the text field — the more detail you provide, the more accurate the range.',
+        content: 'From the planner dashboard, click "New Event" and fill in the basic details: event name, type (conference, gala, product launch, etc.), date, venue name and city, and expected attendee count. Once the event is created, go to the Budget tab and click "Generate Budget Estimate". Describe your AV requirements in the text field; the more detail you provide, the more accurate the range.',
         tip: 'Even a rough description like "corporate conference for 300 people, main stage presentation, breakout rooms" gives the AI enough context to produce a useful range. You can refine it later.',
       },
       {
         title: 'Understand the low and high range',
-        content: 'CueQuote returns a budget estimate as a range rather than a single number — for example, "USD 14,500 – USD 22,000". The low end reflects a lean setup using standard-grade equipment with a local vendor; the high end reflects premium equipment, multiple redundant systems, and a full-service vendor with crew. Your actual quote will typically land somewhere in between, depending on your vendor selection and final spec.',
+        content: 'CueQuote returns a budget estimate as a range rather than a single number: for example, "USD 14,500 – USD 22,000". The low end reflects a lean setup using standard-grade equipment with a local vendor; the high end reflects premium equipment, multiple redundant systems, and a full-service vendor with crew. Your actual quote will typically land somewhere in between, depending on your vendor selection and final spec.',
       },
       {
         title: 'Read the category breakdown',
-        content: 'Below the headline range, the estimate is broken down by AV category: Audio, Video, Lighting, Staging, Simultaneous Interpretation (if applicable), Labor, and Transport. Each category shows its own low-high range and a percentage of the total budget. This breakdown helps you prioritize — if a client has a fixed budget, you can see instantly where to trim (e.g., reducing lighting spend to protect the Audio budget for a keynote-heavy event).',
+        content: 'Below the headline range, the estimate is broken down by AV category: Audio, Video, Lighting, Staging, Simultaneous Interpretation (if applicable), Labor, and Transport. Each category shows its own low-high range and a percentage of the total budget. This breakdown helps you prioritize: if a client has a fixed budget, you can see instantly where to trim (e.g., reducing lighting spend to protect the Audio budget for a keynote-heavy event).',
         tip: 'Labor typically accounts for 25-35% of a full-service AV budget. If the labor line looks low in your estimate, double-check that multi-day setup and strike are accounted for in your event description.',
       },
       {
@@ -1251,19 +1251,19 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Use the estimate in client conversations',
-        content: 'Share the budget estimate with your client early in the planning process to align on AV spend before going to market. The estimate is formatted as a clean summary you can copy or export — it shows the range, category breakdown, and a note that final pricing will depend on vendor selection and final specification. Setting client budget expectations upfront prevents difficult conversations when live quotes arrive.',
+        content: 'Share the budget estimate with your client early in the planning process to align on AV spend before going to market. The estimate is formatted as a clean summary you can copy or export; it shows the range, category breakdown, and a note that final pricing will depend on vendor selection and final specification. Setting client budget expectations upfront prevents difficult conversations when live quotes arrive.',
         tip: 'If a client\'s stated budget is significantly below the low end of your estimate, flag it immediately. It\'s better to adjust scope or expectations before issuing RFQs than after vendors have submitted.',
       },
       {
         title: 'Know when to move from estimate to live quote',
-        content: 'Budget estimates are planning tools — they are not substitutes for vendor quotes. Use estimates during early-stage planning, client budget discussions, and internal budget approvals. Once your event brief is finalized (venue confirmed, agenda set, technical rider available), move to live vendor sourcing via the Vendors tab. The estimate gives you confidence going into sourcing that the quotes you receive are within a reasonable market range.',
+        content: 'Budget estimates are planning tools; they are not substitutes for vendor quotes. Use estimates during early-stage planning, client budget discussions, and internal budget approvals. Once your event brief is finalized (venue confirmed, agenda set, technical rider available), move to live vendor sourcing via the Vendors tab. The estimate gives you confidence going into sourcing that the quotes you receive are within a reasonable market range.',
       },
     ],
   },
   {
     slug: 'feedback-support',
     title: 'Feedback & Support',
-    description: 'Submit bugs, request features, or get support — all without leaving the app.',
+    description: 'Submit bugs, request features, or get support, all without leaving the app.',
     duration: '3 min',
     difficulty: 'beginner',
     category: 'Basics',
@@ -1278,16 +1278,16 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Navigate to Feedback & Support',
-        content: 'Click "Feedback & Support" in the sidebar. This is your direct line to the CueQuote team — you can report bugs, request features, ask for help, or leave general feedback without leaving the app.',
+        content: 'Click "Feedback & Support" in the sidebar. This is your direct line to the CueQuote team: you can report bugs, request features, ask for help, or leave general feedback without leaving the app.',
       },
       {
         title: 'Choose your feedback type',
         content: 'Select from four types: Bug Report (something isn\'t working), Feature Request (something you\'d like added), General Feedback (anything else), or Support Request (you need help with something). The form adjusts based on your selection.',
-        tip: 'The app automatically captures your browser, current plan, and page context when you submit — so you don\'t need to include technical details manually.',
+        tip: 'The app automatically captures your browser, current plan, and page context when you submit, so you don\'t need to include technical details manually.',
       },
       {
         title: 'Fill in the details and submit',
-        content: 'Enter a subject line and a description of your issue or request. The more detail you include, the faster the team can help. Click "Submit" — your submission is logged immediately and you\'ll see it appear in the My Submissions tab.',
+        content: 'Enter a subject line and a description of your issue or request. The more detail you include, the faster the team can help. Click "Submit"; your submission is logged immediately and you\'ll see it appear in the My Submissions tab.',
       },
       {
         title: 'Track your submissions',
@@ -1295,7 +1295,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Use the Help Center',
-        content: 'The "Help Center" tab has links to tutorials, full documentation, and answers to frequently asked questions. Check here first before submitting a support request — many common questions are already answered.',
+        content: 'The "Help Center" tab has links to tutorials, full documentation, and answers to frequently asked questions. Check here first before submitting a support request; many common questions are already answered.',
       },
     ],
   },
@@ -1322,7 +1322,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Review the suggestion bar',
         content: 'After generation, if any items weren\'t found in your catalog, an amber suggestion bar appears on the Review step. Click it to expand a list of new items with their category, unit, and AI-suggested price.',
-        tip: 'The suggested price is based on market rates — you can adjust it to your actual rate after adding to the catalog.',
+        tip: 'The suggested price is based on market rates; you can adjust it to your actual rate after adding to the catalog.',
       },
       {
         title: 'Add items to your catalog',
@@ -1357,11 +1357,11 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Generate a budget plan',
-        content: 'Switch to Planner mode and describe your event — include the venue, attendee count, and what you need (presentations, live music, branding, simultaneous interpretation, etc.). Click "Generate" and the AI produces a full budget plan with market-rate pricing.',
+        content: 'Switch to Planner mode and describe your event: include the venue, attendee count, and what you need (presentations, live music, branding, simultaneous interpretation, etc.). Click "Generate" and the AI produces a full budget plan with market-rate pricing.',
       },
       {
         title: 'Review the budget overview',
-        content: 'The top section shows your total estimated budget as a range — for example €12,500 — €18,200. The low end reflects a lean, standard-grade setup; the high end reflects premium equipment and full-service crew. Your actual vendor quotes will typically land within this range.',
+        content: 'The top section shows your total estimated budget as a range, for example €12,500 - €18,200. The low end reflects a lean, standard-grade setup; the high end reflects premium equipment and full-service crew. Your actual vendor quotes will typically land within this range.',
         tip: 'Use the budget range when setting client expectations before going to market. If a client\'s budget is below the low end, discuss scope reduction before requesting quotes.',
       },
       {
@@ -1370,11 +1370,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Review the event timeline',
-        content: 'The Event Timeline section shows a suggested schedule — setup day(s), show day(s), and strike. It includes time estimates for each phase and key technical milestones. Share this with vendors when requesting quotes so they can factor in the correct number of labor days.',
+        content: 'The Event Timeline section shows a suggested schedule: setup day(s), show day(s), and strike. It includes time estimates for each phase and key technical milestones. Share this with vendors when requesting quotes so they can factor in the correct number of labor days.',
       },
       {
         title: 'Read pro tips and inclusions/exclusions',
-        content: 'The Pro Tips section gives practical advice specific to your event type — things to watch out for, questions to ask vendors, and common cost drivers. The Inclusions/Exclusions section clarifies what the budget estimate covers and what is not included (e.g., venue fees, content creation, customs duties for international events).',
+        content: 'The Pro Tips section gives practical advice specific to your event type: things to watch out for, questions to ask vendors, and common cost drivers. The Inclusions/Exclusions section clarifies what the budget estimate covers and what is not included (e.g., venue fees, content creation, customs duties for international events).',
       },
       {
         title: 'Tell the plan how long you have to build and clear',
@@ -1520,15 +1520,15 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Open a catalog item for editing',
         content: 'Go to Catalog from the sidebar and click on any item to open its detail panel, then click Edit. Below the default price field you\'ll see a "Multi-Currency Prices" section. This is where you can set prices in additional currencies beyond your company default.',
-        tip: 'Start with the currencies you quote most frequently — typically EUR, USD, and GBP for international AV companies.',
+        tip: 'Start with the currencies you quote most frequently, typically EUR, USD, and GBP for international AV companies.',
       },
       {
         title: 'Add a price for each currency',
-        content: 'Click "Add Currency Price" and select a currency from the dropdown (EUR, USD, GBP, PLN, AED, EGP, CHF). Enter the rental price in that currency. Repeat for each additional currency you want to set. Each currency price you enter is an exact rate — not a conversion. This lets you reflect local market rates and negotiated pricing for different regions.',
+        content: 'Click "Add Currency Price" and select a currency from the dropdown (EUR, USD, GBP, PLN, AED, EGP, CHF). Enter the rental price in that currency. Repeat for each additional currency you want to set. Each currency price you enter is an exact rate, not a conversion. This lets you reflect local market rates and negotiated pricing for different regions.',
       },
       {
         title: 'Understand how proposal generation picks the price',
-        content: 'When the AI generates a proposal in a specific currency, it looks for a matching catalog price in that same currency first. If you have set a USD price on an item and the proposal is in USD, that exact price is used. This ensures your proposals always reflect your real rates for each market — not floating exchange rates.',
+        content: 'When the AI generates a proposal in a specific currency, it looks for a matching catalog price in that same currency first. If you have set a USD price on an item and the proposal is in USD, that exact price is used. This ensures your proposals always reflect your real rates for each market, not floating exchange rates.',
         tip: 'Set realistic local market prices rather than converting your home currency. A PA system that rents for €500/day in Poland may have a different market rate at $600/day in the US.',
       },
       {
@@ -1537,7 +1537,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Keep prices current',
-        content: 'Multi-currency prices are static — they do not update automatically with exchange rate movements. Review your currency prices periodically (quarterly is a good cadence) and update any that have drifted significantly from current market rates. For items you sub-hire, align your catalog currency prices with your supplier\'s invoicing currency to protect your margins.',
+        content: 'Multi-currency prices are static; they do not update automatically with exchange rate movements. Review your currency prices periodically (quarterly is a good cadence) and update any that have drifted significantly from current market rates. For items you sub-hire, align your catalog currency prices with your supplier\'s invoicing currency to protect your margins.',
         tip: 'Add a calendar reminder every quarter to review your top 20 catalog items across all currencies. Five minutes of price maintenance prevents margin surprises on large proposals.',
       },
     ],
@@ -1562,7 +1562,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Enable approval in Settings',
         content: 'Go to Settings from the sidebar and open the "Proposals" tab. Toggle on "Require approval before sending". Once enabled, any proposal created by a Sales role member must be approved by an Admin or Owner before it can be sent to a client. Owners and Admins can send proposals directly without going through the approval flow.',
-        tip: 'Enable approval when you have a sales team creating proposals — it gives managers a quality gate before anything reaches clients.',
+        tip: 'Enable approval when you have a sales team creating proposals; it gives managers a quality gate before anything reaches clients.',
       },
       {
         title: 'Submit a proposal for approval',
@@ -1570,27 +1570,27 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Manager reviews the proposal',
-        content: 'Managers (Admins and Owners) see a notification in the app and an email alert when a proposal enters their approval queue. They open the proposal in full read-only view — all line items, pricing, terms, inclusions, exclusions, and totals are visible. The manager can also download the PDF preview to see exactly what the client would receive.',
-        tip: 'Review the proposal total, payment terms, and T&C carefully — these are the three areas that most often need adjustment before a proposal should go to a client.',
+        content: 'Managers (Admins and Owners) see a notification in the app and an email alert when a proposal enters their approval queue. They open the proposal in full read-only view: all line items, pricing, terms, inclusions, exclusions, and totals are visible. The manager can also download the PDF preview to see exactly what the client would receive.',
+        tip: 'Review the proposal total, payment terms, and T&C carefully: these are the three areas that most often need adjustment before a proposal should go to a client.',
       },
       {
         title: 'Leave internal comments',
-        content: 'In the approval panel on the right side of the proposal, managers can leave internal comments visible only to the team — not to the client. Use comments to explain what needs changing: "Reduce the discount to 10% max" or "Add the outdoor generator exclusion to the terms". The submitter sees these comments immediately and can unlock the proposal to make edits.',
+        content: 'In the approval panel on the right side of the proposal, managers can leave internal comments visible only to the team, not to the client. Use comments to explain what needs changing: "Reduce the discount to 10% max" or "Add the outdoor generator exclusion to the terms". The submitter sees these comments immediately and can unlock the proposal to make edits.',
       },
       {
         title: 'Approve or reject',
-        content: 'After reviewing, the manager clicks "Approve" or "Reject". Approving unlocks the Send button for the submitter — they receive a notification that the proposal is cleared to go. Rejecting sends the proposal back to Draft status with the manager\'s comments visible, so the submitter knows exactly what to fix before resubmitting.',
+        content: 'After reviewing, the manager clicks "Approve" or "Reject". Approving unlocks the Send button for the submitter; they receive a notification that the proposal is cleared to go. Rejecting sends the proposal back to Draft status with the manager\'s comments visible, so the submitter knows exactly what to fix before resubmitting.',
       },
       {
         title: 'Approval statuses at a glance',
         content: 'Proposals in the approval workflow show one of four statuses on the proposals list: Draft (not yet submitted), Pending Approval (waiting for manager review), Approved (cleared to send), or Rejected (sent back for revision). Filter the proposals list by status to see your full approval queue at once. Approved proposals that have been sent then follow the normal Sent → Viewed → Won/Lost flow.',
-        tip: 'Set a team norm for approval turnaround time — 4 business hours is a common target. Slow approvals can delay time-sensitive event quotes.',
+        tip: 'Set a team norm for approval turnaround time; 4 business hours is a common target. Slow approvals can delay time-sensitive event quotes.',
       },
     ],
   },
   {
     slug: 'price-sync',
-    title: 'Price Sync — Matching Catalog & Proposal Prices',
+    title: 'Price Sync: Matching Catalog & Proposal Prices',
     description: 'Automatically detect and fix price mismatches between your equipment catalog and active proposals.',
     duration: '3 min',
     difficulty: 'intermediate',
@@ -1606,9 +1606,9 @@ export const TUTORIALS_EN: Tutorial[] = [
     ],
     steps: [
       {
-        title: 'Open a proposal — Price Sync banner appears',
+        title: 'Open a proposal: Price Sync banner appears',
         content: 'Open any proposal in the editor. If one or more line item prices differ from your equipment catalog, a blue "Price Sync" banner appears above the line items table. The banner shows how many items are out of sync at a glance.',
-        tip: 'Price Sync is especially useful right after AI generation — the AI matches catalog items but may occasionally use slightly different prices.',
+        tip: 'Price Sync is especially useful right after AI generation: the AI matches catalog items but may occasionally use slightly different prices.',
       },
       {
         title: 'Review mismatches',
@@ -1616,8 +1616,8 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Choose an action per item',
-        content: 'For each mismatched item, choose one of two actions: "Use catalog price" updates the proposal line item to match your catalog — use this when the catalog is correct. "Update catalog" sets the proposal price as the new standard in your catalog — use this when you have intentionally changed the price for this job and want it to become your default going forward.',
-        tip: 'Use "Update catalog" sparingly — it changes the price for all future proposals. Use it only when you have a deliberate new rate, not for one-off discounts.',
+        content: 'For each mismatched item, choose one of two actions: "Use catalog price" updates the proposal line item to match your catalog; use this when the catalog is correct. "Update catalog" sets the proposal price as the new standard in your catalog; use this when you have intentionally changed the price for this job and want it to become your default going forward.',
+        tip: 'Use "Update catalog" sparingly; it changes the price for all future proposals. Use it only when you have a deliberate new rate, not for one-off discounts.',
       },
       {
         title: 'Bulk match all items',
@@ -1650,7 +1650,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Create a new production budget',
         content: 'In the sidebar, Budgets sits under Planning. Click "New Budget" and describe your event in natural language. Include: event type (conference, gala, festival, etc.), venue name and type, expected attendee count, date and duration, and what you need (presentations, live music, streaming, simultaneous interpretation, branding). Then click "Generate Production Budget". The more detail you provide, the more accurate the AI-generated plan.',
-        tip: 'You can paste an RFP or event brief directly into the description — the AI extracts the key requirements automatically.',
+        tip: 'You can paste an RFP or event brief directly into the description; the AI extracts the key requirements automatically.',
       },
       {
         title: 'Choose a template',
@@ -1660,19 +1660,19 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Review the AV & Technical card',
         content: 'After generation, the first section shows an "AV & Technical" card that groups Audio, Video, Lighting, and Staging together. This card displays the total item count for all AV categories, the budget range (low-high), and a subtotal. Click the card to expand and see individual line items with descriptions, quantities, and per-item budget ranges. This unified view makes it easy to understand your full technical production cost at a glance.',
-        tip: 'The budget range reflects market variation — the low end is for standard-grade equipment with local vendors, the high end for premium solutions with crew redundancy.',
+        tip: 'The budget range reflects market variation: the low end is for standard-grade equipment with local vendors, the high end for premium solutions with crew redundancy.',
       },
       {
         title: 'Check crew recommendations and timeline',
         content: 'Scroll down to review the Crew Recommendations section (roles, headcount per role, daily rates) and the Event Timeline (suggested setup days, show days, strike, and technical milestones). Use these to inform your vendor quote requests and to set realistic expectations with your client about labor and scheduling. Save or export the entire plan as a PDF to share with stakeholders.',
-        tip: 'Share the budget range with your client early to align on spend before going to market — this prevents sticker shock when vendor quotes arrive.',
+        tip: 'Share the budget range with your client early to align on spend before going to market; this prevents sticker shock when vendor quotes arrive.',
       },
     ],
   },
   {
     slug: 'event-layout-designer',
     title: 'Event Layout Designer',
-    description: 'Design your event floor plan visually — choose a venue template, place AV equipment shapes, and export a polished layout to PDF or PNG.',
+    description: 'Design your event floor plan visually: choose a venue template, place AV equipment shapes, and export a polished layout to PDF or PNG.',
     duration: '4 min',
     difficulty: 'intermediate',
     category: 'Proposals',
@@ -1688,12 +1688,12 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Open the Layout tab',
-        content: 'Open any proposal in the editor. In the tab bar at the top (Equipment | Terms & Details | Risk Plan | Layout), click "Layout". The Layout designer opens as a full-width canvas — blank if this is a new proposal, or showing a previously saved layout if you\'ve been here before.',
+        content: 'Open any proposal in the editor. In the tab bar at the top (Equipment | Terms & Details | Risk Plan | Layout), click "Layout". The Layout designer opens as a full-width canvas, blank if this is a new proposal, or showing a previously saved layout if you\'ve been here before.',
       },
       {
         title: 'Choose a venue template',
         content: 'In the left panel, click "Templates" and browse the available venue templates: Ballroom, Conference Room, Theatre, Outdoor Stage, Boardroom, and Exhibition Hall. Click a template to load it onto the canvas as a starting point. The template pre-draws the room boundaries, stage area, and standard seating rows so you don\'t have to start from scratch.',
-        tip: 'Templates are starting points, not fixed layouts — every element can be moved, resized, or deleted after loading.',
+        tip: 'Templates are starting points, not fixed layouts; every element can be moved, resized, or deleted after loading.',
       },
       {
         title: 'Add AV equipment shapes',
@@ -1701,12 +1701,12 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Save the layout',
-        content: 'Click "Save Layout" in the top-right of the designer. The layout is attached to this proposal and visible to your client on the share page below the equipment table. Saving does not affect your equipment line items — it is a visual companion to the proposal, not a separate document.',
+        content: 'Click "Save Layout" in the top-right of the designer. The layout is attached to this proposal and visible to your client on the share page below the equipment table. Saving does not affect your equipment line items; it is a visual companion to the proposal, not a separate document.',
       },
       {
         title: 'Export to PDF or PNG',
         content: 'Click the "Export" button and choose PDF (for print-quality output suitable for including in a proposal pack) or PNG (for embedding in emails, presentations, or WhatsApp). The exported file includes your company logo in the corner, the event name, and a legend identifying each AV shape. PDF exports are A3 landscape by default for maximum detail.',
-        tip: 'Include the layout PDF with your proposal PDF when quoting large or complex events — clients appreciate seeing exactly where each piece of gear will be placed.',
+        tip: 'Include the layout PDF with your proposal PDF when quoting large or complex events; clients appreciate seeing exactly where each piece of gear will be placed.',
       },
     ],
   },
@@ -1728,7 +1728,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Go to Account settings',
-        content: 'Click "Account" in the sidebar (or click your profile avatar in the bottom-left and select "Account Settings"). Scroll down to the "Security" section. You\'ll see a "Two-Factor Authentication" card showing the current status — Disabled by default.',
+        content: 'Click "Account" in the sidebar (or click your profile avatar in the bottom-left and select "Account Settings"). Scroll down to the "Security" section. You\'ll see a "Two-Factor Authentication" card showing the current status, Disabled by default.',
       },
       {
         title: 'Click Enable 2FA',
@@ -1736,8 +1736,8 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Enter the 6-digit code',
-        content: 'Your authenticator app will show a 6-digit time-based code that refreshes every 30 seconds. Enter the current code in the confirmation field in CueQuote and click "Verify & Enable". Once verified, 2FA is active immediately — every future login will require your password plus a code from your authenticator app.',
-        tip: 'Enter the code promptly — TOTP codes expire after 30 seconds. If the code is rejected, wait for the next one to appear in your app and try again.',
+        content: 'Your authenticator app will show a 6-digit time-based code that refreshes every 30 seconds. Enter the current code in the confirmation field in CueQuote and click "Verify & Enable". Once verified, 2FA is active immediately; every future login will require your password plus a code from your authenticator app.',
+        tip: 'Enter the code promptly; TOTP codes expire after 30 seconds. If the code is rejected, wait for the next one to appear in your app and try again.',
       },
       {
         title: 'Save your backup codes',
@@ -1764,21 +1764,21 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Click Attachments on a new proposal',
-        content: 'Start a new proposal and go to the "Attachments" section below the event description field. Click "Upload File" or drag and drop a file onto the upload zone. Supported formats are PDF, JPG, PNG, and TIFF. You can attach up to 5 files per proposal — each file can be up to 10 MB.',
+        content: 'Start a new proposal and go to the "Attachments" section below the event description field. Click "Upload File" or drag and drop a file onto the upload zone. Supported formats are PDF, JPG, PNG, and TIFF. You can attach up to 5 files per proposal; each file can be up to 10 MB.',
       },
       {
         title: 'Upload a scanned PDF or image',
-        content: 'Select your scanned technical rider, equipment list, venue floor plan, or event brief. Files that are already machine-readable PDFs (exported from Word, Excel, or a design tool) are processed instantly. Scanned documents and images are automatically sent to the OCR engine, which detects and extracts all text from the file. A processing spinner appears while OCR runs — this usually takes 5-15 seconds per page.',
+        content: 'Select your scanned technical rider, equipment list, venue floor plan, or event brief. Files that are already machine-readable PDFs (exported from Word, Excel, or a design tool) are processed instantly. Scanned documents and images are automatically sent to the OCR engine, which detects and extracts all text from the file. A processing spinner appears while OCR runs; this usually takes 5-15 seconds per page.',
       },
       {
         title: 'Verify the extracted text',
-        content: 'Once OCR completes, click the attachment chip to expand the extracted text preview. Review the output to check that key details — equipment names, quantities, technical specifications — were captured correctly. If a scan is low resolution or skewed, some words may be misread. You can edit the extracted text directly in the preview field before generating the proposal.',
+        content: 'Once OCR completes, click the attachment chip to expand the extracted text preview. Review the output to check that key details (equipment names, quantities, technical specifications) were captured correctly. If a scan is low resolution or skewed, some words may be misread. You can edit the extracted text directly in the preview field before generating the proposal.',
         tip: 'For best OCR accuracy, use scans at 300 DPI or higher. Avoid files where text overlaps graphics or uses very small fonts.',
       },
       {
         title: 'Generate the proposal with extracted content',
-        content: 'Click "Generate Proposal". The AI receives both your written description and the full extracted text from all attachments as combined context. It merges both sources intelligently — picking up specific model numbers, quantities, and technical requirements from the rider even if you only wrote a brief summary in the description field.',
-        tip: 'OCR supports English and Arabic text. Mixed-language documents (e.g., an Arabic rider with English equipment model names) are handled correctly — the AI reads both languages in the same document.',
+        content: 'Click "Generate Proposal". The AI receives both your written description and the full extracted text from all attachments as combined context. It merges both sources intelligently, picking up specific model numbers, quantities, and technical requirements from the rider even if you only wrote a brief summary in the description field.',
+        tip: 'OCR supports English and Arabic text. Mixed-language documents (e.g., an Arabic rider with English equipment model names) are handled correctly; the AI reads both languages in the same document.',
       },
     ],
   },
@@ -1804,7 +1804,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'You receive an instant toast notification',
-        content: 'A toast notification appears in the bottom-right corner of your screen, showing the client\'s name, a preview of their comment (first ~50 characters), and the proposal title. The notification is color-coded by priority — revision requests appear in amber, general comments in blue. The toast auto-dismisses after 5 seconds, but you can click it to jump directly to the proposal.',
+        content: 'A toast notification appears in the bottom-right corner of your screen, showing the client\'s name, a preview of their comment (first ~50 characters), and the proposal title. The notification is color-coded by priority; revision requests appear in amber, general comments in blue. The toast auto-dismisses after 5 seconds, but you can click it to jump directly to the proposal.',
         tip: 'Keep the CueQuote app active in your browser to see toast notifications. If the app is not open, you\'ll still be notified via email and the bell icon.',
       },
       {
@@ -1821,7 +1821,7 @@ export const TUTORIALS_EN: Tutorial[] = [
   {
     slug: 'website-quote-form',
     title: 'Put a quote form on your website',
-    description: 'Let visitors describe their event on your own site and get an instant budget range — while you get the lead and a costed draft proposal.',
+    description: 'Let visitors describe their event on your own site and get an instant budget range, while you get the lead and a costed draft proposal.',
     duration: '4 min',
     difficulty: 'beginner',
     category: 'Setup',
@@ -1835,12 +1835,12 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Create the form in Settings',
-        content: 'Open Settings and find "Website quote form". Click "Set up the form", give it a name like "Main website", and list the domains it will run on. Enter both yourcompany.com and www.yourcompany.com if your site answers on both — the form only works on the domains you list, so a missing www is the most common reason it appears to do nothing.',
+        content: 'Open Settings and find "Website quote form". Click "Set up the form", give it a name like "Main website", and list the domains it will run on. Enter both yourcompany.com and www.yourcompany.com if your site answers on both; the form only works on the domains you list, so a missing www is the most common reason it appears to do nothing.',
         tip: 'The widget is available on the Pro plan and above.',
       },
       {
         title: 'Copy the script tag',
-        content: 'CueQuote shows a finished script tag with your key and brand colour already filled in. Copy it — there is nothing to edit.',
+        content: 'CueQuote shows a finished script tag with your key and brand colour already filled in. Copy it; there is nothing to edit.',
         tip: 'The key starts with cq_pub_ and is meant to be public. Never paste a cq_live_ API key onto a website; it is a secret.',
       },
       {
@@ -1851,7 +1851,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Try it as a visitor would',
         content: 'Load the page, describe a real event, add a guest count and your own name and email, and submit. You should get a total budget range with a breakdown by category within a minute.',
-        tip: 'If you see "This key is not enabled for…", the domain you are testing on is not on the key list — add it in Settings.',
+        tip: 'If you see "This key is not enabled for…", the domain you are testing on is not on the key list; add it in Settings.',
       },
       {
         title: 'Handle the lead',
@@ -1863,7 +1863,7 @@ export const TUTORIALS_EN: Tutorial[] = [
   {
     slug: 'webhooks',
     title: 'Send proposal events to your CRM',
-    description: 'Get an instant signed callback when a client views, accepts or rejects a proposal — so your own systems stay in step without anyone re-typing anything.',
+    description: 'Get an instant signed callback when a client views, accepts or rejects a proposal, so your own systems stay in step without anyone re-typing anything.',
     duration: '5 min',
     difficulty: 'advanced',
     category: 'Setup',
@@ -1877,35 +1877,35 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Add your endpoint',
-        content: 'Open Settings and find "Webhooks". Click "Add endpoint" and paste the https URL that should receive the events. Tick the events you care about — most people start with proposal.accepted, because that is the one worth telling a CRM about.',
+        content: 'Open Settings and find "Webhooks". Click "Add endpoint" and paste the https URL that should receive the events. Tick the events you care about; most people start with proposal.accepted, because that is the one worth telling a CRM about.',
         tip: 'Webhooks are available on the Business plan. The URL must be https; plain http is refused.',
       },
       {
         title: 'Copy the signing secret',
-        content: 'As soon as the endpoint is created you are shown a secret starting whsec_. Copy it into your environment variables now — it is shown exactly once, and there is no way to display it again.',
+        content: 'As soon as the endpoint is created you are shown a secret starting whsec_. Copy it into your environment variables now; it is shown exactly once, and there is no way to display it again.',
         tip: 'Lost it? Delete the endpoint and add it back. You will get a fresh secret.',
       },
       {
         title: 'Verify the signature',
         content: 'Every request carries an X-CueQuote-Signature header holding a timestamp and an HMAC-SHA256 of that timestamp plus the raw body, keyed with your secret. Recompute it and compare before trusting anything. Without this check, anyone who learns your URL can post fake proposals at you.',
-        tip: 'Hash the raw body bytes. Parsing the JSON and re-serialising it changes the bytes, and the signature will never match — this is the single most common mistake.',
+        tip: 'Hash the raw body bytes. Parsing the JSON and re-serialising it changes the bytes, and the signature will never match; this is the single most common mistake.',
       },
       {
         title: 'Answer quickly',
         content: 'Return any 2xx status as soon as you have accepted the payload, then do the slow work afterwards. We give up after 10 seconds, and a timeout is recorded as a failure.',
-        tip: 'Treat your handler as idempotent — key off the proposal id and event rather than assuming each event arrives exactly once.',
+        tip: 'Treat your handler as idempotent; key off the proposal id and event rather than assuming each event arrives exactly once.',
       },
       {
         title: 'Watch for failures',
         content: 'Back in Settings, each endpoint shows how many deliveries it received in the last 7 days and how many failed. A red "Failing" badge means your endpoint returned an error or timed out.',
-        tip: 'Worth glancing at occasionally: when a CRM integration quietly breaks, nothing else tells you — proposals simply stop arriving.',
+        tip: 'Worth glancing at occasionally: when a CRM integration quietly breaks, nothing else tells you; proposals simply stop arriving.',
       },
     ],
   },
   {
     slug: 'getting-supplier-quotes',
     title: 'Getting Quotes From Suppliers',
-    description: 'Ask several subcontractors what they charge, compare the answers side by side, and award one — without any of them seeing your prices or your client.',
+    description: 'Ask several subcontractors what they charge, compare the answers side by side, and award one, without any of them seeing your prices or your client.',
     duration: '5 min',
     difficulty: 'intermediate',
     category: 'Setup',
@@ -1925,11 +1925,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Pick more than one supplier',
-        content: 'The supplier list is multi-select on purpose. Asking one at a time is how you end up with a single quote and nothing to compare it against — tick every dry-hire house or trade you want a price from, and they each get their own link.',
+        content: 'The supplier list is multi-select on purpose. Asking one at a time is how you end up with a single quote and nothing to compare it against; tick every dry-hire house or trade you want a price from, and they each get their own link.',
       },
       {
         title: 'Say when you need the price',
-        content: 'Set a “price needed by” date and add a covering note if the number depends on something — delivery included, crew not included, that sort of thing. The scope text is generated from the lines you picked and describes what they are supplying, not what the event is about.',
+        content: 'Set a “price needed by” date and add a covering note if the number depends on something: delivery included, crew not included, that sort of thing. The scope text is generated from the lines you picked and describes what they are supplying, not what the event is about.',
         tip: 'If the scope or your note names your client, CueQuote refuses to send and tells you which word to fix. An RFQ leaves the building exactly as a work order does.',
       },
       {
@@ -1939,11 +1939,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Read the comparison properly',
         content: 'Quotes come back in the same tab, cheapest first, with the gap to the next quote shown in money rather than left for you to work out. Lines a supplier said they cannot cover are flagged on their card.',
-        tip: 'A quote missing two of your six lines is not the cheapest quote — it is a different quote. That is why the flag is there rather than letting a smaller total speak for itself.',
+        tip: 'A quote missing two of your six lines is not the cheapest quote; it is a different quote. That is why the flag is there rather than letting a smaller total speak for itself.',
       },
       {
         title: 'Award one',
-        content: '“Award this quote” turns the winner into a work order at the price that supplier actually gave you, not at your own estimate. Their link stops working, and the work order behaves exactly like one you issued directly — same insurance check, same acceptance, same signature.',
+        content: '“Award this quote” turns the winner into a work order at the price that supplier actually gave you, not at your own estimate. Their link stops working, and the work order behaves exactly like one you issued directly: same insurance check, same acceptance, same signature.',
         tip: 'Free plans can keep 6 inquiries open at once, Starter 30, Pro and above unlimited. Withdrawing one frees the slot.',
       },
     ],
@@ -1966,7 +1966,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Look at what is missing',
-        content: 'Open a job\'s Suppliers tab and pick a supplier. Above the work orders you see what they hold and what is missing — dated against the day your crew is on site, not against today.',
+        content: 'Open a job\'s Suppliers tab and pick a supplier. Above the work orders you see what they hold and what is missing, dated against the day your crew is on site, not against today.',
         tip: 'Cover that is valid when you book and expires the week of the show is the failure this exists to catch. Checking against today would wave it straight through.',
       },
       {
@@ -1976,7 +1976,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'The supplier uploads',
-        content: 'They open the link with no account and no password, and upload each certificate with an issue and expiry date. The expiry is required — a certificate with no expiry cannot satisfy a check dated against your load-out, so accepting one would be an upload that changes nothing.',
+        content: 'They open the link with no account and no password, and upload each certificate with an issue and expiry date. The expiry is required; a certificate with no expiry cannot satisfy a check dated against your load-out, so accepting one would be an upload that changes nothing.',
       },
       {
         title: 'Verify before it counts',
@@ -1985,12 +1985,12 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Blocked? Ask instead of overriding',
-        content: 'If a work order is blocked, you now have three ways forward: override with a recorded reason, change supplier, or “Ask the supplier for it” — which sends the upload link without touching the draft order. Only the last one actually fixes the problem.',
+        content: 'If a work order is blocked, you now have three ways forward: override with a recorded reason, change supplier, or “Ask the supplier for it”, which sends the upload link without touching the draft order. Only the last one actually fixes the problem.',
       },
       {
         title: 'Expiry reminders',
-        content: 'On Pro and above you are told 30 days out, 7 days out and on the day — but only for suppliers you have actually worked with in the last year. A certificate expiring for someone you used once in 2024 is not news, and a reminder feature that cries wolf gets filtered to trash.',
-        tip: 'The vault itself — uploads, storage, verification and the send gate — is free on every plan. What the paid plans add is breadth and the automatic reminders.',
+        content: 'On Pro and above you are told 30 days out, 7 days out and on the day, but only for suppliers you have actually worked with in the last year. A certificate expiring for someone you used once in 2024 is not news, and a reminder feature that cries wolf gets filtered to trash.',
+        tip: 'The vault itself (uploads, storage, verification and the send gate) is free on every plan. What the paid plans add is breadth and the automatic reminders.',
       },
     ],
   },

@@ -10,7 +10,7 @@ import { getLocale } from "next-intl/server";
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const localePath = locale === "en" ? "" : `/${locale}`;
-  const title = "MCP Server — CueQuote";
+  const title = "MCP Server";
   const description =
     "Connect CueQuote to Claude, ChatGPT or any MCP client. Ask your assistant to quote an event and get a costed proposal from your own equipment catalogue.";
   return {
@@ -30,6 +30,7 @@ export async function generateMetadata(): Promise<Metadata> {
       url: `https://cuequote.com${localePath}/docs/mcp`,
       siteName: "CueQuote",
       type: "article",
+      images: [{ url: "https://cuequote.com/og-image.png", width: 1200, height: 630, alt: title }],
     },
   };
 }
@@ -95,7 +96,7 @@ export default async function McpDocsPage() {
           ask it in plain language:
         </p>
         <p style={{ ...P, padding: "14px 18px", background: "#f8fafc", borderLeft: "3px solid #10b981", borderRadius: 6, fontStyle: "italic" }}>
-          &ldquo;Quote the Warsaw conference — 300 people, keynote stage with LED, four breakout rooms,
+          &ldquo;Quote the Warsaw conference: 300 people, keynote stage with LED, four breakout rooms,
           14 October.&rdquo;
         </p>
         <p style={P}>
@@ -147,7 +148,7 @@ Auth header: Authorization: Bearer cq_live_...`}</Code>
             </tr>
             <tr>
               <td style={{ ...TD, fontFamily: MONO }}>list_proposals</td>
-              <td style={TD}>Recent proposals with status and total, optionally filtered — so you can ask &ldquo;what have we quoted this week?&rdquo; or &ldquo;which proposals are still drafts?&rdquo;</td>
+              <td style={TD}>Recent proposals with status and total, optionally filtered, so you can ask &ldquo;what have we quoted this week?&rdquo; or &ldquo;which proposals are still drafts?&rdquo;</td>
             </tr>
             <tr>
               <td style={{ ...TD, fontFamily: MONO }}>get_proposal</td>
@@ -175,7 +176,7 @@ Auth header: Authorization: Bearer cq_live_...`}</Code>
         <p style={P}>
           The quality of the quote follows the quality of the description, exactly as it does in the app.
           Attendee count and duration drive equipment quantities; the venue affects regional pricing.
-          &ldquo;Conference for 300&rdquo; produces a generic answer — &ldquo;300-person conference,
+          &ldquo;Conference for 300&rdquo; produces a generic answer; &ldquo;300-person conference,
           keynote stage with a 6m LED wall, four breakout rooms with projection, roving mics for Q&amp;A,
           recorded livestream&rdquo; produces something you can send.
         </p>

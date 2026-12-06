@@ -92,7 +92,7 @@ export default function RentmanAlternativePage() {
               Comparison
             </p>
             <h1 style={{ fontSize: "clamp(32px,5vw,50px)", lineHeight: 1.08, fontWeight: 800, letterSpacing: "-1.4px", margin: 0 }}>
-              A Rentman alternative — if what you need is quoting
+              A Rentman alternative, if what you need is quoting
             </h1>
             <p style={{ fontSize: 19, lineHeight: 1.6, color: "#a9bdd4", marginTop: 22 }}>
               Rentman is a good platform, and for a rental house with a warehouse it is hard to beat.
@@ -136,8 +136,8 @@ export default function RentmanAlternativePage() {
             <p style={{ fontSize: 17, lineHeight: 1.7, color: "#4b5563", marginTop: 14 }}>
               Rentman&apos;s pricing is modular. Every account pays a base platform fee of 39 euros a
               month, and the modules are charged per power user on top: Inventory at 14 to 19 euros,
-              Crew at 14 to 24 euros, and quoting and invoicing as a 9 euro add-on. Basic users —
-              technicians, warehouse staff, freelancers — are always free, which is a genuinely fair
+              Crew at 14 to 24 euros, and quoting and invoicing as a 9 euro add-on. Basic users
+              (technicians, warehouse staff, freelancers) are always free, which is a genuinely fair
               structure if most of your team never writes a document. Prices checked {PRICING_CHECKED}.
             </p>
             <p style={{ fontSize: 17, lineHeight: 1.7, color: "#4b5563", marginTop: 14 }}>
@@ -164,7 +164,7 @@ export default function RentmanAlternativePage() {
             <p style={{ fontSize: 17, lineHeight: 1.7, color: "#4b5563", marginTop: 14 }}>
               CueQuote does one half of the job. You describe the event in plain language, or attach
               the client&apos;s brief, and it comes back with a costed proposal built from your own
-              catalogue — which you then edit, send, and have accepted online.
+              catalogue, which you then edit, send, and have accepted online.
             </p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(300px,1fr))", gap: 22, marginTop: 30 }}>
               <div style={{ background: "#fff", border: "1px solid #e5e7eb", borderRadius: 14, padding: 24 }}>

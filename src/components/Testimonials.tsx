@@ -22,7 +22,7 @@ const FALLBACK: Testimonial[] = [
   { id: 'f1', quote: 'We used to spend 3 hours on every proposal. Now it takes 15 minutes and looks more professional than anything we created manually.', rating: 5, role: 'Production Manager', company_name: null, show_name: false, show_company: false },
   { id: 'f2', quote: 'The AI understands exactly what equipment a corporate conference needs. It even suggested items we would have forgotten.', rating: 5, role: 'AV Technician', company_name: null, show_name: false, show_company: false },
   { id: 'f3', quote: 'Our clients love the branded PDFs. The proposals look like they came from a design agency, not a small AV company.', rating: 5, role: 'Business Owner', company_name: null, show_name: false, show_company: false },
-  { id: 'f4', quote: 'Tracking who viewed our proposals and when they opened the PDF — that alone justified the subscription.', rating: 5, role: 'Sales Director', company_name: null, show_name: false, show_company: false },
+  { id: 'f4', quote: 'Tracking who viewed our proposals and when they opened the PDF, that alone justified the subscription.', rating: 5, role: 'Sales Director', company_name: null, show_name: false, show_company: false },
   { id: 'f5', quote: 'We switched from spreadsheets to CueQuote. The time saved on quoting lets us focus on actually running events.', rating: 5, role: 'Event Producer', company_name: null, show_name: false, show_company: false },
   { id: 'f6', quote: 'The market-rate budgets feature is perfect for planners. My clients get realistic estimates before we even talk to vendors.', rating: 5, role: 'Event Planner', company_name: null, show_name: false, show_company: false },
 ]
@@ -205,7 +205,7 @@ export function Testimonials({ title, subtitle }: { title: string; subtitle: str
               <button
                 key={i}
                 onClick={() => scrollTo(i)}
-                aria-label={`${title} — ${i + 1}`}
+                aria-label={`${title} - ${i + 1}`}
                 aria-current={active === i}
                 style={{
                   width: 24, height: 24, padding: 0, display: 'flex', alignItems: 'center',

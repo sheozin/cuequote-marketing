@@ -12,7 +12,7 @@ import { getLocale } from "next-intl/server";
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const localePath = locale === "en" ? "" : `/${locale}`;
-  const title = "API Reference — CueQuote";
+  const title = "API Reference";
   const description =
     "Generate costed AV proposals from your own systems. REST API reference: authentication, endpoints, errors and rate limits.";
   return {
@@ -32,6 +32,7 @@ export async function generateMetadata(): Promise<Metadata> {
       url: `https://cuequote.com${localePath}/docs/api`,
       siteName: "CueQuote",
       type: "article",
+      images: [{ url: "https://cuequote.com/og-image.png", width: 1200, height: 630, alt: title }],
     },
   };
 }
@@ -114,7 +115,7 @@ export default async function ApiDocsPage() {
         </h1>
         <p style={{ ...P, fontSize: 17 }}>
           Describe an event in plain language and get back a costed proposal, priced from your own
-          equipment catalogue — the same engine the app uses. Available on the Business plan.
+          equipment catalogue, the same engine the app uses. Available on the Business plan.
         </p>
 
         <H2 id="authentication">Authentication</H2>
@@ -157,7 +158,7 @@ export default async function ApiDocsPage() {
     }
   }'`}</Code>
 
-        <p style={{ ...P, fontWeight: 700, color: "#08172E" }}>Response — 201 Created</p>
+        <p style={{ ...P, fontWeight: 700, color: "#08172E" }}>Response: 201 Created</p>
         <Code>{`{
   "id": "4b888edb-d71a-4aa1-87fb-26ba1d3fc103",
   "status": "draft",
@@ -224,7 +225,7 @@ export default async function ApiDocsPage() {
         <p style={P}>
           Newest first, without line items. Pass{" "}
           <span style={{ fontFamily: MONO }}>since</span> to fetch only what has appeared since your
-          last check — the usual way to drive an integration without re-reading everything.
+          last check, the usual way to drive an integration without re-reading everything.
         </p>
         <Code>{`curl "https://api.cuequote.com/v1/proposals?since=2026-08-01T00:00:00Z&status=accepted&limit=50" \\
   -H "Authorization: Bearer $CUEQUOTE_API_KEY"`}</Code>
@@ -241,7 +242,7 @@ export default async function ApiDocsPage() {
         <p style={P}>
           For anything time-sensitive, prefer{" "}
           <Link href="/docs/webhooks" style={{ color: "#10b981", fontWeight: 600 }}>webhooks</Link> over
-          polling — you hear about an acceptance in about a second instead of whenever you next look.
+          polling: you hear about an acceptance in about a second instead of whenever you next look.
         </p>
 
         <H2 id="inventory-availability">Equipment availability</H2>
@@ -309,7 +310,7 @@ export default async function ApiDocsPage() {
           <span style={{ fontFamily: MONO, fontSize: 14 }}>/v1/me</span>
         </p>
         <p style={P}>
-          Returns the account a key belongs to. Cheap and instant — use it to verify a key works
+          Returns the account a key belongs to. Cheap and instant. Use it to verify a key works
           rather than generating a proposal, which takes about a minute and counts against your
           allowance.
         </p>
@@ -330,7 +331,7 @@ export default async function ApiDocsPage() {
           <span style={{ fontFamily: MONO, fontSize: 14 }}>/v1/webhooks/{"{id}"}</span>
         </p>
         <p style={P}>
-          The same endpoints you can add in Settings, managed programmatically — which is what
+          The same endpoints you can add in Settings, managed programmatically, which is what
           platforms like Zapier need in order to subscribe on your behalf.
         </p>
         <Code>{`curl -X POST https://api.cuequote.com/v1/webhooks \\
@@ -343,7 +344,7 @@ export default async function ApiDocsPage() {
 
 # -> { "id": "...", "url": "...", "events": [...], "signing_secret": "whsec_..." }`}</Code>
         <p style={P}>
-          The signing secret is returned once, at creation. Keep it — it is what lets you verify a
+          The signing secret is returned once, at creation. Keep it. It is what lets you verify a
           delivery came from us. Omit <span style={{ fontFamily: MONO }}>events</span> to subscribe to
           all four. Endpoints must be https and publicly addressable. See the{" "}
           <Link href="/docs/webhooks" style={{ color: "#10b981", fontWeight: 600 }}>webhook guide</Link>{" "}
@@ -371,7 +372,7 @@ export default async function ApiDocsPage() {
             <tr><td style={TD}>403</td><td style={{ ...TD, fontFamily: MONO }}>plan_required</td><td style={TD}>API access is on the Business plan.</td></tr>
             <tr><td style={TD}>403</td><td style={{ ...TD, fontFamily: MONO }}>subscription_inactive</td><td style={TD}>Payment is past due or cancelled.</td></tr>
             <tr><td style={TD}>404</td><td style={{ ...TD, fontFamily: MONO }}>not_found</td><td style={TD}>No such proposal or client on this account.</td></tr>
-            <tr><td style={TD}>422</td><td style={{ ...TD, fontFamily: MONO }}>empty_catalog</td><td style={TD}>Add equipment first — pricing comes from your own rates.</td></tr>
+            <tr><td style={TD}>422</td><td style={{ ...TD, fontFamily: MONO }}>empty_catalog</td><td style={TD}>Add equipment first: pricing comes from your own rates.</td></tr>
             <tr><td style={TD}>429</td><td style={{ ...TD, fontFamily: MONO }}>rate_limited</td><td style={TD}>More than 60 requests in an hour.</td></tr>
             <tr><td style={TD}>429</td><td style={{ ...TD, fontFamily: MONO }}>quota_exceeded</td><td style={TD}>Monthly proposal allowance used.</td></tr>
             <tr><td style={TD}>502</td><td style={{ ...TD, fontFamily: MONO }}>generation_failed</td><td style={TD}>The generator did not return a usable proposal. Retry.</td></tr>
@@ -385,7 +386,7 @@ export default async function ApiDocsPage() {
         </p>
         <p style={P}>
           <strong>Proposals count against your monthly plan allowance</strong>, the same as ones created in
-          the app — 120 a month on Business. The API is another door to the same engine, not a separate
+          the app: 120 a month on Business. The API is another door to the same engine, not a separate
           budget. Every response includes a <span style={{ fontFamily: MONO }}>quota</span> object so you can
           track it without a second call.
         </p>

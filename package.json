@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node scripts/check-blog-posts.mjs && node scripts/check-translations.cjs && node scripts/check-content.mjs && next build",
+    "build": "node scripts/check-blog-posts.mjs && node scripts/check-translations.cjs && node scripts/check-content.mjs && node scripts/check-tutorial-videos.cjs && next build && node scripts/check-pages.mjs",
     "start": "next start",
     "lint": "eslint",
     "check-translations": "node scripts/check-translations.cjs",

@@ -295,11 +295,11 @@ export default async function ForEventPlannersPage() {
               {t("showcaseTemplatesTitle", { defaultValue: "8 event types. AI handles the rest." })}
             </h2>
             <p style={{ fontSize: 16, color: "#6b7280", lineHeight: 1.7, marginBottom: 28 }}>
-              {t("showcaseTemplatesDesc", { defaultValue: "Choose your event type — conference, wedding, gala, product launch — and AI generates a complete production plan with equipment, crew, and budget ranges." })}
+              {t("showcaseTemplatesDesc", { defaultValue: "Choose your event type (conference, wedding, gala, product launch) and AI generates a complete production plan with equipment, crew, and budget ranges." })}
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {[
-                t("showcaseTemplatesBullet1", { defaultValue: "Market-rate budget ranges — know what's fair" }),
+                t("showcaseTemplatesBullet1", { defaultValue: "Market-rate budget ranges: know what's fair" }),
                 t("showcaseTemplatesBullet2", { defaultValue: "Crew recommendations with daily rates" }),
                 t("showcaseTemplatesBullet3", { defaultValue: "Export vendor briefs to send to AV companies" }),
               ].map(item => (
@@ -320,7 +320,7 @@ export default async function ForEventPlannersPage() {
               filter: "blur(40px)", pointerEvents: "none",
             }} />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/screenshots/planner-02-templates.png" alt="Event type templates — conference, wedding, product launch, gala" style={{
+            <img src="/screenshots/planner-02-templates.png" alt="Event type templates: conference, wedding, product launch, gala" style={{
               width: "100%", borderRadius: 16, position: "relative", zIndex: 1,
               boxShadow: "0 25px 60px rgba(0,0,0,0.12), 0 0 0 1px rgba(0,0,0,0.06)",
             }} />
@@ -361,7 +361,7 @@ export default async function ForEventPlannersPage() {
               {t("showcaseBudgetTitle", { defaultValue: "Know your budget before calling a vendor" })}
             </h2>
             <p style={{ fontSize: 16, color: "#6b7280", lineHeight: 1.7, marginBottom: 28 }}>
-              {t("showcaseBudgetDesc", { defaultValue: "AI generates detailed budget estimates with market-rate pricing. Compare quotes when they come back — and know if you're getting a fair deal." })}
+              {t("showcaseBudgetDesc", { defaultValue: "AI generates detailed budget estimates with market-rate pricing. Compare quotes when they come back, and know if you're getting a fair deal." })}
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {[

@@ -46,7 +46,8 @@ export async function generateMetadata({
   const localePath = locale === 'en' ? '' : `/${locale}`;
   const pagePath = `/blog/${slug}`;
   return {
-    title,
+    // The layout adds " | CueQuote"; leave it off when Google would cut the title.
+    title: title.length + 11 > 60 ? { absolute: title } : title,
     description,
     // Undefined for locales we still index, so no robots tag is emitted at all.
     robots: longTailRobots(locale, slug),

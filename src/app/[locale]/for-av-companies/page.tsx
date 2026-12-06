@@ -294,7 +294,7 @@ export default async function ForAvCompaniesPage() {
               {t("showcaseProposalTitle", { defaultValue: "From event brief to branded proposal in 2 minutes" })}
             </h2>
             <p style={{ fontSize: 16, color: "#6b7280", lineHeight: 1.7, marginBottom: 28 }}>
-              {t("showcaseProposalDesc", { defaultValue: "Describe the event, AI generates a complete equipment list from your catalog — with your prices, your terms, ready to send." })}
+              {t("showcaseProposalDesc", { defaultValue: "Describe the event, AI generates a complete equipment list from your catalog, with your prices, your terms, ready to send." })}
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {[
@@ -360,7 +360,7 @@ export default async function ForAvCompaniesPage() {
               {t("showcaseCatalogTitle", { defaultValue: "Your equipment. Your prices. Always accurate." })}
             </h2>
             <p style={{ fontSize: 16, color: "#6b7280", lineHeight: 1.7, marginBottom: 28 }}>
-              {t("showcaseCatalogDesc", { defaultValue: "Import your equipment list or build it in CueQuote. The AI pulls from your catalog for every proposal — exact prices, never estimates." })}
+              {t("showcaseCatalogDesc", { defaultValue: "Import your equipment list or build it in CueQuote. The AI pulls from your catalog for every proposal: exact prices, never estimates." })}
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {[

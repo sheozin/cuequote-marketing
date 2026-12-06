@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const localePath = locale === 'en' ? '' : `/${locale}`;
   const pagePath = '/blog';
-  const title = t("metaTitle", { defaultValue: "Event Production Blog — AV Tips & Industry Insights" });
+  const title = t("metaTitle", { defaultValue: "Event Production Blog: AV Tips & Industry Insights" });
   const description = t("metaDescription", { defaultValue: "Expert guides on AV pricing, event production budgets, proposal best practices, and AI tools for event professionals. Tips for AV companies and planners." });
   return {
     title,
@@ -36,7 +36,7 @@ export async function generateMetadata(): Promise<Metadata> {
       url: `https://cuequote.com${localePath}${pagePath}`,
       siteName: "CueQuote",
       type: "website",
-      images: [{ url: 'https://cuequote.com/og-image.png', width: 1200, height: 630, alt: 'CueQuote Blog — Event Production Tips & AV Insights' }],
+      images: [{ url: 'https://cuequote.com/og-image.png', width: 1200, height: 630, alt: 'CueQuote Blog: Event Production Tips & AV Insights' }],
     },
     twitter: {
       card: 'summary_large_image',

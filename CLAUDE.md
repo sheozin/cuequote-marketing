@@ -27,11 +27,11 @@ When adding new i18n keys:
 - Never date a post in a future month
 - All 5 languages before push
 - Add to sitemap (automatic via blog-posts.ts)
-- **The build refuses a new post without 1+ image and an approval** (`scripts/check-blog-posts.mjs`, runs in `npm run build`, so on Vercel too). Posts from the app's blog team are approved by the Content Editor automatically. For a post written in a session (release posts included), show Sherif the finished post with its images, and only after a yes run `--owner-approved`. Never add a slug to `baseline`, and never record an approval Sherif did not give.
+- **The build refuses a new post without 1+ image and an approval of its exact text** (`scripts/check-blog-posts.mjs`). The blog team's posts are approved by the Content Editor. A post written in a session (release posts included) goes to a branch first; then insert a request into `owner_approvals` with the preview link, and Sherif presses Approve in the Control Center. Steps: top of that script. Never add to a baseline and never press Approve for Sherif.
 
 ## Release docs and em-dashes (locked)
 
-`npm run build` also runs `check-translations` and `scripts/check-content.mjs`: no new em-dashes, and every feature release listed in `public/release-docs.json` must really be in the docs and tutorials. The app will not deploy a feature release (1.83.0) until it is listed there on the live site, so push this repo before the app.
+`npm run build` also runs `check-translations` and `scripts/check-content.mjs`: no em-dashes, images of 600 KB or less with descriptive names, tutorial videos that exist, page titles (60), descriptions (160) and sharing images (`scripts/check-pages.mjs`), and every feature release listed in `public/release-docs.json` must really be in the docs and tutorials. The app will not deploy a feature release (1.83.0) until it is listed there on the live site, so push this repo before the app.
 
 ## Changelog
 

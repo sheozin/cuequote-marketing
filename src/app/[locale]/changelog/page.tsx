@@ -10,7 +10,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const localePath = locale === 'en' ? '' : `/${locale}`;
   const pagePath = '/changelog';
-  const title = t("metaTitle", { defaultValue: "Changelog — What's New" });
+  const title = t("metaTitle", { defaultValue: "Changelog: What's New" });
   const description = t("metaDescription", { defaultValue: "See the latest updates and improvements to CueQuote." });
   return {
     title,

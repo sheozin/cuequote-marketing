@@ -19,17 +19,17 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Mit dem Kostenrechner beginnen (optional)',
-        content: 'Wenn Sie unsicher sind, was Ihre Veranstaltung kosten sollte, öffnen Sie zuerst den AV-Kostenrechner auf cuequote.com. Wählen Sie das Land der Veranstaltung, legen Sie Teilnehmerzahl und Tage fest und wählen Sie Video, Licht und Bühne. Passt die Schätzung, klicken Sie auf „Mit dieser Schätzung fortfahren“ — Ihre Konfiguration wird durch die Registrierung mitgenommen und Ihr erstes Angebot öffnet sich bereits ausgefüllt.',
+        content: 'Wenn Sie unsicher sind, was Ihre Veranstaltung kosten sollte, öffnen Sie zuerst den AV-Kostenrechner auf cuequote.com. Wählen Sie das Land der Veranstaltung, legen Sie Teilnehmerzahl und Tage fest und wählen Sie Video, Licht und Bühne. Passt die Schätzung, klicken Sie auf „Mit dieser Schätzung fortfahren“. Ihre Konfiguration wird durch die Registrierung mitgenommen und Ihr erstes Angebot öffnet sich bereits ausgefüllt.',
         tip: 'Technik und Personal werden je Markt getrennt kalkuliert, sodass die Schätzung den tatsächlichen Veranstaltungsort abbildet statt eines globalen Mittelwerts.',
       },
       {
         title: 'Bei CueQuote registrieren',
-        content: 'Rufen Sie app.cuequote.com auf und klicken Sie auf "Konto erstellen". Geben Sie Ihren vollständigen Namen, Ihre E-Mail-Adresse und ein Passwort (mindestens 8 Zeichen) ein. Sie erhalten eine Bestätigungs-E-Mail — klicken Sie auf den Link, um Ihr Konto zu verifizieren. Der Bestätigungsbildschirm leitet Sie nach der Verifizierung automatisch weiter.',
+        content: 'Rufen Sie app.cuequote.com auf und klicken Sie auf "Konto erstellen". Geben Sie Ihren vollständigen Namen, Ihre E-Mail-Adresse und ein Passwort (mindestens 8 Zeichen) ein. Sie erhalten eine Bestätigungs-E-Mail. Klicken Sie auf den Link, um Ihr Konto zu verifizieren. Der Bestätigungsbildschirm leitet Sie nach der Verifizierung automatisch weiter.',
         tip: 'Verwenden Sie Ihre geschäftliche E-Mail-Adresse, damit Kunden beim Versand von Angeboten einen professionellen Absender sehen.',
       },
       {
         title: 'Unternehmens-Onboarding abschließen',
-        content: 'Nach der Verifizierung Ihrer E-Mail-Adresse werden Sie durch ein dreistufiges Onboarding geführt: Unternehmensdaten (Name, Land, Adresse, USt-IdNr.), Branding (Wahl Ihrer Markenfarbe — diese färbt Ihr gesamtes PDF) und Währung (Ihre Standardwährung für Angebote). Füllen Sie so viel wie möglich aus — all diese Informationen erscheinen auf Ihren Angeboten.',
+        content: 'Nach der Verifizierung Ihrer E-Mail-Adresse werden Sie durch ein dreistufiges Onboarding geführt: Unternehmensdaten (Name, Land, Adresse, USt-IdNr.), Branding (Wahl Ihrer Markenfarbe, diese färbt Ihr gesamtes PDF) und Währung (Ihre Standardwährung für Angebote). Füllen Sie so viel wie möglich aus: all diese Informationen erscheinen auf Ihren Angeboten.',
       },
       {
         title: 'Firmenlogo hochladen',
@@ -43,7 +43,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Ihr erstes Angebot erstellen',
-        content: 'Klicken Sie in der Seitenleiste auf "Neues Angebot" oder auf die Schaltfläche im Dashboard. Beschreiben Sie Ihr Event in natürlicher Sprache — zum Beispiel: "Firmenkonferenz für 200 Teilnehmer mit PA-System, 6 Lavaliermikrofonen, 2 Handmikrofonen, LED-Wand 3x2m und einfacher Bühnenbeleuchtung." Fügen Sie Eventdatum, Veranstaltungsort und Teilnehmerzahl hinzu. Klicken Sie auf "Angebot generieren" und beobachten Sie, wie die KI Ihre Equipment-Liste in Echtzeit erstellt.',
+        content: 'Klicken Sie in der Seitenleiste auf "Neues Angebot" oder auf die Schaltfläche im Dashboard. Beschreiben Sie Ihr Event in natürlicher Sprache, zum Beispiel: "Firmenkonferenz für 200 Teilnehmer mit PA-System, 6 Lavaliermikrofonen, 2 Handmikrofonen, LED-Wand 3x2m und einfacher Bühnenbeleuchtung." Fügen Sie Eventdatum, Veranstaltungsort und Teilnehmerzahl hinzu. Klicken Sie auf "Angebot generieren" und beobachten Sie, wie die KI Ihre Equipment-Liste in Echtzeit erstellt.',
       },
       {
         title: 'Prüfen und anpassen',
@@ -51,7 +51,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'PDF herunterladen',
-        content: 'Klicken Sie auf das Download-Symbol in der Angebotskopfzeile, um ein professionelles PDF zu erstellen. Ihre Markenfarbe, Ihr Logo, Ihre Firmendetails und alle Positionen werden in einem hochwertigen, mehrseitigen Dokument formatiert — mit Deckblatt, Equipment-Tabellen, Summen, Zahlungsplan, Unterschriftenblock für die Annahme sowie AGB.',
+        content: 'Klicken Sie auf das Download-Symbol in der Angebotskopfzeile, um ein professionelles PDF zu erstellen. Ihre Markenfarbe, Ihr Logo, Ihre Firmendetails und alle Positionen werden in einem hochwertigen, mehrseitigen Dokument formatiert, mit Deckblatt, Equipment-Tabellen, Summen, Zahlungsplan, Unterschriftenblock für die Annahme sowie AGB.',
         tip: 'Testen Sie verschiedene PDF-Vorlagen (Modern, Bold, Classic, Minimal) in den Einstellungen, um die passende für Ihre Marke zu finden.',
       },
     ],
@@ -79,36 +79,36 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Eine detaillierte Eventbeschreibung verfassen',
-        content: 'Je mehr Details Sie angeben, desto besser das Ergebnis der KI. Nennen Sie: die Art des Events (Konferenz, Gala, Festival), spezifische Equipment-Anforderungen (z. B. "6 Sennheiser EW-D Lavaliermikrofone"), Raumgröße oder Layoutdetails sowie besondere Anforderungen (Streaming, Simultandolmetschen, Outdoor-Aufbau). Die KI folgt den Scoping-Regeln der AV-Branche — sie ergänzt automatisch Mischpulte, wenn Mikrofone angegeben sind, Videomischer für Multi-Source-Setups und Traversen für Overhead-Beleuchtung.',
+        content: 'Je mehr Details Sie angeben, desto besser das Ergebnis der KI. Nennen Sie: die Art des Events (Konferenz, Gala, Festival), spezifische Equipment-Anforderungen (z. B. "6 Sennheiser EW-D Lavaliermikrofone"), Raumgröße oder Layoutdetails sowie besondere Anforderungen (Streaming, Simultandolmetschen, Outdoor-Aufbau). Die KI folgt den Scoping-Regeln der AV-Branche: sie ergänzt automatisch Mischpulte, wenn Mikrofone angegeben sind, Videomischer für Multi-Source-Setups und Traversen für Overhead-Beleuchtung.',
         tip: 'Sie können das Briefing eines Kunden direkt in das Beschreibungsfeld einfügen. Die KI extrahiert daraus, was sie benötigt.',
       },
       {
         title: 'Eventdetails eingeben',
-        content: 'Unterhalb der Beschreibung legen Sie Eventdatum, Veranstaltungsort/Stadt, erwartete Teilnehmerzahl und Dauer in Tagen fest. Diese Angaben helfen der KI, klügere Entscheidungen zu treffen — mehrtägige Events werden beim Personal mit der Anzahl der Tage multipliziert, große Events (500+ Teilnehmer) erhalten zusätzliche Sicherheitsüberlegungen, und der Veranstaltungsort hilft bei der Bestimmung der Transportanforderungen.',
+        content: 'Unterhalb der Beschreibung legen Sie Eventdatum, Veranstaltungsort/Stadt, erwartete Teilnehmerzahl und Dauer in Tagen fest. Diese Angaben helfen der KI, klügere Entscheidungen zu treffen: mehrtägige Events werden beim Personal mit der Anzahl der Tage multipliziert, große Events (500+ Teilnehmer) erhalten zusätzliche Sicherheitsüberlegungen, und der Veranstaltungsort hilft bei der Bestimmung der Transportanforderungen.',
       },
       {
         title: 'Anforderungsdateien anhängen',
         content: 'Laden Sie technische Rider als PDF, Gerätelisten in Excel, Event-Briefs in Word oder Bilder von Raumplänen zusammen mit Ihrer Eventbeschreibung hoch. CueQuote extrahiert den Text und übergibt ihn der KI als zusätzlichen Kontext, was präzisere Angebote ermöglicht.',
-        tip: 'Kombinieren Sie eine kurze schriftliche Beschreibung mit einem angehängten Rider für beste Ergebnisse — die KI verbindet beide Quellen.',
+        tip: 'Kombinieren Sie eine kurze schriftliche Beschreibung mit einem angehängten Rider für beste Ergebnisse: die KI verbindet beide Quellen.',
       },
       {
         title: 'Kunden auswählen',
         content: 'Wählen Sie einen bestehenden Kunden aus oder überspringen Sie diesen Schritt. Wenn Sie einen Kunden auswählen, beeinflusst dessen Typ (Direct, Agency, Venue, Corporate) die von der KI generierten Zahlungsbedingungen. Agency-Kunden erhalten automatisch NET-30-Bedingungen, während Corporate-Kunden die Standard-Anzahlung von 50 % erhalten.',
-        tip: 'Wenn Sie Kunden zuerst anlegen, werden deren Daten automatisch ins PDF übernommen — Name, Ansprechpartner, E-Mail, Telefon.',
+        tip: 'Wenn Sie Kunden zuerst anlegen, werden deren Daten automatisch ins PDF übernommen: Name, Ansprechpartner, E-Mail, Telefon.',
       },
       {
         title: 'Währung auswählen',
-        content: 'Wählen Sie im Dropdown die Währung für dieses Angebot (EUR, USD, GBP, PLN, AED, EGP, CHF). Diese kann von Ihrer Unternehmensstandardwährung abweichen — nützlich bei internationalen Kunden.',
+        content: 'Wählen Sie im Dropdown die Währung für dieses Angebot (EUR, USD, GBP, PLN, AED, EGP, CHF). Diese kann von Ihrer Unternehmensstandardwährung abweichen, nützlich bei internationalen Kunden.',
       },
       {
         title: 'Bestätigen, bevor die KI startet',
         content: 'Bevor CueQuote Ihr Angebot generiert, erscheint ein Bestätigungsdialog: "Dies verbraucht 1 Ihrer X KI-Angebote in diesem Monat. Sie haben Y verbleibend in Ihrem <Plan>-Tarif." Jeder Tarif hat ein monatliches KI-Kontingent. Free: 3, Starter: 10, Pro: 40, Business: 120. Jede Generierung (einschließlich Wiederholungen) wird auf dieses Kontingent angerechnet, prüfen Sie daher Ihre Beschreibung vor der Bestätigung doppelt. Bei unbegrenzten Tarifen wird der Dialog übersprungen. Im Free-Tarif öffnet „Aus dem Katalog erstellen“ auch nach den 3 KI-Generierungen noch ein leeres Angebot, das Sie aus Ihrem Katalog füllen, solange Sie die 3 im Monat enthaltenen Angebote noch nicht erstellt haben. Lässt sich ein generiertes Angebot nicht speichern, hebt CueQuote es 24 Stunden lang in Ihrem Browser auf: Öffnen Sie erneut „Neues Angebot“, um es ohne weitere Generierung zu speichern.',
-        tip: '30 zusätzliche Sekunden für eine präzisere Beschreibung sparen meist einen ganzen Slot — die KI belohnt Genauigkeit, und eine verschwendete Generierung kostet Sie ein komplettes Angebot aus Ihrem Monatskontingent.',
+        tip: '30 zusätzliche Sekunden für eine präzisere Beschreibung sparen meist einen ganzen Slot: die KI belohnt Genauigkeit, und eine verschwendete Generierung kostet Sie ein komplettes Angebot aus Ihrem Monatskontingent.',
       },
       {
         title: 'Der KI bei der Generierung zusehen',
         content: 'Klicken Sie auf "Angebot generieren" und beobachten Sie, wie die KI Equipment-Positionen in Echtzeit streamt. Artikel erscheinen nach Kategorie geordnet mit Mengen, Einheiten und Preisen. Die KI verwendet Ihre Katalogartikel und -preise, wenn verfügbar, und schlägt marktübliche Preise für Artikel außerhalb Ihres Katalogs vor (mit geschätztem Preis gekennzeichnet). Eine laufende Gesamtsumme aktualisiert sich, während die Artikel eingehen.',
-        tip: 'Die KI verwendet Claude Haiku für einfache Events (unter 50 Teilnehmern, ein Tag) und Claude Sonnet für komplexe — so werden Kosten optimiert, ohne Qualität einzubüßen.',
+        tip: 'Die KI verwendet Claude Haiku für einfache Events (unter 50 Teilnehmern, ein Tag) und Claude Sonnet für komplexe, so werden Kosten optimiert, ohne Qualität einzubüßen.',
       },
       {
         title: 'Das generierte Angebot prüfen',
@@ -137,20 +137,20 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Zu den Einstellungen gehen',
-        content: 'Klicken Sie in der Seitenleiste auf "Einstellungen", um Ihre Unternehmenseinstellungen zu öffnen. Scrollen Sie zum Bereich "Angebots-Branding" — hier steuern Sie das Erscheinungsbild jedes PDFs.',
+        content: 'Klicken Sie in der Seitenleiste auf "Einstellungen", um Ihre Unternehmenseinstellungen zu öffnen. Scrollen Sie zum Bereich "Angebots-Branding": hier steuern Sie das Erscheinungsbild jedes PDFs.',
       },
       {
         title: 'Markenfarbe festlegen',
-        content: 'Klicken Sie auf die Farbauswahl oder geben Sie direkt einen Hex-Code ein. Ihre Markenfarbe prägt das gesamte PDF-Design — den Akzentstreifen oben, die Abschnittstitelbalken, Kategorie-Badges, die Hervorhebung des Gesamtbetrags, die Farben der Aufzählungspunkte und den Rand des Annahmekästchens. Wählen Sie eine Farbe, die Ihr Unternehmen repräsentiert.',
+        content: 'Klicken Sie auf die Farbauswahl oder geben Sie direkt einen Hex-Code ein. Ihre Markenfarbe prägt das gesamte PDF-Design: den Akzentstreifen oben, die Abschnittstitelbalken, Kategorie-Badges, die Hervorhebung des Gesamtbetrags, die Farben der Aufzählungspunkte und den Rand des Annahmekästchens. Wählen Sie eine Farbe, die Ihr Unternehmen repräsentiert.',
         tip: 'Testen Sie mit einer mittelgesättigten Farbe. Sehr helle Farben sind möglicherweise nicht sichtbar, und sehr dunkle Farben können zu schwer wirken.',
       },
       {
         title: 'PDF-Vorlage auswählen',
-        content: 'Es werden vier Vorlagenkarten mit Mini-Vorschauen angezeigt. Modern: heller Hero-Bereich mit Karten und zebragestreiften Tabellen — klar und professionell. Bold: dunkler Hero-Bereich mit starker Betonung der Markenfarbe. Classic: traditioneller Briefkopf-Stil ohne Hero-Block — formal und zurückhaltend. Minimal: ultra-sauber mit dünnen Linien und maximalem Weißraum.',
+        content: 'Es werden vier Vorlagenkarten mit Mini-Vorschauen angezeigt. Modern: heller Hero-Bereich mit Karten und zebragestreiften Tabellen, klar und professionell. Bold: dunkler Hero-Bereich mit starker Betonung der Markenfarbe. Classic: traditioneller Briefkopf-Stil ohne Hero-Block, formal und zurückhaltend. Minimal: ultra-sauber mit dünnen Linien und maximalem Weißraum.',
       },
       {
         title: 'Jede Vorlage verstehen',
-        content: 'Modern passt zu den meisten AV-Unternehmen — sie verbindet Professionalität mit visueller Wirkung. Bold ist ideal, wenn Ihre Markenfarbe markant ist und Sie Eindruck hinterlassen möchten. Classic eignet sich für Corporate-Kunden, die traditionelle Dokumentformate bevorzugen. Minimal funktioniert gut für High-End-Boutique-AV-Unternehmen.',
+        content: 'Modern passt zu den meisten AV-Unternehmen: sie verbindet Professionalität mit visueller Wirkung. Bold ist ideal, wenn Ihre Markenfarbe markant ist und Sie Eindruck hinterlassen möchten. Classic eignet sich für Corporate-Kunden, die traditionelle Dokumentformate bevorzugen. Minimal funktioniert gut für High-End-Boutique-AV-Unternehmen.',
       },
       {
         title: 'Speichern und in Vorschau ansehen',
@@ -192,11 +192,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Ersten Artikel hinzufügen',
         content: 'Klicken Sie auf "Artikel hinzufügen" (oder die "+"-Schaltfläche). Geben Sie den Artikelnamen ein (z. B. "Sennheiser EW-D Lavaliermikrofon"), wählen Sie eine Kategorie (Audio), die Standardeinheit (Stk., Tag, Set, qm, Meter, Event, Fahrt) und den Standardmietpreis. Dies ist der Preis, den die KI verwendet, wenn sie diesen Artikel in ein Angebot aufnimmt.',
-        tip: 'Verwenden Sie konkrete Modellbezeichnungen. "Sennheiser EW-D Lavalier" ist besser als "Funkmikrofon" — es zeigt Kunden, dass Sie hochwertiges Equipment haben.',
+        tip: 'Verwenden Sie konkrete Modellbezeichnungen. "Sennheiser EW-D Lavalier" ist besser als "Funkmikrofon": es zeigt Kunden, dass Sie hochwertiges Equipment haben.',
       },
       {
         title: 'Kategorien verstehen',
-        content: 'CueQuote hat 10 Equipment-Kategorien: Audio, Video, Licht, Simultandolmetschen, Streaming, Digital Signage, Bühne, Personal, Transport und Sonstiges. Die Kategorien bestimmen, wie Artikel in Angeboten und PDFs gruppiert werden. Die KI verwendet kategoriespezifische Scoping-Regeln — so ergänzt sie zum Beispiel automatisch ein Mischpult, wenn in der Kategorie Audio Mikrofone enthalten sind.',
+        content: 'CueQuote hat 10 Equipment-Kategorien: Audio, Video, Licht, Simultandolmetschen, Streaming, Digital Signage, Bühne, Personal, Transport und Sonstiges. Die Kategorien bestimmen, wie Artikel in Angeboten und PDFs gruppiert werden. Die KI verwendet kategoriespezifische Scoping-Regeln: so ergänzt sie zum Beispiel automatisch ein Mischpult, wenn in der Kategorie Audio Mikrofone enthalten sind.',
       },
       {
         title: 'Genaue Standardpreise festlegen',
@@ -204,7 +204,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Kosten und Margen verfolgen',
-        content: 'Für Equipment, das Sie von anderen Anbietern zumieten, hinterlegen Sie Ihren Einkaufspreis im Katalog. Der Angebotseditor zeigt ein internes Margenpanel mit Umsatz, Kosten, Gewinn und Marge % — für Kunden niemals sichtbar. Lassen Sie die Kosten leer für Ihr eigenes Equipment.',
+        content: 'Für Equipment, das Sie von anderen Anbietern zumieten, hinterlegen Sie Ihren Einkaufspreis im Katalog. Der Angebotseditor zeigt ein internes Margenpanel mit Umsatz, Kosten, Gewinn und Marge %, für Kunden niemals sichtbar. Lassen Sie die Kosten leer für Ihr eigenes Equipment.',
       },
       {
         title: 'Aus einer Tabellenkalkulation importieren',
@@ -216,7 +216,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Wie der Katalog die KI-Generierung speist',
-        content: 'Wenn Sie ein Angebot erstellen, erhält die KI Ihren gesamten aktiven Katalog als Kontext. Sie gleicht Equipment aus der Eventbeschreibung mit Ihren Katalogartikeln ab und verwendet Ihre exakten Bezeichnungen und Preise. Wenn das Event etwas erfordert, das nicht im Katalog steht, fügt die KI es mit dem Präfix [CUSTOM] und einem geschätzten Preis hinzu — den Preis können Sie dann manuell anpassen.',
+        content: 'Wenn Sie ein Angebot erstellen, erhält die KI Ihren gesamten aktiven Katalog als Kontext. Sie gleicht Equipment aus der Eventbeschreibung mit Ihren Katalogartikeln ab und verwendet Ihre exakten Bezeichnungen und Preise. Wenn das Event etwas erfordert, das nicht im Katalog steht, fügt die KI es mit dem Präfix [CUSTOM] und einem geschätzten Preis hinzu; den Preis können Sie dann manuell anpassen.',
         tip: 'Ein Katalog mit 50–100 Artikeln deckt die meisten AV-Anforderungen ab. Beginnen Sie mit Ihrem Kern-Equipment und erweitern Sie ihn mit der Zeit.',
       },
     ],
@@ -242,11 +242,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Neuen Kunden anlegen',
-        content: 'Klicken Sie auf "Kunden hinzufügen" und füllen Sie aus: Kunden-/Firmenname, Name des Ansprechpartners, E-Mail-Adresse, Telefonnummer und eventuelle Notizen. Alle diese Informationen erscheinen auf dem Angebots-PDF im Abschnitt "Angebot für" — achten Sie daher auf Korrektheit.',
+        content: 'Klicken Sie auf "Kunden hinzufügen" und füllen Sie aus: Kunden-/Firmenname, Name des Ansprechpartners, E-Mail-Adresse, Telefonnummer und eventuelle Notizen. Alle diese Informationen erscheinen auf dem Angebots-PDF im Abschnitt "Angebot für"; achten Sie daher auf Korrektheit.',
       },
       {
         title: 'Den richtigen Kundentyp wählen',
-        content: 'Wählen Sie einen von vier Typen: Direct (Endkunden, die Ihre Leistungen direkt buchen), Agency (Event-Agenturen, die die Kundenbeziehung betreuen), Venue (Hotels oder Veranstaltungsorte mit eigenem AV-Bedarf) oder Corporate (Unternehmen mit wiederkehrenden Eventprogrammen). Der Kundentyp ist nicht nur ein Etikett — er beeinflusst, wie die KI Zahlungsbedingungen generiert.',
+        content: 'Wählen Sie einen von vier Typen: Direct (Endkunden, die Ihre Leistungen direkt buchen), Agency (Event-Agenturen, die die Kundenbeziehung betreuen), Venue (Hotels oder Veranstaltungsorte mit eigenem AV-Bedarf) oder Corporate (Unternehmen mit wiederkehrenden Eventprogrammen). Der Kundentyp ist nicht nur ein Etikett; er beeinflusst, wie die KI Zahlungsbedingungen generiert.',
         tip: 'Agency-Kunden erhalten automatisch NET-30-Zahlungsbedingungen (0 % Anzahlung, Restzahlung in 30 Tagen), da Agenturen typischerweise auf Rechnung zahlen. Corporate-Kunden erhalten die Standard-Anzahlung von 50 %.',
       },
       {
@@ -255,11 +255,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Angebotsverlauf des Kunden ansehen',
-        content: 'Klicken Sie auf einen beliebigen Kunden, um alle zugehörigen Angebote zu sehen. So erhalten Sie einen schnellen Überblick über die Geschäftsbeziehung — Anzahl der gesendeten Angebote, deren Status (Entwurf, gesendet, gewonnen, verloren) und Gesamtvolumen. Nützlich, wenn ein wiederkehrender Kunde nach einem neuen Angebot fragt.',
+        content: 'Klicken Sie auf einen beliebigen Kunden, um alle zugehörigen Angebote zu sehen. So erhalten Sie einen schnellen Überblick über die Geschäftsbeziehung: Anzahl der gesendeten Angebote, deren Status (Entwurf, gesendet, gewonnen, verloren) und Gesamtvolumen. Nützlich, wenn ein wiederkehrender Kunde nach einem neuen Angebot fragt.',
       },
       {
         title: 'Kundendaten bearbeiten',
-        content: 'Klicken Sie auf die Bearbeiten-Schaltfläche auf einer Kundenkarte, um die Informationen zu aktualisieren. Änderungen wirken sich auf alle zukünftigen Angebote aus — bestehende Angebote behalten die Daten, die sie zum Zeitpunkt der Erstellung hatten. So bleiben versendete Angebote korrekt, selbst wenn sich die Kontaktdaten des Kunden ändern.',
+        content: 'Klicken Sie auf die Bearbeiten-Schaltfläche auf einer Kundenkarte, um die Informationen zu aktualisieren. Änderungen wirken sich auf alle zukünftigen Angebote aus; bestehende Angebote behalten die Daten, die sie zum Zeitpunkt der Erstellung hatten. So bleiben versendete Angebote korrekt, selbst wenn sich die Kontaktdaten des Kunden ändern.',
       },
     ],
   },
@@ -285,11 +285,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Einschlüsse bearbeiten',
-        content: 'Im Abschnitt "Was enthalten ist" ist alles aufgeführt, was Ihr Angebot abdeckt. Jeder Eintrag ist ein Textfeld — per Klick direkt bearbeiten. Einträge mit der X-Schaltfläche entfernen, neue mit "+ Einschluss hinzufügen" ergänzen. Typische Einschlüsse: oben gelistetes Equipment, professioneller Auf- und Abbau, technischer Support vor Ort, Equipment-Versicherung.',
+        content: 'Im Abschnitt "Was enthalten ist" ist alles aufgeführt, was Ihr Angebot abdeckt. Jeder Eintrag ist ein Textfeld; per Klick direkt bearbeiten. Einträge mit der X-Schaltfläche entfernen, neue mit "+ Einschluss hinzufügen" ergänzen. Typische Einschlüsse: oben gelistetes Equipment, professioneller Auf- und Abbau, technischer Support vor Ort, Equipment-Versicherung.',
       },
       {
         title: 'Ausschlüsse bearbeiten',
-        content: 'Der Abschnitt "Was nicht enthalten ist" grenzt ab, was außerhalb des Leistungsumfangs liegt. Das verhindert spätere Streitigkeiten. Typische Ausschlüsse: Location-Gebühren und Genehmigungen, Stromanschlüsse über Standard hinaus, Content-Erstellung (Grafiken, Video), Änderungen weniger als 48 Stunden vor dem Event. Die KI fügt kontextspezifische Ausschlüsse hinzu — Outdoor-Events erhalten "Generator-Miete", internationale Events "Zoll und Einfuhrabgaben".',
+        content: 'Der Abschnitt "Was nicht enthalten ist" grenzt ab, was außerhalb des Leistungsumfangs liegt. Das verhindert spätere Streitigkeiten. Typische Ausschlüsse: Location-Gebühren und Genehmigungen, Stromanschlüsse über Standard hinaus, Content-Erstellung (Grafiken, Video), Änderungen weniger als 48 Stunden vor dem Event. Die KI fügt kontextspezifische Ausschlüsse hinzu: Outdoor-Events erhalten "Generator-Miete", internationale Events "Zoll und Einfuhrabgaben".',
         tip: 'Klare Ausschlüsse sind ebenso wichtig wie Einschlüsse. Sie schützen Sie vor Scope Creep und schaffen die richtigen Kundenerwartungen.',
       },
       {
@@ -299,11 +299,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Auf-/Abbautage-Preisgestaltung',
         content: 'Konfigurieren Sie, wie Equipment an Auf- und Abbautagen berechnet wird. Wählen Sie 0 % (kostenlos), 50 % (halber Tarif) oder 100 % (voller Tarif) in den Einstellungen. Jedes Angebot kann den Standard überschreiben. Personal wird immer zum vollen Tagessatz für alle Tage berechnet.',
-        tip: 'Die meisten AV-Unternehmen berechnen 50 % für Auf-/Abbautage — Kunden erwarten es, und es deckt ab, dass Ihr Equipment gebunden ist, ohne im Showbetrieb genutzt zu werden.',
+        tip: 'Die meisten AV-Unternehmen berechnen 50 % für Auf-/Abbautage; Kunden erwarten es, und es deckt ab, dass Ihr Equipment gebunden ist, ohne im Showbetrieb genutzt zu werden.',
       },
       {
         title: 'AGB bearbeiten',
-        content: 'Der AGB-Bereich ist ein Akkordeon — klicken Sie auf einen Abschnittstitel, um ihn auszuklappen und zu bearbeiten. Standardabschnitte umfassen Gültigkeit, Zahlungsbedingungen, Stornierungsrichtlinie, Equipment & Schäden sowie Verfügbarkeit. Sie können Titel und Fließtext jedes Abschnitts bearbeiten, neue Abschnitte hinzufügen oder nicht benötigte entfernen.',
+        content: 'Der AGB-Bereich ist ein Akkordeon: klicken Sie auf einen Abschnittstitel, um ihn auszuklappen und zu bearbeiten. Standardabschnitte umfassen Gültigkeit, Zahlungsbedingungen, Stornierungsrichtlinie, Equipment & Schäden sowie Verfügbarkeit. Sie können Titel und Fließtext jedes Abschnitts bearbeiten, neue Abschnitte hinzufügen oder nicht benötigte entfernen.',
       },
       {
         title: 'Den Platzhalter {company_name} verwenden',
@@ -315,7 +315,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Auf intelligente Warnungen achten',
-        content: 'Gelbe Warnbanner erscheinen oben im Tab "Bedingungen", wenn etwas Ihre Aufmerksamkeit verdient. Warnungen umfassen: 0 % Anzahlung bei Angeboten über 5.000 (riskant), leere Einschlüsse (können zu Streit führen), fehlende AGB (unprofessionell) sowie ein Veranstaltungsort, der von Ihrer Unternehmensadresse abweicht (internationale Bedingungen in Betracht ziehen). Diese Hinweise sind rein informativ — Sie können sie schließen, wenn sie nicht zutreffen.',
+        content: 'Gelbe Warnbanner erscheinen oben im Tab "Bedingungen", wenn etwas Ihre Aufmerksamkeit verdient. Warnungen umfassen: 0 % Anzahlung bei Angeboten über 5.000 (riskant), leere Einschlüsse (können zu Streit führen), fehlende AGB (unprofessionell) sowie ein Veranstaltungsort, der von Ihrer Unternehmensadresse abweicht (internationale Bedingungen in Betracht ziehen). Diese Hinweise sind rein informativ; Sie können sie schließen, wenn sie nicht zutreffen.',
       },
     ],
   },
@@ -341,12 +341,12 @@ export const TUTORIALS_DE: Tutorial[] = [
         tip: 'Im Free-Tarif können Sie 3 Angebote per E-Mail oder Link senden, mit dem CueQuote-Wasserzeichen. Dasselbe Angebot erneut zu senden ist kostenlos.',
       },
       {
-        title: 'Personalisierte Begrüßung — automatisch ausgefüllt',
+        title: 'Personalisierte Begrüßung: automatisch ausgefüllt',
         content: 'CueQuote füllt automatisch eine personalisierte Begrüßung aus, die Ihren Kunden namentlich anspricht und den Angebotstitel erwähnt. Die E-Mail weist den Kunden darauf hin, den Link zur Überprüfung und Beantwortung zu nutzen, und wird mit Ihrem Firmennamen unterzeichnet. Sie können die Nachricht vor dem Senden bearbeiten oder löschen. Die E-Mail enthält Ihr Firmenlogo, Angebotsdetails, den Gesamtpreis und eine auffällige Schaltfläche „Angebot ansehen".',
       },
       {
         title: 'Senden oder Link kopieren',
-        content: 'Klicken Sie auf "Senden", um die E-Mail zu versenden, oder auf das Link-Symbol, um die Share-URL zu kopieren. Der Share-Link funktioniert ohne Login — jeder mit dem Link kann das Angebot ansehen. Nutzen Sie die Option Link kopieren für WhatsApp, Slack oder andere Messaging-Kanäle.',
+        content: 'Klicken Sie auf "Senden", um die E-Mail zu versenden, oder auf das Link-Symbol, um die Share-URL zu kopieren. Der Share-Link funktioniert ohne Login: jeder mit dem Link kann das Angebot ansehen. Nutzen Sie die Option Link kopieren für WhatsApp, Slack oder andere Messaging-Kanäle.',
         tip: 'Der Angebotsstatus wechselt beim E-Mail-Versand automatisch auf "Gesendet".',
       },
       {
@@ -410,7 +410,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Tarife vergleichen',
-        content: 'Vier Tarife stehen zur Auswahl: Free (3 Angebote/Monat, Basis-PDF), Starter für €29 pro Monat (10 KI-Generierungen/Monat, unbegrenzt Angebote, vollständiges Branding, Kundenverwaltung), Pro für €79 pro Monat (40 KI-Generierungen/Monat, unbegrenzt Angebote, individuelle Vorlagen, Analytics) und Business für €179 pro Monat (120 KI-Generierungen/Monat, unbegrenzt Angebote, API-Zugriff, Premium-Support). Wechseln Sie zwischen monatlicher und jährlicher Abrechnung — die jährliche spart 20 %.',
+        content: 'Vier Tarife stehen zur Auswahl: Free (3 Angebote/Monat, Basis-PDF), Starter für €29 pro Monat (10 KI-Generierungen/Monat, unbegrenzt Angebote, vollständiges Branding, Kundenverwaltung), Pro für €79 pro Monat (40 KI-Generierungen/Monat, unbegrenzt Angebote, individuelle Vorlagen, Analytics) und Business für €179 pro Monat (120 KI-Generierungen/Monat, unbegrenzt Angebote, API-Zugriff, Premium-Support). Wechseln Sie zwischen monatlicher und jährlicher Abrechnung; die jährliche spart 20 %.',
         tip: 'Ab Starter senden Sie Angebote und Rechnungen unbegrenzt und ohne CueQuote-Wasserzeichen an Kunden. Der Free-Tarif umfasst 3 Angebotssendungen mit Wasserzeichen.',
       },
       {
@@ -428,7 +428,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Rechnungen herunterladen',
-        content: 'Klicken Sie im Stripe-Portal auf eine frühere Zahlung, um die Rechnung als PDF anzusehen und herunterzuladen. Die Rechnungen enthalten Firmenname, Adresse, USt-IdNr. und Zahlungsdetails — fertig für Ihre Buchhaltung.',
+        content: 'Klicken Sie im Stripe-Portal auf eine frühere Zahlung, um die Rechnung als PDF anzusehen und herunterzuladen. Die Rechnungen enthalten Firmenname, Adresse, USt-IdNr. und Zahlungsdetails, fertig für Ihre Buchhaltung.',
       },
       {
         title: 'Credit-Pakete kaufen',
@@ -462,11 +462,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Was Kunden sehen',
-        content: 'Im Portal sehen Kunden ein Dashboard mit allen Angeboten und Rechnungen, die Sie mit ihnen geteilt haben. Jeder Eintrag zeigt Titel, Datum, Status und Gesamtbetrag. Kunden können jedes Angebot öffnen, um es zu prüfen, anzunehmen oder abzulehnen, das PDF herunterzuladen und Rechnungen einzusehen — alles an einem Ort.',
+        content: 'Im Portal sehen Kunden ein Dashboard mit allen Angeboten und Rechnungen, die Sie mit ihnen geteilt haben. Jeder Eintrag zeigt Titel, Datum, Status und Gesamtbetrag. Kunden können jedes Angebot öffnen, um es zu prüfen, anzunehmen oder abzulehnen, das PDF herunterzuladen und Rechnungen einzusehen, alles an einem Ort.',
       },
       {
         title: 'Kundenzugang verwalten',
-        content: 'Gehen Sie in Ihrem CueQuote-Dashboard zu Kunden und wählen Sie einen Kunden aus, um seinen Portal-Status zu sehen. Sie können die Einladung erneut senden, das Passwort zurücksetzen oder den Zugang vollständig widerrufen. Das Widerrufen des Zugangs deaktiviert die Anmeldung sofort — der Kunde kann Angebote und Rechnungen erst wieder einsehen, wenn Sie den Zugang wiederherstellen.',
+        content: 'Gehen Sie in Ihrem CueQuote-Dashboard zu Kunden und wählen Sie einen Kunden aus, um seinen Portal-Status zu sehen. Sie können die Einladung erneut senden, das Passwort zurücksetzen oder den Zugang vollständig widerrufen. Das Widerrufen des Zugangs deaktiviert die Anmeldung sofort; der Kunde kann Angebote und Rechnungen erst wieder einsehen, wenn Sie den Zugang wiederherstellen.',
       },
     ],
   },
@@ -488,20 +488,20 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Zahlung erfassen',
-        content: 'Öffnen Sie eine beliebige Rechnung und sehen Sie sich die Zusammenfassungs-Seitenleiste rechts an. Unter „Offener Betrag" klicken Sie auf die grüne Schaltfläche „Zahlung erfassen". Geben Sie den erhaltenen Betrag ein, wählen Sie das Datum, eine Zahlungsmethode (Überweisung, Bargeld, Karte, Scheck oder Sonstige) und optional eine Referenznummer. Klicken Sie auf „Zahlung speichern" — die Rechnung wird automatisch auf „Teilweise" gesetzt, wenn der Betrag unter dem Gesamtbetrag liegt, oder auf „Bezahlt", wenn vollständig beglichen.',
+        content: 'Öffnen Sie eine beliebige Rechnung und sehen Sie sich die Zusammenfassungs-Seitenleiste rechts an. Unter „Offener Betrag" klicken Sie auf die grüne Schaltfläche „Zahlung erfassen". Geben Sie den erhaltenen Betrag ein, wählen Sie das Datum, eine Zahlungsmethode (Überweisung, Bargeld, Karte, Scheck oder Sonstige) und optional eine Referenznummer. Klicken Sie auf „Zahlung speichern"; die Rechnung wird automatisch auf „Teilweise" gesetzt, wenn der Betrag unter dem Gesamtbetrag liegt, oder auf „Bezahlt", wenn vollständig beglichen.',
         tip: 'Sie können mehrere Teilzahlungen über die Zeit erfassen. Jede wird separat im Zahlungsverlauf unterhalb der Notizen nachverfolgt.',
       },
       {
         title: 'Zahlungsverlauf einsehen',
-        content: 'Scrollen Sie unter den Notizbereich, um die Zahlungsverlauf-Karte zu sehen. Jede erfasste Zahlung zeigt den Betrag, das Datum, ein Zahlungsmethoden-Badge und Referenznotizen. Die Summe aller Zahlungen wird unten angezeigt. Sie können einzelne Zahlungseinträge löschen, falls diese fehlerhaft eingegeben wurden — klicken Sie auf das Papierkorb-Symbol neben der jeweiligen Zahlung.',
+        content: 'Scrollen Sie unter den Notizbereich, um die Zahlungsverlauf-Karte zu sehen. Jede erfasste Zahlung zeigt den Betrag, das Datum, ein Zahlungsmethoden-Badge und Referenznotizen. Die Summe aller Zahlungen wird unten angezeigt. Sie können einzelne Zahlungseinträge löschen, falls diese fehlerhaft eingegeben wurden: klicken Sie auf das Papierkorb-Symbol neben der jeweiligen Zahlung.',
       },
       {
         title: 'Bezahlte Rechnung zurücksetzen',
-        content: 'Wenn Sie eine Rechnung versehentlich als bezahlt markiert haben, sehen Sie in der Zusammenfassungs-Seitenleiste unter dem grünen „Bezahlt"-Badge den Link „Rückgängig — als unbezahlt markieren". Klicken Sie darauf und bestätigen Sie. Die Rechnung wird auf den korrekten Status basierend auf den tatsächlich erfassten Zahlungen zurückgesetzt: „Teilweise" bei vorhandenen Zahlungen, „Gesendet" bei vorherigem Versand oder andernfalls „Entwurf".',
+        content: 'Wenn Sie eine Rechnung versehentlich als bezahlt markiert haben, sehen Sie in der Zusammenfassungs-Seitenleiste unter dem grünen „Bezahlt"-Badge den Link „Rückgängig: als unbezahlt markieren". Klicken Sie darauf und bestätigen Sie. Die Rechnung wird auf den korrekten Status basierend auf den tatsächlich erfassten Zahlungen zurückgesetzt: „Teilweise" bei vorhandenen Zahlungen, „Gesendet" bei vorherigem Versand oder andernfalls „Entwurf".',
       },
       {
         title: 'Rechnungsstatus ändern',
-        content: 'Klicken Sie auf das farbige Status-Badge neben der Rechnungsnummer (z. B. „Entwurf", „Gesendet"). Ein Dropdown erscheint mit allen verfügbaren Status: Entwurf, Gesendet, Angesehen, Teilweise, Bezahlt, Überfällig und Storniert. Wählen Sie den neuen Status — er wird sofort gespeichert. Bei Wechsel zu „Gesendet" wird der Versandzeitstempel automatisch erfasst.',
+        content: 'Klicken Sie auf das farbige Status-Badge neben der Rechnungsnummer (z. B. „Entwurf", „Gesendet"). Ein Dropdown erscheint mit allen verfügbaren Status: Entwurf, Gesendet, Angesehen, Teilweise, Bezahlt, Überfällig und Storniert. Wählen Sie den neuen Status; er wird sofort gespeichert. Bei Wechsel zu „Gesendet" wird der Versandzeitstempel automatisch erfasst.',
         tip: 'Nutzen Sie dies, um Rechnungen manuell als „Überfällig" zu markieren oder einen Status bei Bedarf zurückzusetzen.',
       },
       {
@@ -544,7 +544,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Zahlungsmethoden hinzufügen',
         content: 'Gehen Sie zu Einstellungen → Tab Zahlungen. Klicken Sie auf „Zahlungsmethode hinzufügen" und geben Sie Ihre Bankdaten ein (Kontoinhaber, Bank, IBAN, SWIFT) oder Ihre PayPal-E-Mail. Diese Angaben erscheinen auf jeder Rechnung, die Sie versenden. Sie können mehrere Methoden hinzufügen und eine als Standard festlegen.',
-        tip: 'Fügen Sie mindestens ein Bankkonto hinzu — die meisten B2B-Kunden bevorzugen Banküberweisung für AV-Equipment-Zahlungen.',
+        tip: 'Fügen Sie mindestens ein Bankkonto hinzu; die meisten B2B-Kunden bevorzugen Banküberweisung für AV-Equipment-Zahlungen.',
       },
       {
         title: 'Rechnung aus einem Angebot erstellen',
@@ -570,11 +570,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Rechnung senden und nachverfolgen',
         content: 'Klicken Sie auf „Senden", um die Rechnung per E-Mail an Ihren Kunden zu versenden, mit dem PDF im Anhang. CueQuote ergänzt automatisch eine personalisierte Begrüßung mit dem Namen Ihres Kunden. Der Rechnungsstatus wechselt von Entwurf auf Gesendet, und CueQuote zeigt, an wen die Rechnung ging, und bestätigt, dass das PDF angehängt war. Um eine auf anderem Weg zugestellte Rechnung zu erfassen, öffnen Sie in Ihrer Rechnungsliste das Drei-Punkte-Menü neben dem Entwurf und wählen „Als gesendet markieren (ohne E-Mail)“: Der Status wechselt auf Gesendet, und es wird keine E-Mail verschickt. Sobald Sie die Zahlung erhalten, klicken Sie auf „Als bezahlt markieren", um sie zu erfassen. Sie können auch Teilzahlungen erfassen.',
-        tip: 'Bitten Sie Ihre Kunden in einer Notiz, die Rechnungsnummer als Zahlungsreferenz anzugeben — das erleichtert den Abgleich erheblich.',
+        tip: 'Bitten Sie Ihre Kunden in einer Notiz, die Rechnungsnummer als Zahlungsreferenz anzugeben; das erleichtert den Abgleich erheblich.',
       },
       {
         title: 'Auf-/Abbautage-Preisgestaltung',
-        content: 'CueQuote unterscheidet zwischen Eventtagen und Aufbau- (Installation) sowie Abbautagen (Demontage). Equipment wird an Auf-/Abbautagen zu einem konfigurierbaren Satz berechnet — 0 % (kostenlos), 50 % (halber Tarif) oder 100 % (voller Tarif). Personal wird immer zum vollen Tagessatz für alle Tage berechnet. Ihren Unternehmensstandard legen Sie unter Einstellungen > Angebote fest.',
+        content: 'CueQuote unterscheidet zwischen Eventtagen und Aufbau- (Installation) sowie Abbautagen (Demontage). Equipment wird an Auf-/Abbautagen zu einem konfigurierbaren Satz berechnet: 0 % (kostenlos), 50 % (halber Tarif) oder 100 % (voller Tarif). Personal wird immer zum vollen Tagessatz für alle Tage berechnet. Ihren Unternehmensstandard legen Sie unter Einstellungen > Angebote fest.',
         tip: 'In Polen sind 50 % Equipment-Satz an Aufbautagen üblich. Im Golf und MENA-Raum sind 100 % typisch. Legen Sie Ihren Standard einmal fest und vergessen Sie es.',
       },
       {
@@ -612,7 +612,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Neues Mitglied einladen',
         content: 'Klicken Sie auf „Mitglied einladen" und geben Sie die E-Mail-Adresse der Person ein. Wählen Sie eine Rolle: Owner (Vollzugriff einschließlich Abrechnung), Admin (Vollzugriff außer Abrechnung), Sales (Angebote erstellen, Kunden und Katalog verwalten) oder Viewer (nur Dashboard-Lesezugriff). Die Rolle Warehouse (Lager) erscheint in dieser Liste, sobald Sie sie unter Einstellungen, Funktionen einschalten.',
-        tip: 'Verwenden Sie die Sales-Rolle für Ihr Angebotsteam — sie können Angebote erstellen und Kunden verwalten, aber keine Abrechnungs- oder Unternehmenseinstellungen ändern.',
+        tip: 'Verwenden Sie die Sales-Rolle für Ihr Angebotsteam; sie können Angebote erstellen und Kunden verwalten, aber keine Abrechnungs- oder Unternehmenseinstellungen ändern.',
       },
       {
         title: 'Teammitglied tritt bei',
@@ -656,7 +656,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Vorlage von Grund auf erstellen',
         content: 'Klicken Sie auf „Neue Vorlage" und konfigurieren Sie Eventtyp, Name, Beschreibung und Teilnehmerbereich. Optional können Sie Positionen mit Mengen und Preisen hinzufügen, um eine vollständige Vorlage zu erstellen.',
-        tip: 'Beginnen Sie mit Ihrem häufigsten Eventtyp — Konferenzen, Gala-Dinners oder Produktpräsentationen. Jede Vorlage spart Ihnen 5–10 Minuten pro Angebot.',
+        tip: 'Beginnen Sie mit Ihrem häufigsten Eventtyp: Konferenzen, Gala-Dinners oder Produktpräsentationen. Jede Vorlage spart Ihnen 5–10 Minuten pro Angebot.',
       },
       {
         title: 'Angebot als Vorlage speichern',
@@ -668,7 +668,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Scope-only vs. vollständige Vorlagen',
-        content: 'Scope-only-Vorlagen füllen die Eventbeschreibung vor, nutzen aber dennoch die KI, um die Equipment-Liste zu generieren. Vollständige Vorlagen enthalten vorkonfigurierte Positionen und überspringen die KI-Generierung — klicken Sie auf „Vorlage verwenden" für ein sofortiges Angebot ohne KI-Kosten.',
+        content: 'Scope-only-Vorlagen füllen die Eventbeschreibung vor, nutzen aber dennoch die KI, um die Equipment-Liste zu generieren. Vollständige Vorlagen enthalten vorkonfigurierte Positionen und überspringen die KI-Generierung; klicken Sie auf „Vorlage verwenden" für ein sofortiges Angebot ohne KI-Kosten.',
         tip: 'Verwenden Sie vollständige Vorlagen für Events, die Sie jedes Mal identisch anbieten (z. B. einen Standard-Konferenzraum-Aufbau). Verwenden Sie Scope-only-Vorlagen, wenn die Beschreibung ähnlich ist, aber das Equipment variiert.',
       },
     ],
@@ -691,7 +691,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Intelligente Vorschläge aktivieren',
-        content: 'Öffnen Sie ein beliebiges Angebot und sehen Sie sich die Tab-Leiste an (Equipment | Bedingungen & Details | Risikoplan). Auf der rechten Seite finden Sie einen Glühbirnen-Toggle „Smart". Klicken Sie darauf, um Vorschläge zu aktivieren — er wird bernsteinfarben, wenn aktiv. Ihre Einstellung wird automatisch gespeichert und gilt für alle Angebote.',
+        content: 'Öffnen Sie ein beliebiges Angebot und sehen Sie sich die Tab-Leiste an (Equipment | Bedingungen & Details | Risikoplan). Auf der rechten Seite finden Sie einen Glühbirnen-Toggle „Smart". Klicken Sie darauf, um Vorschläge zu aktivieren; er wird bernsteinfarben, wenn aktiv. Ihre Einstellung wird automatisch gespeichert und gilt für alle Angebote.',
         tip: 'Intelligente Vorschläge benötigen mindestens 3 gesendete Angebote mit ähnlichen Artikeln, um aussagekräftige Empfehlungen zu generieren. Je mehr Angebote Sie erstellen, desto intelligenter wird es.',
       },
       {
@@ -701,11 +701,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Preishinweise prüfen',
         content: 'Wechseln Sie zum Tab „Preisanpassung". Hier werden Artikel in Ihrem aktuellen Angebot markiert, die mehr als 15 % über oder unter Ihrem üblichen Preis liegen. Jeder Hinweis zeigt Ihren aktuellen Preis im Vergleich zum historischen Durchschnitt sowie die Min-Max-Spanne aus vergangenen Angeboten. Ein roter Pfeil bedeutet, dass Sie mehr als üblich berechnen; ein grüner weniger. Klicken Sie auf „Durchschnitt verwenden", um Ihren historischen Durchschnittspreis anzuwenden.',
-        tip: 'Dies ist besonders nützlich, wenn Sie Artikel über mehrere Angebote wiederverwenden — es erkennt versehentliche Preisänderungen oder veraltete Tarife.',
+        tip: 'Dies ist besonders nützlich, wenn Sie Artikel über mehrere Angebote wiederverwenden; es erkennt versehentliche Preisänderungen oder veraltete Tarife.',
       },
       {
         title: 'Kataloglücken füllen',
-        content: 'Der Tab „Zum Katalog hinzufügen" zeigt Artikel, die Sie in 2 oder mehr Angeboten verwendet, aber nie in Ihren Equipment-Katalog aufgenommen haben. Jeder Eintrag zeigt, wie oft Sie ihn verwendet haben, und den Durchschnittspreis. Klicken Sie auf „Zum Katalog hinzufügen", um einen Katalogeintrag mit dem vorausgefüllten Durchschnittspreis zu erstellen — beim nächsten Mal können Sie ihn aus Ihrem Katalog auswählen, anstatt ihn manuell einzugeben.',
+        content: 'Der Tab „Zum Katalog hinzufügen" zeigt Artikel, die Sie in 2 oder mehr Angeboten verwendet, aber nie in Ihren Equipment-Katalog aufgenommen haben. Jeder Eintrag zeigt, wie oft Sie ihn verwendet haben, und den Durchschnittspreis. Klicken Sie auf „Zum Katalog hinzufügen", um einen Katalogeintrag mit dem vorausgefüllten Durchschnittspreis zu erstellen; beim nächsten Mal können Sie ihn aus Ihrem Katalog auswählen, anstatt ihn manuell einzugeben.',
       },
     ],
   },
@@ -842,7 +842,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'crew-scheduling',
     title: 'Crew-Einsatzplanung',
-    description: 'Verwalten Sie Ihr technisches Personal — Festangestellte und Freelancer — weisen Sie es Veranstaltungen zu, erstellen Sie Crew-Vorbereitungsbögen und verfolgen Sie den Verfügbarkeitskalender.',
+    description: 'Verwalten Sie Ihr technisches Personal, Festangestellte und Freelancer, weisen Sie es Veranstaltungen zu, erstellen Sie Crew-Vorbereitungsbögen und verfolgen Sie den Verfügbarkeitskalender.',
     duration: '8 Min.',
     difficulty: 'intermediate',
     category: 'Setup',
@@ -862,7 +862,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Crew-Mitglieder hinzufügen',
         content: "Gehen Sie in der Seitenleiste zum Bereich Crew und klicken Sie auf „Crew-Mitglied hinzufügen\". Geben Sie Vor- und Nachname, Spezialisierung (Tontechniker, Lichttechniker, Videotechniker, Technischer Leiter, Fahrer usw.), Tages- oder Stundenhonorar, Kontaktdaten und Beschäftigungsart (Festangestellt oder Freelancer) ein. Optional können Sie Notizen zu Zertifikaten oder Spezialfähigkeiten hinzufügen. Der Tagessatz ist ein Kostenwert, nie ein Preis: Eine Personalposition, die pro Tag oder pro Person berechnet wird und keine Kosten enthält, übernimmt den Tagessatz der aktiven Crew-Mitglieder, deren Rolle zum Positionsnamen passt, in der Währung des Angebots, und erscheint unter „Kosten & Margen anzeigen“. Der Preis für den Kunden ändert sich nicht. Mitglieder, die keine Kosten sehen dürfen, sehen statt des Tagessatzes einen Strich und können weder Crew-Links kopieren noch Crew-Verträge per E-Mail senden.",
-        tip: 'Hinterlegen Sie die private Telefonnummer jedes Technikers — das ist unerlässlich bei kurzfristigen Crew-Änderungen kurz vor einer Veranstaltung.',
+        tip: 'Hinterlegen Sie die private Telefonnummer jedes Technikers; das ist unerlässlich bei kurzfristigen Crew-Änderungen kurz vor einer Veranstaltung.',
       },
       {
         title: 'Crew-Liste filtern',
@@ -871,7 +871,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Crew zu Veranstaltungen zuweisen',
         content: 'Wechseln Sie in der Veranstaltungsansicht zum Tab Crew und klicken Sie auf „Crew-Mitglieder zuweisen". Wählen Sie Techniker aus der Liste verfügbarer Ressourcen, legen Sie die Rolle für diese konkrete Veranstaltung fest und geben Sie die geplanten Arbeitsstunden ein. Die Zuweisung warnt nicht vor überlappenden Terminen. Prüfen Sie deshalb vor dem Bestätigen im Crew-Kalender, ob der Techniker bereits eingeplant ist.',
-        tip: 'Bestimmen Sie für jede Veranstaltung einen technischen Leiter — das verbessert die Kommunikation vor Ort und erleichtert die Logistikkoordination.',
+        tip: 'Bestimmen Sie für jede Veranstaltung einen technischen Leiter; das verbessert die Kommunikation vor Ort und erleichtert die Logistikkoordination.',
       },
       {
         title: 'Crew-Vorbereitungsbögen generieren',
@@ -1044,8 +1044,8 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Kundenkommentare',
-        content: 'Auf der Angebots-Share-Seite sieht der Kunde ein Kommentar-Symbol neben jeder Position sowie einen Button „Kommentar hinzufügen" im Gesamtbereich. Ein Klick öffnet das Kommentar-Panel, in dem der Kunde seine Bedenken oder Fragen beschreiben kann. Der Kommentar erscheint sofort im Angebots-Editor des Kontoinhabers — ohne Seitenaktualisierung.',
-        tip: 'Informieren Sie Ihren Kunden beim Versand des Angebots über die Kommentarfunktion — sie verkürzt die Revisionsdauer erheblich im Vergleich zur E-Mail-Korrespondenz.',
+        content: 'Auf der Angebots-Share-Seite sieht der Kunde ein Kommentar-Symbol neben jeder Position sowie einen Button „Kommentar hinzufügen" im Gesamtbereich. Ein Klick öffnet das Kommentar-Panel, in dem der Kunde seine Bedenken oder Fragen beschreiben kann. Der Kommentar erscheint sofort im Angebots-Editor des Kontoinhabers, ohne Seitenaktualisierung.',
+        tip: 'Informieren Sie Ihren Kunden beim Versand des Angebots über die Kommentarfunktion; sie verkürzt die Revisionsdauer erheblich im Vergleich zur E-Mail-Korrespondenz.',
       },
       {
         title: 'Revisionsanfragen',
@@ -1064,7 +1064,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'costing-margins',
     title: 'Kalkulation & Margen',
-    description: 'Konfigurieren Sie die Kostensichtbarkeit, legen Sie Margenziele fest, hinterlegen Sie Einkaufspreise, überwachen Sie Margenwarnungen und verfolgen Sie Gewinne — Kosten werden Kunden niemals angezeigt.',
+    description: 'Konfigurieren Sie die Kostensichtbarkeit, legen Sie Margenziele fest, hinterlegen Sie Einkaufspreise, überwachen Sie Margenwarnungen und verfolgen Sie Gewinne; Kosten werden Kunden niemals angezeigt.',
     duration: '5 Min.',
     difficulty: 'advanced',
     category: 'Setup',
@@ -1093,7 +1093,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Margen und Warnungen überwachen',
-        content: 'Das Margenpanel im Angebots-Editor zeigt für jede Position: Erlös, Kosten, Gewinn und Marge %. Positionen unterhalb des Margensziels sind mit einem roten Warnsymbol gekennzeichnet. Am unteren Rand des Panels erscheint eine Gesamtzusammenfassung: Gesamterlös, Gesamtkosten, Bruttogewinn und Gesamtmarge — verglichen mit dem Zielwert. Klicken Sie auf eine Position, um deren Einkaufspreis oder Verkaufspreis direkt zu bearbeiten.',
+        content: 'Das Margenpanel im Angebots-Editor zeigt für jede Position: Erlös, Kosten, Gewinn und Marge %. Positionen unterhalb des Margensziels sind mit einem roten Warnsymbol gekennzeichnet. Am unteren Rand des Panels erscheint eine Gesamtzusammenfassung: Gesamterlös, Gesamtkosten, Bruttogewinn und Gesamtmarge, verglichen mit dem Zielwert. Klicken Sie auf eine Position, um deren Einkaufspreis oder Verkaufspreis direkt zu bearbeiten.',
       },
       {
         title: 'Gewinne im Dashboard verfolgen',
@@ -1104,7 +1104,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'vendor-management',
     title: 'Lieferantenverwaltung',
-    description: 'Fügen Sie AV-Dienstleister zu Ihrem Netzwerk hinzu, verwalten Sie Ansprechpartner und verfolgen Sie Lieferantenbeziehungen — damit Sie immer wissen, wen Sie bei Equipmentbedarf kontaktieren.',
+    description: 'Fügen Sie AV-Dienstleister zu Ihrem Netzwerk hinzu, verwalten Sie Ansprechpartner und verfolgen Sie Lieferantenbeziehungen, damit Sie immer wissen, wen Sie bei Equipmentbedarf kontaktieren.',
     duration: '4 Min.',
     difficulty: 'beginner',
     category: 'Planer',
@@ -1223,16 +1223,16 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Veranstaltung anlegen und Budgetschätzung anfordern',
-        content: 'Klicken Sie im Planer-Dashboard auf „Neue Veranstaltung" und tragen Sie die Grunddaten ein: Name, Art (Konferenz, Gala, Produktlaunch usw.), Datum, Venue-Name und -Stadt sowie die erwartete Teilnehmerzahl. Nach dem Erstellen der Veranstaltung wechseln Sie zum Tab Budget und klicken auf „Budgetschätzung generieren". Beschreiben Sie im Textfeld Ihre AV-Anforderungen — je mehr Details, desto genauer die Bandbreite.',
+        content: 'Klicken Sie im Planer-Dashboard auf „Neue Veranstaltung" und tragen Sie die Grunddaten ein: Name, Art (Konferenz, Gala, Produktlaunch usw.), Datum, Venue-Name und -Stadt sowie die erwartete Teilnehmerzahl. Nach dem Erstellen der Veranstaltung wechseln Sie zum Tab Budget und klicken auf „Budgetschätzung generieren". Beschreiben Sie im Textfeld Ihre AV-Anforderungen; je mehr Details, desto genauer die Bandbreite.',
         tip: 'Selbst eine grobe Beschreibung wie „Unternehmenskonferenz für 300 Personen, Hauptbühne, Breakout-Räume" gibt der KI genug Kontext für eine brauchbare Schätzung. Sie können später verfeinern.',
       },
       {
         title: 'Bandbreite verstehen: Niedrig und Hoch',
-        content: 'CueQuote gibt die Budgetschätzung als Bandbreite aus, nicht als Einzelzahl — zum Beispiel „14.500 USD – 22.000 USD". Der untere Wert spiegelt ein schlankes Setup mit Standardequipment und einem lokalen Lieferanten wider; der obere Wert steht für Premium-Equipment, mehrfach redundante Systeme und einen Full-Service-Dienstleister mit eigenem Crew. Ihr tatsächliches Angebot liegt erfahrungsgemäß irgendwo dazwischen, abhängig von Lieferantenwahl und finaler Spezifikation.',
+        content: 'CueQuote gibt die Budgetschätzung als Bandbreite aus, nicht als Einzelzahl, zum Beispiel „14.500 USD – 22.000 USD". Der untere Wert spiegelt ein schlankes Setup mit Standardequipment und einem lokalen Lieferanten wider; der obere Wert steht für Premium-Equipment, mehrfach redundante Systeme und einen Full-Service-Dienstleister mit eigenem Crew. Ihr tatsächliches Angebot liegt erfahrungsgemäß irgendwo dazwischen, abhängig von Lieferantenwahl und finaler Spezifikation.',
       },
       {
         title: 'Aufschlüsselung nach Kategorie lesen',
-        content: 'Unterhalb der Hauptbandbreite wird die Schätzung nach AV-Kategorien aufgegliedert: Audio, Video, Licht, Bühne, Simultandolmetschen (falls relevant), Arbeit und Transport. Jede Kategorie hat eine eigene Niedrig-Hoch-Bandbreite und einen prozentualen Anteil am Gesamtbudget. Diese Aufschlüsselung hilft bei der Priorisierung — hat ein Kunde ein fixes Budget, sehen Sie sofort, wo gekürzt werden kann (z. B. Lichtbudget reduzieren, um das Audiobudget bei einer keynote-lastigen Veranstaltung zu schützen).',
+        content: 'Unterhalb der Hauptbandbreite wird die Schätzung nach AV-Kategorien aufgegliedert: Audio, Video, Licht, Bühne, Simultandolmetschen (falls relevant), Arbeit und Transport. Jede Kategorie hat eine eigene Niedrig-Hoch-Bandbreite und einen prozentualen Anteil am Gesamtbudget. Diese Aufschlüsselung hilft bei der Priorisierung: hat ein Kunde ein fixes Budget, sehen Sie sofort, wo gekürzt werden kann (z. B. Lichtbudget reduzieren, um das Audiobudget bei einer keynote-lastigen Veranstaltung zu schützen).',
         tip: 'Arbeit macht typischerweise 25–35 % eines Full-Service-AV-Budgets aus. Erscheint die Arbeitsposition in Ihrer Schätzung zu niedrig, prüfen Sie, ob mehrtägiger Auf- und Abbau in der Veranstaltungsbeschreibung berücksichtigt wurde.',
       },
       {
@@ -1241,19 +1241,19 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Schätzung in Kundengesprächen nutzen',
-        content: 'Teilen Sie die Budgetschätzung früh im Planungsprozess mit dem Kunden, um AV-Ausgaben vor der Marktanfrage abzustimmen. Die Schätzung wird als saubere Zusammenfassung formatiert, die Sie kopieren oder exportieren können — mit Bandbreite, Kategorienaufschlüsselung und dem Hinweis, dass die finale Preisgestaltung vom Lieferanten und der endgültigen Spezifikation abhängt. Frühzeitige Budgeterwartungen verhindern schwierige Gespräche, wenn Live-Angebote eintreffen.',
+        content: 'Teilen Sie die Budgetschätzung früh im Planungsprozess mit dem Kunden, um AV-Ausgaben vor der Marktanfrage abzustimmen. Die Schätzung wird als saubere Zusammenfassung formatiert, die Sie kopieren oder exportieren können, mit Bandbreite, Kategorienaufschlüsselung und dem Hinweis, dass die finale Preisgestaltung vom Lieferanten und der endgültigen Spezifikation abhängt. Frühzeitige Budgeterwartungen verhindern schwierige Gespräche, wenn Live-Angebote eintreffen.',
         tip: 'Liegt das genannte Kundenbudget deutlich unterhalb des Schätzungs-Minimums, sprechen Sie das sofort an. Umfang oder Erwartungen vor dem Versand von Anfragen anzupassen ist besser als danach.',
       },
       {
         title: 'Wissen, wann von der Schätzung zum Live-Angebot zu wechseln ist',
-        content: 'Budgetschätzungen sind Planungsinstrumente — sie ersetzen keine Lieferantenangebote. Verwenden Sie Schätzungen in der frühen Planungsphase, bei Budget-Kundengesprächen und internen Budget-Freigaben. Sobald das Veranstaltungs-Briefing abgeschlossen ist (Venue bestätigt, Agenda festgelegt, technischer Rider verfügbar), wechseln Sie über den Tab Lieferanten zur Live-Beschaffung. Die Schätzung gibt Ihnen die Gewissheit, dass die eingehenden Angebote im marktüblichen Rahmen liegen.',
+        content: 'Budgetschätzungen sind Planungsinstrumente; sie ersetzen keine Lieferantenangebote. Verwenden Sie Schätzungen in der frühen Planungsphase, bei Budget-Kundengesprächen und internen Budget-Freigaben. Sobald das Veranstaltungs-Briefing abgeschlossen ist (Venue bestätigt, Agenda festgelegt, technischer Rider verfügbar), wechseln Sie über den Tab Lieferanten zur Live-Beschaffung. Die Schätzung gibt Ihnen die Gewissheit, dass die eingehenden Angebote im marktüblichen Rahmen liegen.',
       },
     ],
   },
   {
     slug: 'feedback-support',
     title: 'Feedback & Support',
-    description: 'Melden Sie Fehler, beantragen Sie Funktionen oder erhalten Sie Support — ohne die App zu verlassen.',
+    description: 'Melden Sie Fehler, beantragen Sie Funktionen oder erhalten Sie Support, ohne die App zu verlassen.',
     duration: '3 Min.',
     difficulty: 'beginner',
     category: 'Grundlagen',
@@ -1268,7 +1268,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Zu Feedback & Support navigieren',
-        content: 'Klicken Sie in der Seitenleiste auf „Feedback & Support" — Ihre direkte Verbindung zum CueQuote-Team.',
+        content: 'Klicken Sie in der Seitenleiste auf „Feedback & Support", Ihre direkte Verbindung zum CueQuote-Team.',
       },
       {
         title: 'Feedback-Typ auswählen',
@@ -1277,7 +1277,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Details ausfüllen und senden',
-        content: 'Geben Sie Betreff und Beschreibung ein und klicken Sie „Senden" — Ihre Anfrage wird sofort erfasst und im Tab Meine Anfragen angezeigt.',
+        content: 'Geben Sie Betreff und Beschreibung ein und klicken Sie „Senden"; Ihre Anfrage wird sofort erfasst und im Tab Meine Anfragen angezeigt.',
       },
       {
         title: 'Anfragen verfolgen',
@@ -1312,7 +1312,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Vorschlagsleiste prüfen',
         content: 'Nach der Generierung erscheint eine bernsteinfarbene Vorschlagsleiste im Prüfschritt. Klicken Sie darauf, um neue Elemente mit KI-vorgeschlagenen Preisen einzusehen.',
-        tip: 'Der vorgeschlagene Preis basiert auf Marktpreisen — passen Sie ihn nach dem Hinzufügen zum Katalog an.',
+        tip: 'Der vorgeschlagene Preis basiert auf Marktpreisen; passen Sie ihn nach dem Hinzufügen zum Katalog an.',
       },
       {
         title: 'Elemente zum Katalog hinzufügen',
@@ -1351,7 +1351,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Budget-Übersicht prüfen',
-        content: 'Der obere Abschnitt zeigt Ihr geschätztes Gesamtbudget als Spanne — z. B. 12.500 € — 18.200 €. Das untere Ende steht für ein schlankes Setup, das obere für Premium-Ausrüstung und Full-Service.',
+        content: 'Der obere Abschnitt zeigt Ihr geschätztes Gesamtbudget als Spanne, z. B. 12.500 € - 18.200 €. Das untere Ende steht für ein schlankes Setup, das obere für Premium-Ausrüstung und Full-Service.',
         tip: 'Nutzen Sie die Spanne für Kundenerwartungen vor dem Marktzugang.',
       },
       {
@@ -1510,15 +1510,15 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Katalogposition zur Bearbeitung öffnen',
         content: 'Gehen Sie über die Seitenleiste zu Katalog und klicken Sie auf eine beliebige Position, um das Detailpanel zu öffnen, dann auf Bearbeiten. Unterhalb des Standard-Preisfeldes sehen Sie den Abschnitt „Mehrwährungspreise". Hier können Sie Preise in weiteren Währungen über die Firmenstandard-Währung hinaus festlegen.',
-        tip: 'Beginnen Sie mit den Währungen, die Sie am häufigsten verwenden — in der Regel EUR, USD und GBP für international tätige AV-Unternehmen.',
+        tip: 'Beginnen Sie mit den Währungen, die Sie am häufigsten verwenden, in der Regel EUR, USD und GBP für international tätige AV-Unternehmen.',
       },
       {
         title: 'Preis für jede Währung hinzufügen',
-        content: 'Klicken Sie auf „Währungspreis hinzufügen" und wählen Sie eine Währung aus der Dropdown-Liste (EUR, USD, GBP, PLN, AED, EGP, CHF). Geben Sie den Mietpreis in dieser Währung ein. Wiederholen Sie dies für jede weitere Währung. Jeder eingetragene Preis ist ein fester Kurs — keine Umrechnung. So können Sie lokale Marktpreise und ausgehandelte Preise für verschiedene Regionen abbilden.',
+        content: 'Klicken Sie auf „Währungspreis hinzufügen" und wählen Sie eine Währung aus der Dropdown-Liste (EUR, USD, GBP, PLN, AED, EGP, CHF). Geben Sie den Mietpreis in dieser Währung ein. Wiederholen Sie dies für jede weitere Währung. Jeder eingetragene Preis ist ein fester Kurs, keine Umrechnung. So können Sie lokale Marktpreise und ausgehandelte Preise für verschiedene Regionen abbilden.',
       },
       {
         title: 'Verstehen, wie die Angebotserstellung den Preis auswählt',
-        content: 'Wenn die KI ein Angebot in einer bestimmten Währung erstellt, sucht sie zuerst nach einem passenden Katalogpreis in derselben Währung. Haben Sie für eine Position einen USD-Preis festgelegt und das Angebot ist in USD, wird genau dieser Preis verwendet. So spiegeln Ihre Angebote immer Ihre tatsächlichen Sätze für jeden Markt wider — keine schwankenden Wechselkurse.',
+        content: 'Wenn die KI ein Angebot in einer bestimmten Währung erstellt, sucht sie zuerst nach einem passenden Katalogpreis in derselben Währung. Haben Sie für eine Position einen USD-Preis festgelegt und das Angebot ist in USD, wird genau dieser Preis verwendet. So spiegeln Ihre Angebote immer Ihre tatsächlichen Sätze für jeden Markt wider, keine schwankenden Wechselkurse.',
         tip: 'Legen Sie realistische lokale Marktpreise fest, anstatt Ihre Heimatwährung umzurechnen. Ein PA-System, das in Polen für 500 €/Tag vermietet wird, kann in den USA einen anderen Marktpreis von 600 $/Tag haben.',
       },
       {
@@ -1527,7 +1527,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Preise aktuell halten',
-        content: 'Mehrwährungspreise sind statisch — sie aktualisieren sich nicht automatisch mit Wechselkursbewegungen. Überprüfen Sie sie regelmäßig (vierteljährlich empfohlen) und aktualisieren Sie Positionen, die erheblich von aktuellen Marktpreisen abgewichen sind. Für zugekaufte Positionen stimmen Sie Ihre Katalog-Währungspreise mit der Abrechnungswährung des Lieferanten ab, um Ihre Margen zu schützen.',
+        content: 'Mehrwährungspreise sind statisch; sie aktualisieren sich nicht automatisch mit Wechselkursbewegungen. Überprüfen Sie sie regelmäßig (vierteljährlich empfohlen) und aktualisieren Sie Positionen, die erheblich von aktuellen Marktpreisen abgewichen sind. Für zugekaufte Positionen stimmen Sie Ihre Katalog-Währungspreise mit der Abrechnungswährung des Lieferanten ab, um Ihre Margen zu schützen.',
         tip: 'Setzen Sie eine vierteljährliche Kalendererinnerung, um Ihre 20 wichtigsten Katalogpositionen in allen Währungen zu überprüfen. Fünf Minuten Preispflege verhindern unangenehme Margenüberraschungen bei großen Angeboten.',
       },
     ],
@@ -1552,7 +1552,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Freigabe in den Einstellungen aktivieren',
         content: 'Gehen Sie über die Seitenleiste zu Einstellungen und öffnen Sie den Tab „Angebote". Aktivieren Sie „Freigabe vor dem Versand erforderlich". Sobald aktiviert, muss jedes von einem Vertriebsmitarbeiter erstellte Angebot von einem Admin oder Inhaber genehmigt werden, bevor es an einen Kunden versendet werden kann. Inhaber und Admins können Angebote direkt versenden, ohne den Freigabeprozess zu durchlaufen.',
-        tip: 'Aktivieren Sie die Freigabe, wenn Sie ein Vertriebsteam haben, das Angebote erstellt — so haben Manager eine Qualitätsstufe, bevor etwas die Kunden erreicht.',
+        tip: 'Aktivieren Sie die Freigabe, wenn Sie ein Vertriebsteam haben, das Angebote erstellt; so haben Manager eine Qualitätsstufe, bevor etwas die Kunden erreicht.',
       },
       {
         title: 'Angebot zur Freigabe einreichen',
@@ -1560,27 +1560,27 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Manager prüft das Angebot',
-        content: 'Manager (Admins und Inhaber) sehen eine Benachrichtigung in der App und einen E-Mail-Alert, wenn ein Angebot in ihre Freigabe-Warteschlange gelangt. Sie öffnen das Angebot in der vollständigen Nur-Lese-Ansicht — alle Positionen, Preise, Konditionen, Inklusivleistungen, Ausschlüsse und Gesamtbeträge sind sichtbar. Der Manager kann auch die PDF-Vorschau herunterladen, um genau zu sehen, was der Kunde erhalten würde.',
-        tip: 'Prüfen Sie den Gesamtbetrag des Angebots, die Zahlungsbedingungen und die AGB sorgfältig — das sind die drei Bereiche, die vor dem Versand an Kunden am häufigsten angepasst werden müssen.',
+        content: 'Manager (Admins und Inhaber) sehen eine Benachrichtigung in der App und einen E-Mail-Alert, wenn ein Angebot in ihre Freigabe-Warteschlange gelangt. Sie öffnen das Angebot in der vollständigen Nur-Lese-Ansicht: alle Positionen, Preise, Konditionen, Inklusivleistungen, Ausschlüsse und Gesamtbeträge sind sichtbar. Der Manager kann auch die PDF-Vorschau herunterladen, um genau zu sehen, was der Kunde erhalten würde.',
+        tip: 'Prüfen Sie den Gesamtbetrag des Angebots, die Zahlungsbedingungen und die AGB sorgfältig: das sind die drei Bereiche, die vor dem Versand an Kunden am häufigsten angepasst werden müssen.',
       },
       {
         title: 'Interne Kommentare hinterlassen',
-        content: 'Im Freigabe-Panel auf der rechten Seite des Angebots können Manager interne Kommentare hinterlassen, die nur für das Team sichtbar sind — nicht für den Kunden. Verwenden Sie Kommentare, um zu erläutern, was geändert werden muss: „Rabatt auf maximal 10% reduzieren" oder „Generatorausschluss für Außenveranstaltungen in die Konditionen aufnehmen". Der Einreichende sieht diese Kommentare sofort und kann das Angebot für Korrekturen entsperren.',
+        content: 'Im Freigabe-Panel auf der rechten Seite des Angebots können Manager interne Kommentare hinterlassen, die nur für das Team sichtbar sind, nicht für den Kunden. Verwenden Sie Kommentare, um zu erläutern, was geändert werden muss: „Rabatt auf maximal 10% reduzieren" oder „Generatorausschluss für Außenveranstaltungen in die Konditionen aufnehmen". Der Einreichende sieht diese Kommentare sofort und kann das Angebot für Korrekturen entsperren.',
       },
       {
         title: 'Genehmigen oder ablehnen',
-        content: 'Nach der Prüfung klickt der Manager auf „Genehmigen" oder „Ablehnen". Eine Genehmigung entsperrt die Schaltfläche „Senden" für den Einreichenden — er erhält eine Benachrichtigung, dass das Angebot versandbereit ist. Eine Ablehnung sendet das Angebot mit den sichtbaren Kommentaren des Managers zurück in den Entwurfsstatus, damit der Einreichende genau weiß, was vor der erneuten Einreichung zu beheben ist.',
+        content: 'Nach der Prüfung klickt der Manager auf „Genehmigen" oder „Ablehnen". Eine Genehmigung entsperrt die Schaltfläche „Senden" für den Einreichenden; er erhält eine Benachrichtigung, dass das Angebot versandbereit ist. Eine Ablehnung sendet das Angebot mit den sichtbaren Kommentaren des Managers zurück in den Entwurfsstatus, damit der Einreichende genau weiß, was vor der erneuten Einreichung zu beheben ist.',
       },
       {
         title: 'Freigabestatus auf einen Blick',
         content: 'Angebote im Freigabeprozess zeigen in der Angebotsliste einen von vier Status: Entwurf (noch nicht eingereicht), Freigabe ausstehend (wartet auf Manager-Prüfung), Genehmigt (versandbereit) oder Abgelehnt (zur Überarbeitung zurückgesendet). Filtern Sie die Angebotsliste nach Status, um Ihre gesamte Freigabe-Warteschlange auf einmal zu sehen. Genehmigte und versendete Angebote folgen dann dem normalen Ablauf: Gesendet → Angesehen → Gewonnen/Verloren.',
-        tip: 'Legen Sie im Team eine Norm für die Bearbeitungszeit der Freigabe fest — 4 Arbeitsstunden ist ein häufiges Ziel. Verzögerte Freigaben können zeitkritische Angebote gefährden.',
+        tip: 'Legen Sie im Team eine Norm für die Bearbeitungszeit der Freigabe fest; 4 Arbeitsstunden ist ein häufiges Ziel. Verzögerte Freigaben können zeitkritische Angebote gefährden.',
       },
     ],
   },
   {
     slug: 'price-sync',
-    title: 'Preisabgleich — Katalog- und Angebotspreise synchronisieren',
+    title: 'Preisabgleich: Katalog- und Angebotspreise synchronisieren',
     description: 'Erkennen und beheben Sie automatisch Preisabweichungen zwischen Ihrem Gerätekatalog und aktiven Angeboten.',
     duration: '3 Min.',
     difficulty: 'intermediate',
@@ -1596,9 +1596,9 @@ export const TUTORIALS_DE: Tutorial[] = [
     ],
     steps: [
       {
-        title: 'Angebot öffnen — Preisabgleich-Banner erscheint',
+        title: 'Angebot öffnen: Preisabgleich-Banner erscheint',
         content: 'Öffnen Sie ein Angebot im Editor. Weichen ein oder mehrere Positionspreise vom Gerätekatalog ab, erscheint über der Positionstabelle ein blauer „Preisabgleich"-Banner. Der Banner zeigt die Anzahl der nicht synchronisierten Positionen.',
-        tip: 'Der Preisabgleich ist besonders nützlich direkt nach der KI-Generierung — die KI gleicht Katalogpositionen ab, kann aber gelegentlich leicht abweichende Preise verwenden.',
+        tip: 'Der Preisabgleich ist besonders nützlich direkt nach der KI-Generierung; die KI gleicht Katalogpositionen ab, kann aber gelegentlich leicht abweichende Preise verwenden.',
       },
       {
         title: 'Abweichungen überprüfen',
@@ -1606,8 +1606,8 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Aktion pro Position wählen',
-        content: 'Für jede abweichende Position stehen zwei Aktionen zur Auswahl: „Katalogpreis verwenden" aktualisiert die Angebotsposition auf den Katalogpreis — verwenden Sie dies, wenn der Katalog korrekt ist. „Katalog aktualisieren" setzt den Angebotspreis als neuen Standard im Katalog — verwenden Sie dies, wenn Sie den Preis für diesen Auftrag bewusst geändert haben.',
-        tip: 'Verwenden Sie „Katalog aktualisieren" sparsam — es ändert den Preis für alle zukünftigen Angebote. Nur bei bewusst neuem Tarif verwenden, nicht bei Einmalrabatten.',
+        content: 'Für jede abweichende Position stehen zwei Aktionen zur Auswahl: „Katalogpreis verwenden" aktualisiert die Angebotsposition auf den Katalogpreis; verwenden Sie dies, wenn der Katalog korrekt ist. „Katalog aktualisieren" setzt den Angebotspreis als neuen Standard im Katalog; verwenden Sie dies, wenn Sie den Preis für diesen Auftrag bewusst geändert haben.',
+        tip: 'Verwenden Sie „Katalog aktualisieren" sparsam; es ändert den Preis für alle zukünftigen Angebote. Nur bei bewusst neuem Tarif verwenden, nicht bei Einmalrabatten.',
       },
       {
         title: 'Alle Positionen auf einmal abgleichen',
@@ -1640,7 +1640,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Neues Produktionsbudget erstellen',
         content: 'In der Seitenleiste steht Budgets unter Planung. Klicken Sie auf „Neues Budget“ und beschreiben Sie Ihre Veranstaltung in eigenen Worten: Art der Veranstaltung (Konferenz, Gala, Festival usw.), Name und Art der Location, erwartete Teilnehmerzahl, Datum und Dauer und was Sie brauchen (Präsentationen, Live-Musik, Streaming, Simultandolmetschen, Branding). Klicken Sie dann auf „Produktionsbudget erstellen“. Je mehr Details, desto genauer der KI-Plan.',
-        tip: 'Sie können eine RFP oder ein Veranstaltungs-Brief direkt in die Beschreibung einfügen — die KI extrahiert die Schlüsselanforderungen automatisch.',
+        tip: 'Sie können eine RFP oder ein Veranstaltungs-Brief direkt in die Beschreibung einfügen; die KI extrahiert die Schlüsselanforderungen automatisch.',
       },
       {
         title: 'Wählen Sie eine Vorlage',
@@ -1650,19 +1650,19 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Überprüfen Sie die AV-Karte',
         content: 'Nach der Generierung zeigt der erste Abschnitt eine Karte "AV & Technical" an, die Audio, Video, Beleuchtung und Staging zusammenfasst. Diese Karte zeigt die Gesamtanzahl der Elemente für alle AV-Kategorien, die Budgetspanne (niedrig-hoch) und eine Zwischensumme. Klicken Sie auf die Karte, um sie zu erweitern und einzelne Positionen mit Beschreibungen, Mengen und Budgetspannen pro Element zu sehen. Diese einheitliche Ansicht macht es einfach, Ihre gesamten technischen Produktionskosten auf einen Blick zu verstehen.',
-        tip: 'Die Budgetspanne spiegelt Marktschwankungen wider — das untere Ende ist für Standard-Geräte mit lokalen Lieferanten, das obere Ende für Premium-Lösungen mit Team-Redundanz.',
+        tip: 'Die Budgetspanne spiegelt Marktschwankungen wider: das untere Ende ist für Standard-Geräte mit lokalen Lieferanten, das obere Ende für Premium-Lösungen mit Team-Redundanz.',
       },
       {
         title: 'Überprüfen Sie Teamempfehlungen und Zeitplan',
         content: 'Scrollen Sie nach unten, um den Abschnitt "Teamempfehlungen" (Rollen, Personalzahl pro Rolle, Tagessätze) und den "Veranstaltungszeitplan" (empfohlene Aufbautage, Veranstaltungstage, Abbau und technische Meilensteine) zu überprüfen. Verwenden Sie diese zur Unterrichtung Ihrer Angebotsanfragen bei Lieferanten und um realistische Erwartungen mit Ihrem Kunden bezüglich Arbeit und Zeitplanung zu setzen. Speichern oder exportieren Sie den gesamten Plan als PDF, um ihn mit Stakeholdern zu teilen.',
-        tip: 'Teilen Sie die Budgetspanne frühzeitig mit Ihrem Kunden, um die Ausgaben abzustimmen, bevor Sie zum Markt gehen — dies verhindert Preisschock, wenn Lieferantenangebote eintreffen.',
+        tip: 'Teilen Sie die Budgetspanne frühzeitig mit Ihrem Kunden, um die Ausgaben abzustimmen, bevor Sie zum Markt gehen; dies verhindert Preisschock, wenn Lieferantenangebote eintreffen.',
       },
     ],
   },
   {
     slug: 'event-layout-designer',
     title: 'Veranstaltungs-Layout-Designer',
-    description: 'Gestalten Sie Ihren Veranstaltungsgrundriss visuell — wählen Sie eine Veranstaltungsort-Vorlage, platzieren Sie AV-Equipment-Formen und exportieren Sie ein professionelles Layout als PDF oder PNG.',
+    description: 'Gestalten Sie Ihren Veranstaltungsgrundriss visuell: wählen Sie eine Veranstaltungsort-Vorlage, platzieren Sie AV-Equipment-Formen und exportieren Sie ein professionelles Layout als PDF oder PNG.',
     duration: '4 Min.',
     difficulty: 'intermediate',
     category: 'Proposals',
@@ -1678,12 +1678,12 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Öffnen Sie den Layout-Tab',
-        content: 'Öffnen Sie ein beliebiges Angebot im Editor. Klicken Sie in der Tab-Leiste oben (Ausrüstung | Bedingungen & Details | Risikoplan | Layout) auf "Layout". Der Layout-Designer öffnet sich als vollbreite Leinwand — leer für neue Angebote oder mit einem zuvor gespeicherten Layout.',
+        content: 'Öffnen Sie ein beliebiges Angebot im Editor. Klicken Sie in der Tab-Leiste oben (Ausrüstung | Bedingungen & Details | Risikoplan | Layout) auf "Layout". Der Layout-Designer öffnet sich als vollbreite Leinwand, leer für neue Angebote oder mit einem zuvor gespeicherten Layout.',
       },
       {
         title: 'Wählen Sie eine Veranstaltungsort-Vorlage',
         content: 'Klicken Sie im linken Panel auf "Vorlagen" und durchsuchen Sie die verfügbaren Veranstaltungsort-Vorlagen: Ballsaal, Konferenzraum, Theater, Freilichtbühne, Konferenzraum und Ausstellungshalle. Klicken Sie auf eine Vorlage, um sie als Ausgangspunkt auf die Leinwand zu laden. Die Vorlage zeichnet vorab die Raumgrenzen, den Bühnenbereich und standardmäßige Sitzreihen.',
-        tip: 'Vorlagen sind Ausgangspunkte, keine festen Layouts — jedes Element kann nach dem Laden verschoben, in der Größe verändert oder gelöscht werden.',
+        tip: 'Vorlagen sind Ausgangspunkte, keine festen Layouts; jedes Element kann nach dem Laden verschoben, in der Größe verändert oder gelöscht werden.',
       },
       {
         title: 'Fügen Sie AV-Equipment-Formen hinzu',
@@ -1691,12 +1691,12 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Speichern Sie das Layout',
-        content: 'Klicken Sie oben rechts im Designer auf "Layout speichern". Das Layout wird an dieses Angebot angehängt und ist für den Kunden auf der Freigabeseite unterhalb der Ausrüstungstabelle sichtbar. Das Speichern hat keinen Einfluss auf Ihre Ausrüstungszeilen — es ist ein visuelles Begleitdokument zum Angebot.',
+        content: 'Klicken Sie oben rechts im Designer auf "Layout speichern". Das Layout wird an dieses Angebot angehängt und ist für den Kunden auf der Freigabeseite unterhalb der Ausrüstungstabelle sichtbar. Das Speichern hat keinen Einfluss auf Ihre Ausrüstungszeilen; es ist ein visuelles Begleitdokument zum Angebot.',
       },
       {
         title: 'Als PDF oder PNG exportieren',
         content: 'Klicken Sie auf "Exportieren" und wählen Sie PDF (druckqualitätsgemäße Ausgabe, geeignet für die Aufnahme in ein Angebotspaket) oder PNG (zum Einbetten in E-Mails, Präsentationen oder WhatsApp). Die exportierte Datei enthält Ihr Firmenlogo in der Ecke, den Veranstaltungsnamen und eine Legende, die jede AV-Form identifiziert.',
-        tip: 'Fügen Sie das Layout-PDF bei Angeboten für große oder komplexe Veranstaltungen dem Angebot-PDF bei — Kunden schätzen es zu sehen, wo jedes Gerät platziert wird.',
+        tip: 'Fügen Sie das Layout-PDF bei Angeboten für große oder komplexe Veranstaltungen dem Angebot-PDF bei; Kunden schätzen es zu sehen, wo jedes Gerät platziert wird.',
       },
     ],
   },
@@ -1718,7 +1718,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Gehen Sie zu Kontoeinstellungen',
-        content: 'Klicken Sie in der Seitenleiste auf "Konto" (oder klicken Sie auf Ihr Profilbild unten links und wählen Sie "Kontoeinstellungen"). Scrollen Sie zum Abschnitt "Sicherheit". Sie sehen eine Karte "Zwei-Faktor-Authentifizierung", die den aktuellen Status anzeigt — standardmäßig deaktiviert.',
+        content: 'Klicken Sie in der Seitenleiste auf "Konto" (oder klicken Sie auf Ihr Profilbild unten links und wählen Sie "Kontoeinstellungen"). Scrollen Sie zum Abschnitt "Sicherheit". Sie sehen eine Karte "Zwei-Faktor-Authentifizierung", die den aktuellen Status anzeigt, standardmäßig deaktiviert.',
       },
       {
         title: 'Klicken Sie auf 2FA aktivieren',
@@ -1726,8 +1726,8 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Geben Sie den 6-stelligen Code ein',
-        content: 'Ihre Authentifizierungs-App zeigt einen zeitbasierten 6-stelligen Code an, der alle 30 Sekunden aktualisiert wird. Geben Sie den aktuellen Code in das Bestätigungsfeld in CueQuote ein und klicken Sie auf "Verifizieren und aktivieren". Nach der Verifizierung ist 2FA sofort aktiv — jede zukünftige Anmeldung erfordert Ihr Passwort plus einen Code aus Ihrer Authentifizierungs-App.',
-        tip: 'Geben Sie den Code zügig ein — TOTP-Codes laufen nach 30 Sekunden ab. Wenn der Code abgelehnt wird, warten Sie auf den nächsten Code in Ihrer App und versuchen Sie es erneut.',
+        content: 'Ihre Authentifizierungs-App zeigt einen zeitbasierten 6-stelligen Code an, der alle 30 Sekunden aktualisiert wird. Geben Sie den aktuellen Code in das Bestätigungsfeld in CueQuote ein und klicken Sie auf "Verifizieren und aktivieren". Nach der Verifizierung ist 2FA sofort aktiv: jede zukünftige Anmeldung erfordert Ihr Passwort plus einen Code aus Ihrer Authentifizierungs-App.',
+        tip: 'Geben Sie den Code zügig ein; TOTP-Codes laufen nach 30 Sekunden ab. Wenn der Code abgelehnt wird, warten Sie auf den nächsten Code in Ihrer App und versuchen Sie es erneut.',
       },
       {
         title: 'Backup-Codes speichern',
@@ -1754,7 +1754,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Klicken Sie auf Anhänge in einem neuen Angebot',
-        content: 'Starten Sie ein neues Angebot und navigieren Sie zum Abschnitt "Anhänge" unterhalb des Ereignisbeschreibungsfeldes. Klicken Sie auf "Datei hochladen" oder ziehen Sie eine Datei in die Upload-Zone. Unterstützte Formate sind PDF, JPG, PNG und TIFF. Sie können bis zu 5 Dateien pro Angebot anhängen — jede Datei kann bis zu 10 MB groß sein.',
+        content: 'Starten Sie ein neues Angebot und navigieren Sie zum Abschnitt "Anhänge" unterhalb des Ereignisbeschreibungsfeldes. Klicken Sie auf "Datei hochladen" oder ziehen Sie eine Datei in die Upload-Zone. Unterstützte Formate sind PDF, JPG, PNG und TIFF. Sie können bis zu 5 Dateien pro Angebot anhängen; jede Datei kann bis zu 10 MB groß sein.',
       },
       {
         title: 'Laden Sie ein gescanntes PDF oder Bild hoch',
@@ -1762,13 +1762,13 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Überprüfen Sie den extrahierten Text',
-        content: 'Nach Abschluss der OCR klicken Sie auf den Anhang-Chip, um die Vorschau des extrahierten Textes zu erweitern. Überprüfen Sie die Ausgabe, um sicherzustellen, dass wichtige Details — Ausrüstungsnamen, Mengen, technische Spezifikationen — korrekt erfasst wurden. Sie können den extrahierten Text direkt im Vorschaufeld bearbeiten, bevor Sie das Angebot generieren.',
+        content: 'Nach Abschluss der OCR klicken Sie auf den Anhang-Chip, um die Vorschau des extrahierten Textes zu erweitern. Überprüfen Sie die Ausgabe, um sicherzustellen, dass wichtige Details (Ausrüstungsnamen, Mengen, technische Spezifikationen) korrekt erfasst wurden. Sie können den extrahierten Text direkt im Vorschaufeld bearbeiten, bevor Sie das Angebot generieren.',
         tip: 'Für beste OCR-Genauigkeit verwenden Sie Scans mit 300 DPI oder höher. Vermeiden Sie Dateien, bei denen Text Grafiken überlagert oder sehr kleine Schriftarten verwendet werden.',
       },
       {
         title: 'Generieren Sie das Angebot mit extrahiertem Inhalt',
-        content: 'Klicken Sie auf "Angebot generieren". Die KI erhält sowohl Ihre schriftliche Beschreibung als auch den vollständigen extrahierten Text aus allen Anhängen als kombinierten Kontext. Sie fügt beide Quellen intelligent zusammen — dabei werden spezifische Modellnummern, Mengen und technische Anforderungen aus dem Rider aufgegriffen.',
-        tip: 'OCR unterstützt englischen und arabischen Text. Mehrsprachige Dokumente (z. B. ein arabischer Rider mit englischen Gerätemodellnamen) werden korrekt verarbeitet — die KI liest beide Sprachen im selben Dokument.',
+        content: 'Klicken Sie auf "Angebot generieren". Die KI erhält sowohl Ihre schriftliche Beschreibung als auch den vollständigen extrahierten Text aus allen Anhängen als kombinierten Kontext. Sie fügt beide Quellen intelligent zusammen, dabei werden spezifische Modellnummern, Mengen und technische Anforderungen aus dem Rider aufgegriffen.',
+        tip: 'OCR unterstützt englischen und arabischen Text. Mehrsprachige Dokumente (z. B. ein arabischer Rider mit englischen Gerätemodellnamen) werden korrekt verarbeitet; die KI liest beide Sprachen im selben Dokument.',
       },
     ],
   },
@@ -1794,7 +1794,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Sie erhalten sofort eine Toast-Benachrichtigung',
-        content: 'Eine Toast-Benachrichtigung erscheint in der unteren rechten Ecke Ihres Bildschirms und zeigt den Namen des Kunden, eine Vorschau seines Kommentars (erste ~50 Zeichen) und den Angebotstitel. Die Benachrichtigung ist farbcodiert nach Priorität — Überarbeitungsanfragen erscheinen in Bernsteinfarbe, allgemeine Kommentare in Blau. Der Toast verschwindet nach 5 Sekunden automatisch, aber Sie können darauf klicken, um direkt zum Angebot zu springen.',
+        content: 'Eine Toast-Benachrichtigung erscheint in der unteren rechten Ecke Ihres Bildschirms und zeigt den Namen des Kunden, eine Vorschau seines Kommentars (erste ~50 Zeichen) und den Angebotstitel. Die Benachrichtigung ist farbcodiert nach Priorität: Überarbeitungsanfragen erscheinen in Bernsteinfarbe, allgemeine Kommentare in Blau. Der Toast verschwindet nach 5 Sekunden automatisch, aber Sie können darauf klicken, um direkt zum Angebot zu springen.',
         tip: 'Halten Sie die CueQuote-App aktiv in Ihrem Browser, um Toast-Benachrichtigungen zu sehen. Wenn die App nicht offen ist, erhalten Sie weiterhin eine E-Mail-Benachrichtigung und das Glockensymbol.',
       },
       {
@@ -1811,7 +1811,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'website-quote-form',
     title: 'Angebotsformular auf Ihrer Website',
-    description: 'Besucher beschreiben ihre Veranstaltung auf Ihrer eigenen Website und erhalten sofort eine Budgetspanne — Sie erhalten den Kontakt und ein kalkuliertes Angebot als Entwurf.',
+    description: 'Besucher beschreiben ihre Veranstaltung auf Ihrer eigenen Website und erhalten sofort eine Budgetspanne; Sie erhalten den Kontakt und ein kalkuliertes Angebot als Entwurf.',
     duration: '4 Min.',
     difficulty: 'beginner',
     category: 'Setup',
@@ -1825,12 +1825,12 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Formular in den Einstellungen anlegen',
-        content: 'Öffnen Sie die Einstellungen und suchen Sie „Angebotsformular für die Website". Klicken Sie auf „Formular einrichten", vergeben Sie einen Namen wie „Hauptwebsite" und tragen Sie die Domains ein, auf denen es laufen soll. Tragen Sie ihrefirma.de und www.ihrefirma.de ein, wenn Ihre Seite auf beiden antwortet — das Formular läuft nur auf den eingetragenen Domains, und ein fehlendes www ist der häufigste Grund, warum scheinbar nichts passiert.',
+        content: 'Öffnen Sie die Einstellungen und suchen Sie „Angebotsformular für die Website". Klicken Sie auf „Formular einrichten", vergeben Sie einen Namen wie „Hauptwebsite" und tragen Sie die Domains ein, auf denen es laufen soll. Tragen Sie ihrefirma.de und www.ihrefirma.de ein, wenn Ihre Seite auf beiden antwortet; das Formular läuft nur auf den eingetragenen Domains, und ein fehlendes www ist der häufigste Grund, warum scheinbar nichts passiert.',
         tip: 'Das Widget ist ab dem Pro-Plan verfügbar.',
       },
       {
         title: 'Script-Tag kopieren',
-        content: 'CueQuote zeigt ein fertiges Script-Tag mit Ihrem Schlüssel und Ihrer Markenfarbe. Kopieren Sie es — es gibt nichts zu bearbeiten.',
+        content: 'CueQuote zeigt ein fertiges Script-Tag mit Ihrem Schlüssel und Ihrer Markenfarbe. Kopieren Sie es; es gibt nichts zu bearbeiten.',
         tip: 'Der Schlüssel beginnt mit cq_pub_ und ist für die Öffentlichkeit gedacht. Fügen Sie niemals einen cq_live_ API-Schlüssel auf einer Website ein; der ist geheim.',
       },
       {
@@ -1841,7 +1841,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Wie ein Besucher testen',
         content: 'Laden Sie die Seite, beschreiben Sie eine echte Veranstaltung, geben Sie Gästezahl sowie Ihren Namen und Ihre E-Mail an und senden Sie ab. Innerhalb einer Minute sollten Sie eine Budgetspanne mit Aufschlüsselung nach Kategorien sehen.',
-        tip: 'Erscheint „This key is not enabled for…", steht die getestete Domain nicht auf der Liste — ergänzen Sie sie in den Einstellungen.',
+        tip: 'Erscheint „This key is not enabled for…", steht die getestete Domain nicht auf der Liste; ergänzen Sie sie in den Einstellungen.',
       },
       {
         title: 'Die Anfrage bearbeiten',
@@ -1853,7 +1853,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'webhooks',
     title: 'Angebotsereignisse an Ihr CRM senden',
-    description: 'Erhalten Sie einen sofortigen signierten Rückruf, wenn ein Kunde ein Angebot ansieht, annimmt oder ablehnt — so bleiben Ihre eigenen Systeme auf dem Stand, ohne dass jemand etwas abtippt.',
+    description: 'Erhalten Sie einen sofortigen signierten Rückruf, wenn ein Kunde ein Angebot ansieht, annimmt oder ablehnt, so bleiben Ihre eigenen Systeme auf dem Stand, ohne dass jemand etwas abtippt.',
     duration: '5 Min.',
     difficulty: 'advanced',
     category: 'Setup',
@@ -1867,35 +1867,35 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Endpunkt hinzufügen',
-        content: 'Öffnen Sie die Einstellungen und suchen Sie „Webhooks“. Klicken Sie auf „Endpunkt hinzufügen“ und fügen Sie die https-URL ein, die die Ereignisse empfangen soll. Haken Sie die gewünschten Ereignisse an — die meisten beginnen mit proposal.accepted, denn das ist das Ereignis, das ein CRM wissen sollte.',
+        content: 'Öffnen Sie die Einstellungen und suchen Sie „Webhooks“. Klicken Sie auf „Endpunkt hinzufügen“ und fügen Sie die https-URL ein, die die Ereignisse empfangen soll. Haken Sie die gewünschten Ereignisse an; die meisten beginnen mit proposal.accepted, denn das ist das Ereignis, das ein CRM wissen sollte.',
         tip: 'Webhooks sind im Business-Tarif enthalten. Die URL muss https sein; einfaches http wird abgelehnt.',
       },
       {
         title: 'Signaturgeheimnis kopieren',
-        content: 'Sobald der Endpunkt angelegt ist, wird Ihnen ein Geheimnis angezeigt, das mit whsec_ beginnt. Kopieren Sie es jetzt in Ihre Umgebungsvariablen — es wird genau einmal angezeigt und kann nicht erneut aufgerufen werden.',
+        content: 'Sobald der Endpunkt angelegt ist, wird Ihnen ein Geheimnis angezeigt, das mit whsec_ beginnt. Kopieren Sie es jetzt in Ihre Umgebungsvariablen; es wird genau einmal angezeigt und kann nicht erneut aufgerufen werden.',
         tip: 'Verloren? Löschen Sie den Endpunkt und legen Sie ihn neu an. Sie erhalten ein neues Geheimnis.',
       },
       {
         title: 'Signatur prüfen',
         content: 'Jede Anfrage enthält einen X-CueQuote-Signature-Header mit einem Zeitstempel und einem HMAC-SHA256 aus diesem Zeitstempel und dem Rohtext, signiert mit Ihrem Geheimnis. Berechnen Sie ihn neu und vergleichen Sie, bevor Sie irgendetwas vertrauen. Ohne diese Prüfung kann jeder, der Ihre URL kennt, Ihnen gefälschte Angebote schicken.',
-        tip: 'Hashen Sie die rohen Bytes. Das JSON zu parsen und neu zu serialisieren ändert die Bytes, und die Signatur passt nie — das ist der mit Abstand häufigste Fehler.',
+        tip: 'Hashen Sie die rohen Bytes. Das JSON zu parsen und neu zu serialisieren ändert die Bytes, und die Signatur passt nie; das ist der mit Abstand häufigste Fehler.',
       },
       {
         title: 'Schnell antworten',
         content: 'Geben Sie einen beliebigen 2xx-Status zurück, sobald Sie das Payload angenommen haben, und erledigen Sie die langsame Arbeit danach. Wir brechen nach 10 Sekunden ab, und eine Zeitüberschreitung wird als Fehler erfasst.',
-        tip: 'Behandeln Sie Ihren Handler als idempotent — richten Sie sich nach Angebots-ID und Ereignis, statt davon auszugehen, dass jedes Ereignis genau einmal ankommt.',
+        tip: 'Behandeln Sie Ihren Handler als idempotent: richten Sie sich nach Angebots-ID und Ereignis, statt davon auszugehen, dass jedes Ereignis genau einmal ankommt.',
       },
       {
         title: 'Auf Fehler achten',
         content: 'In den Einstellungen zeigt jeder Endpunkt, wie viele Zustellungen er in den letzten 7 Tagen erhalten hat und wie viele fehlgeschlagen sind. Ein rotes „Fehlerhaft“-Abzeichen bedeutet, dass Ihr Endpunkt einen Fehler zurückgab oder das Zeitlimit überschritt.',
-        tip: 'Ein gelegentlicher Blick lohnt sich: Wenn eine CRM-Integration stillschweigend ausfällt, sagt Ihnen nichts anderes Bescheid — es kommen einfach keine Angebote mehr an.',
+        tip: 'Ein gelegentlicher Blick lohnt sich: Wenn eine CRM-Integration stillschweigend ausfällt, sagt Ihnen nichts anderes Bescheid; es kommen einfach keine Angebote mehr an.',
       },
     ],
   },
   {
     slug: 'getting-supplier-quotes',
     title: 'Angebote von Lieferanten einholen',
-    description: 'Fragen Sie mehrere Subunternehmer nach ihrem Preis, vergleichen Sie die Antworten nebeneinander und vergeben Sie — ohne dass einer Ihre Preise oder Ihren Kunden sieht.',
+    description: 'Fragen Sie mehrere Subunternehmer nach ihrem Preis, vergleichen Sie die Antworten nebeneinander und vergeben Sie, ohne dass einer Ihre Preise oder Ihren Kunden sieht.',
     duration: '5 Min.',
     difficulty: 'intermediate',
     category: 'Einrichtung',
@@ -1915,11 +1915,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Mehr als einen Lieferanten wählen',
-        content: 'Die Liste ist bewusst mehrfach auswählbar. Einzeln zu fragen endet mit einem Angebot und nichts zum Vergleichen — haken Sie jedes Dry-Hire-Haus oder Gewerk an, von dem Sie einen Preis wollen, und jeder erhält seinen eigenen Link.',
+        content: 'Die Liste ist bewusst mehrfach auswählbar. Einzeln zu fragen endet mit einem Angebot und nichts zum Vergleichen. Haken Sie jedes Dry-Hire-Haus oder Gewerk an, von dem Sie einen Preis wollen, und jeder erhält seinen eigenen Link.',
       },
       {
         title: 'Sagen, bis wann Sie den Preis brauchen',
-        content: 'Setzen Sie ein „Preis benötigt bis“-Datum und ergänzen Sie eine Notiz, falls die Zahl von etwas abhängt — Anlieferung inklusive, Personal nicht, solche Dinge. Der Leistungstext entsteht aus den gewählten Positionen und beschreibt, was geliefert wird, nicht worum es bei der Veranstaltung geht.',
+        content: 'Setzen Sie ein „Preis benötigt bis“-Datum und ergänzen Sie eine Notiz, falls die Zahl von etwas abhängt: Anlieferung inklusive, Personal nicht, solche Dinge. Der Leistungstext entsteht aus den gewählten Positionen und beschreibt, was geliefert wird, nicht worum es bei der Veranstaltung geht.',
         tip: 'Nennt der Text oder Ihre Notiz Ihren Kunden, verweigert CueQuote den Versand und nennt das Wort. Eine Anfrage verlässt das Haus genau wie ein Auftrag.',
       },
       {
@@ -1929,11 +1929,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Den Vergleich richtig lesen',
         content: 'Die Angebote laufen im selben Reiter ein, das günstigste zuerst, mit dem Abstand zum nächsten in Euro statt zum Selbstausrechnen. Positionen, die ein Lieferant nicht liefern kann, sind auf seiner Karte markiert.',
-        tip: 'Ein Angebot, dem zwei Ihrer sechs Positionen fehlen, ist nicht das günstigste — es ist ein anderes. Darum die Markierung, statt eine kleinere Summe für sich sprechen zu lassen.',
+        tip: 'Ein Angebot, dem zwei Ihrer sechs Positionen fehlen, ist nicht das günstigste; es ist ein anderes. Darum die Markierung, statt eine kleinere Summe für sich sprechen zu lassen.',
       },
       {
         title: 'Eines vergeben',
-        content: '„Dieses Angebot vergeben“ macht daraus einen Auftrag zu dem Preis, den dieser Lieferant genannt hat, nicht zu Ihrer Schätzung. Sein Link erlischt, und der Auftrag verhält sich wie jeder direkt erstellte — gleiche Versicherungsprüfung, gleiche Annahme, gleiche Unterschrift.',
+        content: '„Dieses Angebot vergeben“ macht daraus einen Auftrag zu dem Preis, den dieser Lieferant genannt hat, nicht zu Ihrer Schätzung. Sein Link erlischt, und der Auftrag verhält sich wie jeder direkt erstellte: gleiche Versicherungsprüfung, gleiche Annahme, gleiche Unterschrift.',
         tip: 'Free erlaubt 6 offene Anfragen gleichzeitig, Starter 30, ab Pro unbegrenzt. Eine zurückgezogene Anfrage gibt den Platz frei.',
       },
     ],
@@ -1956,7 +1956,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Sehen, was fehlt',
-        content: 'Öffnen Sie im Auftrag den Reiter Lieferanten und wählen Sie einen Lieferanten. Über den Aufträgen steht, was vorliegt und was fehlt — datiert auf den Tag, an dem Ihr Team vor Ort ist, nicht auf heute.',
+        content: 'Öffnen Sie im Auftrag den Reiter Lieferanten und wählen Sie einen Lieferanten. Über den Aufträgen steht, was vorliegt und was fehlt, datiert auf den Tag, an dem Ihr Team vor Ort ist, nicht auf heute.',
         tip: 'Deckung, die bei der Buchung gilt und in der Veranstaltungswoche ausläuft, ist genau der Fall dafür. Eine Prüfung gegen heute winkt sie durch.',
       },
       {
@@ -1966,7 +1966,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Der Lieferant lädt hoch',
-        content: 'Er öffnet den Link ohne Konto und ohne Passwort und lädt jedes Zertifikat mit Ausstellungs- und Ablaufdatum hoch. Das Ablaufdatum ist Pflicht — ein Nachweis ohne Ablauf kann eine gegen den Abbau datierte Prüfung nicht erfüllen, ihn anzunehmen wäre ein Upload ohne Wirkung.',
+        content: 'Er öffnet den Link ohne Konto und ohne Passwort und lädt jedes Zertifikat mit Ausstellungs- und Ablaufdatum hoch. Das Ablaufdatum ist Pflicht: ein Nachweis ohne Ablauf kann eine gegen den Abbau datierte Prüfung nicht erfüllen, ihn anzunehmen wäre ein Upload ohne Wirkung.',
       },
       {
         title: 'Vor dem Zählen freigeben',
@@ -1975,12 +1975,12 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Blockiert? Anfordern statt übergehen',
-        content: 'Ist ein Auftrag blockiert, haben Sie drei Wege: mit festgehaltener Begründung übergehen, den Lieferanten wechseln, oder „Beim Lieferanten anfordern“ — das sendet den Upload-Link, ohne den Entwurf anzufassen. Nur der letzte behebt das Problem wirklich.',
+        content: 'Ist ein Auftrag blockiert, haben Sie drei Wege: mit festgehaltener Begründung übergehen, den Lieferanten wechseln, oder „Beim Lieferanten anfordern“. Das sendet den Upload-Link, ohne den Entwurf anzufassen. Nur der letzte behebt das Problem wirklich.',
       },
       {
         title: 'Ablauf-Erinnerungen',
-        content: 'Ab Pro werden Sie 30 Tage, 7 Tage und am Tag selbst gewarnt — aber nur für Lieferanten, mit denen Sie im letzten Jahr tatsächlich gearbeitet haben. Ein Zertifikat von jemandem, den Sie 2024 einmal eingesetzt haben, ist keine Nachricht, und eine Erinnerung, die grundlos ruft, landet im Papierkorb.',
-        tip: 'Der Bestand selbst — Upload, Ablage, Freigabe und die Sendesperre — ist in jedem Tarif kostenlos. Die bezahlten Tarife ergänzen Breite und die automatischen Erinnerungen.',
+        content: 'Ab Pro werden Sie 30 Tage, 7 Tage und am Tag selbst gewarnt, aber nur für Lieferanten, mit denen Sie im letzten Jahr tatsächlich gearbeitet haben. Ein Zertifikat von jemandem, den Sie 2024 einmal eingesetzt haben, ist keine Nachricht, und eine Erinnerung, die grundlos ruft, landet im Papierkorb.',
+        tip: 'Der Bestand selbst (Upload, Ablage, Freigabe und die Sendesperre) ist in jedem Tarif kostenlos. Die bezahlten Tarife ergänzen Breite und die automatischen Erinnerungen.',
       },
     ],
   },

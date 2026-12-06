@@ -10,7 +10,7 @@ import { getLocale } from "next-intl/server";
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const localePath = locale === "en" ? "" : `/${locale}`;
-  const title = "Webhooks — CueQuote";
+  const title = "Webhooks";
   const description =
     "Get a signed HTTP callback the moment a proposal is sent, viewed, accepted or rejected. Push AV quote events straight into your CRM.";
   return {
@@ -30,6 +30,7 @@ export async function generateMetadata(): Promise<Metadata> {
       url: `https://cuequote.com${localePath}/docs/webhooks`,
       siteName: "CueQuote",
       type: "article",
+      images: [{ url: "https://cuequote.com/og-image.png", width: 1200, height: 630, alt: title }],
     },
   };
 }
@@ -92,7 +93,7 @@ export default async function WebhooksDocsPage() {
         </h1>
         <p style={{ ...P, fontSize: 17 }}>
           Instead of polling the API to find out what changed, let us tell you. When a proposal is
-          sent, opened, accepted or rejected, we post a signed JSON payload to a URL you control —
+          sent, opened, accepted or rejected, we post a signed JSON payload to a URL you control,
           usually within a second.
         </p>
         <p style={P}>
@@ -107,7 +108,7 @@ export default async function WebhooksDocsPage() {
         </p>
         <p style={P}>
           You will be shown a <strong>signing secret</strong> starting{" "}
-          <span style={{ fontFamily: MONO }}>whsec_</span>. Copy it then — it is shown once. It is what
+          <span style={{ fontFamily: MONO }}>whsec_</span>. Copy it then. It is shown once. It is what
           lets you prove a request came from us rather than from anyone who learned your URL.
         </p>
 
@@ -127,7 +128,7 @@ export default async function WebhooksDocsPage() {
           </tbody>
         </table>
         <p style={P}>
-          Events fire wherever the change happened — in the app, through the{" "}
+          Events fire wherever the change happened: in the app, through the{" "}
           <Link href="/docs/api" style={{ color: "#10b981", fontWeight: 600 }}>API</Link>, or from a
           client clicking accept on a share link.
         </p>
@@ -161,7 +162,7 @@ export default async function WebhooksDocsPage() {
 }`}</Code>
         <p style={P}>
           <span style={{ fontFamily: MONO }}>client</span> is <span style={{ fontFamily: MONO }}>null</span>{" "}
-          if the proposal has no client attached. Line items are not included — fetch the proposal from
+          if the proposal has no client attached. Line items are not included. Fetch the proposal from
           the API if you need them.
         </p>
 
@@ -173,7 +174,7 @@ export default async function WebhooksDocsPage() {
         <p style={P}>
           <span style={{ fontFamily: MONO }}>v1</span> is an HMAC-SHA256 of{" "}
           <span style={{ fontFamily: MONO }}>{"{timestamp}.{raw body}"}</span>, keyed with your signing
-          secret. Compute it over the <strong>raw body</strong> — parsing and re-serialising the JSON
+          secret. Compute it over the <strong>raw body</strong>. Parsing and re-serialising the JSON
           changes the bytes and the signature will not match.
         </p>
         <Code>{`// Node.js / Express
@@ -237,7 +238,7 @@ def cuequote():
           your Settings so you can see the endpoint is broken.
         </p>
         <p style={P}>
-          Answer quickly and do the work afterwards — we give up after{" "}
+          Answer quickly and do the work afterwards. We give up after{" "}
           <strong>10 seconds</strong>. If your handler is slow, acknowledge first and queue the job.
         </p>
         <table style={{ width: "100%", borderCollapse: "collapse", margin: "8px 0 24px" }}>
@@ -248,7 +249,7 @@ def cuequote():
             <tr><td style={TD}>https only</td><td style={TD}>A signed payload sent in plaintext still exposes your client&apos;s name, the event and the value to anyone on the network path.</td></tr>
             <tr><td style={TD}>Public addresses only</td><td style={TD}>Endpoints resolving to private or internal ranges are refused, both when you add them and again at delivery time.</td></tr>
             <tr><td style={TD}>No redirects</td><td style={TD}>We deliver to the URL you gave us and do not follow a 301 or 302 elsewhere.</td></tr>
-            <tr><td style={TD}>Expect repeats</td><td style={TD}>Treat handlers as idempotent — key off the proposal id and event rather than assuming exactly one delivery.</td></tr>
+            <tr><td style={TD}>Expect repeats</td><td style={TD}>Treat handlers as idempotent: key off the proposal id and event rather than assuming exactly one delivery.</td></tr>
           </tbody>
         </table>
 
@@ -260,7 +261,7 @@ def cuequote():
           <tbody>
             <tr><td style={TD}>Signature never matches</td><td style={TD}>You are almost certainly hashing a re-serialised body. Capture the raw bytes before any JSON middleware touches them.</td></tr>
             <tr><td style={TD}>&ldquo;Failing&rdquo; badge in Settings</td><td style={TD}>Your endpoint returned a non-2xx or timed out in the last 7 days. Check your own logs first.</td></tr>
-            <tr><td style={TD}>Nothing arrives at all</td><td style={TD}>Confirm the event is ticked on the endpoint, and that the status actually changed — re-sending an already-sent proposal does not fire <span style={{ fontFamily: MONO }}>proposal.sent</span> twice.</td></tr>
+            <tr><td style={TD}>Nothing arrives at all</td><td style={TD}>Confirm the event is ticked on the endpoint, and that the status actually changed: re-sending an already-sent proposal does not fire <span style={{ fontFamily: MONO }}>proposal.sent</span> twice.</td></tr>
             <tr><td style={TD}>&ldquo;The endpoint must be an https URL&rdquo;</td><td style={TD}>http is refused. Use https, including in staging.</td></tr>
             <tr><td style={TD}>Lost the signing secret</td><td style={TD}>It cannot be shown again. Delete the endpoint and add it back to get a new one.</td></tr>
           </tbody>
