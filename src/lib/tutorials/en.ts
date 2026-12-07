@@ -1451,7 +1451,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Show your client what changed',
         content: 'When a client has accepted the budget on its CueQuote page and a line changes after that, the tracker lists each new, changed or removed line. Write a short reason next to the lines you want to explain, tick "Show these changes to your client" and click Save. At the top of the page your client opens with your link, they see the total they approved, the total now, the difference and each changed line with your reason.',
-        tip: 'Nothing is shown until you tick the box, and no email is sent. Let your client know to open the link again. If they accept the budget again, the list starts from that new approval.',
+        tip: 'Nothing is shown until you tick the box, and no email is sent. Let your client know to open the link again. They accept a budget only once, so ask for their reply to the changes in a comment.',
       },
       {
         title: 'Set a payment schedule',

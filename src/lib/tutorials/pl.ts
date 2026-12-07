@@ -1397,8 +1397,8 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Pokaż klientowi, co się zmieniło',
-        content: 'Gdy klient zaakceptował budżet na jego stronie w CueQuote, a potem zmieni się jakaś pozycja, tracker wypisuje każdą nową, zmienioną lub usuniętą pozycję. Wpisz krótki powód przy pozycjach, które chcesz wyjaśnić, zaznacz „Pokaż te zmiany klientowi” i kliknij Zapisz. Na górze strony, którą klient otwiera z Twojego linku, zobaczy on zatwierdzoną sumę, obecną sumę, różnicę i każdą zmienioną pozycję z Twoim powodem.',
-        tip: 'Nic nie jest widoczne, dopóki nie zaznaczysz pola, i nie jest wysyłany żaden e-mail. Daj klientowi znać, aby ponownie otworzył link. Jeśli klient zaakceptuje budżet ponownie, lista zaczyna się od nowej akceptacji.',
+        content: 'Gdy klient zaakceptował budżet w CueQuote, a potem zmieni się jakaś pozycja, tracker wypisuje każdą nową, zmienioną lub usuniętą pozycję. Wpisz krótki powód przy pozycjach, które chcesz wyjaśnić, zaznacz „Pokaż te zmiany klientowi” i kliknij Zapisz. Na górze strony, którą klient otwiera z Twojego linku, zobaczy on zatwierdzoną sumę, obecną sumę, różnicę i każdą zmienioną pozycję z Twoim powodem.',
+        tip: 'Nic nie jest widoczne, dopóki nie zaznaczysz pola, i nie jest wysyłany żaden e-mail. Daj klientowi znać, aby ponownie otworzył link. Budżet akceptuje się tylko raz, więc poproś klienta o odpowiedź na zmiany w komentarzu.',
       },
       {
         title: 'Ustal harmonogram płatności',

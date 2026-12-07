@@ -1440,8 +1440,8 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Dem Kunden zeigen, was sich geändert hat',
-        content: 'Hat ein Kunde das Budget auf seiner CueQuote-Seite angenommen und ändert sich danach eine Position, listet der Tracker jede neue, geänderte oder entfernte Position auf. Schreiben Sie einen kurzen Grund zu den Positionen, die Sie erklären möchten, setzen Sie „Diese Änderungen dem Kunden zeigen“ und klicken Sie auf Speichern. Oben auf der Seite, die Ihr Kunde über Ihren Link öffnet, sieht er die freigegebene Summe, die heutige Summe, die Differenz und jede geänderte Position mit Ihrem Grund.',
-        tip: 'Ohne das Häkchen wird nichts gezeigt, und es wird keine E-Mail gesendet. Bitten Sie Ihren Kunden, den Link erneut zu öffnen. Nimmt er das Budget erneut an, beginnt die Liste ab dieser neuen Freigabe.',
+        content: 'Hat ein Kunde das Budget über Ihren CueQuote-Link angenommen und ändert sich danach eine Position, listet der Tracker jede neue, geänderte oder entfernte Position auf. Schreiben Sie einen kurzen Grund zu den Positionen, die Sie erklären möchten, setzen Sie das Häkchen bei „Diese Änderungen dem Kunden zeigen“ und klicken Sie auf Speichern. Oben auf der Seite, die Ihr Kunde über Ihren Link öffnet, sieht er die freigegebene Summe, die heutige Summe, die Differenz und jede geänderte Position mit Ihrem Grund.',
+        tip: 'Ohne das Häkchen wird nichts gezeigt, und es wird keine E-Mail gesendet. Bitten Sie Ihren Kunden, den Link erneut zu öffnen. Ein Budget wird nur einmal angenommen; bitten Sie ihn daher, per Kommentar auf die Änderungen zu antworten.',
       },
       {
         title: 'Einen Zahlungsplan anlegen',

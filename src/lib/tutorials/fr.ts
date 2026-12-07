@@ -1440,8 +1440,8 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Montrer à votre client ce qui a changé',
-        content: 'Quand un client a accepté le budget sur sa page CueQuote et qu\'une ligne change ensuite, le suivi liste chaque ligne ajoutée, modifiée ou supprimée. Écrivez une courte raison à côté des lignes à expliquer, cochez « Montrer ces changements à votre client » et cliquez sur Enregistrer. En haut de la page que votre client ouvre avec votre lien, il voit le total approuvé, le total actuel, l\'écart et chaque ligne modifiée avec votre raison.',
-        tip: 'Rien n\'est affiché tant que la case n\'est pas cochée, et aucun e-mail n\'est envoyé. Prévenez votre client pour qu\'il rouvre le lien. S\'il accepte de nouveau le budget, la liste repart de cette nouvelle approbation.',
+        content: 'Quand un client a accepté le budget via votre lien CueQuote et qu\'une ligne change ensuite, le suivi liste chaque ligne ajoutée, modifiée ou supprimée. Écrivez une courte raison à côté des lignes à expliquer, cochez « Montrer ces changements à votre client » et cliquez sur Enregistrer. En haut de la page que votre client ouvre avec votre lien, il voit le total approuvé, le total actuel, l\'écart et chaque ligne modifiée avec votre raison.',
+        tip: 'Rien n\'est affiché tant que la case n\'est pas cochée, et aucun e-mail n\'est envoyé. Prévenez votre client pour qu\'il rouvre le lien. Un budget ne s\'accepte qu\'une fois : demandez-lui donc de répondre aux changements dans un commentaire.',
       },
       {
         title: 'Créez un échéancier de paiement',
