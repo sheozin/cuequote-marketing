@@ -43,7 +43,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Przygotuj pierwszą wycenę lub budżet',
-        content: 'Nowe konto firmy otwiera się na ekranie startowym. Wybierz rodzaj wydarzenia, wpisz liczbę gości i kliknij „Przygotuj moją wycenę” (organizatorzy widzą „Przygotuj mój budżet”). Trwa to około minuty, a wynik otworzy się sam. Jeśli wolisz własny opis, wybierz „Opiszę to samodzielnie” (organizatorzy: „Coś innego”). Przy każdej kolejnej ofercie kliknij „Nowa oferta” na pasku bocznym, opisz wydarzenie i dodaj datę, miejsce i liczbę uczestników.',
+        content: 'Nowe konto firmy otwiera się na ekranie startowym. Wybierz rodzaj wydarzenia, wpisz liczbę gości i kliknij „Przygotuj moją wycenę” (organizatorzy widzą „Przygotuj mój budżet”). Trwa to około minuty, a wynik otworzy się sam. Jeśli wolisz własny opis, wybierz „Opiszę to samodzielnie” (organizatorzy: „Coś innego”). Przy każdej kolejnej ofercie kliknij „Nowa oferta” u góry Panelu (organizatorzy: „Nowy budżet”), opisz wydarzenie i dodaj datę, miejsce i liczbę uczestników.',
       },
       {
         title: 'Przejrzyj i dostosuj',

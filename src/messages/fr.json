@@ -2408,8 +2408,8 @@
     },
     "gettingStartedChecklist": {
       "title": "Liste de contrôle : Premiers pas",
-      "content1": "Un nouvel espace s'ouvre sur l'écran de départ tant qu'il n'a pas de premier devis ou budget. Ensuite, le tableau de bord affiche une carte Premiers pas en trois étapes.",
-      "content2": "Chaque étape se valide toute seule quand vous la faites. Une fois les trois terminées, la carte peut être fermée définitivement.",
+      "content1": "Un nouvel espace s'ouvre sur l'écran de départ tant qu'il n'a pas de premier devis ou budget. Ensuite, le tableau de bord affiche une carte « Pour commencer » en trois étapes.",
+      "content2": "Chaque étape se valide toute seule quand vous la faites.",
       "step1": "Votre premier devis, ou votre premier budget si vous organisez des événements",
       "step2": "Vos prix : importez votre matériel dans le catalogue. Les organisateurs ajoutent plutôt un prestataire",
       "step3": "Votre logo : il apparaît sur chaque document envoyé",

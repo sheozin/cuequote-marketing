@@ -2407,7 +2407,7 @@
     "gettingStartedChecklist": {
       "title": "Checkliste: Erste Schritte",
       "content1": "Ein neuer Workspace öffnet sich auf dem Startbildschirm, bis es ein erstes Angebot oder Budget gibt. Danach zeigt das Dashboard die Karte „Erste Schritte“ mit drei Schritten.",
-      "content2": "Jeder Schritt wird von selbst abgehakt, sobald Sie ihn erledigen. Sind alle drei fertig, lässt sich die Karte dauerhaft schließen.",
+      "content2": "Jeder Schritt wird von selbst abgehakt, sobald Sie ihn erledigen.",
       "step1": "Ihr erstes Angebot, oder Ihr erstes Budget, wenn Sie Events planen",
       "step2": "Ihre Preise: Importieren Sie Ihre Technik in den Katalog. Eventplaner fügen stattdessen einen Anbieter hinzu",
       "step3": "Ihr Logo: Es erscheint auf jedem Dokument, das Sie senden",

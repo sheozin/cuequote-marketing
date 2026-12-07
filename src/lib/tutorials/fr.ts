@@ -43,7 +43,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Créez votre premier devis ou budget',
-        content: 'Un nouvel espace s\'ouvre sur l\'écran de départ. Choisissez le type d\'événement, indiquez le nombre d\'invités et cliquez sur « Créer mon devis » (les organisateurs voient « Créer mon budget »). Cela prend environ une minute et le résultat s\'ouvre tout seul. Pour écrire votre propre description, choisissez « Le décrire moi-même » (organisateurs : « Autre chose »). Pour chaque devis suivant, cliquez sur « Nouveau devis » dans la barre latérale, décrivez l\'événement et ajoutez la date, le lieu et le nombre de participants.',
+        content: 'Un nouvel espace s\'ouvre sur l\'écran de départ. Choisissez le type d\'événement, indiquez le nombre d\'invités et cliquez sur « Créer mon devis » (les organisateurs voient « Créer mon budget »). Cela prend environ une minute et le résultat s\'ouvre tout seul. Pour écrire votre propre description, choisissez « Le décrire moi-même » (organisateurs : « Autre chose »). Pour chaque devis suivant, cliquez sur « Nouveau devis » en haut du tableau de bord (organisateurs : « Nouveau budget »), décrivez l\'événement et ajoutez la date, le lieu et le nombre de participants.',
       },
       {
         title: 'Examinez et personnalisez',

@@ -43,7 +43,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Erstes Angebot oder Budget erstellen',
-        content: 'Ein neuer Workspace öffnet sich auf dem Startbildschirm. Tippen Sie auf die Art der Veranstaltung, geben Sie die Gästezahl ein und klicken Sie auf „Mein Angebot erstellen“ (Eventplaner sehen „Mein Budget erstellen“). Es dauert etwa eine Minute, das Ergebnis öffnet sich von selbst. Für eine eigene Beschreibung wählen Sie „Selbst beschreiben“ (Eventplaner: „Etwas anderes“). Für jedes weitere Angebot klicken Sie in der Seitenleiste auf „Neues Angebot“, beschreiben das Event und ergänzen Datum, Ort und Teilnehmerzahl.',
+        content: 'Ein neuer Workspace öffnet sich auf dem Startbildschirm. Tippen Sie auf die Art der Veranstaltung, geben Sie die Gästezahl ein und klicken Sie auf „Mein Angebot erstellen“ (Eventplaner sehen „Mein Budget erstellen“). Es dauert etwa eine Minute, das Ergebnis öffnet sich von selbst. Für eine eigene Beschreibung wählen Sie „Selbst beschreiben“ (Eventplaner: „Etwas anderes“). Für jedes weitere Angebot klicken Sie oben im Dashboard auf „Neues Angebot“ (Eventplaner: „Neues Budget“), beschreiben das Event und ergänzen Datum, Ort und Teilnehmerzahl.',
       },
       {
         title: 'Prüfen und anpassen',

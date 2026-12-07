@@ -2440,7 +2440,7 @@
     "gettingStartedChecklist": {
       "title": "Getting Started Checklist",
       "content1": "A new workspace opens on the start screen until it has its first proposal or budget. After that, the dashboard shows a Getting Started card with three steps.",
-      "content2": "Each step completes by itself when you do it. Once all three are done, the card can be closed for good.",
+      "content2": "Each step completes by itself when you do it.",
       "step1": "Your first proposal, or your first budget if you plan events",
       "step2": "Your prices: import your equipment into the catalog. Event planners add a vendor instead",
       "step3": "Your logo: it appears on every document you send",

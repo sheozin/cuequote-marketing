@@ -2383,8 +2383,8 @@
     },
     "gettingStartedChecklist": {
       "title": "Lista kontrolna: Pierwsze kroki",
-      "content1": "Nowe konto firmy otwiera się na ekranie startowym, dopóki nie ma pierwszej oferty lub budżetu. Potem pulpit pokazuje kartę Pierwsze kroki z trzema krokami.",
-      "content2": "Każdy krok zalicza się sam, gdy go wykonasz. Po ukończeniu wszystkich trzech kartę można zamknąć na stałe.",
+      "content1": "Nowe konto firmy otwiera się na ekranie startowym, dopóki nie ma pierwszej oferty lub budżetu. Potem w Panelu pojawia się karta „Pierwsze kroki” z trzema zadaniami.",
+      "content2": "Każdy krok zalicza się sam, gdy go wykonasz.",
       "step1": "Pierwsza oferta albo pierwszy budżet, jeśli planujesz wydarzenia",
       "step2": "Twoje ceny: zaimportuj sprzęt do katalogu. Organizatorzy dodają zamiast tego dostawcę",
       "step3": "Twoje logo: pojawia się na każdym wysyłanym dokumencie",

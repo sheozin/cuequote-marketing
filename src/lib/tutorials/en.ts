@@ -43,7 +43,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Create your first quote or budget',
-        content: 'A new workspace opens on the start screen. Tap your event type, enter the number of guests and press "Build my quote" (event planners see "Build my budget"). It takes about a minute, and the result opens by itself. To write your own description instead, choose "Describe it myself" (event planners: "Something else"). For every proposal after the first, click "New Proposal" in the sidebar, describe the event and add the date, venue and attendee count.',
+        content: 'A new workspace opens on the start screen. Tap your event type, enter the number of guests and press "Build my quote" (event planners see "Build my budget"). It takes about a minute, and the result opens by itself. To write your own description instead, choose "Describe it myself" (event planners: "Something else"). For every proposal after the first, click "New Proposal" at the top of the dashboard (event planners: "New Budget"), describe the event and add the date, venue and attendee count.',
       },
       {
         title: 'Review and customize',
