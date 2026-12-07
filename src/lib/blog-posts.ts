@@ -23,6 +23,12 @@ export function publishedPosts(now: Date = new Date()): BlogPostSummary[] {
 export const POSTS: BlogPostSummary[] = [
   // Newest first — published every 2-3 days
   {
+    slug: "av-design-proposal-software-pick-gear",
+    category: "Product Updates",
+    date: "2026-12-08",
+    author: "team",
+  },
+  {
     slug: "corporate-event-production-quote-how-to-build-one",
     category: "Guides",
     date: "2026-12-10",
