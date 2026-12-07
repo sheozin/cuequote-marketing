@@ -5,6 +5,7 @@ import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing } from "../../i18n/routing";
 import { Analytics } from "@vercel/analytics/react";
+import AdAttribution from "../../components/AdAttribution";
 import CampaignBanner from "../../components/CampaignBanner";
 import CookieConsent from "../../components/CookieConsent";
 import "../globals.css";
@@ -123,6 +124,7 @@ export default async function LocaleLayout({
       <body>
         <NextIntlClientProvider locale={locale} messages={clientMessages}>
           <Analytics />
+          <AdAttribution />
           <CampaignBanner />
           <CookieConsent />
           {children}

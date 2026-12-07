@@ -150,14 +150,14 @@ export default async function ForAvCompaniesPage() {
           </p>
 
           <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-            <Link href={`${APP_URL}/signup?lang=${locale}`} style={{
+            <Link href={`${APP_URL}/signup?lang=${locale}&for=av`} style={{
               textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8,
               background: "#10b981", color: "#fff", padding: "14px 28px", borderRadius: 10,
               fontWeight: 600, fontSize: 16,
             }}>
               <Sparkles size={18} /> {t("ctaStart")}
             </Link>
-            <Link href="#features" style={{
+            <Link href="/blog/av-proposal-example" style={{
               textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8,
               border: "1px solid rgba(255,255,255,0.2)", color: "#fff", padding: "14px 28px", borderRadius: 10,
               fontWeight: 500, fontSize: 16,
@@ -567,7 +567,7 @@ export default async function ForAvCompaniesPage() {
           <p style={{ fontSize: 18, color: "#94a3b8", marginBottom: 32 }}>
             {t("ctaBottomSubtitle")}
           </p>
-          <Link href={`${APP_URL}/signup?lang=${locale}`} style={{
+          <Link href={`${APP_URL}/signup?lang=${locale}&for=av`} style={{
             textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8,
             background: "#10b981", color: "#fff", padding: "16px 36px", borderRadius: 12,
             fontWeight: 700, fontSize: 18,

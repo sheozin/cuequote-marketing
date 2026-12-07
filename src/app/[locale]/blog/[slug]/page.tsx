@@ -88,7 +88,7 @@ export default async function BlogPostPage({
 }: {
   params: Promise<{ locale: string; slug: string }>;
 }) {
-  const { slug } = await params;
+  const { locale, slug } = await params;
   const post = publishedPosts().find((p) => p.slug === slug);
   if (!post) notFound();
 
@@ -405,7 +405,7 @@ export default async function BlogPostPage({
                     <p style={{ fontSize: 14, color: "#374151", marginBottom: 16, lineHeight: 1.6 }}>
                       {t("ctaDescription", { defaultValue: "CueQuote generates professional event proposals with AI. Start free, no credit card required." })}
                     </p>
-                    <a href="https://app.cuequote.com" target="_blank" rel="noopener noreferrer" style={{
+                    <a href={`https://app.cuequote.com/signup?lang=${locale}&utm_source=website&utm_medium=blog&utm_campaign=${slug}`} target="_blank" rel="noopener" style={{
                       display: "inline-block", padding: "12px 28px", borderRadius: 10,
                       background: "#10b981", color: "#fff", fontWeight: 700,
                       fontSize: 14, textDecoration: "none",
