@@ -360,7 +360,7 @@ export default async function ForAvCompaniesPage() {
               {t("showcaseCatalogTitle", { defaultValue: "Your equipment. Your prices. Always accurate." })}
             </h2>
             <p style={{ fontSize: 16, color: "#6b7280", lineHeight: 1.7, marginBottom: 28 }}>
-              {t("showcaseCatalogDesc", { defaultValue: "Import your equipment list or build it in CueQuote. The AI pulls from your catalog for every proposal: exact prices, never estimates." })}
+              {t("showcaseCatalogDesc", { defaultValue: "Import your equipment list or build it in CueQuote. The AI uses your exact price for every item in your catalog and marks anything else as an estimate for you to check." })}
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {[
