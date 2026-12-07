@@ -42,8 +42,8 @@ export async function subscribeEmail(
     if (error) {
       // Unique constraint violation = already subscribed
       if (error.code === "23505") {
-        // Signed up again after unsubscribing: reactivate (mig 495). A no-op
-        // for an address that is still active.
+        // Unsubscribed before: the database emails them a link to confirm
+        // (mig 573). A no-op for an address that is still active.
         const { error: reErr } = await supabase.rpc("newsletter_resubscribe", { p_email: email });
         if (reErr) {
           console.error("[Subscribe Error]", reErr);
@@ -63,4 +63,19 @@ export async function subscribeEmail(
     success: true,
     message: "You're subscribed! We'll keep you in the loop.",
   };
+}
+
+/** The button on /newsletter-confirm. A button, not the link itself: mail scanners open links. */
+export async function confirmNewsletter(
+  _prevState: "done" | "invalid" | "error" | null,
+  formData: FormData
+): Promise<"done" | "invalid" | "error"> {
+  const token = formData.get("token")?.toString() ?? "";
+  if (!/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(token)) return "invalid";
+  const { data, error } = await supabase.rpc("newsletter_confirm", { p_token: token });
+  if (error) {
+    console.error("[Newsletter Confirm Error]", error);
+    return "error";
+  }
+  return data ? "done" : "invalid";
 }

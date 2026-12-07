@@ -451,7 +451,7 @@
     "subtitle": "Erhalten Sie Tipps zu Event-Angeboten und Produktionsplanung, Produktupdates und Brancheneinblicke. Kein Spam.",
     "placeholder": "sie@unternehmen.com",
     "button": "Abonnieren",
-    "success": "Abonniert!"
+    "success": "Abonniert! Falls Sie sich früher abgemeldet haben, klicken Sie auf den Link in der E-Mail, die wir Ihnen geschickt haben."
   },
   "consent": {
     "message": "Wir verwenden Analysen, um zu verstehen, wie Besucher unsere Website nutzen und Ihre Erfahrung zu verbessern. Keine personenbezogenen Daten werden an Werbetreibende verkauft oder weitergegeben.",
@@ -3414,5 +3414,13 @@
         "desc": "Kollegen als Admin, Vertrieb oder Leser einladen."
       }
     }
+  },
+  "newsletterConfirm": {
+    "title": "Newsletter bestätigen",
+    "text": "Klicken Sie auf den Button, um den CueQuote-Newsletter wieder zu erhalten. Sie können sich jederzeit abmelden.",
+    "button": "Newsletter wieder erhalten",
+    "done": "Sie haben den Newsletter wieder abonniert.",
+    "invalid": "Dieser Link ist abgelaufen oder ungültig. Melden Sie sich auf der Startseite erneut an, um einen neuen zu erhalten.",
+    "error": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
   }
 }

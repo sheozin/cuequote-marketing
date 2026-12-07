@@ -451,7 +451,7 @@
     "subtitle": "Otrzymuj porady dotyczące ofert eventowych i planowania produkcji, aktualizacje produktu i branżowe informacje. Bez spamu.",
     "placeholder": "ty@firma.com",
     "button": "Subskrybuj",
-    "success": "Zasubskrybowano!"
+    "success": "Zapisano! Jeśli wcześniej zrezygnowano z newslettera, kliknij link w e-mailu, który wysłaliśmy."
   },
   "consent": {
     "message": "Używamy analityki, aby zrozumieć, jak odwiedzający korzystają z naszej strony i poprawić Twoje doświadczenia. Żadne dane osobowe nie są sprzedawane ani udostępniane reklamodawcom.",
@@ -3391,5 +3391,13 @@
         "desc": "Zapraszaj współpracowników jako administratorów, handlowców lub obserwatorów."
       }
     }
+  },
+  "newsletterConfirm": {
+    "title": "Potwierdź newsletter",
+    "text": "Naciśnij przycisk, aby ponownie otrzymywać newsletter CueQuote. Możesz zrezygnować w każdej chwili.",
+    "button": "Chcę otrzymywać newsletter",
+    "done": "Subskrypcja została wznowiona.",
+    "invalid": "Ten link wygasł lub jest nieprawidłowy. Zapisz się ponownie na stronie głównej, aby otrzymać nowy.",
+    "error": "Coś poszło nie tak. Spróbuj ponownie."
   }
 }

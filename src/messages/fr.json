@@ -451,7 +451,7 @@
     "subtitle": "Recevez des conseils sur les devis événementiels et la planification de production, des mises à jour produit et des perspectives de l'industrie. Pas de spam.",
     "placeholder": "vous@entreprise.com",
     "button": "S'abonner",
-    "success": "Abonné !"
+    "success": "Abonné ! Si vous vous étiez désabonné, cliquez sur le lien dans l'e-mail que nous vous avons envoyé."
   },
   "consent": {
     "message": "Nous utilisons des analyses pour comprendre comment les visiteurs utilisent notre site et améliorer votre expérience. Aucune donnée personnelle n'est vendue ou partagée avec des annonceurs.",
@@ -3416,5 +3416,13 @@
         "desc": "Invitez vos collègues comme administrateur, commercial ou lecteur."
       }
     }
+  },
+  "newsletterConfirm": {
+    "title": "Confirmez votre newsletter",
+    "text": "Cliquez sur le bouton pour recevoir à nouveau la newsletter CueQuote. Vous pouvez vous désabonner à tout moment.",
+    "button": "Recevoir la newsletter",
+    "done": "Vous êtes de nouveau abonné.",
+    "invalid": "Ce lien a expiré ou n'est pas valide. Inscrivez-vous à nouveau sur la page d'accueil pour en recevoir un autre.",
+    "error": "Une erreur s'est produite. Veuillez réessayer."
   }
 }

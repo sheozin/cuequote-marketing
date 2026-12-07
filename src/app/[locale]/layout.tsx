@@ -108,7 +108,7 @@ export default async function LocaleLayout({
   // which any Client Component reads — server components use getTranslations instead.
   // Add a namespace here when a new Client Component calls useTranslations on it,
   // otherwise next-intl will throw MISSING_MESSAGE at runtime.
-  const clientNamespaces = ["nav", "subscribe", "consent", "contact"] as const;
+  const clientNamespaces = ["nav", "subscribe", "consent", "contact", "newsletterConfirm"] as const;
   const clientMessages = Object.fromEntries(
     clientNamespaces.map((ns) => [ns, messages[ns]]),
   );
