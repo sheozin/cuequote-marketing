@@ -16,8 +16,8 @@ export default function AdAttribution() {
       const a = (e.target as Element | null)?.closest?.<HTMLAnchorElement>('a[href^="https://app.cuequote.com/signup"]');
       if (!a || !arrival.length) return;
       const url = new URL(a.href);
-      // The arrival tags replace the link's own as a set, never mixed with them.
-      for (const k of [...url.searchParams.keys()]) if (k.startsWith("utm_")) url.searchParams.delete(k);
+      // Arrival utm tags replace the link's own as a set, never mixed with them.
+      if (arrival.some(([k]) => k.startsWith("utm_"))) for (const k of [...url.searchParams.keys()]) if (k.startsWith("utm_")) url.searchParams.delete(k);
       for (const [k, v] of arrival) url.searchParams.set(k, v);
       a.href = url.toString();
     };
