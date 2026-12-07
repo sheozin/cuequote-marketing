@@ -1411,7 +1411,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Pilnuj terminów',
-        content: 'Gdy pozycja ma harmonogram, tracker dodaje wartość Do zapłaty w ciągu 30 dni, a gdy płatność jest spóźniona, także Zaległe. Przypomnienia pojawiają się w powiadomieniach przed każdym niezapłaconym terminem, w sam dzień terminu i przed każdym terminem anulacji. Dostaje je osoba, która utworzyła budżet, albo właściciel konta firmy.',
+        content: 'Gdy pozycja ma harmonogram, tracker dodaje wartość Do zapłaty w ciągu 30 dni, a gdy płatność jest spóźniona, także Zaległe. Przypomnienia przychodzą e-mailem i w powiadomieniach przed każdym niezapłaconym terminem, w sam dzień terminu i przed każdym terminem anulacji. Dostaje je osoba, która utworzyła budżet, albo właściciel konta firmy.',
         tip: 'Do zapłaty w ciągu 30 dni i Zaległe liczą tylko kwoty w walucie budżetu.',
       },
     ],

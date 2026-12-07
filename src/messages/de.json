@@ -2847,7 +2847,7 @@
       "step5": "Lesen Sie in der Tabelle Nach Bereich Geplant, Beauftragt und Bezahlt je Bereich, nach der Annahme auch Freigegeben",
       "step6": "Klicken Sie auf Zeitplan bearbeiten, um den Ablauf des Veranstaltungstags anzupassen, und setzen Sie Im PDF und auf der Freigabeseite zeigen, wenn die freigebende Person ihn sehen soll",
       "step7": "Klicken Sie unter einer beauftragten Position auf Rate hinzufügen, um den Zahlungsplan aufzubauen: Bezeichnung, Betrag oder Prozent der Summe, Fälligkeitsdatum und Erinnerungstage. Jede Rate wird einzeln als bezahlt markiert",
-      "step8": "Mit Stornofrist hinzufügen halten Sie den letzten Stornotag fest. Der Tracker zeigt Fällig in den nächsten 30 Tagen und Überfällig, und Erinnerungen erscheinen in den Benachrichtigungen vor jedem unbezahlten Fälligkeitsdatum, am Tag selbst und vor der Stornofrist",
+      "step8": "Mit Stornofrist hinzufügen halten Sie den letzten Stornotag fest. Der Tracker zeigt Fällig in den nächsten 30 Tagen und Überfällig, und Erinnerungen kommen per E-Mail und in den Benachrichtigungen vor jedem unbezahlten Fälligkeitsdatum, am Tag selbst und vor der Stornofrist",
       "tip": "Verbleibend erscheint nur, wenn das Budget einen Zielbetrag hat. Geben Sie jedem verknüpften Angebot einen Bereich, sonst zählt es nur in der Gesamtsumme."
     },
     "plannerTasks": {

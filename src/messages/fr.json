@@ -2849,7 +2849,7 @@
       "step5": "Lisez le tableau Par section : prévu, engagé et payé par section, et approuvé une fois le budget accepté",
       "step6": "Cliquez sur Modifier le déroulé pour ajuster le programme du jour J, et cochez Afficher dans le PDF et sur la page de partage si la personne qui valide doit le voir",
       "step7": "Sous un élément engagé, cliquez sur Ajouter une échéance pour construire son échéancier : libellé, montant ou % du total, date d'échéance et jours de rappel. Chaque échéance se marque payée séparément",
-      "step8": "Cliquez sur Ajouter une date limite d'annulation pour noter la dernière date d'annulation possible. Le suivi affiche À payer dans les 30 prochains jours et En retard, et les rappels arrivent dans les notifications avant chaque échéance non payée, le jour même et avant la date limite",
+      "step8": "Cliquez sur Ajouter une date limite d'annulation pour noter la dernière date d'annulation possible. Le suivi affiche À payer dans les 30 prochains jours et En retard, et les rappels arrivent par e-mail et dans les notifications avant chaque échéance non payée, le jour même et avant la date limite",
       "tip": "Restant n'apparaît que si le budget a un montant cible. Donnez une section à chaque devis lié, sinon il ne compte que dans le total."
     },
     "plannerTasks": {

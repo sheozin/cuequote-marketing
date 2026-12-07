@@ -2880,7 +2880,7 @@
       "step5": "Read the By section table for planned, committed and paid per section, plus approved once the budget has been accepted",
       "step6": "Click Edit timeline to adjust the event-day schedule, and tick Show on PDF and share page if your approver should see it",
       "step7": "Under a committed item, click Add instalment to build its payment schedule: a label, an amount or a % of the total, a due date and reminder days. Each instalment is marked paid on its own",
-      "step8": "Click Add cancellation deadline to record the last date you can cancel. The tracker shows Due in the next 30 days and Overdue, and reminders arrive in the notification bell before each unpaid due date, on the day and before the deadline",
+      "step8": "Click Add cancellation deadline to record the last date you can cancel. The tracker shows Due in the next 30 days and Overdue, and reminders arrive by email and in the notification bell before each unpaid due date, on the day and before the deadline",
       "tip": "Remaining appears only when the budget has a target amount. Give every linked quote a section, otherwise it counts in the total only."
     },
     "plannerTasks": {

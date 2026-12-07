@@ -1454,7 +1454,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Suivez ce qui arrive à échéance',
-        content: 'Dès qu\'un élément a un échéancier, le suivi ajoute À payer dans les 30 prochains jours, et En retard quand un paiement est en retard. Les rappels arrivent dans les notifications avant chaque échéance non payée, le jour même, et avant chaque date limite d\'annulation. Ils sont envoyés à la personne qui a créé le budget, ou au propriétaire de l\'espace de travail.',
+        content: 'Dès qu\'un élément a un échéancier, le suivi ajoute À payer dans les 30 prochains jours, et En retard quand un paiement est en retard. Les rappels arrivent par e-mail et dans les notifications avant chaque échéance non payée, le jour même, et avant chaque date limite d\'annulation. Ils sont envoyés à la personne qui a créé le budget, ou au propriétaire de l\'espace de travail.',
         tip: 'À payer dans les 30 prochains jours et En retard ne comptent que les montants dans la devise du budget.',
       },
     ],

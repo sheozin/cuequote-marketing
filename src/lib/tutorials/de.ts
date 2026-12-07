@@ -1454,7 +1454,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Fälligkeiten im Blick behalten',
-        content: 'Sobald eine Position einen Zahlungsplan hat, zeigt der Tracker zusätzlich Fällig in den nächsten 30 Tagen und, wenn eine Zahlung zu spät ist, Überfällig. Erinnerungen erscheinen in den Benachrichtigungen vor jedem unbezahlten Fälligkeitsdatum, am Tag selbst und vor jeder Stornofrist. Sie gehen an die Person, die das Budget angelegt hat, sonst an den Inhaber des Workspace.',
+        content: 'Sobald eine Position einen Zahlungsplan hat, zeigt der Tracker zusätzlich Fällig in den nächsten 30 Tagen und, wenn eine Zahlung zu spät ist, Überfällig. Erinnerungen kommen per E-Mail und in den Benachrichtigungen vor jedem unbezahlten Fälligkeitsdatum, am Tag selbst und vor jeder Stornofrist. Sie gehen an die Person, die das Budget angelegt hat, sonst an den Inhaber des Workspace.',
         tip: 'Fällig in den nächsten 30 Tagen und Überfällig zählen nur Beträge in der Währung des Budgets.',
       },
     ],

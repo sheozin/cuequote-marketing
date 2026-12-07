@@ -2824,7 +2824,7 @@
       "step5": "Sprawdź tabelę Według sekcji: planowane, zakontraktowane i zapłacone dla każdej sekcji, a po akceptacji także zatwierdzone",
       "step6": "Kliknij Edytuj harmonogram, aby dopasować plan dnia wydarzenia, i zaznacz Pokaż w PDF i na stronie udostępnienia, jeśli osoba zatwierdzająca ma go zobaczyć",
       "step7": "Pod zakontraktowaną pozycją kliknij Dodaj ratę, aby zbudować harmonogram płatności: nazwa, kwota lub % całości, termin i dni przypomnienia. Każdą ratę oznaczasz jako zapłaconą osobno",
-      "step8": "Kliknij Dodaj termin anulacji, aby zapisać ostatni dzień na anulację. Tracker pokazuje Do zapłaty w ciągu 30 dni i Zaległe, a przypomnienia pojawiają się w powiadomieniach przed każdym niezapłaconym terminem, w dniu terminu i przed terminem anulacji",
+      "step8": "Kliknij Dodaj termin anulacji, aby zapisać ostatni dzień na anulację. Tracker pokazuje Do zapłaty w ciągu 30 dni i Zaległe, a przypomnienia przychodzą e-mailem i w powiadomieniach przed każdym niezapłaconym terminem, w dniu terminu i przed terminem anulacji",
       "tip": "Pozostało pojawia się tylko wtedy, gdy budżet ma kwotę docelową. Przypisz każdej powiązanej ofercie sekcję, inaczej liczy się tylko w sumie."
     },
     "plannerTasks": {

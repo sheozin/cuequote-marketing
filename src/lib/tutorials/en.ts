@@ -1464,7 +1464,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Watch what is due',
-        content: 'Once an item has a schedule, the tracker adds Due in the next 30 days, and Overdue when a payment is late. Reminders arrive in the notification bell before each unpaid due date, on the day itself, and before each cancellation deadline. They go to the person who created the budget, or to the workspace owner.',
+        content: 'Once an item has a schedule, the tracker adds Due in the next 30 days, and Overdue when a payment is late. Reminders arrive by email and in the notification bell before each unpaid due date, on the day itself, and before each cancellation deadline. They go to the person who created the budget, or to the workspace owner.',
         tip: 'Due in the next 30 days and Overdue count only amounts in the budget\'s currency.',
       },
     ],

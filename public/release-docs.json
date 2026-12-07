@@ -30,5 +30,13 @@
     "tutorials": [
       "the tracker lists each new, changed or removed line"
     ]
+  },
+  "1.86.0": {
+    "docs": {
+      "plannerBudgetTracking": "reminders arrive by email and in the notification bell"
+    },
+    "tutorials": [
+      "Reminders arrive by email and in the notification bell"
+    ]
   }
 }
