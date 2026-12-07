@@ -3101,7 +3101,7 @@
     "faq2Q": "Puis-je personnaliser le design du PDF ?",
     "faq2A": "Absolument. Choisissez parmi 8 modèles professionnels, ajoutez votre logo, couleurs de marque et conditions personnalisées. Chaque devis semble sortir de votre équipe design.",
     "faq3Q": "Comment l'IA connaît-elle les prix ?",
-    "faq3A": "L'IA utilise VOS prix de votre catalogue importé. Elle n'invente jamais de prix : elle applique uniquement les tarifs que vous avez définis pour chaque équipement.",
+    "faq3A": "L'IA utilise vos prix, tirés de votre catalogue importé. Si le client demande un élément qui n'y figure pas, cette ligne reçoit une estimation que vous vérifiez ou modifiez avant d'envoyer le devis.",
     "faq4Q": "Mes données sont-elles sécurisées ?",
     "faq4A": "Vos données sont chiffrées en transit et au repos, et hébergées dans l'UE sur une infrastructure auditée SOC 2 Type 2. Votre catalogue et vos données clients ne sont jamais partagés avec d'autres clients.",
     "faq5Q": "Mon équipe peut-elle l'utiliser ?",

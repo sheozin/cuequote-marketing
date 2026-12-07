@@ -3076,7 +3076,7 @@
     "faq2Q": "Czy mogę dostosować wygląd PDF?",
     "faq2A": "Oczywiście. Wybierz z 8 profesjonalnych szablonów, dodaj logo, kolory marki i własne warunki. Każda oferta wygląda jakby wyszła od Twojego zespołu graficznego.",
     "faq3Q": "Skąd AI zna ceny?",
-    "faq3A": "AI używa TWOICH cen z przesłanego katalogu. Nigdy nie wymyśla cen: stosuje tylko stawki, które ustawiłeś dla każdego sprzętu.",
+    "faq3A": "AI używa Twoich cen z przesłanego katalogu. Jeśli klient prosi o coś, czego w nim nie ma, ta pozycja dostaje cenę szacunkową, którą sprawdzasz lub zmieniasz przed wysłaniem oferty.",
     "faq4Q": "Czy moje dane są bezpieczne?",
     "faq4A": "Twoje dane są szyfrowane podczas przesyłania i przechowywania oraz hostowane w UE na infrastrukturze z audytem SOC 2 Type 2. Twój katalog i dane klientów nigdy nie są udostępniane innym klientom.",
     "faq5Q": "Czy mój zespół może z tego korzystać?",

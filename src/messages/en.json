@@ -3132,7 +3132,7 @@
     "faq2Q": "Can I customize the PDF design?",
     "faq2A": "Absolutely. Choose from 8 professional templates, add your logo, brand colors, and custom terms. Every proposal looks like it came from your design team.",
     "faq3Q": "How does the AI know pricing?",
-    "faq3A": "The AI uses YOUR prices from your uploaded catalog. It never invents pricing; it only applies the rates you've set for each piece of equipment.",
+    "faq3A": "The AI uses your prices from your uploaded catalog. If the client asks for something that isn't in it, that line gets an estimate for you to check or change before you send the quote.",
     "faq4Q": "Is my data secure?",
     "faq4A": "Your data is encrypted in transit and at rest, and hosted in the EU on infrastructure that is SOC 2 Type 2 audited. Your catalog and client data are never shared with other customers.",
     "faq5Q": "Can my team use it?",
