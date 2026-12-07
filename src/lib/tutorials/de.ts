@@ -42,8 +42,8 @@ export const TUTORIALS_DE: Tutorial[] = [
         tip: 'Beginnen Sie mit Ihren 10–20 am häufigsten angebotenen Artikeln. Sie können jederzeit weitere hinzufügen.',
       },
       {
-        title: 'Ihr erstes Angebot erstellen',
-        content: 'Klicken Sie in der Seitenleiste auf "Neues Angebot" oder auf die Schaltfläche im Dashboard. Beschreiben Sie Ihr Event in natürlicher Sprache, zum Beispiel: "Firmenkonferenz für 200 Teilnehmer mit PA-System, 6 Lavaliermikrofonen, 2 Handmikrofonen, LED-Wand 3x2m und einfacher Bühnenbeleuchtung." Fügen Sie Eventdatum, Veranstaltungsort und Teilnehmerzahl hinzu. Klicken Sie auf "Angebot generieren" und beobachten Sie, wie die KI Ihre Equipment-Liste in Echtzeit erstellt.',
+        title: 'Erstes Angebot oder Budget erstellen',
+        content: 'Ein neuer Workspace öffnet sich auf dem Startbildschirm. Tippen Sie auf die Art der Veranstaltung, geben Sie die Gästezahl ein und klicken Sie auf „Mein Angebot erstellen“ (Eventplaner sehen „Mein Budget erstellen“). Es dauert etwa eine Minute, das Ergebnis öffnet sich von selbst. Für eine eigene Beschreibung wählen Sie „Selbst beschreiben“ (Eventplaner: „Etwas anderes“). Für jedes weitere Angebot klicken Sie in der Seitenleiste auf „Neues Angebot“, beschreiben das Event und ergänzen Datum, Ort und Teilnehmerzahl.',
       },
       {
         title: 'Prüfen und anpassen',

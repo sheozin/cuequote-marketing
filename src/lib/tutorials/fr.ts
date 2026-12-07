@@ -42,8 +42,8 @@ export const TUTORIALS_FR: Tutorial[] = [
         tip: 'Commencez par les 10 à 20 articles que vous devisez le plus fréquemment. Vous pourrez toujours en ajouter d\'autres plus tard.',
       },
       {
-        title: 'Créez votre premier devis',
-        content: 'Cliquez sur « Nouveau devis » dans la barre latérale ou sur le bouton du tableau de bord. Décrivez votre événement en langage naturel, par exemple : « Conférence d\'entreprise pour 200 participants avec système de sonorisation, 6 micros-cravates, 2 micros main, mur LED 3x2 m et éclairage de scène basique. » Ajoutez la date de l\'événement, le lieu et le nombre de participants. Cliquez sur « Générer le devis » et regardez l\'IA construire votre liste de matériel en temps réel.',
+        title: 'Créez votre premier devis ou budget',
+        content: 'Un nouvel espace s\'ouvre sur l\'écran de départ. Choisissez le type d\'événement, indiquez le nombre d\'invités et cliquez sur « Créer mon devis » (les organisateurs voient « Créer mon budget »). Cela prend environ une minute et le résultat s\'ouvre tout seul. Pour écrire votre propre description, choisissez « Le décrire moi-même » (organisateurs : « Autre chose »). Pour chaque devis suivant, cliquez sur « Nouveau devis » dans la barre latérale, décrivez l\'événement et ajoutez la date, le lieu et le nombre de participants.',
       },
       {
         title: 'Examinez et personnalisez',

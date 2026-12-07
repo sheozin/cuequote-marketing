@@ -42,8 +42,8 @@ export const TUTORIALS_EN: Tutorial[] = [
         tip: 'Start with your 10-20 most commonly quoted items. You can always add more later.',
       },
       {
-        title: 'Create your first proposal',
-        content: 'Click "New Proposal" in the sidebar or the button on the dashboard. Describe your event in natural language, for example: "Corporate conference for 200 attendees with PA system, 6 lapel mics, 2 handhelds, LED wall 3x2m, and basic stage lighting." Add the event date, venue, and attendee count. Click "Generate Proposal" and watch the AI build your equipment list in real-time.',
+        title: 'Create your first quote or budget',
+        content: 'A new workspace opens on the start screen. Tap your event type, enter the number of guests and press "Build my quote" (event planners see "Build my budget"). It takes about a minute, and the result opens by itself. To write your own description instead, choose "Describe it myself" (event planners: "Something else"). For every proposal after the first, click "New Proposal" in the sidebar, describe the event and add the date, venue and attendee count.',
       },
       {
         title: 'Review and customize',

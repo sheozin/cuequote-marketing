@@ -57,7 +57,7 @@ const ARTICLE_KEYS = [
     id: "getting-started-checklist",
     key: "gettingStartedChecklist",
     contentKeys: ["content1", "content2"],
-    stepKeys: ["step1", "step2", "step3", "step4", "step5"],
+    stepKeys: ["step1", "step2", "step3"],
   },
   {
     id: "cost-calculator",

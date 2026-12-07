@@ -1,6 +1,18 @@
 {
   "1.82.0": {
-    "docs": { "invoicing": "Still to invoice" },
-    "tutorials": ["Avoid billing the client twice"]
+    "docs": {
+      "invoicing": "Still to invoice"
+    },
+    "tutorials": [
+      "Avoid billing the client twice"
+    ]
+  },
+  "1.83.0": {
+    "docs": {
+      "quickStart": "On the start screen, tap your event type"
+    },
+    "tutorials": [
+      "A new workspace opens on the start screen"
+    ]
   }
 }

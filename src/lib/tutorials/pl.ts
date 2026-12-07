@@ -42,8 +42,8 @@ export const TUTORIALS_PL: Tutorial[] = [
         tip: 'Zacznij od 10-20 najczęściej wycenianych pozycji. Zawsze możesz dodać więcej później.',
       },
       {
-        title: 'Stwórz pierwszą ofertę',
-        content: 'Kliknij „Nowa oferta” na pasku bocznym lub przycisk na pulpicie. Opisz wydarzenie naturalnym językiem, np.: „Konferencja korporacyjna dla 200 uczestników z nagłośnieniem PA, 6 mikrofonami krawatowymi, 2 ręcznymi, ścianą LED 3x2 m oraz podstawowym oświetleniem sceny”. Dodaj datę wydarzenia, miejsce i liczbę uczestników. Kliknij „Wygeneruj ofertę” i obserwuj, jak AI buduje listę sprzętu w czasie rzeczywistym.',
+        title: 'Przygotuj pierwszą wycenę lub budżet',
+        content: 'Nowe konto firmy otwiera się na ekranie startowym. Wybierz rodzaj wydarzenia, wpisz liczbę gości i kliknij „Przygotuj moją wycenę” (organizatorzy widzą „Przygotuj mój budżet”). Trwa to około minuty, a wynik otworzy się sam. Jeśli wolisz własny opis, wybierz „Opiszę to samodzielnie” (organizatorzy: „Coś innego”). Przy każdej kolejnej ofercie kliknij „Nowa oferta” na pasku bocznym, opisz wydarzenie i dodaj datę, miejsce i liczbę uczestników.',
       },
       {
         title: 'Przejrzyj i dostosuj',
