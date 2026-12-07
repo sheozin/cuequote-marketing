@@ -451,7 +451,7 @@
     "subtitle": "Get tips on event proposals and production planning, product updates, and industry insights. No spam.",
     "placeholder": "you@company.com",
     "button": "Subscribe",
-    "success": "Subscribed! If you unsubscribed in the past, press the link in the email we sent you."
+    "success": "Thank you! If you unsubscribed in the past, press the link in the email we sent you to get the newsletter again."
   },
   "consent": {
     "message": "We use analytics to understand how visitors use our site and improve your experience. No personal data is sold or shared with advertisers.",
@@ -3454,6 +3454,8 @@
     "button": "Send me the newsletter",
     "done": "You are subscribed again.",
     "invalid": "This link has expired or is not valid. Sign up again on our home page to get a new one.",
-    "error": "Something went wrong. Please try again."
+    "error": "Something went wrong. Please try again.",
+    "doneTitle": "Subscribed",
+    "home": "Go Home"
   }
 }

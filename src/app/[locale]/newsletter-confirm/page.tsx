@@ -6,7 +6,7 @@ import NewsletterConfirm from "../../../components/NewsletterConfirm";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations("newsletterConfirm");
-  return { title: t("title"), robots: { index: false, follow: false }, referrer: "no-referrer" };
+  return { title: t("title"), robots: { index: false, follow: false }, referrer: "same-origin" };
 }
 
 export default async function NewsletterConfirmPage({ searchParams }: { searchParams: Promise<{ token?: string | string[] }> }) {

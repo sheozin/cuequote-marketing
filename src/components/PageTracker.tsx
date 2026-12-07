@@ -189,7 +189,8 @@ export default function PageTracker() {
         // act on.
         const { error: trackError } = await supabase.from('page_views').insert({
           session_id: getSessionId(),
-          page_url: window.location.href,
+          // The newsletter confirm link carries a private token.
+          page_url: pathname?.endsWith('/newsletter-confirm') ? window.location.origin + pathname : window.location.href,
           page_path: pathname || '/',
           referrer: document.referrer || null,
           country,
