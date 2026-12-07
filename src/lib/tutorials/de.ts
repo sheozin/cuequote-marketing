@@ -1439,6 +1439,11 @@ export const TUTORIALS_DE: Tutorial[] = [
         content: 'Wenn das Budget angenommen wird, speichert CueQuote eine Kopie der Gesamtsumme und der Bereichssummen. Der Tracker zeigt dann den freigegebenen Betrag und das Datum neben der heutigen geplanten Summe mit der Differenz, und die Tabelle Nach Bereich erhält eine Spalte Freigegeben, damit Sie sehen, welcher Bereich sich verändert hat.',
       },
       {
+        title: 'Dem Kunden zeigen, was sich geändert hat',
+        content: 'Hat ein Kunde das Budget auf seiner CueQuote-Seite angenommen und ändert sich danach eine Position, listet der Tracker jede neue, geänderte oder entfernte Position auf. Schreiben Sie einen kurzen Grund zu den Positionen, die Sie erklären möchten, setzen Sie „Diese Änderungen dem Kunden zeigen“ und klicken Sie auf Speichern. Oben auf der Seite, die Ihr Kunde über Ihren Link öffnet, sieht er die freigegebene Summe, die heutige Summe, die Differenz und jede geänderte Position mit Ihrem Grund.',
+        tip: 'Ohne das Häkchen wird nichts gezeigt, und es wird keine E-Mail gesendet. Bitten Sie Ihren Kunden, den Link erneut zu öffnen. Nimmt er das Budget erneut an, beginnt die Liste ab dieser neuen Freigabe.',
+      },
+      {
         title: 'Einen Zahlungsplan anlegen',
         content: 'Unter jeder beauftragten Position gibt es einen Zahlungsplan. Klicken Sie auf Rate hinzufügen, geben Sie eine Bezeichnung wie Anzahlung ein, wählen Sie einen Betrag oder einen Prozentsatz der Summe, legen Sie das Fälligkeitsdatum fest und wie viele Tage vorher Sie erinnert werden möchten, und speichern Sie. Jede Rate wird einzeln als bezahlt markiert, und die Position zeigt, was bisher bezahlt ist, sowie die nächste fällige oder die überfällige Rate.',
         tip: 'Bezahlte Raten zählen zu Bezahlt. Eine bezahlte Rate lässt sich erst entfernen, wenn Sie ihre Zahlung zurücknehmen.',

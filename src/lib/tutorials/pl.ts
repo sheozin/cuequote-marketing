@@ -1396,6 +1396,11 @@ export const TUTORIALS_PL: Tutorial[] = [
         content: 'Gdy budżet zostanie zaakceptowany, CueQuote zapisuje kopię jego sumy i sum sekcji. Tracker pokazuje wtedy zatwierdzoną kwotę i datę obok obecnej sumy planowanej, wraz z różnicą, a tabela Według sekcji dostaje kolumnę Zatwierdzone, więc widać, która sekcja się zmieniła.',
       },
       {
+        title: 'Pokaż klientowi, co się zmieniło',
+        content: 'Gdy klient zaakceptował budżet na jego stronie w CueQuote, a potem zmieni się jakaś pozycja, tracker wypisuje każdą nową, zmienioną lub usuniętą pozycję. Wpisz krótki powód przy pozycjach, które chcesz wyjaśnić, zaznacz „Pokaż te zmiany klientowi” i kliknij Zapisz. Na górze strony, którą klient otwiera z Twojego linku, zobaczy on zatwierdzoną sumę, obecną sumę, różnicę i każdą zmienioną pozycję z Twoim powodem.',
+        tip: 'Nic nie jest widoczne, dopóki nie zaznaczysz pola, i nie jest wysyłany żaden e-mail. Daj klientowi znać, aby ponownie otworzył link. Jeśli klient zaakceptuje budżet ponownie, lista zaczyna się od nowej akceptacji.',
+      },
+      {
         title: 'Ustal harmonogram płatności',
         content: 'Pod każdą zakontraktowaną pozycją jest Harmonogram płatności. Kliknij Dodaj ratę, nadaj jej nazwę, na przykład Zaliczka, wybierz kwotę lub % całości, ustaw termin płatności i ile dni wcześniej chcesz dostać przypomnienie, i zapisz. Każdą ratę oznaczasz jako zapłaconą osobno, a pozycja pokazuje, ile dotąd zapłacono, oraz najbliższą ratę do zapłaty albo tę, która jest zaległa.',
         tip: 'Zapłacone raty wliczają się do wartości Zapłacone. Zapłaconej raty nie można usunąć, dopóki nie cofniesz jej płatności.',

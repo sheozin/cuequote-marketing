@@ -22,5 +22,13 @@
     "tutorials": [
       "in the budget tracker. Choose the budget line it is for"
     ]
+  },
+  "1.85.0": {
+    "docs": {
+      "plannerBudgetTracking": "tick Show these changes to your client"
+    },
+    "tutorials": [
+      "the tracker lists each new, changed or removed line"
+    ]
   }
 }

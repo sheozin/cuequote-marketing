@@ -1449,6 +1449,11 @@ export const TUTORIALS_EN: Tutorial[] = [
         content: 'When the budget is accepted, CueQuote keeps a copy of its total and its section totals. The tracker then shows the approved amount and date next to the planned total now, with the difference, and the By section table gains an Approved column so you can see which section moved.',
       },
       {
+        title: 'Show your client what changed',
+        content: 'When a client has accepted the budget on its CueQuote page and a line changes after that, the tracker lists each new, changed or removed line. Write a short reason next to the lines you want to explain, tick "Show these changes to your client" and click Save. At the top of the page your client opens with your link, they see the total they approved, the total now, the difference and each changed line with your reason.',
+        tip: 'Nothing is shown until you tick the box, and no email is sent. Let your client know to open the link again. If they accept the budget again, the list starts from that new approval.',
+      },
+      {
         title: 'Set a payment schedule',
         content: 'Under each committed item there is a Payment schedule. Click Add instalment, give it a label such as Deposit, choose an amount or a % of the total, set the due date and how many days before it you want a reminder, and save. Each instalment is marked paid on its own, and the item shows Paid so far and the next instalment due, or the one that is overdue.',
         tip: 'Paid instalments count in Paid. A paid instalment cannot be removed until you clear its payment.',

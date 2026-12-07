@@ -1439,6 +1439,11 @@ export const TUTORIALS_FR: Tutorial[] = [
         content: 'Quand le budget est accepté, CueQuote garde une copie de son total et des totaux par section. Le suivi affiche alors le montant approuvé et sa date à côté du total prévu actuel, avec l\'écart, et le tableau Par section gagne une colonne Approuvé pour voir quelle section a bougé.',
       },
       {
+        title: 'Montrer à votre client ce qui a changé',
+        content: 'Quand un client a accepté le budget sur sa page CueQuote et qu\'une ligne change ensuite, le suivi liste chaque ligne ajoutée, modifiée ou supprimée. Écrivez une courte raison à côté des lignes à expliquer, cochez « Montrer ces changements à votre client » et cliquez sur Enregistrer. En haut de la page que votre client ouvre avec votre lien, il voit le total approuvé, le total actuel, l\'écart et chaque ligne modifiée avec votre raison.',
+        tip: 'Rien n\'est affiché tant que la case n\'est pas cochée, et aucun e-mail n\'est envoyé. Prévenez votre client pour qu\'il rouvre le lien. S\'il accepte de nouveau le budget, la liste repart de cette nouvelle approbation.',
+      },
+      {
         title: 'Créez un échéancier de paiement',
         content: 'Sous chaque élément engagé se trouve un Échéancier de paiement. Cliquez sur Ajouter une échéance, donnez-lui un libellé comme Acompte, choisissez un montant ou un % du total, fixez la date d\'échéance et le nombre de jours avant lequel vous voulez un rappel, puis enregistrez. Chaque échéance se marque payée séparément, et l\'élément affiche le montant payé à ce jour et la prochaine échéance, ou celle qui est en retard.',
         tip: 'Les échéances payées comptent dans Payé. Une échéance payée ne peut pas être supprimée tant que son paiement n\'est pas annulé.',
