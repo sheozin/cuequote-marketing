@@ -17,7 +17,7 @@ name: CI Alert
 
 on:
   workflow_run:
-    workflows: ["Build Check"]
+    workflows: ["Build Check", "Blog Publish", "Site Fix Publish"]
     types: [completed]
 
 jobs:
@@ -45,7 +45,7 @@ jobs:
             --arg workflow "$WF" \
             --arg sha "$SHA" \
             --arg url "$RUN_URL" \
-            --arg cause "Build Check failed on \"$TITLE\". Most often lint or the translation check — run npm run lint:ci and npm run check-translations locally to reproduce." \
+            --arg cause "$WF failed on \"$TITLE\". Open the run for the first error. A failed publish means approved articles or page texts are not live." \
             '{repo:$repo, workflow:$workflow, sha:$sha, url:$url, rootCause:$cause}')
 
           code=$(curl -s -o /tmp/resp -w '%{http_code}' -X POST \

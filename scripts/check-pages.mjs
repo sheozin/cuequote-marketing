@@ -18,7 +18,10 @@ if (process.env.VERCEL) { console.log('Page check: skipped on Vercel (runs befor
 
 const PORT = 4399
 const SITE = `http://localhost:${PORT}`
-const server = spawn('npx', ['next', 'start', '-p', String(PORT)], { stdio: 'ignore', detached: true })
+// GitHub has no Supabase key (the workflows set only the retired ANON_KEY name),
+// and without one every page answers 500. On 6 and 7 Dec 2026 each push went
+// red and an approved article was not published.
+const server = spawn('npx', ['next', 'start', '-p', String(PORT)], { stdio: 'ignore', detached: true, env: { NEXT_PUBLIC_SUPABASE_URL: 'https://placeholder.supabase.co', NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'placeholder', ...process.env } })
 const stop = (code) => { try { process.kill(-server.pid) } catch { /* already gone */ } process.exit(code) }
 
 let xml = ''
