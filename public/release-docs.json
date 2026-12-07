@@ -14,5 +14,13 @@
     "tutorials": [
       "A new workspace opens on the start screen"
     ]
+  },
+  "1.84.0": {
+    "docs": {
+      "plannerBudgetTracking": "Click Add an agreed price"
+    },
+    "tutorials": [
+      "in the budget tracker. Choose the budget line it is for"
+    ]
   }
 }

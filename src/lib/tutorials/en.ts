@@ -1428,6 +1428,10 @@ export const TUTORIALS_EN: Tutorial[] = [
         tip: 'Remaining appears only when the budget has a target amount. For a budget that excludes the venue, venue commitments do not reduce it.',
       },
       {
+        title: 'Add an agreed price',
+        content: 'When a vendor gives you a price by phone or email, click "Add an agreed price" in the budget tracker. Choose the budget line it is for, name the vendor and enter the price. You see at once how far over or under plan it is. Once saved, it counts as committed and also appears on the Quotes page, where you can edit or delete it.',
+      },
+      {
         title: 'Link quotes you log on the Quotes page',
         content: 'On the Quotes page, click Add Quote or edit a quote. Under Budget, choose the planner budget it belongs to and, if you want, a section such as Catering. Once the quote\'s status is Accepted, its amount counts as committed in that budget, and the budget name shows under the quote title.',
       },

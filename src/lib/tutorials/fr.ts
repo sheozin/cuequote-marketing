@@ -1418,6 +1418,10 @@ export const TUTORIALS_FR: Tutorial[] = [
         tip: 'Restant n\'apparaît que si le budget a un montant cible. Pour un budget hors lieu, les engagements liés au lieu ne le réduisent pas.',
       },
       {
+        title: 'Ajouter un prix convenu',
+        content: 'Quand un prestataire vous donne un prix par téléphone ou par e-mail, cliquez sur « Ajouter un prix convenu » dans le suivi du budget. Choisissez la ligne du budget, indiquez le prestataire et le prix. Vous voyez aussitôt l\'écart avec le prévu. Une fois enregistré, il compte comme engagé et apparaît aussi dans Devis reçus, où vous pouvez le modifier ou le supprimer.',
+      },
+      {
         title: 'Lier les devis saisis dans Devis reçus',
         content: 'Dans Devis reçus, cliquez sur Ajouter un devis ou modifiez un devis. Sous Budget, choisissez le budget concerné et, si vous le souhaitez, une section comme Traiteur. Dès que le statut du devis est Accepté, son montant compte comme engagé dans ce budget, et le nom du budget s\'affiche sous le titre du devis.',
       },

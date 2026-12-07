@@ -2784,10 +2784,10 @@
     },
     "plannerBudgetTracking": {
       "title": "Tracking committed and paid spend on a budget",
-      "content1": "A saved planner budget keeps track of what happens after the plan. On the Plan tab, the budget tracker shows Planned (the plan's own lines, without optional ones), Committed (accepted quotes linked to the budget, plus its work orders), Paid (what you have marked paid) and Remaining (your target budget minus what is committed), with a table by section.",
+      "content1": "A saved planner budget keeps track of what happens after the plan. On the Plan tab, the budget tracker shows Planned (the plan's own lines, without optional ones), Committed (agreed prices and accepted quotes linked to the budget, plus its work orders), Paid (what you have marked paid) and Remaining (your target budget minus what is committed), with a table by section.",
       "content2": "When the budget is accepted, CueQuote keeps a copy of its total and section totals, so the tracker can show the approved amount next to the total now, with the difference. The event-day timeline and recommended crew roles from the AI plan also stay on the Plan tab: the timeline can be edited and shown on the PDF and share page, and the crew roles are visible only to you. Amounts in a different currency from the budget are never converted; they are listed separately.",
       "step1": "Open a saved planner budget and find the budget tracker in the panel on the Plan tab",
-      "step2": "On the Quotes page, add or edit a quote and choose its budget and section under Budget",
+      "step2": "Click Add an agreed price to record what a vendor told you: choose the budget line, name the vendor and enter the price. It counts as committed at once and shows how far over or under plan it is. To log a full quote instead, use the Quotes page and choose its budget and section under Budget",
       "step3": "Set the quote status to Accepted so it counts as committed; work orders on the Suppliers tab count unless they are declined or cancelled",
       "step4": "Open Committed items, click Mark paid and enter the amount paid and the date",
       "step5": "Read the By section table for planned, committed and paid per section, plus approved once the budget has been accepted",

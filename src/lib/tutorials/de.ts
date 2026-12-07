@@ -1418,6 +1418,10 @@ export const TUTORIALS_DE: Tutorial[] = [
         tip: 'Verbleibend erscheint nur, wenn das Budget einen Zielbetrag hat. Bei einem Budget ohne Location verringern Location-Aufträge den Wert nicht.',
       },
       {
+        title: 'Vereinbarten Preis hinzufügen',
+        content: 'Nennt Ihnen ein Dienstleister telefonisch oder per E-Mail einen Preis, klicken Sie im Budget-Tracker auf „Vereinbarten Preis hinzufügen“. Wählen Sie die Budgetposition, nennen Sie den Dienstleister und geben Sie den Preis ein. Sie sehen sofort, wie weit er über oder unter Plan liegt. Nach dem Speichern zählt er als beauftragt und erscheint auch unter Erhaltene Angebote, wo Sie ihn bearbeiten oder löschen können.',
+      },
+      {
         title: 'Unter Erhaltene Angebote erfasste Angebote verknüpfen',
         content: 'Klicken Sie unter Erhaltene Angebote auf Angebot hinzufügen oder bearbeiten Sie ein Angebot. Wählen Sie unter Budget das Planer-Budget, zu dem es gehört, und auf Wunsch einen Bereich wie Catering. Sobald der Status Angenommen ist, zählt der Betrag in diesem Budget als beauftragt, und der Budgetname steht unter dem Angebotstitel.',
       },

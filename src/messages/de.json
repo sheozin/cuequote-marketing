@@ -2751,10 +2751,10 @@
     },
     "plannerBudgetTracking": {
       "title": "Beauftragte und bezahlte Beträge im Budget verfolgen",
-      "content1": "Ein gespeichertes Planer-Budget verfolgt, was nach dem Plan passiert. Im Tab Plan zeigt der Budget-Tracker Geplant (die Planpositionen ohne optionale), Beauftragt (angenommene, mit dem Budget verknüpfte Angebote sowie seine Aufträge), Bezahlt (was Sie als bezahlt markiert haben) und Verbleibend (Zielbudget abzüglich des Beauftragten), dazu eine Tabelle nach Bereich.",
+      "content1": "Ein gespeichertes Planer-Budget verfolgt, was nach dem Plan passiert. Im Tab Plan zeigt der Budget-Tracker Geplant (die Planpositionen ohne optionale), Beauftragt (vereinbarte Preise und angenommene, mit dem Budget verknüpfte Angebote sowie seine Aufträge), Bezahlt (was Sie als bezahlt markiert haben) und Verbleibend (Zielbudget abzüglich des Beauftragten), dazu eine Tabelle nach Bereich.",
       "content2": "Wird das Budget angenommen, speichert CueQuote eine Kopie der Gesamtsumme und der Bereichssummen, sodass der Tracker den freigegebenen Betrag neben der heutigen Summe samt Differenz zeigt. Auch der Zeitplan des Veranstaltungstags und die empfohlenen Teamrollen aus dem KI-Plan bleiben im Tab Plan: Der Zeitplan lässt sich bearbeiten und im PDF sowie auf der Freigabeseite zeigen, die Teamrollen sehen nur Sie. Beträge in einer anderen Währung als das Budget werden nie umgerechnet, sondern separat aufgeführt.",
       "step1": "Öffnen Sie ein gespeichertes Planer-Budget; der Budget-Tracker steht im Panel im Tab Plan",
-      "step2": "Fügen Sie unter Erhaltene Angebote ein Angebot hinzu oder bearbeiten Sie es, und wählen Sie unter Budget das Budget und den Bereich",
+      "step2": "Klicken Sie auf Vereinbarten Preis hinzufügen, um den Preis eines Dienstleisters festzuhalten: Budgetposition wählen, Dienstleister nennen, Preis eingeben. Er zählt sofort als beauftragt, und Sie sehen, wie weit er über oder unter Plan liegt. Ein vollständiges Angebot erfassen Sie unter Erhaltene Angebote und wählen dort unter Budget das Budget und den Bereich",
       "step3": "Setzen Sie den Status auf Angenommen, damit es als beauftragt zählt; Aufträge im Tab Lieferanten zählen, sofern sie nicht abgelehnt oder storniert sind",
       "step4": "Öffnen Sie die beauftragten Positionen, klicken Sie auf Als bezahlt markieren und geben Sie Betrag und Datum ein",
       "step5": "Lesen Sie in der Tabelle Nach Bereich Geplant, Beauftragt und Bezahlt je Bereich, nach der Annahme auch Freigegeben",

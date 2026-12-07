@@ -1375,6 +1375,10 @@ export const TUTORIALS_PL: Tutorial[] = [
         tip: 'Pozostało pojawia się tylko wtedy, gdy budżet ma kwotę docelową. W budżecie bez miejsca wydarzenia zobowiązania za miejsce jej nie zmniejszają.',
       },
       {
+        title: 'Dodaj uzgodnioną cenę',
+        content: 'Gdy dostawca poda cenę przez telefon lub e-mail, kliknij „Dodaj uzgodnioną cenę” w trackerze budżetu. Wybierz pozycję budżetu, podaj dostawcę i cenę. Od razu widać, o ile przekracza plan lub jest poniżej planu. Po zapisaniu liczy się jako zakontraktowana i pojawia się też na stronie Otrzymane oferty, gdzie możesz ją edytować lub usunąć.',
+      },
+      {
         title: 'Powiąż oferty zapisane w Otrzymanych ofertach',
         content: 'Na stronie Otrzymane oferty kliknij Dodaj ofertę albo edytuj istniejącą. W polu Budżet wybierz budżet, do którego należy, i opcjonalnie sekcję, na przykład Catering. Gdy oferta ma status Zaakceptowana, jej kwota liczy się jako zakontraktowana w tym budżecie, a nazwa budżetu pojawia się pod tytułem oferty.',
       },
