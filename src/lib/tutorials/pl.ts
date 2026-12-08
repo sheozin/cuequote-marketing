@@ -64,7 +64,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     difficulty: 'beginner',
     category: 'Oferty',
     mode: 'both',
-    videoUrl: '/videos/getting-started.mp4',
+    videoUrl: '/videos/ai-proposal-generation.mp4',
     whatYouLearn: [
       'Jak pisać skuteczne opisy wydarzeń dla AI',
       'Jak AI dobiera sprzęt na podstawie Twojego katalogu',
@@ -171,7 +171,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'Konfiguracja',
     mode: 'av',
-    videoUrl: '/videos/getting-started.mp4',
+    videoUrl: '/videos/equipment-catalog.mp4',
     whatYouLearn: [
       'Jak dodawać i organizować pozycje sprzętu',
       'Zrozumienie kategorii sprzętu',
@@ -267,7 +267,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'Oferty',
     mode: 'both',
-    videoUrl: '/videos/sharing-and-tracking.mp4',
+    videoUrl: '/videos/terms-details-editor.mp4',
     whatYouLearn: [
       'Edycja pozycji w cenie i wykluczeń dla każdej oferty',
       'Ustawianie niestandardowych warunków płatności',

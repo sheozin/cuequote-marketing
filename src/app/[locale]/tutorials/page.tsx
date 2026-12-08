@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import Nav from "../../../components/Nav";
 import Footer from "../../../components/Footer";
@@ -154,6 +155,7 @@ export default async function TutorialsPage() {
             <video
               controls
               preload="metadata"
+              poster="/videos/cuequote-walkthrough-master.jpg"
               style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", objectFit: "contain" }}
             >
               <source src="/videos/cuequote-walkthrough-master.mp4" type="video/mp4" />
@@ -270,7 +272,7 @@ export default async function TutorialsPage() {
                   style={{
                     background: "linear-gradient(135deg, #08172E, #1a2a42)",
                     borderRadius: 0,
-                    height: 200,
+                    aspectRatio: "16 / 9",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -278,9 +280,20 @@ export default async function TutorialsPage() {
                     overflow: "hidden",
                   }}
                 >
+                  {/* Cover: a frame of the video, saved next to it as .jpg */}
+                  {tut.videoUrl?.startsWith("/videos/") && (
+                    <Image
+                      src={tut.videoUrl.replace(/\.mp4$/, ".jpg")}
+                      alt={tut.title}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 600px"
+                      style={{ objectFit: "cover" }}
+                    />
+                  )}
                   <div
                     className="play-btn"
                     style={{
+                      position: "relative",
                       width: 56,
                       height: 56,
                       borderRadius: "50%",

@@ -64,7 +64,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/getting-started.mp4',
+    videoUrl: '/videos/ai-proposal-generation.mp4',
     whatYouLearn: [
       'كيفية كتابة أوصاف فعاليات فعّالة للذكاء الاصطناعي',
       'كيف يختار الذكاء الاصطناعي المعدات بناءً على الكتالوج',
@@ -171,7 +171,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الإعداد',
     mode: 'av',
-    videoUrl: '/videos/getting-started.mp4',
+    videoUrl: '/videos/equipment-catalog.mp4',
     whatYouLearn: [
       'كيفية إضافة وتنظيم بنود المعدات',
       'فهم فئات المعدات',
@@ -267,7 +267,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/sharing-and-tracking.mp4',
+    videoUrl: '/videos/terms-details-editor.mp4',
     whatYouLearn: [
       'تعديل ما يشمله العرض وما يستثنيه لكل عرض',
       'تحديد شروط دفع مخصصة',

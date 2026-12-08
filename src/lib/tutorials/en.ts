@@ -64,7 +64,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     difficulty: 'beginner',
     category: 'Proposals',
     mode: 'both',
-    videoUrl: '/videos/getting-started.mp4',
+    videoUrl: '/videos/ai-proposal-generation.mp4',
     whatYouLearn: [
       'How to write effective event descriptions for the AI',
       'How the AI selects equipment based on your catalog',
@@ -171,7 +171,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'Setup',
     mode: 'av',
-    videoUrl: '/videos/getting-started.mp4',
+    videoUrl: '/videos/equipment-catalog.mp4',
     whatYouLearn: [
       'How to add and organize equipment items',
       'Understanding equipment categories',
@@ -267,7 +267,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'Proposals',
     mode: 'both',
-    videoUrl: '/videos/sharing-and-tracking.mp4',
+    videoUrl: '/videos/terms-details-editor.mp4',
     whatYouLearn: [
       'Editing per-proposal inclusions and exclusions',
       'Setting custom payment terms',

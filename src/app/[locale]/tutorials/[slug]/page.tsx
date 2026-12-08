@@ -90,7 +90,7 @@ export default async function TutorialPage({
         text: step.content,
         ...(step.tip ? { tip: { '@type': 'HowToTip', text: step.tip } } : {}),
       })),
-      ...(tutorial.videoUrl ? { video: { '@type': 'VideoObject', name: tutorial.title, description: tutorial.description, contentUrl: tutorial.videoUrl } } : {}),
+      ...(tutorial.videoUrl ? { video: { '@type': 'VideoObject', name: tutorial.title, description: tutorial.description, contentUrl: `https://cuequote.com${tutorial.videoUrl}`, thumbnailUrl: `https://cuequote.com${tutorial.videoUrl.replace(/\.mp4$/, '.jpg')}` } } : {}),
     },
     {
       '@context': 'https://schema.org',
@@ -165,6 +165,7 @@ export default async function TutorialPage({
                 <video
                   controls
                   preload="metadata"
+                  poster={tutorial.videoUrl.replace(/\.mp4$/, '.jpg')}
                   style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', objectFit: 'contain' }}
                 >
                   <source src={tutorial.videoUrl} type="video/mp4" />

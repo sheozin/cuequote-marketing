@@ -64,7 +64,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     difficulty: 'beginner',
     category: 'Angebote',
     mode: 'both',
-    videoUrl: '/videos/getting-started.mp4',
+    videoUrl: '/videos/ai-proposal-generation.mp4',
     whatYouLearn: [
       'Wie Sie effektive Eventbeschreibungen für die KI verfassen',
       'Wie die KI Equipment auf Basis Ihres Katalogs auswählt',
@@ -171,7 +171,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'Einrichtung',
     mode: 'av',
-    videoUrl: '/videos/getting-started.mp4',
+    videoUrl: '/videos/equipment-catalog.mp4',
     whatYouLearn: [
       'Wie Sie Equipment-Artikel anlegen und organisieren',
       'Equipment-Kategorien verstehen',
@@ -267,7 +267,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'Angebote',
     mode: 'both',
-    videoUrl: '/videos/sharing-and-tracking.mp4',
+    videoUrl: '/videos/terms-details-editor.mp4',
     whatYouLearn: [
       'Einschlüsse und Ausschlüsse pro Angebot bearbeiten',
       'Individuelle Zahlungsbedingungen festlegen',
