@@ -1769,7 +1769,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Générer le devis avec le contenu extrait',
-        content: 'Cliquez sur « Générer la proposition » (« Générer le budget de production » en mode Planner). L\'IA reçoit à la fois votre description écrite et le texte extrait de toutes les pièces jointes (jusqu\'à 30 000 caractères par fichier) comme contexte combiné. Elle reprend les références de modèles, les quantités et les exigences techniques de la fiche technique, même si vous n\'avez écrit qu\'un bref résumé dans le champ de description.',
+        content: 'Cliquez sur « Générer la proposition » (« Générer le budget de production » en mode Planificateur). L\'IA reçoit à la fois votre description écrite et le texte extrait de toutes les pièces jointes (jusqu\'à 30 000 caractères par fichier) comme contexte combiné. Elle reprend les références de modèles, les quantités et les exigences techniques de la fiche technique, même si vous n\'avez écrit qu\'un bref résumé dans le champ de description.',
         tip: 'L\'OCR prend en charge l\'anglais et l\'arabe. Les documents multilingues (par exemple une fiche technique en arabe avec des noms de modèles en anglais) sont lus en une seule passe, et l\'IA lit les deux langues dans le même document.',
       },
     ],
@@ -1916,7 +1916,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Ouvrir l\'onglet Prestataires et cliquer sur Demander des devis',
         content: 'Ouvrez un chantier comportant des lignes, allez dans l\'onglet Prestataires et cliquez sur « Demander des devis ». Le bouton est à côté de « Sous-traiter », et avant lui, parce que demander un prix précède l\'engagement de le payer.',
-        tip: 'En mode AV vous cochez des lignes. En mode Planner vous choisissez une section entière, exactement comme pour les ordres de travail.',
+        tip: 'En mode AV vous cochez des lignes. En mode Planificateur vous choisissez une section entière, exactement comme pour les ordres de travail.',
       },
       {
         title: 'Choisir plusieurs fournisseurs',

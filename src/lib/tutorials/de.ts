@@ -1314,7 +1314,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Elemente zum Katalog hinzufügen',
-        content: 'Klicken Sie bei einer einzelnen Position auf „Zum Katalog hinzufügen", um sie zu speichern. Sind mehr als eine Position übrig, speichert „Alle N zum Katalog hinzufügen" alles auf einmal. Die Positionen werden sofort mit dem von der KI vorgeschlagenen Preis und der angezeigten Kategorie in Ihren Katalog aufgenommen, danach steht bei jeder „Hinzugefügt".',
+        content: 'Klicken Sie bei einer einzelnen Position auf „Zum Katalog hinzufügen", um sie zu speichern. Ist mehr als eine Position übrig, speichert „Alle N zum Katalog hinzufügen" alles auf einmal. Die Positionen werden sofort mit dem von der KI vorgeschlagenen Preis und der angezeigten Kategorie in Ihren Katalog aufgenommen, danach steht bei jeder „Hinzugefügt".',
       },
       {
         title: 'Zukünftige Angebote nutzen Ihre genauen Preise',
@@ -1325,7 +1325,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'planner-budget-review',
     title: 'Ihr Veranstaltungsbudget verstehen',
-    description: 'Lesen und nutzen Sie den KI-generierten Budgetplan im Planner-Modus.',
+    description: 'Lesen und nutzen Sie den KI-generierten Budgetplan im Planer-Modus.',
     duration: '7 Min.',
     difficulty: 'beginner',
     category: 'Planer',
@@ -1769,7 +1769,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Angebot mit den extrahierten Inhalten erstellen',
-        content: 'Klicken Sie auf „Angebot erstellen“ („Produktionsbudget erstellen“ im Planner-Modus). Die KI erhält sowohl Ihre geschriebene Beschreibung als auch den extrahierten Text aller Anhänge (bis zu 30.000 Zeichen pro Datei) als gemeinsamen Kontext. Sie übernimmt konkrete Modellnummern, Mengen und technische Anforderungen aus dem Rider, auch wenn Sie im Beschreibungsfeld nur eine kurze Zusammenfassung geschrieben haben.',
+        content: 'Klicken Sie auf „Angebot erstellen“ („Produktionsbudget erstellen“ im Planer-Modus). Die KI erhält sowohl Ihre geschriebene Beschreibung als auch den extrahierten Text aller Anhänge (bis zu 30.000 Zeichen pro Datei) als gemeinsamen Kontext. Sie übernimmt konkrete Modellnummern, Mengen und technische Anforderungen aus dem Rider, auch wenn Sie im Beschreibungsfeld nur eine kurze Zusammenfassung geschrieben haben.',
         tip: 'OCR unterstützt englischen und arabischen Text. Gemischtsprachige Dokumente (z. B. ein arabischer Rider mit englischen Gerätemodellnamen) werden in einem Durchgang gelesen, und die KI liest beide Sprachen im selben Dokument.',
       },
     ],
@@ -1916,7 +1916,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Reiter Dienstleister öffnen, „Angebote einholen“ klicken',
         content: 'Öffnen Sie einen Auftrag mit Positionen, gehen Sie auf den Reiter Dienstleister und klicken Sie „Angebote einholen“. Der Knopf steht neben „Arbeit vergeben“ und davor, weil die Frage nach dem Preis der Zusage vorausgeht.',
-        tip: 'Im AV-Modus haken Sie einzelne Positionen an. Im Planner-Modus wählen Sie einen ganzen Bereich, genau wie bei Aufträgen.',
+        tip: 'Im AV-Modus haken Sie einzelne Positionen an. Im Planer-Modus wählen Sie einen ganzen Bereich, genau wie bei Aufträgen.',
       },
       {
         title: 'Mehr als einen Lieferanten wählen',

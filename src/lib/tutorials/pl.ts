@@ -847,7 +847,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Pobierz kartę ekipy w PDF',
         content: 'Karta ekipy to jeden dokument do wydruku, do pobrania ze strony zlecenia w sekcji Zlecenia („Karta ekipy PDF") i z samego linku ekipy („Pobierz kartę ekipy (PDF)"). Zawiera dane karty zbiórki, każdą pozycję z pełnym opisem, kto potwierdził i kiedy, oraz puste linie na podpisy przy przekazaniu. Odhaczenia ekipy i sumy ze skanera leżą obok siebie i nigdy nie są łączone w jedną liczbę: odhaczenie to to, co zaznaczyła ekipa, skan to to, co fizycznie opuściło magazyn.',
-        tip: 'Wydrukuj ją i podpisz przy przekazaniu. Każda kopia jest opatrzona chwilą utworzenia, więc dwa wydruki tego samego zlecenia można odróżnić.',
+        tip: 'Wydrukuj ją i zbierz podpisy przy przekazaniu. Każda kopia jest opatrzona chwilą utworzenia, więc dwa wydruki tego samego zlecenia można odróżnić.',
       },
       {
         title: 'Zmień rezerwację',
@@ -1272,7 +1272,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dodaj elementy do katalogu',
-        content: 'Kliknij „Dodaj do katalogu" przy dowolnej pozycji, aby ją zapisać. Gdy zostało więcej niż jedna pozycja, „Dodaj wszystkie N do katalogu" zapisuje wszystko naraz. Pozycje są od razu dodawane do katalogu z sugerowaną ceną AI i pokazaną kategorią, a przy każdej pojawia się „Dodano".',
+        content: 'Kliknij „Dodaj do katalogu" przy dowolnej pozycji, aby ją zapisać. Gdy została więcej niż jedna pozycja, „Dodaj wszystkie N do katalogu" zapisuje wszystko naraz. Pozycje są od razu dodawane do katalogu z sugerowaną ceną AI i pokazaną kategorią, a przy każdej pojawia się „Dodano".',
       },
       {
         title: 'Przyszłe oferty używają Twoich dokładnych cen',
@@ -1727,7 +1727,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wygeneruj ofertę z wyodrębnioną zawartością',
-        content: 'Kliknij „Generuj ofertę” („Generuj budżet produkcji” w trybie Planner). AI otrzymuje zarówno Twój pisemny opis, jak i wyodrębniony tekst ze wszystkich załączników (do 30 000 znaków na plik) jako połączony kontekst. Pobiera konkretne numery modeli, ilości i wymagania techniczne z ridera, nawet jeśli w polu opisu napisałeś tylko krótkie streszczenie.',
+        content: 'Kliknij „Generuj ofertę” („Generuj budżet produkcji” w trybie Planer). AI otrzymuje zarówno Twój pisemny opis, jak i wyodrębniony tekst ze wszystkich załączników (do 30 000 znaków na plik) jako połączony kontekst. Pobiera konkretne numery modeli, ilości i wymagania techniczne z ridera, nawet jeśli w polu opisu napisałeś tylko krótkie streszczenie.',
         tip: 'OCR obsługuje tekst w języku angielskim i arabskim. Dokumenty dwujęzyczne (np. arabski rider z angielskimi nazwami modeli sprzętu) są odczytywane w jednym przebiegu, a AI czyta oba języki w tym samym dokumencie.',
       },
     ],
@@ -1874,7 +1874,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Otwórz zakładkę Podwykonawcy i kliknij Zbierz oferty',
         content: 'Otwórz zlecenie z pozycjami, przejdź do zakładki Podwykonawcy i kliknij „Zbierz oferty”. Przycisk stoi obok „Zleć podwykonawcy” i przed nim, bo pytanie o cenę poprzedza zobowiązanie do jej zapłacenia.',
-        tip: 'W trybie AV zaznaczasz pojedyncze pozycje. W trybie Planner wybierasz całą sekcję, dokładnie jak przy zleceniach.',
+        tip: 'W trybie AV zaznaczasz pojedyncze pozycje. W trybie Planer wybierasz całą sekcję, dokładnie jak przy zleceniach.',
       },
       {
         title: 'Wybierz więcej niż jednego dostawcę',
