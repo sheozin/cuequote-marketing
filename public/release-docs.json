@@ -54,5 +54,13 @@
     "tutorials": [
       "choose \"We send quotes to clients\" or \"We ask suppliers for quotes\""
     ]
+  },
+  "1.89.0": {
+    "docs": {
+      "twoFactorAuthentication": "CueQuote then shows eight backup codes"
+    },
+    "tutorials": [
+      "CueQuote asks for the 6-digit code after your password"
+    ]
   }
 }

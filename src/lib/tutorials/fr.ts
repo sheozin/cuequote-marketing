@@ -1732,6 +1732,15 @@ export const TUTORIALS_FR: Tutorial[] = [
         content: 'Votre application d\'authentification affichera un code à 6 chiffres basé sur le temps qui se renouvelle toutes les 30 secondes. Saisissez le code actuel dans le champ « Saisir le code de vérification » de CueQuote et cliquez sur « Vérifier et activer ». Une fois vérifié, la carte indique « La 2FA est activée ». Vous pouvez aussi cliquer sur « Annuler » pour arrêter sans l\'activer.',
         tip: 'Entrez le code rapidement : les codes TOTP expirent après 30 secondes. Si le code est rejeté, attendez que le prochain apparaisse dans votre application et réessayez.',
       },
+      {
+        title: 'Enregistrez vos codes de secours',
+        content: 'Juste après l’activation de la 2FA, la carte affiche huit codes de secours. Ils ne s’affichent qu’une fois. Gardez-les dans un gestionnaire de mots de passe ou sur papier, puis cliquez sur « Codes enregistrés ». « Créer de nouveaux codes » génère une nouvelle série et annule l’ancienne.',
+        tip: 'Si vous perdez votre téléphone et n’avez pas de code de secours, écrivez à support@cuequote.com.',
+      },
+      {
+        title: 'Connectez-vous avec votre code',
+        content: 'Désormais, à chaque connexion, CueQuote demande le code à 6 chiffres après votre mot de passe. Vous n’avez plus votre téléphone ? Cliquez sur « Téléphone perdu ? Utiliser un code de secours » et saisissez un code. Cela désactive la 2FA : réactivez-la sur votre nouveau téléphone.',
+      },
     ],
   },
   {

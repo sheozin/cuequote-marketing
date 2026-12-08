@@ -1690,6 +1690,15 @@ export const TUTORIALS_PL: Tutorial[] = [
         content: 'Twoja aplikacja uwierzytelniająca wyświetli 6-cyfrowy kod oparty na czasie, który odświeża się co 30 sekund. Wpisz bieżący kod w polu „Wprowadź kod weryfikacyjny” w CueQuote i kliknij „Zweryfikuj i włącz”. Po weryfikacji karta zmienia się na „2FA jest włączone”. Zamiast tego możesz kliknąć „Anuluj”, aby przerwać bez włączania.',
         tip: 'Wprowadź kod szybko: kody TOTP wygasają po 30 sekundach. Jeśli kod zostanie odrzucony, poczekaj na pojawienie się następnego w aplikacji i spróbuj ponownie.',
       },
+      {
+        title: 'Zapisz kody zapasowe',
+        content: 'Zaraz po włączeniu 2FA karta pokazuje osiem kodów zapasowych. Pokazujemy je tylko raz. Przechowuj je w menedżerze haseł lub na papierze, a potem kliknij „Kody zapisane”. „Utwórz nowe kody” tworzy nowy zestaw i unieważnia stary.',
+        tip: 'Jeśli stracisz telefon i nie masz kodów zapasowych, napisz na support@cuequote.com.',
+      },
+      {
+        title: 'Zaloguj się kodem',
+        content: 'Od teraz przy każdym logowaniu CueQuote po haśle prosi o 6-cyfrowy kod. Nie masz już telefonu? Kliknij „Zgubiony telefon? Użyj kodu zapasowego” i wpisz jeden z kodów. To wyłącza 2FA, więc włącz je ponownie na nowym telefonie.',
+      },
     ],
   },
   {

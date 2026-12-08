@@ -1732,6 +1732,15 @@ export const TUTORIALS_DE: Tutorial[] = [
         content: 'Ihre Authentifizierungs-App zeigt einen zeitbasierten 6-stelligen Code an, der alle 30 Sekunden aktualisiert wird. Geben Sie den aktuellen Code im Feld „Verifizierungscode eingeben“ in CueQuote ein und klicken Sie auf „Verifizieren und aktivieren“. Nach der Verifizierung wechselt die Karte zu „2FA ist aktiviert“. Mit „Abbrechen“ brechen Sie stattdessen ab, ohne 2FA zu aktivieren.',
         tip: 'Geben Sie den Code zügig ein; TOTP-Codes laufen nach 30 Sekunden ab. Wenn der Code abgelehnt wird, warten Sie auf den nächsten Code in Ihrer App und versuchen Sie es erneut.',
       },
+      {
+        title: 'Backup-Codes speichern',
+        content: 'Direkt nach dem Aktivieren von 2FA zeigt die Karte acht Backup-Codes. Sie werden nur einmal angezeigt. Bewahren Sie sie in einem Passwort-Manager oder auf Papier auf und klicken Sie dann auf „Codes gespeichert“. „Neue Codes erstellen“ erzeugt einen neuen Satz und macht den alten ungültig.',
+        tip: 'Wenn Sie Ihr Handy verlieren und keine Backup-Codes haben, schreiben Sie an support@cuequote.com.',
+      },
+      {
+        title: 'Mit dem Code anmelden',
+        content: 'Ab jetzt fragt CueQuote bei jeder Anmeldung nach dem Passwort auch den 6-stelligen Code ab. Handy weg? Klicken Sie auf „Handy verloren? Backup-Code verwenden“ und geben Sie einen Code ein. Dadurch wird 2FA ausgeschaltet. Richten Sie sie auf dem neuen Handy wieder ein.',
+      },
     ],
   },
   {

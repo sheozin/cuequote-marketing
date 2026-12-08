@@ -1733,6 +1733,15 @@ export const TUTORIALS_EN: Tutorial[] = [
         content: 'Your authenticator app will show a 6-digit time-based code that refreshes every 30 seconds. Enter the current code in the “Enter verification code” field in CueQuote and click “Verify & Enable”. Once verified, the card changes to “2FA is enabled”. You can click “Cancel” instead to stop without enabling it.',
         tip: 'Enter the code promptly; TOTP codes expire after 30 seconds. If the code is rejected, wait for the next one to appear in your app and try again.',
       },
+      {
+        title: 'Save your backup codes',
+        content: 'Right after you turn 2FA on, the card shows eight backup codes. They are shown only once. Keep them in a password manager or on paper, then click “I saved them”. “Create new codes” makes a fresh set and cancels the old one.',
+        tip: 'If you lose your phone and have no backup codes, write to support@cuequote.com.',
+      },
+      {
+        title: 'Sign in with your code',
+        content: 'From now on, CueQuote asks for the 6-digit code after your password each time you sign in. Lost your phone? Click “Lost your phone? Use a backup code” and enter one. This turns 2FA off, so set it up again on your new phone.',
+      },
     ],
   },
   {

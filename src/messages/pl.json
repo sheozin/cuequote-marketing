@@ -2702,11 +2702,11 @@
       "title": "Uwierzytelnianie dwuskładnikowe",
       "content1": "Uwierzytelnianie dwuskładnikowe (2FA) dodaje drugą warstwę zabezpieczeń do konta CueQuote. Nawet jeśli ktoś uzyska dostęp do Twojego hasła, nie będzie mógł się zalogować bez jednorazowego kodu generowanego przez aplikację uwierzytelniającą. Zalecamy włączenie 2FA dla wszystkich kont, szczególnie jeśli przechowujesz dane kontaktowe klientów lub cenniki w CueQuote.",
       "content2": "CueQuote obsługuje każdą aplikację uwierzytelniającą kompatybilną z TOTP. Google Authenticator i Authy są najszerzej używane i działają zarówno na iOS, jak i Androidzie. Po włączeniu będziesz proszony o 6-cyfrowy kod przy każdym nowym logowaniu.",
-      "step1": "Przejdź do Konto (menu awatara w prawym górnym rogu) → Bezpieczeństwo → Włącz uwierzytelnianie dwuskładnikowe",
+      "step1": "Kliknij swoje imię na dole paska bocznego, aby otworzyć Moje konto, przewiń do karty Uwierzytelnianie dwuskładnikowe i kliknij Włącz 2FA",
       "step2": "Na ekranie pojawi się kod QR; otwórz aplikację uwierzytelniającą (Google Authenticator lub Authy), dotknij ikony + i wybierz Skanuj kod QR",
       "step3": "Skieruj aparat na kod QR; aplikacja doda wpis CueQuote i wyświetli obracający się 6-cyfrowy kod",
-      "step4": "Wprowadź aktualny 6-cyfrowy kod z aplikacji w polu potwierdzenia i kliknij Zweryfikuj i włącz. 2FA jest teraz aktywne na Twoim koncie. Przechowuj kody zapasowe w bezpiecznym miejscu.",
-      "tip": "Jeśli utracisz dostęp do aplikacji uwierzytelniającej, użyj jednego z kodów zapasowych dostarczonych podczas konfiguracji, aby odzyskać dostęp. Przechowuj te kody offline lub w menedżerze haseł: nie można ich pobrać później."
+      "step4": "Wpisz aktualny 6-cyfrowy kod z aplikacji i kliknij Zweryfikuj i włącz. CueQuote pokaże wtedy, tylko raz, osiem kodów zapasowych. Zapisz je w bezpiecznym miejscu i kliknij Kody zapisane.",
+      "tip": "Nie masz już telefonu? Po wpisaniu hasła kliknij Zgubiony telefon? Użyj kodu zapasowego i wpisz jeden z kodów. To wyłącza 2FA, więc włącz je ponownie na nowym telefonie. Nie masz kodów zapasowych? Napisz na support@cuequote.com."
     },
     "costCalculator": {
       "title": "Zacznij od kalkulatora kosztów",

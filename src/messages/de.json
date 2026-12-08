@@ -2725,11 +2725,11 @@
       "title": "Zwei-Faktor-Authentifizierung",
       "content1": "Die Zwei-Faktor-Authentifizierung (2FA) fügt Ihrem CueQuote-Konto eine zweite Sicherheitsebene hinzu. Selbst wenn jemand Ihr Passwort erhält, kann er sich ohne den Einmalcode, den Ihre Authentifizierungs-App generiert, nicht anmelden. Wir empfehlen, 2FA für alle Konten zu aktivieren, insbesondere wenn Sie Kundenkontaktdaten oder Preise in CueQuote speichern.",
       "content2": "CueQuote unterstützt jede TOTP-kompatible Authentifizierungs-App. Google Authenticator und Authy sind am weitesten verbreitet und funktionieren sowohl auf iOS als auch auf Android. Nach der Aktivierung werden Sie bei jeder neuen Anmeldung nach einem 6-stelligen Code gefragt.",
-      "step1": "Gehen Sie zu Konto (Avatar-Menü oben rechts) → Sicherheit → Zwei-Faktor-Authentifizierung aktivieren",
+      "step1": "Klicken Sie unten in der Seitenleiste auf Ihren Namen, um Mein Konto zu öffnen, scrollen Sie zur Karte Zwei-Faktor-Authentifizierung und klicken Sie auf 2FA aktivieren",
       "step2": "Ein QR-Code erscheint auf dem Bildschirm. Öffnen Sie Ihre Authentifizierungs-App (Google Authenticator oder Authy), tippen Sie auf das +-Symbol und wählen Sie QR-Code scannen",
       "step3": "Richten Sie Ihre Kamera auf den QR-Code; Ihre App fügt einen CueQuote-Eintrag hinzu und zeigt einen rotierenden 6-stelligen Code an",
-      "step4": "Geben Sie den aktuellen 6-stelligen Code aus Ihrer App in das Bestätigungsfeld ein und klicken Sie Verifizieren & Aktivieren. 2FA ist jetzt auf Ihrem Konto aktiv. Bewahren Sie Ihre Backup-Codes an einem sicheren Ort auf.",
-      "tip": "Wenn Sie den Zugang zu Ihrer Authentifizierungs-App verlieren, verwenden Sie einen der während der Einrichtung bereitgestellten Backup-Codes, um wieder Zugang zu erhalten. Bewahren Sie diese Codes offline oder in einem Passwort-Manager auf; sie können später nicht abgerufen werden."
+      "step4": "Geben Sie den aktuellen 6-stelligen Code aus Ihrer App ein und klicken Sie auf Verifizieren und aktivieren. CueQuote zeigt dann einmalig acht Backup-Codes. Speichern Sie sie an einem sicheren Ort und klicken Sie auf Codes gespeichert.",
+      "tip": "Handy weg? Klicken Sie nach dem Passwort auf Handy verloren? Backup-Code verwenden und geben Sie einen Code ein. Dadurch wird 2FA ausgeschaltet. Richten Sie sie auf dem neuen Handy wieder ein. Keine Backup-Codes? Schreiben Sie an support@cuequote.com."
     },
     "costCalculator": {
       "title": "Mit dem Kostenrechner beginnen",
