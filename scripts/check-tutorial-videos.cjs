@@ -17,16 +17,20 @@ let bad = 0;
 for (const file of fs.readdirSync(dir).filter((f) => f.endsWith('.ts'))) {
   const src = fs.readFileSync(path.join(dir, file), 'utf8');
   for (const m of src.matchAll(/videoUrl: '\/videos\/([^']+)'/g)) {
-    if (!have.has(m[1])) {
-      console.error(`  MISSING  ${file}  ->  /videos/${m[1]}`);
-      bad++;
+    // The .jpg is the cover on the overview card and the player. Without it
+    // the cards were empty dark boxes.
+    for (const f of [m[1], m[1].replace(/\.mp4$/, '.jpg')]) {
+      if (!have.has(f)) {
+        console.error(`  MISSING  ${file}  ->  /videos/${f}`);
+        bad++;
+      }
     }
   }
 }
 
 if (bad) {
   console.error(`\n${bad} tutorial video reference(s) point at files that do not exist.`);
-  console.error('Add the video, or set videoUrl to an empty string until it exists.');
+  console.error('Add the video and its .jpg cover, or set videoUrl to an empty string until it exists.');
   process.exit(1);
 }
 console.log('All tutorial video references resolve to real files.');

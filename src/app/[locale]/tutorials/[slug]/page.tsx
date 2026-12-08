@@ -165,6 +165,7 @@ export default async function TutorialPage({
                 <video
                   controls
                   preload="metadata"
+                  poster={tutorial.videoUrl.replace(/\.mp4$/, '.jpg')}
                   style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', objectFit: 'contain' }}
                 >
                   <source src={tutorial.videoUrl} type="video/mp4" />
