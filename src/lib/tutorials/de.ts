@@ -1691,7 +1691,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Fügen Sie AV-Equipment-Formen hinzu',
-        content: 'Klicken Sie in der Werkzeugleiste auf "AV Shapes" ("Shapes", wenn Sie andere Eventleistungen anbieten). Die Formen sind nach Kategorie gruppiert: Venue, Audio, Video, Lighting & Rigging, Infrastructure und Seating & Furniture. Klicken Sie auf eine Form, um sie in der Mitte der Zeichenfläche zu platzieren, und ziehen Sie sie dann an die richtige Stelle. Mit den Griffen ändern Sie die Größe, mit dem Drehgriff richten Sie Lautsprecher oder Screens im richtigen Winkel aus.',
+        content: 'Klicken Sie in der Werkzeugleiste auf "AV Shapes" ("Shapes", wenn Sie ein Planer-Konto haben oder andere Eventleistungen anbieten). Die Formen sind nach Kategorie gruppiert: Venue, Audio, Video, Lighting & Rigging, Infrastructure und Seating & Furniture. Klicken Sie auf eine Form, um sie in der Mitte der Zeichenfläche zu platzieren, und ziehen Sie sie dann an die richtige Stelle. Mit den Griffen ändern Sie die Größe, mit dem Drehgriff richten Sie Lautsprecher oder Screens im richtigen Winkel aus.',
       },
       {
         title: 'Speichern Sie das Layout',

@@ -1692,7 +1692,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Add AV equipment shapes',
-        content: 'Click "AV Shapes" in the toolbar ("Shapes" if you supply other event services). Shapes are grouped by category: Venue, Audio, Video, Lighting & Rigging, Infrastructure, and Seating & Furniture. Click a shape to place it in the middle of the canvas, then drag it where it belongs. Use the handles to resize it, and the rotate handle to angle speakers or screens correctly.',
+        content: 'Click "AV Shapes" in the toolbar ("Shapes" if you have a planner account or supply other event services). Shapes are grouped by category: Venue, Audio, Video, Lighting & Rigging, Infrastructure, and Seating & Furniture. Click a shape to place it in the middle of the canvas, then drag it where it belongs. Use the handles to resize it, and the rotate handle to angle speakers or screens correctly.',
       },
       {
         title: 'Save the layout',

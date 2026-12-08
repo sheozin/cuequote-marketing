@@ -1691,7 +1691,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Ajoutez des formes d\'équipements AV',
-        content: 'Cliquez sur « AV Shapes » dans la barre d\'outils (« Shapes » si vous proposez d\'autres services événementiels). Les formes sont regroupées par catégorie : Venue, Audio, Video, Lighting & Rigging, Infrastructure et Seating & Furniture. Cliquez sur une forme pour la placer au milieu du canevas, puis faites-la glisser à sa place. Utilisez les poignées pour la redimensionner et la poignée de rotation pour orienter correctement enceintes ou écrans.',
+        content: 'Cliquez sur « AV Shapes » dans la barre d\'outils (« Shapes » si vous avez un compte organisateur ou proposez d\'autres services événementiels). Les formes sont regroupées par catégorie : Venue, Audio, Video, Lighting & Rigging, Infrastructure et Seating & Furniture. Cliquez sur une forme pour la placer au milieu du canevas, puis faites-la glisser à sa place. Utilisez les poignées pour la redimensionner et la poignée de rotation pour orienter correctement enceintes ou écrans.',
       },
       {
         title: 'Enregistrez le plan',

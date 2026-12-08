@@ -1649,7 +1649,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dodaj kształty sprzętu AV',
-        content: 'Kliknij „AV Shapes” na pasku narzędzi („Shapes”, jeśli oferujesz inne usługi eventowe). Kształty są pogrupowane według kategorii: Venue, Audio, Video, Lighting & Rigging, Infrastructure oraz Seating & Furniture. Kliknij kształt, aby umieścić go na środku płótna, a następnie przeciągnij go w odpowiednie miejsce. Uchwytami zmienisz rozmiar, a uchwytem obrotu ustawisz głośniki lub ekrany pod właściwym kątem.',
+        content: 'Kliknij „AV Shapes” na pasku narzędzi („Shapes”, jeśli masz konto organizatora lub oferujesz inne usługi eventowe). Kształty są pogrupowane według kategorii: Venue, Audio, Video, Lighting & Rigging, Infrastructure oraz Seating & Furniture. Kliknij kształt, aby umieścić go na środku płótna, a następnie przeciągnij go w odpowiednie miejsce. Uchwytami zmienisz rozmiar, a uchwytem obrotu ustawisz głośniki lub ekrany pod właściwym kątem.',
       },
       {
         title: 'Zapisz plan sali',
