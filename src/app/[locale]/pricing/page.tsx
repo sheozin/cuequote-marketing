@@ -472,7 +472,7 @@ export default async function PricingPage() {
         "@type": "SoftwareApplication",
         name: "CueQuote",
         applicationCategory: "BusinessApplication",
-        applicationSubCategory: "Proposal and quoting software for AV companies and event planners",
+        applicationSubCategory: "Proposal and quoting software for AV and other event companies and for event planners",
         operatingSystem: "Web",
         url: `https://cuequote.com${locale === "en" ? "" : `/${locale}`}/pricing`,
         description: t("metaDescription", { defaultValue: "Simple, transparent pricing for event proposal automation. Start free, upgrade as you grow." }),

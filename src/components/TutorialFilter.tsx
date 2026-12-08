@@ -5,10 +5,12 @@ interface Props {
   categories: string[]
   allLabel: string
   filterLabel: string
+  companiesLabel: string
+  plannerLabel: string
   totalCount: number
 }
 
-export function TutorialFilter({ categories, allLabel, filterLabel, totalCount }: Props) {
+export function TutorialFilter({ categories, allLabel, filterLabel, companiesLabel, plannerLabel, totalCount }: Props) {
   const [activeCategory, setActiveCategory] = useState('all')
   const [activeMode, setActiveMode] = useState('all')
 
@@ -65,10 +67,10 @@ export function TutorialFilter({ categories, allLabel, filterLabel, totalCount }
         ))}
         <span style={{ width: 1, height: 20, background: '#e5e7eb', margin: '0 4px' }} />
         <button onClick={() => handleMode('av')} className={chipClass(activeMode === 'av')}>
-          AV
+          {companiesLabel}
         </button>
         <button onClick={() => handleMode('planner')} className={chipClass(activeMode === 'planner')}>
-          Planner
+          {plannerLabel}
         </button>
       </div>
     </div>

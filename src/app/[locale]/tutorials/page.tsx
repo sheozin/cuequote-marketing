@@ -226,6 +226,8 @@ export default async function TutorialsPage() {
         categories={getTutorialCategories(locale)}
         allLabel={t("all", { defaultValue: "All" })}
         filterLabel={t("filter", { defaultValue: "Filter:" })}
+        companiesLabel={t("modeAv")}
+        plannerLabel={t("modePlanner")}
         totalCount={tutorials.length}
       />
 
@@ -337,7 +339,7 @@ export default async function TutorialsPage() {
                       background: (tut as any).mode === 'av' ? 'rgba(16,185,129,0.1)' : (tut as any).mode === 'planner' ? 'rgba(139,92,246,0.1)' : 'rgba(59,130,246,0.1)',
                       color: (tut as any).mode === 'av' ? '#059669' : (tut as any).mode === 'planner' ? '#7c3aed' : '#2563eb',
                     }}>
-                      {(tut as any).mode === 'av' ? t("modeAv", { defaultValue: "AV" }) : (tut as any).mode === 'planner' ? t("modePlanner", { defaultValue: "Planner" }) : t("modeBoth", { defaultValue: "AV + Planner" })}
+                      {(tut as any).mode === 'av' ? t("modeAv", { defaultValue: "Companies" }) : (tut as any).mode === 'planner' ? t("modePlanner", { defaultValue: "Planner" }) : t("modeBoth", { defaultValue: "Companies + Planner" })}
                     </span>
                     {/* Difficulty badge */}
                     <span style={{

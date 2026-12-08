@@ -4,7 +4,7 @@ export const TUTORIALS_EN: Tutorial[] = [
   {
     slug: 'getting-started',
     title: 'Getting Started',
-    description: 'Create your CueQuote account and send your first AI-powered AV proposal in under 10 minutes.',
+    description: 'Create your CueQuote account and send your first AI-powered proposal in under 10 minutes.',
     duration: '5 min',
     difficulty: 'beginner',
     category: 'Basics',
@@ -150,7 +150,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Understand each template',
-        content: 'Modern works for most AV companies; it balances professionalism with visual appeal. Bold is great when your brand color is distinctive and you want to make an impression. Classic suits corporate clients who prefer traditional document formatting. Minimal works well for high-end boutique AV companies. Executive suits premium events. Creative suits brands that like strong color. Technical suits detailed equipment lists. Compact suits long quotes.',
+        content: 'Modern works for most event companies; it balances professionalism with visual appeal. Bold is great when your brand color is distinctive and you want to make an impression. Classic suits corporate clients who prefer traditional document formatting. Minimal works well for high-end boutique event companies. Executive suits premium events. Creative suits brands that like strong color. Technical suits detailed equipment lists. Compact suits long quotes.',
       },
       {
         title: 'Save and preview',
@@ -536,7 +536,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Add your payment methods',
         content: 'Go to Settings → Payments tab. Click "Add Payment Method" and enter your bank details (account name, bank, IBAN, SWIFT) or PayPal email. These details will appear on every invoice you send. You can add multiple methods and set one as default.',
-        tip: 'Add at least one bank account; most B2B clients prefer bank transfer for AV equipment payments.',
+        tip: 'Add at least one bank account: most B2B clients prefer bank transfer.',
       },
       {
         title: 'Create an invoice from a proposal',
@@ -1096,7 +1096,7 @@ export const TUTORIALS_EN: Tutorial[] = [
   {
     slug: 'vendor-management',
     title: 'Vendor Management',
-    description: 'Add AV vendors to your network, manage contacts, and track relationships so you always know who to call when you need to source equipment.',
+    description: 'Add vendors to your network, manage contacts and track relationships, so you always know who to call.',
     duration: '4 min',
     difficulty: 'beginner',
     category: 'Planner',
@@ -1333,7 +1333,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       'Reading the budget overview with low-high range',
       'Understanding crew recommendations and roles',
       'Using the event timeline for planning',
-      'Applying pro tips when working with AV vendors',
+      'Applying pro tips when working with suppliers',
       'Understanding inclusions and exclusions',
       'Costing setup and strike days the way an organizer pays for them',
       'Resolving the planning notes in the editor and spotting when they are out of date',
@@ -1515,7 +1515,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Open a catalog item for editing',
         content: 'Go to Catalog from the sidebar and click the pencil Edit button on any item to open "Edit Item". Below the price fields you\'ll see a collapsed "International Pricing" section; click it to open it. This is where you can set prices in additional currencies beyond your company default.',
-        tip: 'Start with the currencies you quote most frequently, typically EUR, USD, and GBP for international AV companies.',
+        tip: 'Start with the currencies you quote most often, typically EUR, USD and GBP for international event companies.',
       },
       {
         title: 'Add a price for each currency',
@@ -1692,7 +1692,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Add AV equipment shapes',
-        content: 'Click "AV Shapes" in the toolbar. Shapes are grouped by category: Venue, Audio, Video, Lighting & Rigging, Infrastructure, and Seating & Furniture. Click a shape to place it in the middle of the canvas, then drag it where it belongs. Use the handles to resize it, and the rotate handle to angle speakers or screens correctly.',
+        content: 'Click "AV Shapes" in the toolbar ("Shapes" if you supply other event services). Shapes are grouped by category: Venue, Audio, Video, Lighting & Rigging, Infrastructure, and Seating & Furniture. Click a shape to place it in the middle of the canvas, then drag it where it belongs. Use the handles to resize it, and the rotate handle to angle speakers or screens correctly.',
       },
       {
         title: 'Save the layout',

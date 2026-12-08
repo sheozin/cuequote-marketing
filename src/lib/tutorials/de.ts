@@ -4,7 +4,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'getting-started',
     title: 'Erste Schritte',
-    description: 'Erstellen Sie Ihr CueQuote-Konto und versenden Sie Ihr erstes KI-gestütztes AV-Angebot in unter 10 Minuten.',
+    description: 'Erstellen Sie Ihr CueQuote-Konto und versenden Sie Ihr erstes KI-gestütztes Angebot in unter 10 Minuten.',
     duration: '5 Min.',
     difficulty: 'beginner',
     category: 'Grundlagen',
@@ -150,7 +150,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Jede Vorlage verstehen',
-        content: 'Modern passt zu den meisten AV-Unternehmen: sie verbindet Professionalität mit visueller Wirkung. Kräftig ist ideal, wenn Ihre Markenfarbe markant ist und Sie Eindruck hinterlassen möchten. Klassisch eignet sich für Corporate-Kunden, die traditionelle Dokumentformate bevorzugen. Minimal funktioniert gut für High-End-Boutique-AV-Unternehmen. Executive passt zu Premium-Events. Kreativ passt zu Marken, die kräftige Farben mögen. Technisch eignet sich für detaillierte Equipment-Listen, Kompakt für lange Angebote.',
+        content: 'Modern passt zu den meisten Eventfirmen: sie verbindet Professionalität mit visueller Wirkung. Kräftig ist ideal, wenn Ihre Markenfarbe markant ist und Sie Eindruck hinterlassen möchten. Klassisch eignet sich für Corporate-Kunden, die traditionelle Dokumentformate bevorzugen. Minimal funktioniert gut für kleine, exklusive Eventfirmen. Executive passt zu Premium-Events. Kreativ passt zu Marken, die kräftige Farben mögen. Technisch eignet sich für detaillierte Equipment-Listen, Kompakt für lange Angebote.',
       },
       {
         title: 'Speichern und in Vorschau ansehen',
@@ -535,7 +535,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Zahlungsmethoden hinzufügen',
         content: 'Gehen Sie zu Einstellungen → Tab Zahlungen. Klicken Sie auf „Zahlungsmethode hinzufügen“ und geben Sie Ihre Bankdaten ein (Kontoinhaber, Bank, IBAN, SWIFT) oder Ihre PayPal-E-Mail. Diese Angaben erscheinen auf jeder Rechnung, die Sie versenden. Sie können mehrere Methoden hinzufügen und eine als Standard festlegen.',
-        tip: 'Fügen Sie mindestens ein Bankkonto hinzu; die meisten B2B-Kunden bevorzugen Banküberweisung für AV-Equipment-Zahlungen.',
+        tip: 'Fügen Sie mindestens ein Bankkonto hinzu; die meisten B2B-Kunden bevorzugen Überweisung.',
       },
       {
         title: 'Rechnung aus einem Angebot erstellen',
@@ -1095,7 +1095,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'vendor-management',
     title: 'Lieferantenverwaltung',
-    description: 'Fügen Sie AV-Lieferanten hinzu, verwalten Sie Ansprechpartner und Beziehungen, damit Sie bei Equipmentbedarf immer wissen, wen Sie kontaktieren.',
+    description: 'Fügen Sie Dienstleister hinzu, verwalten Sie Ansprechpartner und Beziehungen, damit Sie immer wissen, wen Sie kontaktieren.',
     duration: '4 Min.',
     difficulty: 'beginner',
     category: 'Planer',
@@ -1332,7 +1332,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       'Budgetübersicht mit Niedrig-Hoch-Spanne lesen',
       'Crew-Empfehlungen und Rollen verstehen',
       'Den Veranstaltungszeitplan für die Planung nutzen',
-      'Profi-Tipps bei der Arbeit mit AV-Dienstleistern anwenden',
+      'Profi-Tipps bei der Arbeit mit Dienstleistern anwenden',
       'Inklusivleistungen und Ausschlüsse verstehen',
       'Auf- und Abbautage so kalkulieren, wie ein Veranstalter sie bezahlt',
       'Planungsnotizen im Editor klären und erkennen, wann sie veraltet sind',
@@ -1514,7 +1514,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Katalogartikel zum Bearbeiten öffnen',
         content: 'Gehen Sie in der Seitenleiste zu Katalog und klicken Sie bei einem Artikel auf das Stiftsymbol Bearbeiten, um „Artikel bearbeiten“ zu öffnen. Unter den Preisfeldern sehen Sie den eingeklappten Bereich „Internationale Preise“; klicken Sie darauf, um ihn zu öffnen. Hier legen Sie Preise in weiteren Währungen neben der Standardwährung Ihres Unternehmens fest.',
-        tip: 'Beginnen Sie mit den Währungen, in denen Sie am häufigsten anbieten, bei internationalen AV-Unternehmen meist EUR, USD und GBP.',
+        tip: 'Beginnen Sie mit den Währungen, in denen Sie am häufigsten anbieten, bei internationalen Eventfirmen meist EUR, USD und GBP.',
       },
       {
         title: 'Preis für jede Währung hinzufügen',
@@ -1691,7 +1691,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Fügen Sie AV-Equipment-Formen hinzu',
-        content: 'Klicken Sie in der Werkzeugleiste auf "AV Shapes". Die Formen sind nach Kategorie gruppiert: Venue, Audio, Video, Lighting & Rigging, Infrastructure und Seating & Furniture. Klicken Sie auf eine Form, um sie in der Mitte der Zeichenfläche zu platzieren, und ziehen Sie sie dann an die richtige Stelle. Mit den Griffen ändern Sie die Größe, mit dem Drehgriff richten Sie Lautsprecher oder Screens im richtigen Winkel aus.',
+        content: 'Klicken Sie in der Werkzeugleiste auf "AV Shapes" ("Shapes", wenn Sie andere Eventleistungen anbieten). Die Formen sind nach Kategorie gruppiert: Venue, Audio, Video, Lighting & Rigging, Infrastructure und Seating & Furniture. Klicken Sie auf eine Form, um sie in der Mitte der Zeichenfläche zu platzieren, und ziehen Sie sie dann an die richtige Stelle. Mit den Griffen ändern Sie die Größe, mit dem Drehgriff richten Sie Lautsprecher oder Screens im richtigen Winkel aus.',
       },
       {
         title: 'Speichern Sie das Layout',

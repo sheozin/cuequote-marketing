@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const localePath = locale === "en" ? "" : `/${locale}`;
   const title = "API Reference";
   const description =
-    "Generate costed AV proposals from your own systems. REST API reference: authentication, endpoints, errors and rate limits.";
+    "Generate costed AV and event proposals from your own systems. REST API reference: authentication, endpoints, errors and rate limits.";
   return {
     title,
     description,

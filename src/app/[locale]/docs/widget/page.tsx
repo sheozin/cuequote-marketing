@@ -12,7 +12,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const localePath = locale === "en" ? "" : `/${locale}`;
   const title = "Website Quote Form";
   const description =
-    "Put an instant AV quote form on your own website. One script tag: visitors get a budget range in a minute, you get the lead and a costed draft proposal.";
+    "Put an instant AV and event quote form on your website. One script tag: visitors get a budget range in a minute, you get the lead and a costed draft proposal.";
   return {
     title,
     description,
@@ -92,7 +92,7 @@ export default async function WidgetDocsPage() {
           Answer enquiries in a minute, not three days
         </h1>
         <p style={{ ...P, fontSize: 17 }}>
-          Most AV websites say &ldquo;contact us for a quote&rdquo;. Yours can give a real budget range
+          Most event company websites say &ldquo;contact us for a quote&rdquo;. Yours can give a real budget range
           while the visitor is still reading the page, priced from your own equipment rates. You get
           their details and a fully costed draft proposal waiting in CueQuote.
         </p>

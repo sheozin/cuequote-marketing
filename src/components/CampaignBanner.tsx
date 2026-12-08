@@ -81,11 +81,11 @@ export default function CampaignBanner() {
       // 2. Social Proof
       if (companiesTotal > 0) {
         const texts: Record<string, string> = {
-          en: `Trusted by ${companiesTotal}+ event professionals: AV companies, planners & producers across ${countriesCount} countries`,
-          pl: `Zaufanie ${companiesTotal}+ profesjonalistów eventowych: firmy AV, organizatorzy i producenci w ${countriesCount} krajach`,
-          ar: `موثوق من ${companiesTotal}+ محترف فعاليات: شركات AV ومنظمين ومنتجين في ${countriesCount} دولة`,
-          de: `Vertraut von ${companiesTotal}+ Event-Profis: AV-Firmen, Planer & Produzenten in ${countriesCount} Ländern`,
-          fr: `Adopté par ${companiesTotal}+ pros de l'événementiel : sociétés AV, planificateurs & producteurs dans ${countriesCount} pays`,
+          en: `Trusted by ${companiesTotal}+ event companies and planners across ${countriesCount} countries`,
+          pl: `Zaufało nam ponad ${companiesTotal} firm eventowych i organizatorów z ${countriesCount} krajów`,
+          ar: `يثق بنا أكثر من ${companiesTotal} من شركات الفعاليات ومنظميها في ${countriesCount} دولة`,
+          de: `Über ${companiesTotal} Eventfirmen und Planer in ${countriesCount} Ländern vertrauen uns`,
+          fr: `Plus de ${companiesTotal} entreprises de l'événementiel et organisateurs nous font confiance dans ${countriesCount} pays`,
         }
         const ctas: Record<string, string> = {
           en: 'Join them free →', pl: 'Dołącz do nich →', ar: 'انضم إليهم ←',

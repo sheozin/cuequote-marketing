@@ -20,11 +20,11 @@ const BASE_URL = "https://cuequote.com";
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: "CueQuote: The AI Platform for Event Professionals",
+    default: "CueQuote: AV and Event Proposals in Minutes",
     template: "%s | CueQuote",
   },
   description:
-    "Your second brain for event proposals. CueQuote knows your equipment, prices, and clients. Describe the event and get a proposal your client trusts.",
+    "Paste a client's inquiry and send a professional quote in minutes. For AV and other event companies, freelance technicians and planners. Free to start.",
   keywords: [
     "event proposal software", "AI proposal generator", "event planning tool", "AV proposal software",
     "production planning", "event equipment quote", "proposal automation",
@@ -32,8 +32,8 @@ export const metadata: Metadata = {
   authors: [{ name: "CueQuote" }],
   creator: "CueQuote",
   openGraph: {
-    title: "CueQuote: The AI Platform for Event Professionals",
-    description: "Your second brain for event proposals. CueQuote knows your equipment, prices, and clients. Describe the event and get a proposal your client trusts.",
+    title: "CueQuote: AV and Event Proposals in Minutes",
+    description: "Paste a client's inquiry and send a professional quote in minutes. For AV and other event companies, freelance technicians and planners. Free to start.",
     url: BASE_URL,
     siteName: "CueQuote",
     type: "website",
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "CueQuote: The AI Platform for Event Professionals",
-    description: "Your second brain for event proposals. CueQuote knows your equipment, prices, and clients. Describe the event and get a proposal your client trusts.",
+    title: "CueQuote: AV and Event Proposals in Minutes",
+    description: "Paste a client's inquiry and send a professional quote in minutes. For AV and other event companies, freelance technicians and planners. Free to start.",
   },
   robots: {
     index: true,
@@ -75,7 +75,7 @@ const jsonLdString = jsonLd({
       logo: { "@type": "ImageObject", url: `${BASE_URL}/logo.svg` },
       foundingDate: "2026",
       sameAs: ["https://www.facebook.com/cuequote", "https://www.instagram.com/cue.quote/"],
-      description: "The AI platform for event professionals: proposals, production planning, and more.",
+      description: "From event brief to price in minutes. Quoting software for AV and other event companies and for event planners.",
     },
     {
       "@type": "WebSite",

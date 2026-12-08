@@ -12,7 +12,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const localePath = locale === "en" ? "" : `/${locale}`;
   const title = "Webhooks";
   const description =
-    "Get a signed HTTP callback the moment a proposal is sent, viewed, accepted or rejected. Push AV quote events straight into your CRM.";
+    "Get a signed HTTP callback the moment a proposal is sent, viewed, accepted or rejected. Push quote events straight into your CRM.";
   return {
     title,
     description,

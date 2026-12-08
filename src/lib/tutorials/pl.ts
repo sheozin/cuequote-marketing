@@ -4,7 +4,7 @@ export const TUTORIALS_PL: Tutorial[] = [
   {
     slug: 'getting-started',
     title: 'Pierwsze kroki',
-    description: 'Załóż konto CueQuote i wyślij pierwszą ofertę AV opartą na AI w mniej niż 10 minut.',
+    description: 'Załóż konto CueQuote i wyślij pierwszą ofertę opartą na AI w mniej niż 10 minut.',
     duration: '5 min',
     difficulty: 'beginner',
     category: 'Podstawy',
@@ -150,7 +150,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Poznaj każdy szablon',
-        content: 'Nowoczesny sprawdza się dla większości firm AV: łączy profesjonalizm z atrakcyjnością wizualną. Wyrazisty jest świetny, gdy Twój kolor marki jest mocny i chcesz zrobić wrażenie. Klasyczny pasuje do klientów korporacyjnych, którzy wolą tradycyjne formatowanie dokumentów. Minimalny dobrze pasuje do ekskluzywnych, butikowych firm AV. Ekskluzywny pasuje do wydarzeń premium. Kreatywny jest dla marek, które lubią mocny kolor. Techniczny sprawdza się przy szczegółowych listach sprzętu, a Kompaktowy przy długich ofertach.',
+        content: 'Nowoczesny sprawdza się dla większości firm eventowych: łączy profesjonalizm z atrakcyjnością wizualną. Wyrazisty jest świetny, gdy Twój kolor marki jest mocny i chcesz zrobić wrażenie. Klasyczny pasuje do klientów korporacyjnych, którzy wolą tradycyjne formatowanie dokumentów. Minimalny dobrze pasuje do ekskluzywnych, butikowych firm eventowych. Ekskluzywny pasuje do wydarzeń premium. Kreatywny jest dla marek, które lubią mocny kolor. Techniczny sprawdza się przy szczegółowych listach sprzętu, a Kompaktowy przy długich ofertach.',
       },
       {
         title: 'Zapisz i sprawdź podgląd',
@@ -507,7 +507,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Dodaj metody płatności',
         content: 'Przejdź do Ustawienia → zakładka Płatności. Kliknij „Dodaj metodę płatności” i wpisz dane bankowe (nazwa konta, bank, IBAN, SWIFT) lub adres PayPal. Te dane pojawią się na każdej wysyłanej fakturze. Możesz dodać wiele metod i ustawić jedną jako domyślną.',
-        tip: 'Dodaj przynajmniej jedno konto bankowe. Większość klientów B2B preferuje przelew za sprzęt AV.',
+        tip: 'Dodaj przynajmniej jedno konto bankowe: większość klientów B2B woli przelew.',
       },
       {
         title: 'Utwórz fakturę z oferty',
@@ -1053,7 +1053,7 @@ export const TUTORIALS_PL: Tutorial[] = [
   {
     slug: 'vendor-management',
     title: 'Zarządzanie dostawcami',
-    description: 'Dodawaj firmy AV do swojej sieci kontaktów, zarządzaj danymi dostawców i śledź relacje. Zawsze wiesz, do kogo zadzwonić, gdy potrzebujesz sprzętu.',
+    description: 'Dodawaj dostawców do swojej sieci kontaktów, zarządzaj ich danymi i śledź relacje. Zawsze wiesz, do kogo zadzwonić.',
     duration: '4 min',
     difficulty: 'beginner',
     category: 'Planer',
@@ -1290,7 +1290,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       'Odczytywanie przeglądu budżetu z zakresem od-do',
       'Rozumienie rekomendacji ekipy i ról',
       'Używanie harmonogramu wydarzenia do planowania',
-      'Stosowanie wskazówek podczas pracy z dostawcami AV',
+      'Stosowanie wskazówek podczas pracy z dostawcami',
       'Co jest wliczone w szacunek, a co nie',
       'Wycena dni montażu i demontażu tak, jak płaci za nie organizator',
       'Rozstrzyganie notatek planowania w edytorze i wychwytywanie, kiedy są nieaktualne',
@@ -1472,7 +1472,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Otwórz pozycję katalogu do edycji',
         content: 'Przejdź do Katalogu z paska bocznego i kliknij ikonę ołówka Edytuj przy dowolnej pozycji, aby otworzyć „Edytuj pozycję”. Pod polami cen zobaczysz zwiniętą sekcję „Ceny międzynarodowe”; kliknij ją, aby ją rozwinąć. Tu możesz ustawić ceny w dodatkowych walutach poza domyślną walutą firmy.',
-        tip: 'Zacznij od walut, w których wyceniasz najczęściej, zwykle EUR, USD i GBP w międzynarodowych firmach AV.',
+        tip: 'Zacznij od walut, w których wyceniasz najczęściej, zwykle EUR, USD i GBP w międzynarodowych firmach eventowych.',
       },
       {
         title: 'Dodaj cenę dla każdej waluty',
@@ -1649,7 +1649,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dodaj kształty sprzętu AV',
-        content: 'Kliknij „AV Shapes” na pasku narzędzi. Kształty są pogrupowane według kategorii: Venue, Audio, Video, Lighting & Rigging, Infrastructure oraz Seating & Furniture. Kliknij kształt, aby umieścić go na środku płótna, a następnie przeciągnij go w odpowiednie miejsce. Uchwytami zmienisz rozmiar, a uchwytem obrotu ustawisz głośniki lub ekrany pod właściwym kątem.',
+        content: 'Kliknij „AV Shapes” na pasku narzędzi („Shapes”, jeśli oferujesz inne usługi eventowe). Kształty są pogrupowane według kategorii: Venue, Audio, Video, Lighting & Rigging, Infrastructure oraz Seating & Furniture. Kliknij kształt, aby umieścić go na środku płótna, a następnie przeciągnij go w odpowiednie miejsce. Uchwytami zmienisz rozmiar, a uchwytem obrotu ustawisz głośniki lub ekrany pod właściwym kątem.',
       },
       {
         title: 'Zapisz plan sali',

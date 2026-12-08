@@ -104,7 +104,7 @@ export async function generateMetadata(): Promise<Metadata> {
       siteName: "CueQuote",
       type: "website",
       locale: locale === 'ar' ? 'ar_SA' : locale === 'pl' ? 'pl_PL' : locale === 'de' ? 'de_DE' : locale === 'fr' ? 'fr_FR' : 'en_US',
-      images: [{ url: 'https://cuequote.com/og-image.png', width: 1200, height: 630, alt: 'CueQuote: AI-Powered Proposals for AV & Event Professionals' }],
+      images: [{ url: 'https://cuequote.com/og-image.png', width: 1200, height: 630, alt: 'CueQuote: From event brief to price in minutes' }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -629,7 +629,7 @@ export default async function HomePage() {
           { "@type": "Offer", name: "Pro", price: "79", priceCurrency: "EUR" },
           { "@type": "Offer", name: "Business", price: "179", priceCurrency: "EUR" },
         ],
-        description: "The AI platform for event professionals: proposals, production planning, and more.",
+        description: "From event brief to price in minutes. Quoting software for AV and other event companies and for event planners.",
         // No aggregateRating/review here: self-published reviews are ineligible for review rich
         // results under Google's structured data policy. Re-add only from a third-party source.
       }) }} />

@@ -4,7 +4,7 @@ export const TUTORIALS_FR: Tutorial[] = [
   {
     slug: 'getting-started',
     title: 'Premiers pas',
-    description: 'Créez votre compte CueQuote et envoyez votre premier devis AV généré par IA en moins de 10 minutes.',
+    description: 'Créez votre compte CueQuote et envoyez votre premier devis généré par IA en moins de 10 minutes.',
     duration: '5 min',
     difficulty: 'beginner',
     category: 'Bases',
@@ -150,7 +150,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Comprenez chaque modèle',
-        content: 'Moderne convient à la plupart des entreprises AV : il équilibre professionnalisme et attrait visuel. Audacieux est idéal lorsque votre couleur de marque est distinctive et que vous souhaitez faire impression. Classique convient aux clients corporate qui préfèrent une mise en forme de document traditionnelle. Minimal s\'adapte bien aux petites entreprises AV haut de gamme. Exécutif convient aux événements haut de gamme. Créatif convient aux marques qui aiment les couleurs fortes. Technique convient aux listes de matériel détaillées, et Compact aux longs devis.',
+        content: 'Moderne convient à la plupart des entreprises de l\'événementiel : il équilibre professionnalisme et attrait visuel. Audacieux est idéal lorsque votre couleur de marque est distinctive et que vous souhaitez faire impression. Classique convient aux clients corporate qui préfèrent une mise en forme de document traditionnelle. Minimal s\'adapte bien aux petites entreprises de l\'événementiel haut de gamme. Exécutif convient aux événements haut de gamme. Créatif convient aux marques qui aiment les couleurs fortes. Technique convient aux listes de matériel détaillées, et Compact aux longs devis.',
       },
       {
         title: 'Enregistrez et prévisualisez',
@@ -535,7 +535,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Ajoutez vos modes de paiement',
         content: 'Allez dans Paramètres → onglet Paiements. Cliquez sur « Ajouter un moyen de paiement » et saisissez vos coordonnées bancaires (titulaire du compte, banque, IBAN, SWIFT) ou votre adresse PayPal. Ces informations apparaîtront sur chaque facture que vous envoyez. Vous pouvez ajouter plusieurs modes et en définir un par défaut.',
-        tip: 'Ajoutez au moins un compte bancaire : la plupart des clients B2B préfèrent le virement bancaire pour les paiements de matériel AV.',
+        tip: 'Ajoutez au moins un compte bancaire : la plupart des clients B2B préfèrent le virement.',
       },
       {
         title: 'Créez une facture à partir d\'un devis',
@@ -1095,7 +1095,7 @@ export const TUTORIALS_FR: Tutorial[] = [
   {
     slug: 'vendor-management',
     title: 'Gestion des fournisseurs',
-    description: 'Ajoutez des fournisseurs à votre réseau, gérez les contacts et suivez vos relations, pour toujours savoir qui appeler quand vous cherchez du matériel.',
+    description: 'Ajoutez des prestataires à votre réseau, gérez les contacts et suivez vos relations, pour toujours savoir qui appeler.',
     duration: '4 min',
     difficulty: 'beginner',
     category: 'Planificateur',
@@ -1332,7 +1332,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       'Lire la vue d\'ensemble du budget avec la fourchette basse-haute',
       'Comprendre les recommandations d\'équipe et les rôles',
       'Utiliser la chronologie de l\'événement pour la planification',
-      'Appliquer les conseils pro lors du travail avec les prestataires AV',
+      'Appliquer les conseils pro lors du travail avec les prestataires',
       'Comprendre les inclusions et exclusions',
       'Chiffrer les jours de montage et de démontage comme un organisateur les paie',
       'Trancher les notes de planification dans l\'éditeur et repérer quand elles sont périmées',
@@ -1514,7 +1514,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Ouvrir un article du catalogue pour le modifier',
         content: 'Allez dans Catalogue depuis la barre latérale et cliquez sur le crayon Modifier d\'un article pour ouvrir « Modifier l\'article ». Sous les champs de prix, vous verrez une section repliée « Tarifs internationaux » ; cliquez dessus pour la déplier. C\'est ici que vous définissez des prix dans d\'autres devises que celle par défaut de votre entreprise.',
-        tip: 'Commencez par les devises que vous utilisez le plus souvent, généralement EUR, USD et GBP pour les entreprises AV internationales.',
+        tip: 'Commencez par les devises que vous utilisez le plus souvent, généralement EUR, USD et GBP pour les entreprises événementielles internationales.',
       },
       {
         title: 'Ajouter un prix pour chaque devise',
@@ -1691,7 +1691,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Ajoutez des formes d\'équipements AV',
-        content: 'Cliquez sur « AV Shapes » dans la barre d\'outils. Les formes sont regroupées par catégorie : Venue, Audio, Video, Lighting & Rigging, Infrastructure et Seating & Furniture. Cliquez sur une forme pour la placer au milieu du canevas, puis faites-la glisser à sa place. Utilisez les poignées pour la redimensionner et la poignée de rotation pour orienter correctement enceintes ou écrans.',
+        content: 'Cliquez sur « AV Shapes » dans la barre d\'outils (« Shapes » si vous proposez d\'autres services événementiels). Les formes sont regroupées par catégorie : Venue, Audio, Video, Lighting & Rigging, Infrastructure et Seating & Furniture. Cliquez sur une forme pour la placer au milieu du canevas, puis faites-la glisser à sa place. Utilisez les poignées pour la redimensionner et la poignée de rotation pour orienter correctement enceintes ou écrans.',
       },
       {
         title: 'Enregistrez le plan',
