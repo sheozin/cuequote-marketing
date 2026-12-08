@@ -401,7 +401,6 @@ export const TUTORIALS_PL: Tutorial[] = [
       'Porównanie 4 planów subskrypcji',
       'Jak przejść na plan płatny',
       'Zarządzanie metodami płatności i fakturami',
-      'Pakiety kredytów do płatności za wykorzystanie',
     ],
     steps: [
       {
@@ -431,12 +430,8 @@ export const TUTORIALS_PL: Tutorial[] = [
         content: 'W portalu Stripe kliknij dowolną poprzednią płatność, aby zobaczyć i pobrać PDF faktury. Faktury zawierają nazwę firmy, adres, NIP oraz dane płatności, gotowe dla Twojego działu księgowego.',
       },
       {
-        title: 'Kup pakiety kredytów',
-        content: 'Osiągnąłeś miesięczny limit? Kup pakiet 5 kredytów na oferty za 29 (5,80 za sztukę). Kredyty ważne 12 miesięcy i obejmują wszystkie funkcje premium, jak brandowane PDF-y. Świetne dla firm potrzebujących kilku dodatkowych ofert ponad limit planu.',
-      },
-      {
         title: 'Monitoruj zużycie',
-        content: 'Strona rozliczeń pokazuje, ile ofert wykorzystałeś w tym miesiącu. Licznik ofert resetuje się w dniu rozliczeniowym. Jeśli osiągniesz limit, możesz albo ulepszyć plan, albo kupić pakiet kredytów, aby dalej tworzyć oferty.',
+        content: 'Strona rozliczeń pokazuje, ile ofert wykorzystałeś w tym miesiącu. Licznik ofert resetuje się w dniu rozliczeniowym. Jeśli osiągniesz limit, możesz przejść na wyższy plan.',
       },
     ],
   },

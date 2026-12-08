@@ -165,6 +165,7 @@ export default async function ForAvCompaniesPage() {
               {t("ctaDemo")} <ArrowRight size={16} />
             </Link>
           </div>
+          <p style={{ fontSize: 14, color: "rgba(255,255,255,0.7)", marginTop: 16 }}>{t("heroNote")}</p>
         </div>
       </section>
 

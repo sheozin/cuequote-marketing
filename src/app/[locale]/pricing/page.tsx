@@ -4,7 +4,7 @@ import { Link } from "@/i18n/navigation";
 import Nav from "../../../components/Nav";
 import Footer from "../../../components/Footer";
 import { PricingToggle } from "../../../components/PricingToggle";
-import { Check, ChevronDown, Package, Sparkles, ArrowRight, Zap, CreditCard, Crown, Rocket, Building2 } from "lucide-react";
+import { Check, ChevronDown, Sparkles, ArrowRight, Zap, CreditCard, Crown, Rocket, Building2 } from "lucide-react";
 import { getTranslations, getLocale } from "next-intl/server";
 import { jsonLd } from "@/lib/json-ld";
 
@@ -166,7 +166,6 @@ export default async function PricingPage() {
     { q: t("faqQ4"), a: t("faqA4") },
     { q: t("faqQ5"), a: t("faqA5") },
     { q: t("faqQ6"), a: t("faqA6") },
-    { q: t("faqQ7"), a: t("faqA7") },
   ];
 
   const comparisonRows = [
@@ -212,8 +211,6 @@ export default async function PricingPage() {
         .pricing-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; max-width: 1140px; margin: 0 auto; position: relative; z-index: 2; }
         @media (max-width: 900px) { .pricing-grid { grid-template-columns: repeat(2, 1fr) !important; } .feat-card { transform: none !important; } }
         @media (max-width: 560px) { .pricing-grid { grid-template-columns: 1fr !important; } }
-        .packs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 580px; margin: 0 auto 32px; }
-        @media (max-width: 500px) { .packs-grid { grid-template-columns: 1fr !important; } }
         .comp-table { width: 100%; border-collapse: collapse; }
         .comp-table th, .comp-table td { padding: 14px 16px; font-size: 13px; text-align: center; }
         .comp-table th:first-child, .comp-table td:first-child { text-align: start; }
@@ -427,46 +424,6 @@ export default async function PricingPage() {
           }}>
             {t("contactSales")} <ArrowRight size={16} />
           </Link>
-        </div>
-      </section>
-
-      {/* Credit Packs */}
-      <section style={{ padding: "80px 24px", background: "#f9fafb" }}>
-        <div style={{ maxWidth: 800, margin: "0 auto" }}>
-          <div style={{ textAlign: "center", marginBottom: 40 }}>
-            <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 8, marginBottom: 12 }}>
-              <Package size={22} style={{ color: "#10b981" }} />
-              <h2 style={{ fontFamily: "var(--font-dm-sans)", fontWeight: 800, fontSize: 30, color: "#08172E" }}>
-                {t("creditPacksTitle")}
-              </h2>
-            </div>
-            <p style={{ fontSize: 17, color: "#6b7280", maxWidth: 480, margin: "0 auto" }}>
-              {t("creditPacksSubtitle")}
-            </p>
-            <p style={{ fontSize: 12, color: "#9ca3af", marginTop: 8 }}>
-              {t("vatNote")}
-            </p>
-          </div>
-          <div style={{ maxWidth: 320, margin: "0 auto 32px" }}>
-            <div style={{ background: "#fff", border: "2px solid #10b981", borderRadius: 20, padding: "32px 28px", textAlign: "center", boxShadow: "0 8px 30px rgba(16,185,129,0.08)" }}>
-              <div style={{ width: 56, height: 56, borderRadius: 16, background: "#ecfdf5", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 16px" }}>
-                <span style={{ fontSize: 24, fontWeight: 800, color: "#10b981" }}>5</span>
-              </div>
-              <h3 style={{ fontFamily: "var(--font-dm-sans)", fontWeight: 700, fontSize: 18, marginBottom: 4 }}>{t("fiveProposals", { defaultValue: "5 Proposals" })}</h3>
-              <div><span style={{ fontSize: 36, fontWeight: 800 }}>€29</span></div>
-              <p style={{ fontSize: 13, color: "#10b981", fontWeight: 600, marginBottom: 16 }}>{t("perProposal5", { defaultValue: "€5.80 each" })}</p>
-              <Link href={`${APP_URL}/signup?lang=${locale}`} style={{ textDecoration: "none", display: "block", padding: "12px", borderRadius: 10, fontWeight: 600, fontSize: 14, background: "#10b981", color: "#fff" }}>
-                {t("buy3Pack")}
-              </Link>
-            </div>
-          </div>
-          <div style={{ display: "flex", justifyContent: "center", gap: 24, flexWrap: "wrap" }}>
-            {[t("noMonthlyFee"), t("creditsNeverExpire"), t("brandedPdfsIncluded")].map((b) => (
-              <div key={b} style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 13, color: "#6b7280" }}>
-                <Check size={14} style={{ color: "#10b981" }} /> {b}
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 

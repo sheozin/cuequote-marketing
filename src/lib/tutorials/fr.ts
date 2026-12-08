@@ -401,7 +401,6 @@ export const TUTORIALS_FR: Tutorial[] = [
       'Comparer les 4 plans d\'abonnement',
       'Comment passer à un plan payant',
       'Gérer les moyens de paiement et les factures',
-      'Packs de crédits pour le paiement à l\'usage',
     ],
     steps: [
       {
@@ -431,12 +430,8 @@ export const TUTORIALS_FR: Tutorial[] = [
         content: 'Dans le portail Stripe, cliquez sur n\'importe quel paiement passé pour consulter et télécharger le PDF de la facture. Les factures incluent le nom de votre entreprise, l\'adresse, le numéro de TVA et les informations de paiement, prêtes pour votre service comptable.',
       },
       {
-        title: 'Achetez des packs de crédits',
-        content: 'Limite mensuelle atteinte ? Achetez un pack de 5 crédits de devis pour 29 (5,80 par unité). Les crédits sont valables 12 mois et incluent toutes les fonctionnalités premium comme les PDF personnalisés. Idéal pour les entreprises qui ont besoin de quelques devis supplémentaires au-delà de leur limite de plan.',
-      },
-      {
         title: 'Suivez votre utilisation',
-        content: 'La page de facturation indique combien de devis vous avez utilisés ce mois-ci. Le compteur de devis se réinitialise à votre date de facturation. Si vous atteignez votre limite, vous pouvez soit passer à un plan supérieur, soit acheter un pack de crédits pour continuer à créer des devis.',
+        content: 'La page de facturation indique combien de devis vous avez utilisés ce mois-ci. Le compteur de devis se réinitialise à votre date de facturation. Si vous atteignez votre limite, vous pouvez passer à un plan supérieur.',
       },
     ],
   },

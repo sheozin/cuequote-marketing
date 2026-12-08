@@ -402,7 +402,6 @@ export const TUTORIALS_EN: Tutorial[] = [
       'Comparing the 4 subscription plans',
       'How to upgrade from the free plan',
       'Managing payment methods and invoices',
-      'Credit packs for pay-as-you-go',
     ],
     steps: [
       {
@@ -432,12 +431,8 @@ export const TUTORIALS_EN: Tutorial[] = [
         content: 'In the Stripe portal, click on any past payment to view and download the invoice PDF. Invoices include your company name, address, VAT number, and payment details, ready for your accounting department.',
       },
       {
-        title: 'Buy credit packs',
-        content: 'Hit your monthly limit? Buy a 5-pack of proposal credits for 29 (5.80 each). Credits are valid for 12 months and include all premium features like branded PDFs. Great for companies that need a few extra proposals beyond their plan limit.',
-      },
-      {
         title: 'Monitor your usage',
-        content: 'The billing page shows how many proposals you\'ve used this month. The proposal counter resets on your billing date. If you hit your limit, you can either upgrade to a higher plan or buy a credit pack to continue creating proposals.',
+        content: 'The billing page shows how many proposals you\'ve used this month. The proposal counter resets on your billing date. If you hit your limit, you can upgrade to a higher plan.',
       },
     ],
   },

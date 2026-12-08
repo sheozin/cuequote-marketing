@@ -401,7 +401,6 @@ export const TUTORIALS_DE: Tutorial[] = [
       'Die 4 Abo-Tarife vergleichen',
       'Wie Sie auf einen kostenpflichtigen Tarif upgraden',
       'Zahlungsmethoden und Rechnungen verwalten',
-      'Credit-Pakete für Pay-as-you-go',
     ],
     steps: [
       {
@@ -431,12 +430,8 @@ export const TUTORIALS_DE: Tutorial[] = [
         content: 'Klicken Sie im Stripe-Portal auf eine frühere Zahlung, um die Rechnung als PDF anzusehen und herunterzuladen. Die Rechnungen enthalten Firmenname, Adresse, USt-IdNr. und Zahlungsdetails, fertig für Ihre Buchhaltung.',
       },
       {
-        title: 'Credit-Pakete kaufen',
-        content: 'Monatslimit erreicht? Kaufen Sie ein 5er-Paket Angebots-Credits für 29 (5,80 je Credit). Credits sind 12 Monate gültig und enthalten alle Premium-Funktionen wie gebrandete PDFs. Ideal für Unternehmen, die einige zusätzliche Angebote über ihr Planlimit hinaus benötigen.',
-      },
-      {
         title: 'Nutzung überwachen',
-        content: 'Die Abrechnungsseite zeigt, wie viele Angebote Sie in diesem Monat verbraucht haben. Der Angebotszähler wird an Ihrem Abrechnungsdatum zurückgesetzt. Wenn Sie Ihr Limit erreichen, können Sie entweder auf einen höheren Tarif upgraden oder ein Credit-Paket kaufen, um weitere Angebote zu erstellen.',
+        content: 'Die Abrechnungsseite zeigt, wie viele Angebote Sie in diesem Monat verbraucht haben. Der Angebotszähler wird an Ihrem Abrechnungsdatum zurückgesetzt. Wenn Sie Ihr Limit erreichen, können Sie auf einen höheren Tarif upgraden.',
       },
     ],
   },
