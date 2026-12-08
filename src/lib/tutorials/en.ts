@@ -342,7 +342,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Personalized greeting, auto-filled',
-        content: 'CueQuote automatically fills in a personalized greeting addressed to your client by name, referencing the proposal title. It tells the client to review and respond using the link, and signs off with your company name. You can edit or clear this message before sending. The email also includes your company logo, proposal details, total price, and a prominent "View Proposal" button.',
+        content: 'CueQuote automatically fills in a personalized greeting addressed to your client by name, referencing the proposal title. It tells the client to review and respond using the link, and signs off with your company name. You can edit or clear this message before sending. The email also includes your company logo, proposal details, total price, and a prominent "View Full Proposal" button.',
         tip: 'Make sure your client records have a contact name for the best personalization. You can always tweak the message before hitting Send.',
       },
       {
