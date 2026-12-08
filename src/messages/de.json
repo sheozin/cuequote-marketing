@@ -2984,7 +2984,7 @@
       },
       "billing": {
         "title": "4. Abonnements & Abrechnung",
-        "content": "CueQuote bietet kostenlose und kostenpflichtige Tarife an. Kostenpflichtige Abonnements werden monatlich oder jährlich über Stripe abgerechnet. Sie können jederzeit kündigen; die Kündigung wird zum Ende des laufenden Abrechnungszeitraums wirksam. Für angebrochene Abrechnungszeiträume erfolgt keine Rückerstattung. Wir behalten uns das Recht vor, die Preise mit einer Frist von 30 Tagen zu ändern. Neue AV- und Eventproduktionsfirmen können innerhalb von 30 Tagen nach ihrer ersten Abonnementzahlung (monatlich oder jährlich) deren vollständige Rückerstattung verlangen, per E-Mail an support@cuequote.com."
+        "content": "CueQuote bietet kostenlose und kostenpflichtige Tarife an. Kostenpflichtige Abonnements werden monatlich oder jährlich über Stripe abgerechnet. Sie können jederzeit kündigen; die Kündigung wird zum Ende des laufenden Abrechnungszeitraums wirksam. Für angebrochene Abrechnungszeiträume erfolgt keine Rückerstattung. Wir behalten uns das Recht vor, die Preise mit einer Frist von 30 Tagen zu ändern. Neue Eventfirmen können innerhalb von 30 Tagen nach ihrer ersten Abonnementzahlung (monatlich oder jährlich) deren vollständige Rückerstattung verlangen, per E-Mail an support@cuequote.com."
       },
       "your-data": {
         "title": "5. Ihre Daten",

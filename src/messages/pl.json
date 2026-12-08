@@ -2961,7 +2961,7 @@
       },
       "billing": {
         "title": "4. Subskrypcje i rozliczenia",
-        "content": "CueQuote oferuje plany bezpłatne i płatne. Płatne subskrypcje są rozliczane miesięcznie lub rocznie za pośrednictwem Stripe. Możesz zrezygnować w dowolnym momencie; rezygnacja staje się skuteczna z końcem bieżącego okresu rozliczeniowego. Nie zwracamy opłat za niepełne okresy rozliczeniowe. Zastrzegamy sobie prawo do zmiany cen z 30-dniowym wyprzedzeniem. Nowe firmy AV i firmy produkcji eventowej mogą poprosić o pełny zwrot pierwszej płatności za subskrypcję, miesięczną lub roczną, w ciągu 30 dni od tej płatności, pisząc na support@cuequote.com."
+        "content": "CueQuote oferuje plany bezpłatne i płatne. Płatne subskrypcje są rozliczane miesięcznie lub rocznie za pośrednictwem Stripe. Możesz zrezygnować w dowolnym momencie; rezygnacja staje się skuteczna z końcem bieżącego okresu rozliczeniowego. Nie zwracamy opłat za niepełne okresy rozliczeniowe. Zastrzegamy sobie prawo do zmiany cen z 30-dniowym wyprzedzeniem. Nowe firmy eventowe mogą poprosić o pełny zwrot pierwszej płatności za subskrypcję, miesięczną lub roczną, w ciągu 30 dni od tej płatności, pisząc na support@cuequote.com."
       },
       "your-data": {
         "title": "5. Twoje dane",

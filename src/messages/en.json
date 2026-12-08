@@ -3017,7 +3017,7 @@
       },
       "billing": {
         "title": "4. Subscriptions & Billing",
-        "content": "CueQuote offers free and paid plans. Paid subscriptions are billed monthly or annually via Stripe. You may cancel at any time; cancellation takes effect at the end of the current billing period. Refunds are not provided for partial billing periods. We reserve the right to change pricing with 30 days notice. New AV and event production companies can ask for a full refund of their first subscription payment, monthly or annual, within 30 days of that payment by writing to support@cuequote.com."
+        "content": "CueQuote offers free and paid plans. Paid subscriptions are billed monthly or annually via Stripe. You may cancel at any time; cancellation takes effect at the end of the current billing period. Refunds are not provided for partial billing periods. We reserve the right to change pricing with 30 days notice. New event companies can ask for a full refund of their first subscription payment, monthly or annual, within 30 days of that payment by writing to support@cuequote.com."
       },
       "your-data": {
         "title": "5. Your Data",

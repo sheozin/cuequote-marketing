@@ -2986,7 +2986,7 @@
       },
       "billing": {
         "title": "4. Abonnements et facturation",
-        "content": "CueQuote propose des formules gratuites et payantes. Les abonnements payants sont facturés mensuellement ou annuellement via Stripe. Vous pouvez résilier à tout moment ; la résiliation prend effet à la fin de la période de facturation en cours. Aucun remboursement n'est accordé pour les périodes de facturation partielles. Nous nous réservons le droit de modifier les tarifs moyennant un préavis de 30 jours. Les nouvelles sociétés AV et de production événementielle peuvent demander le remboursement intégral de leur premier paiement d'abonnement, mensuel ou annuel, dans les 30 jours suivant ce paiement, en écrivant à support@cuequote.com."
+        "content": "CueQuote propose des formules gratuites et payantes. Les abonnements payants sont facturés mensuellement ou annuellement via Stripe. Vous pouvez résilier à tout moment ; la résiliation prend effet à la fin de la période de facturation en cours. Aucun remboursement n'est accordé pour les périodes de facturation partielles. Nous nous réservons le droit de modifier les tarifs moyennant un préavis de 30 jours. Les nouvelles entreprises de l'événementiel peuvent demander le remboursement intégral de leur premier paiement d'abonnement, mensuel ou annuel, dans les 30 jours suivant ce paiement, en écrivant à support@cuequote.com."
       },
       "your-data": {
         "title": "5. Vos données",
