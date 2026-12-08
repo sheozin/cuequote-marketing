@@ -1203,7 +1203,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'market-rate-budgets',
     title: 'Marktübliche Budgetschätzungen',
-    description: 'Verstehen Sie, wie CueQuotes KI realistische Budgetbandbreiten für Ihre Veranstaltungen aus Marktpreisen erstellt, und nutzen Sie diese Schätzungen zur frühzeitigen Planung vor der Lieferantenauswahl.',
+    description: 'So erstellt die KI von CueQuote Budgetspannen aus Marktpreisen. Planen Sie damit, bevor Sie Dienstleister kontaktieren.',
     duration: '4 Min.',
     difficulty: 'beginner',
     category: 'Planer',

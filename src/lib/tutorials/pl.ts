@@ -1161,7 +1161,7 @@ export const TUTORIALS_PL: Tutorial[] = [
   {
     slug: 'market-rate-budgets',
     title: 'Szacowanie budżetu według stawek rynkowych',
-    description: 'Dowiedz się, jak AI CueQuote generuje realistyczne widełki budżetowe dla Twoich wydarzeń na podstawie stawek rynkowych i jak używać tych szacunków do planowania przed pozyskaniem dostawców.',
+    description: 'Zobacz, jak AI CueQuote tworzy widełki budżetowe wydarzeń według stawek rynkowych, i planuj z nimi, zanim skontaktujesz się z dostawcami.',
     duration: '4 min',
     difficulty: 'beginner',
     category: 'Planner',

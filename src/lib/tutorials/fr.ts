@@ -1203,7 +1203,7 @@ export const TUTORIALS_FR: Tutorial[] = [
   {
     slug: 'market-rate-budgets',
     title: 'Estimations budgétaires aux tarifs du marché',
-    description: 'Comprenez comment l\'IA de CueQuote génère des fourchettes budgétaires réalistes pour vos événements à partir des tarifs du marché, et utilisez ces estimations pour planifier efficacement avant de contacter les prestataires.',
+    description: 'Découvrez comment l\'IA de CueQuote établit des fourchettes de budget aux tarifs du marché, pour planifier avant de contacter les prestataires.',
     duration: '4 min',
     difficulty: 'beginner',
     category: 'Planificateur',

@@ -1204,7 +1204,7 @@ export const TUTORIALS_EN: Tutorial[] = [
   {
     slug: 'market-rate-budgets',
     title: 'Market-Rate Budget Estimates',
-    description: 'Understand how CueQuote\'s AI generates realistic budget ranges for your events from market rates, and use those estimates to plan effectively before sourcing vendors.',
+    description: 'See how CueQuote\'s AI builds budget ranges for your events from market rates, and plan with them before you contact vendors.',
     duration: '4 min',
     difficulty: 'beginner',
     category: 'Planner',
