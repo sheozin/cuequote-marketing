@@ -1713,7 +1713,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     difficulty: 'beginner',
     category: 'Account',
     mode: 'both',
-    videoUrl: '',
+    videoUrl: '/videos/two-factor-authentication.mp4',
     whatYouLearn: [
       'Enabling 2FA from your Account page',
       'Scanning the QR code with an authenticator app',

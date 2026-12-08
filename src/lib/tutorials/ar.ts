@@ -1712,7 +1712,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'الحساب',
     mode: 'both',
-    videoUrl: '',
+    videoUrl: '/videos/two-factor-authentication.mp4',
     whatYouLearn: [
       'تفعيل المصادقة الثنائية من صفحة الحساب',
       'مسح رمز QR باستخدام تطبيق المصادقة',

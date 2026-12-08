@@ -1670,7 +1670,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     difficulty: 'beginner',
     category: 'Konto',
     mode: 'both',
-    videoUrl: '',
+    videoUrl: '/videos/two-factor-authentication.mp4',
     whatYouLearn: [
       'Włączanie 2FA ze strony konta',
       'Skanowanie kodu QR za pomocą aplikacji uwierzytelniającej',
