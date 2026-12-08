@@ -48,8 +48,8 @@ function Card({ t }: { t: Testimonial }) {
           </svg>
         ))}
       </div>
-      <p dir="auto" style={{ textAlign: 'match-parent', fontSize: 14, color: '#374151', lineHeight: 1.7, flex: 1, fontStyle: 'italic', margin: 0 }}>
-        &ldquo;{t.quote}&rdquo;
+      <p style={{ fontSize: 14, color: '#374151', lineHeight: 1.7, flex: 1, fontStyle: 'italic', margin: 0 }}>
+        <span dir="auto">&ldquo;{t.quote}&rdquo;</span>
       </p>
       <div style={{ marginTop: 18, paddingTop: 14, borderTop: '1px solid #e5e7eb', display: 'flex', alignItems: 'center', gap: 10 }}>
         <div style={{
