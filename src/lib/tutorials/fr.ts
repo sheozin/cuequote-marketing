@@ -779,7 +779,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Trouver un chantier sur la page Chantiers',
-        content: 'Chantiers est une entrée à part de la barre latérale. La page liste par date chaque devis gagné ayant une date d\'événement, ainsi que les prêts, réparations et autres chantiers sans devis, avec son état : Non commencé, Préparation en cours, Sorti, Partiellement retourné, Retourné ou En retard. Les chantiers en retard passent en tête quelle que soit leur date, parce que ce sont ceux dont il faut s\'occuper. Elle montre les 60 prochains jours ; « Chantiers passés » affiche les 60 derniers et « Chantiers à venir » ramène à la vue initiale. Ouvrez une mission pour voir sa liste de chargement, les boutons de scan et Terminer le retour.',
+        content: 'Chantiers est une entrée à part de la barre latérale. La page liste par date chaque devis gagné ayant une date d\'événement, ainsi que les prêts, réparations et autres chantiers sans devis, avec son état : Non commencé, Préparation en cours, Sorti, Partiellement retourné, Retourné ou En retard. Les chantiers en retard passent en tête quelle que soit leur date, parce que ce sont ceux dont il faut s\'occuper. Elle montre les 60 prochains jours ; « Chantiers passés » affiche les 60 derniers et « Chantiers à venir » ramène à la vue initiale. Ouvrez un chantier pour voir sa liste de chargement, les boutons de scan et Terminer le retour.',
         tip: 'Un devis gagné sans date d\'événement ne peut pas encore être chargé. Renseignez la date sur le devis et sa liste de chargement se remplit.',
       },
       {
