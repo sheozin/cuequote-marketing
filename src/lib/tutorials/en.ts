@@ -29,7 +29,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Complete company onboarding',
-        content: 'After verifying your email, you\'ll be guided through a 3-step onboarding: Company Details (name, country, address, VAT number), Branding (pick your brand color; this colors your entire PDF), and Currency (your default currency for proposals). Fill in as much as you can. All of this appears on your proposals.',
+        content: 'If CueQuote asks how you will use it, choose "I\'m an AV Company" or "I\'m Planning an Event". Then fill in one short form: company name, country and default currency. CueQuote suggests the currency from your country. AV companies also choose what they supply and can tick "I have a price list to upload". Click "Get started". You can add your brand color, address and VAT number later in Settings.',
       },
       {
         title: 'Upload your company logo',
@@ -52,7 +52,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Download your PDF',
         content: 'Click the download icon in the proposal header to generate a professional PDF. Your brand color, logo, company details, and all line items are formatted into a polished multi-page document with cover section, equipment tables, totals, payment schedule, acceptance signature block, and terms & conditions.',
-        tip: 'Try different PDF templates (Modern, Bold, Classic, Minimal) in Settings to find the one that matches your brand.',
+        tip: 'Settings has 8 PDF templates, including Modern, Bold, Classic and Minimal. Try a few to find the one that matches your brand.',
       },
     ],
   },
@@ -75,7 +75,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Start a new proposal',
-        content: 'Click "New Proposal" from the sidebar or dashboard. You\'ll enter the 3-step wizard: Describe → Generate → Review. The first step is where you tell the AI about your event.',
+        content: 'Click "New Proposal" at the top of the dashboard. You\'ll enter the 3-step wizard: Describe → Generate → Review. The first step is where you tell the AI about your event.',
       },
       {
         title: 'Write a detailed event description',
@@ -112,25 +112,25 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Review the generated proposal',
-        content: 'Once generation completes, you\'ll see all line items grouped by category with a full subtotal. The AI also generates smart inclusions (e.g., "Professional setup and teardown"), exclusions (e.g., "Generator rental for outdoor venue"), and suggested payment terms based on the event context. Click "Review & Save" to save the proposal and open the full editor.',
+        content: 'Once generation completes, you\'ll see all line items grouped by category with a full subtotal. The AI also generates smart inclusions (e.g., "Professional setup and teardown"), exclusions (e.g., "Generator rental for outdoor venue"), and suggested payment terms based on the event context. Click "Review & Save" to open the review step. Then click "Save & Open Editor" to save the proposal and open the full editor.',
       },
       {
         title: 'Fine-tune in the editor',
-        content: 'The editor has two tabs: "Equipment" for line items (edit quantities, days, prices, add/remove rows) and "Terms & Details" for inclusions, exclusions, payment schedule, and T&C. Each line\'s total is quantity × unit price × days, so to hire an item for longer you change its Days, not its price. Everything the AI generated is fully editable: treat it as a smart starting point, not the final product. To discount one item, enter a percentage in its Disc. % field: the unit price stays your catalogue price and the client sees the discount.',
+        content: 'The two tabs you use most in the editor are "Equipment" for line items (edit quantities, days, prices, add/remove rows) and "Terms & Details" for inclusions, exclusions, payment schedule, and T&C. Each line\'s total is quantity × unit price × days, so to hire an item for longer you change its Days, not its price. Everything the AI generated is fully editable: treat it as a smart starting point, not the final product. To discount one item, enter a percentage in its Disc. % field: the unit price stays your catalogue price and the client sees the discount.',
       },
     ],
   },
   {
     slug: 'customizing-pdf-templates',
     title: 'Customizing PDF Templates',
-    description: 'Switch between 4 professional PDF styles and apply your brand color for a consistent look across all proposals.',
+    description: 'Switch between 8 professional PDF styles and apply your brand color for a consistent look across all proposals.',
     duration: '2 min',
     difficulty: 'beginner',
     category: 'Branding',
     mode: 'both',
     videoUrl: '/videos/pdf-templates.mp4',
     whatYouLearn: [
-      'The 4 PDF template styles and when to use each',
+      'The 8 PDF template styles and when to use each',
       'How brand color affects the entire PDF',
       'Previewing templates before sending',
     ],
@@ -146,11 +146,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Choose a PDF template',
-        content: 'Four template cards are shown with mini previews. Modern: light hero with cards and zebra-striped tables, clean and professional. Bold: dark hero section with strong brand color emphasis. Classic: traditional letterhead style with no hero block, formal and understated. Minimal: ultra-clean with thin lines and maximum whitespace.',
+        content: 'Eight template cards are shown with mini previews. Modern: light hero with cards and zebra-striped tables, clean and professional. Bold: dark hero section with strong brand color emphasis. Classic: traditional letterhead style with no hero block, formal and understated. Minimal: ultra-clean with thin lines and maximum whitespace. Executive: premium dark style with gold. Creative: vibrant, with your brand up front. Technical: precise grid layout. Compact: dense, with as much information as possible on each page.',
       },
       {
         title: 'Understand each template',
-        content: 'Modern works for most AV companies; it balances professionalism with visual appeal. Bold is great when your brand color is distinctive and you want to make an impression. Classic suits corporate clients who prefer traditional document formatting. Minimal works well for high-end boutique AV companies.',
+        content: 'Modern works for most AV companies; it balances professionalism with visual appeal. Bold is great when your brand color is distinctive and you want to make an impression. Classic suits corporate clients who prefer traditional document formatting. Minimal works well for high-end boutique AV companies. Executive suits premium events. Creative suits brands that like strong color. Technical suits detailed equipment lists. Compact suits long quotes.',
       },
       {
         title: 'Save and preview',
@@ -159,7 +159,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Switch templates anytime',
         content: 'You can change templates at any time in Settings. The change applies to all future PDF downloads immediately. Existing shared proposals will use the new template the next time someone views them. This lets you experiment until you find the perfect look.',
-        tip: 'Try all 4 templates with a real proposal before deciding. The mini previews give a hint, but seeing a full PDF is the best way to choose.',
+        tip: 'Try a few of the 8 templates with a real proposal before deciding. The mini previews give a hint, but seeing a full PDF is the best way to choose.',
       },
     ],
   },
@@ -208,15 +208,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Import from a spreadsheet',
-        content: 'For bulk importing, click the import button and upload an XLSX file. Your spreadsheet should have columns for: name, category, unit, and price. This is the fastest way to populate your catalog if you already have an equipment list in Excel or Google Sheets.',
-      },
-      {
-        title: 'Manage active items',
-        content: 'Each item has an active/inactive toggle. Deactivating an item keeps it in your database but hides it from the AI during proposal generation. Use this for seasonal equipment or items temporarily unavailable. You can reactivate anytime.',
+        content: 'Got your list in Excel? Use "Upload price list": it reads Excel files as they are. The "Import CSV" button takes only CSV files. Save your sheet as a comma-separated CSV with these column headers: name, category, unit, price. CueQuote shows you what will be added or updated before anything is saved.',
       },
       {
         title: 'How the catalog feeds AI generation',
-        content: 'When you create a proposal, the AI receives your entire active catalog as context. It matches equipment from the event description to your catalog items, using your exact names and prices. If the event requires something not in your catalog, the AI adds it with a [CUSTOM] prefix and an estimated price. You can then update the price manually.',
+        content: 'When you create a proposal, the AI receives your entire catalog as context. It matches equipment from the event description to your catalog items, using your exact names and prices. If the event requires something not in your catalog, the AI adds it with a [CUSTOM] prefix and an estimated price. You can then update the price manually.',
         tip: 'A catalog with 50-100 items covers most AV needs. Start with your core gear and expand over time.',
       },
     ],
@@ -238,11 +234,11 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Go to Clients',
-        content: 'Click "Clients" in the sidebar. This page shows all your clients in a searchable list. Each client card shows their name, contact person, email, type, and how many proposals you\'ve sent them.',
+        content: 'Click "Clients" in the sidebar. This page shows all your clients in a searchable list. Each client card shows their name, type, contact person and email.',
       },
       {
         title: 'Add a new client',
-        content: 'Click "Add Client" and fill in: client/company name, contact person name, email address, phone number, and any notes. All of this information appears on the proposal PDF in the "Prepared For" section, so make sure it\'s accurate.',
+        content: 'Click "Add Client" and fill in: client/company name, contact person name, email address, phone number, and any notes. The name, contact person, email and phone appear on the proposal PDF in the "Prepared For" section, so make sure they\'re accurate. Notes stay internal: clients never see them.',
       },
       {
         title: 'Choose the right client type',
@@ -259,7 +255,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Edit client details',
-        content: 'Click the edit button on any client card to update their information. Changes apply to all future proposals; existing proposals keep the details they had at the time of creation. This ensures your sent proposals remain accurate even if client contact info changes.',
+        content: 'Click the edit button on any client card to update their information. The changes also show on existing proposals the next time you or the client open them or download the PDF. PDF files that were already downloaded stay as they were.',
       },
     ],
   },
@@ -281,7 +277,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Open the Terms tab',
-        content: 'Open any proposal in the editor. You\'ll see two tabs below the header: "Equipment" (the default, showing line items) and "Terms & Details". Click "Terms & Details" to access the terms editor. Each section is pre-filled by the AI based on your event description, or from your company defaults if no AI terms were generated.',
+        content: 'Open any proposal in the editor. You\'ll see several tabs below the header. The two tabs you use most are "Equipment" (the default, showing line items) and "Terms & Details". Click "Terms & Details" to access the terms editor. Each section is pre-filled by the AI based on your event description, or from your company defaults if no AI terms were generated.',
       },
       {
         title: 'Edit inclusions',
@@ -368,7 +364,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Track client engagement',
-        content: 'After a client views your proposal, the proposal editor shows an analytics panel with total time spent, scroll depth, visits, PDF downloads, and time per section breakdown. Use these insights to follow up effectively.',
+        content: 'On Pro and above, once a client has viewed your proposal, the proposal editor shows an analytics panel with total time spent, scroll depth, visits, PDF downloads, and time per section breakdown. Use these insights to follow up effectively.',
       },
       {
         title: 'Download the PDF anytime',
@@ -380,7 +376,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Regenerate proposals',
-        content: 'Need to update a proposal? Use Regenerate from the More menu instead of creating a new one. Choose Full (replace all items), Smart (keep your edits), or From File (upload an updated spec). Your client, dates, venue, and terms are preserved. Regenerating uses one AI generation from your monthly allowance.',
+        content: 'Need to update a proposal? Use Regenerate from the More menu instead of creating a new one. Choose Full (replace all items), Smart (keep your edits), or From File (upload an updated spec). Your client, dates, venue, and terms are preserved. Regenerating uses one AI generation from your monthly allowance. Regenerate is available on Pro and above.',
       },
       {
         title: 'Expiry reminders go out for you',
@@ -432,7 +428,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Monitor your usage',
-        content: 'The billing page shows how many proposals you\'ve used this month. The proposal counter resets on your billing date. If you hit your limit, you can upgrade to a higher plan.',
+        content: 'The billing page shows how many proposals you have created this month and how many AI generations you have used. Both counters restart on the 1st of each month, not on your billing date. On the Free plan, a new AV company has 3 drafts in total, and these do not reset. If you reach your limit, you can upgrade to a higher plan.',
       },
     ],
   },
@@ -448,13 +444,13 @@ export const TUTORIALS_EN: Tutorial[] = [
     whatYouLearn: [
       'How clients register for the portal',
       'What clients see in their portal dashboard',
-      'Managing client access and permissions',
+      'Checking which clients have portal access',
       'Revoking client access when needed',
     ],
     steps: [
       {
         title: 'Client registration flow',
-        content: 'When you send a proposal, the client receives an invitation to create a portal account. They click the link in the email, set a password, and gain access to their personal dashboard. If a client already has an account, the new proposal appears automatically.',
+        content: 'The client portal is included in Pro and above. You don\'t send an invitation: on these plans, the share page of every proposal has an "Open Client Portal" link at the bottom. The client clicks it, creates an account with the email address on their client record, confirms that address and signs in. New proposals and invoices you send them then appear in the portal automatically.',
       },
       {
         title: 'What clients see',
@@ -462,7 +458,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Managing client access',
-        content: 'In your CueQuote dashboard, go to Clients and select a client to see their portal status. You can resend the invitation, reset their password, or revoke access entirely. Revoking access disables their login immediately; they can no longer view proposals or invoices until you restore access.',
+        content: 'Go to Clients. Clients with a portal account have a "Portal" badge. Open a client to see when they registered. To end their portal access, click "Revoke Access". It takes effect immediately, but proposal links you already sent keep working. To end access for good, first remove or change the email address on their client record.',
       },
     ],
   },
@@ -603,11 +599,11 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Access the Team page',
-        content: 'Go to Team from the sidebar. You\'ll see a list of all current team members with their names, emails, roles, and when they joined.',
+        content: 'Go to Team from the sidebar. You\'ll see a list of all current team members with their names and roles.',
       },
       {
         title: 'Invite a new member',
-        content: 'Click "Invite" and enter the person\'s email address. Select a role: Owner (full access including billing), Admin (full access except billing), Sales (create proposals, manage clients and catalog), or Viewer (read-only dashboard access). The Warehouse role appears in this list once you turn it on in Settings, Features.',
+        content: 'Click "Invite" and enter the person\'s email address. Select a role: Admin (full access except billing), Sales (create proposals, manage clients and catalog), or Viewer (read-only dashboard access). The Warehouse role appears in this list once you turn it on in Settings, Features. Owner (full access including billing) is not in the list: an owner can give someone that role after they join.',
         tip: 'Use the Sales role for your quoting team; they can create proposals and manage clients but can\'t change billing or company settings.',
       },
       {
@@ -780,12 +776,12 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Find a job on the Jobs page',
-        content: 'Jobs is its own item in the sidebar. It lists every won proposal with an event date, plus loans, repairs and other jobs without a quote, by date, with its state: Not started, Packing, Out, Partly returned, Returned or Overdue. Overdue jobs sort to the top whatever their date, because they are the ones somebody has to act on. It shows the next 60 days; click Past jobs for the last 60, and Upcoming jobs to come back. Open a job to see its pack list, the scan buttons and Finish return.',
+        content: 'Jobs is its own item in the sidebar. It lists every won proposal with an event date, plus loans, repairs and other jobs without a quote, by date. Jobs with tracked equipment also show a state: Not started, Packing, Out, Partly returned, Returned or Overdue. A job without a quote shows its state once equipment has been scanned out. Overdue jobs sort to the top whatever their date, because they are the ones somebody has to act on. It shows the next 60 days; click Past jobs for the last 60, and Upcoming jobs to come back. Open a job to see its pack list, the scan buttons and Finish return.',
         tip: 'A won proposal with no event date cannot be packed yet. Add the date on the proposal and its pack list fills in.',
       },
       {
         title: 'Scan equipment out',
-        content: 'Open a job and click "Scan out". The pack list shows what the job needs, what is packed and what is still to pack. Scan a label with the phone camera, fire a Bluetooth or USB barcode scanner at it, or type the asset number and click Add. Bulk items ask how many you are taking. A unit that is already out on another job is refused, and the message names that job so you know where to look. Something that is not on this job\'s list is still accepted: the row turns amber with a warning, and you can keep it with "Add as extra" or "Undo" it. Nothing is ever blocked.',
+        content: 'Open a job and click "Scan out". The pack list shows what the job needs, what is packed and what is still to pack. Scan a label with the phone camera, fire a Bluetooth or USB barcode scanner at it, or type the asset number and click Add. Bulk items ask how many you are taking. A unit that is already out on another job is refused, and the message names that job so you know where to look. Something that is not on this job\'s list is still accepted: the row turns amber with a warning, and you can keep it with "Add as extra" or "Undo" it. Extra items are never blocked.',
         tip: 'You now stay signed in through four hours of real inactivity, and reading a PDF or waiting on the app counts as being in use, so a long pack will not sign you out mid-scan.',
       },
       {

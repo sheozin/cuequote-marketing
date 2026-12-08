@@ -29,7 +29,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Complétez l\'onboarding de votre entreprise',
-        content: 'Après avoir vérifié votre e-mail, vous serez guidé à travers un onboarding en 3 étapes : Informations sur l\'entreprise (nom, pays, adresse, numéro de TVA), Image de marque (choisissez la couleur de votre marque ; elle colorera l\'ensemble de votre PDF) et Devise (votre devise par défaut pour les devis). Remplissez le plus d\'informations possible : tout cela apparaît sur vos devis.',
+        content: 'Si CueQuote vous demande comment vous allez l\'utiliser, choisissez « Je suis une société AV » ou « Je planifie un événement ». Remplissez ensuite un court formulaire : nom de l\'entreprise, pays et devise par défaut. CueQuote propose la devise de votre pays. Les sociétés AV indiquent aussi ce qu\'elles proposent et peuvent cocher « J\'ai une liste de prix à importer ». Cliquez sur « Commencer ». Vous pourrez ajouter la couleur de votre marque, votre adresse et votre numéro de TVA plus tard dans les Paramètres.',
       },
       {
         title: 'Téléchargez le logo de votre entreprise',
@@ -52,7 +52,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Téléchargez votre PDF',
         content: 'Cliquez sur l\'icône de téléchargement dans l\'en-tête du devis pour générer un PDF professionnel. La couleur de votre marque, votre logo, les informations sur votre entreprise et toutes les lignes sont mises en forme dans un document multi-pages soigné, avec section de couverture, tableaux de matériel, totaux, échéancier de paiement, bloc de signature d\'acceptation et conditions générales.',
-        tip: 'Essayez différents modèles PDF (Moderne, Audacieux, Classique, Minimal) dans les Paramètres pour trouver celui qui correspond à votre marque.',
+        tip: 'Les Paramètres proposent 8 modèles PDF, dont Moderne, Audacieux, Classique et Minimal. Essayez-en quelques-uns pour trouver celui qui correspond à votre marque.',
       },
     ],
   },
@@ -75,7 +75,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Démarrez un nouveau devis',
-        content: 'Cliquez sur « Nouveau devis » depuis la barre latérale ou le tableau de bord. Vous accéderez à l\'assistant en 3 étapes : Décrire → Générer → Vérifier. La première étape est celle où vous indiquez à l\'IA les informations sur votre événement.',
+        content: 'Cliquez sur « Nouveau devis » en haut du tableau de bord. Vous accéderez à l\'assistant en 3 étapes : Décrire → Générer → Vérifier. La première étape est celle où vous indiquez à l\'IA les informations sur votre événement.',
       },
       {
         title: 'Rédigez une description d\'événement détaillée',
@@ -112,25 +112,25 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Examinez le devis généré',
-        content: 'Une fois la génération terminée, vous verrez toutes les lignes regroupées par catégorie avec un sous-total complet. L\'IA génère également des inclusions pertinentes (par exemple, « Installation et démontage professionnels »), des exclusions (par exemple, « Location de groupe électrogène pour un lieu en extérieur ») et des conditions de paiement suggérées selon le contexte de l\'événement. Cliquez sur « Vérifier & Enregistrer » pour enregistrer le devis et ouvrir l\'éditeur complet.',
+        content: 'Une fois la génération terminée, vous verrez toutes les lignes regroupées par catégorie avec un sous-total complet. L\'IA génère également des inclusions pertinentes (par exemple, « Installation et démontage professionnels »), des exclusions (par exemple, « Location de groupe électrogène pour un lieu en extérieur ») et des conditions de paiement suggérées selon le contexte de l\'événement. Cliquez sur « Vérifier & Enregistrer » pour ouvrir l\'étape de vérification. Cliquez ensuite sur « Enregistrer & Ouvrir l\'éditeur » pour enregistrer le devis et ouvrir l\'éditeur complet.',
       },
       {
         title: 'Affinez dans l\'éditeur',
-        content: 'L\'éditeur comporte deux onglets : « Équipement » pour les lignes (modifier les quantités, les jours, les prix, ajouter/supprimer des lignes) et « Conditions et détails » pour les inclusions, les exclusions, l\'échéancier de paiement et les CGV. Le total d\'une ligne est quantité × prix unitaire × jours : pour louer un article plus longtemps, vous modifiez ses jours, pas son prix. Tout ce que l\'IA a généré est entièrement modifiable : considérez-le comme un point de départ intelligent, et non comme le produit final. Pour remiser un seul article, saisissez un pourcentage dans Remise % : le prix unitaire reste celui du catalogue et le client voit la remise.',
+        content: 'Les deux onglets que vous utiliserez le plus dans l\'éditeur sont « Équipement » pour les lignes (modifier les quantités, les jours, les prix, ajouter/supprimer des lignes) et « Conditions et détails » pour les inclusions, les exclusions, l\'échéancier de paiement et les CGV. Le total d\'une ligne est quantité × prix unitaire × jours : pour louer un article plus longtemps, vous modifiez ses jours, pas son prix. Tout ce que l\'IA a généré est entièrement modifiable : considérez-le comme un point de départ intelligent, et non comme le produit final. Pour remiser un seul article, saisissez un pourcentage dans Remise % : le prix unitaire reste celui du catalogue et le client voit la remise.',
       },
     ],
   },
   {
     slug: 'customizing-pdf-templates',
     title: 'Personnaliser les modèles PDF',
-    description: 'Basculez entre 4 styles de PDF professionnels et appliquez la couleur de votre marque pour un rendu cohérent sur tous vos devis.',
+    description: 'Basculez entre 8 styles de PDF professionnels et appliquez la couleur de votre marque pour un rendu cohérent sur tous vos devis.',
     duration: '2 min',
     difficulty: 'beginner',
     category: 'Image de marque',
     mode: 'both',
     videoUrl: '/videos/pdf-templates.mp4',
     whatYouLearn: [
-      'Les 4 styles de modèle PDF et quand utiliser chacun',
+      'Les 8 styles de modèle PDF et quand utiliser chacun',
       'Comment la couleur de marque influe sur l\'ensemble du PDF',
       'Prévisualiser les modèles avant envoi',
     ],
@@ -146,11 +146,11 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Choisissez un modèle PDF',
-        content: 'Quatre cartes de modèle sont affichées avec des mini-aperçus. Moderne : en-tête clair avec cartes et tableaux à rayures, épuré et professionnel. Audacieux : section d\'en-tête sombre mettant fortement en valeur la couleur de marque. Classique : style papier à en-tête traditionnel sans bloc d\'en-tête, formel et discret. Minimal : ultra-épuré avec des lignes fines et un maximum d\'espace blanc.',
+        content: 'Huit cartes de modèle sont affichées avec des mini-aperçus. Moderne : en-tête clair avec cartes et tableaux à rayures, épuré et professionnel. Audacieux : section d\'en-tête sombre mettant fortement en valeur la couleur de marque. Classique : style papier à en-tête traditionnel sans bloc d\'en-tête, formel et discret. Minimal : ultra-épuré avec des lignes fines et un maximum d\'espace blanc. Exécutif : style sombre haut de gamme avec doré. Créatif : vif, avec votre marque au premier plan. Technique : mise en page en grille précise. Compact : dense, avec un maximum d\'informations par page.',
       },
       {
         title: 'Comprenez chaque modèle',
-        content: 'Moderne convient à la plupart des entreprises AV : il équilibre professionnalisme et attrait visuel. Audacieux est idéal lorsque votre couleur de marque est distinctive et que vous souhaitez faire impression. Classique convient aux clients corporate qui préfèrent une mise en forme de document traditionnelle. Minimal s\'adapte bien aux petites entreprises AV haut de gamme.',
+        content: 'Moderne convient à la plupart des entreprises AV : il équilibre professionnalisme et attrait visuel. Audacieux est idéal lorsque votre couleur de marque est distinctive et que vous souhaitez faire impression. Classique convient aux clients corporate qui préfèrent une mise en forme de document traditionnelle. Minimal s\'adapte bien aux petites entreprises AV haut de gamme. Exécutif convient aux événements haut de gamme. Créatif convient aux marques qui aiment les couleurs fortes. Technique convient aux listes de matériel détaillées, et Compact aux longs devis.',
       },
       {
         title: 'Enregistrez et prévisualisez',
@@ -159,7 +159,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Changez de modèle à tout moment',
         content: 'Vous pouvez changer de modèle à tout moment dans les Paramètres. Le changement s\'applique immédiatement à tous les futurs téléchargements PDF. Les devis déjà partagés utiliseront le nouveau modèle la prochaine fois qu\'ils seront consultés. Cela vous permet d\'expérimenter jusqu\'à trouver l\'apparence parfaite.',
-        tip: 'Essayez les 4 modèles avec un vrai devis avant de choisir. Les mini-aperçus donnent une indication, mais voir un PDF complet reste la meilleure façon de décider.',
+        tip: 'Essayez quelques-uns des 8 modèles avec un vrai devis avant de choisir. Les mini-aperçus donnent une indication, mais voir un PDF complet reste la meilleure façon de décider.',
       },
     ],
   },
@@ -208,15 +208,11 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Importez depuis une feuille de calcul',
-        content: 'Pour un import en masse, cliquez sur le bouton d\'import et téléchargez un fichier XLSX. Votre feuille de calcul doit comporter des colonnes pour : nom, catégorie, unité et prix. C\'est le moyen le plus rapide de remplir votre catalogue si vous disposez déjà d\'une liste de matériel dans Excel ou Google Sheets.',
-      },
-      {
-        title: 'Gérez les articles actifs',
-        content: 'Chaque article possède un interrupteur actif/inactif. Désactiver un article le conserve dans votre base mais le masque à l\'IA lors de la génération de devis. Utilisez cela pour le matériel saisonnier ou temporairement indisponible. Vous pouvez le réactiver à tout moment.',
+        content: 'Votre liste est dans Excel ? Utilisez « Importer une liste de prix » : ce bouton accepte les fichiers Excel tels quels. Le bouton « Importer CSV » n\'accepte que les fichiers CSV. Enregistrez votre feuille au format CSV, avec des virgules comme séparateurs et ces en-têtes de colonnes en anglais : name, category, unit, price (nom, catégorie, unité, prix). CueQuote vous montre ce qui sera ajouté ou mis à jour avant tout enregistrement.',
       },
       {
         title: 'Comment le catalogue alimente la génération IA',
-        content: 'Lorsque vous créez un devis, l\'IA reçoit l\'intégralité de votre catalogue actif comme contexte. Elle associe le matériel décrit dans l\'événement aux articles de votre catalogue, en utilisant vos noms et vos prix exacts. Si l\'événement requiert un élément absent de votre catalogue, l\'IA l\'ajoute avec un préfixe [CUSTOM] et un prix estimé ; vous pouvez ensuite mettre à jour le prix manuellement.',
+        content: 'Lorsque vous créez un devis, l\'IA reçoit l\'intégralité de votre catalogue comme contexte. Elle associe le matériel décrit dans l\'événement aux articles de votre catalogue, en utilisant vos noms et vos prix exacts. Si l\'événement requiert un élément absent de votre catalogue, l\'IA l\'ajoute avec un préfixe [CUSTOM] et un prix estimé ; vous pouvez ensuite mettre à jour le prix manuellement.',
         tip: 'Un catalogue de 50 à 100 articles couvre la plupart des besoins AV. Commencez par votre matériel principal et étoffez-le au fil du temps.',
       },
     ],
@@ -238,11 +234,11 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Allez dans Clients',
-        content: 'Cliquez sur « Clients » dans la barre latérale. Cette page affiche tous vos clients dans une liste avec recherche. Chaque carte client indique son nom, sa personne de contact, son e-mail, son type et le nombre de devis que vous lui avez envoyés.',
+        content: 'Cliquez sur « Clients » dans la barre latérale. Cette page affiche tous vos clients dans une liste avec recherche. Chaque carte client indique son nom, son type, sa personne de contact et son e-mail.',
       },
       {
         title: 'Ajoutez un nouveau client',
-        content: 'Cliquez sur « Ajouter un client » et renseignez : nom du client/de l\'entreprise, nom de la personne de contact, adresse e-mail, numéro de téléphone et éventuelles notes. Toutes ces informations apparaissent sur le PDF du devis dans la section « Préparé pour » ; assurez-vous donc de leur exactitude.',
+        content: 'Cliquez sur « Ajouter un client » et renseignez : nom du client/de l\'entreprise, nom de la personne de contact, adresse e-mail, numéro de téléphone et éventuelles notes. Le nom, la personne de contact, l\'e-mail et le téléphone apparaissent sur le PDF du devis dans la section « Préparé pour » ; assurez-vous donc de leur exactitude. Les notes restent internes : vos clients ne les voient jamais.',
       },
       {
         title: 'Choisissez le bon type de client',
@@ -259,7 +255,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Modifiez les informations du client',
-        content: 'Cliquez sur le bouton de modification sur n\'importe quelle carte client pour mettre à jour ses informations. Les modifications s\'appliquent à tous les devis futurs ; les devis existants conservent les informations qu\'ils avaient au moment de leur création. Cela garantit que vos devis envoyés restent exacts même si les coordonnées du client changent.',
+        content: 'Cliquez sur le bouton de modification sur n\'importe quelle carte client pour mettre à jour ses informations. Les modifications apparaissent aussi sur les devis existants dès que vous ou le client les rouvrez ou téléchargez le PDF. Les fichiers PDF déjà téléchargés ne changent pas.',
       },
     ],
   },
@@ -281,7 +277,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ouvrez l\'onglet Conditions',
-        content: 'Ouvrez n\'importe quel devis dans l\'éditeur. Vous verrez deux onglets sous l\'en-tête : « Équipement » (par défaut, affichant les lignes) et « Conditions et détails ». Cliquez sur « Conditions et détails » pour accéder à l\'éditeur de conditions. Chaque section est pré-remplie par l\'IA en fonction de la description de votre événement, ou à partir des valeurs par défaut de votre entreprise si aucune condition IA n\'a été générée.',
+        content: 'Ouvrez n\'importe quel devis dans l\'éditeur. Vous verrez plusieurs onglets sous l\'en-tête. Les deux que vous utiliserez le plus sont « Équipement » (par défaut, affichant les lignes) et « Conditions et détails ». Cliquez sur « Conditions et détails » pour accéder à l\'éditeur de conditions. Chaque section est pré-remplie par l\'IA en fonction de la description de votre événement, ou à partir des valeurs par défaut de votre entreprise si aucune condition IA n\'a été générée.',
       },
       {
         title: 'Modifiez les inclusions',
@@ -367,7 +363,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Suivez l\'engagement client',
-        content: 'Après qu\'un client a consulté votre devis, l\'éditeur de devis affiche un panneau d\'analyse avec le temps total passé, la profondeur de défilement, les visites, les téléchargements PDF et la répartition du temps par section. Utilisez ces informations pour relancer efficacement.',
+        content: 'À partir du forfait Pro, une fois que le client a consulté votre devis, l\'éditeur de devis affiche un panneau d\'analyse avec le temps total passé, la profondeur de défilement, les visites, les téléchargements PDF et la répartition du temps par section. Utilisez ces informations pour relancer efficacement.',
       },
       {
         title: 'Téléchargez le PDF à tout moment',
@@ -379,7 +375,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Regénérer les devis',
-        content: 'Besoin de mettre à jour un devis ? Utilisez « Regénérer le devis » depuis le menu « Plus d\'actions » au lieu d\'en créer un nouveau. Choisissez Complète (remplacer tous les articles), Intelligente (conserver vos modifications) ou Depuis un fichier (téléverser un cahier des charges mis à jour). Le client, les dates, le lieu et les conditions sont conservés. La régénération utilise une génération IA de votre quota mensuel.',
+        content: 'Besoin de mettre à jour un devis ? Utilisez « Regénérer le devis » depuis le menu « Plus d\'actions » au lieu d\'en créer un nouveau. Choisissez Complète (remplacer tous les articles), Intelligente (conserver vos modifications) ou Depuis un fichier (téléverser un cahier des charges mis à jour). Le client, les dates, le lieu et les conditions sont conservés. La régénération utilise une génération IA de votre quota mensuel. La régénération est disponible à partir du forfait Pro.',
       },
       {
         title: 'Les rappels d\'expiration partent tout seuls',
@@ -431,7 +427,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Suivez votre utilisation',
-        content: 'La page de facturation indique combien de devis vous avez utilisés ce mois-ci. Le compteur de devis se réinitialise à votre date de facturation. Si vous atteignez votre limite, vous pouvez passer à un forfait supérieur.',
+        content: 'La page de facturation indique combien de devis vous avez créés ce mois-ci et combien de générations IA vous avez utilisées. Les deux compteurs repartent de zéro le 1er de chaque mois, et non à votre date de facturation. Avec le forfait Free, une nouvelle société AV dispose de 3 brouillons au total, qui ne se renouvellent pas. Si vous atteignez votre limite, vous pouvez passer à un forfait supérieur.',
       },
     ],
   },
@@ -447,13 +443,13 @@ export const TUTORIALS_FR: Tutorial[] = [
     whatYouLearn: [
       'Comment les clients s\'inscrivent au portail',
       'Ce que les clients voient dans leur tableau de bord',
-      'Gérer les accès et les permissions des clients',
+      'Vérifier quels clients ont accès au portail',
       'Révoquer l\'accès d\'un client si nécessaire',
     ],
     steps: [
       {
         title: 'Processus d\'inscription du client',
-        content: 'Lorsque vous envoyez un devis, le client reçoit une invitation à créer un compte sur le portail. Il clique sur le lien dans l\'e-mail, définit un mot de passe et accède à son tableau de bord personnel. Si le client possède déjà un compte, le nouveau devis apparaît automatiquement.',
+        content: 'Le portail client est inclus à partir du forfait Pro. Vous n\'envoyez pas d\'invitation : avec ces forfaits, la page de partage de chaque devis comporte en bas un lien « Ouvrir le Portail Client ». Le client clique dessus, crée un compte avec l\'adresse e-mail de sa fiche client, confirme cette adresse et se connecte. Les nouveaux devis et factures que vous lui envoyez apparaissent ensuite automatiquement dans le portail.',
       },
       {
         title: 'Ce que voient les clients',
@@ -461,7 +457,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Gérer l\'accès des clients',
-        content: 'Dans votre tableau de bord CueQuote, allez dans Clients et sélectionnez un client pour voir le statut de son portail. Vous pouvez renvoyer l\'invitation, réinitialiser son mot de passe ou révoquer entièrement son accès. La révocation désactive immédiatement sa connexion : il ne pourra plus consulter les devis ni les factures tant que vous n\'aurez pas rétabli son accès.',
+        content: 'Allez dans Clients. Les clients qui ont un compte portail portent le badge « Portal ». Ouvrez un client pour voir sa date d\'inscription. Pour lui retirer l\'accès au portail, cliquez sur « Revoke Access ». L\'effet est immédiat, mais les liens de devis déjà envoyés continuent de fonctionner. Pour retirer l\'accès définitivement, supprimez ou modifiez d\'abord l\'adresse e-mail de sa fiche client.',
       },
     ],
   },
@@ -602,11 +598,11 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Accédez à la page Équipe',
-        content: 'Allez dans Équipe depuis la barre latérale. Vous verrez la liste de tous les membres actuels de l\'équipe avec leurs noms, e-mails, rôles et dates d\'arrivée.',
+        content: 'Allez dans Équipe depuis la barre latérale. Vous verrez la liste de tous les membres actuels de l\'équipe avec leurs noms et leurs rôles.',
       },
       {
         title: 'Invitez un nouveau membre',
-        content: 'Cliquez sur « Inviter » et saisissez l\'adresse e-mail de la personne. Sélectionnez un rôle : Propriétaire (accès complet y compris la facturation), Admin (accès complet sauf la facturation), Commercial (créer des devis, gérer les clients et le catalogue) ou Lecteur (accès en lecture seule au tableau de bord). Le rôle Entrepôt apparaît dans cette liste une fois activé dans Paramètres, Fonctionnalités.',
+        content: 'Cliquez sur « Inviter » et saisissez l\'adresse e-mail de la personne. Sélectionnez un rôle : Admin (accès complet sauf la facturation), Commercial (créer des devis, gérer les clients et le catalogue) ou Lecteur (accès en lecture seule au tableau de bord). Le rôle Entrepôt apparaît dans cette liste une fois activé dans Paramètres, Fonctionnalités. Le rôle Propriétaire (accès complet y compris la facturation) ne figure pas dans la liste : un propriétaire peut l\'attribuer une fois que la personne a rejoint l\'équipe.',
         tip: 'Utilisez le rôle Commercial pour votre équipe de vente : elle peut créer des devis et gérer les clients mais ne peut pas modifier la facturation ni les paramètres de l\'entreprise.',
       },
       {
@@ -779,12 +775,12 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Trouver un chantier sur la page Chantiers',
-        content: 'Chantiers est une entrée à part de la barre latérale. La page liste par date chaque devis gagné ayant une date d\'événement, ainsi que les prêts, réparations et autres chantiers sans devis, avec son état : Non commencé, Préparation en cours, Sorti, Partiellement retourné, Retourné ou En retard. Les chantiers en retard passent en tête quelle que soit leur date, parce que ce sont ceux dont il faut s\'occuper. Elle montre les 60 prochains jours ; « Chantiers passés » affiche les 60 derniers et « Chantiers à venir » ramène à la vue initiale. Ouvrez un chantier pour voir sa liste de chargement, les boutons de scan et Terminer le retour.',
+        content: 'Chantiers est une entrée à part de la barre latérale. La page liste par date chaque devis gagné ayant une date d\'événement, ainsi que les prêts, réparations et autres chantiers sans devis. Les chantiers avec du matériel suivi affichent aussi un état : Non commencé, Préparation en cours, Sorti, Partiellement retourné, Retourné ou En retard. Un chantier sans devis affiche son état une fois que du matériel a été scanné en sortie. Les chantiers en retard passent en tête quelle que soit leur date, parce que ce sont ceux dont il faut s\'occuper. Elle montre les 60 prochains jours ; « Chantiers passés » affiche les 60 derniers et « Chantiers à venir » ramène à la vue initiale. Ouvrez un chantier pour voir sa liste de chargement, les boutons de scan et Terminer le retour.',
         tip: 'Un devis gagné sans date d\'événement ne peut pas encore être chargé. Renseignez la date sur le devis et sa liste de chargement se remplit.',
       },
       {
         title: 'Scanner la sortie du matériel',
-        content: 'Ouvrez un chantier et cliquez sur « Scanner la sortie ». La liste de chargement indique ce dont le chantier a besoin, ce qui est chargé et ce qui reste à charger. Scannez une étiquette avec l\'appareil photo du téléphone, visez-la avec une douchette Bluetooth ou USB, ou tapez le numéro d\'inventaire et cliquez sur Ajouter. Pour les articles en lot, la quantité vous est demandée. Une unité déjà sortie sur un autre chantier est refusée, et le message nomme ce chantier pour que vous sachiez où chercher. Ce qui ne figure pas sur la liste de ce chantier est quand même accepté : la ligne devient orange avec un avertissement, et vous pouvez la garder avec « Ajouter en supplément » ou la retirer avec « Annuler l\'action ». Rien n\'est jamais bloqué.',
+        content: 'Ouvrez un chantier et cliquez sur « Scanner la sortie ». La liste de chargement indique ce dont le chantier a besoin, ce qui est chargé et ce qui reste à charger. Scannez une étiquette avec l\'appareil photo du téléphone, visez-la avec une douchette Bluetooth ou USB, ou tapez le numéro d\'inventaire et cliquez sur Ajouter. Pour les articles en lot, la quantité vous est demandée. Une unité déjà sortie sur un autre chantier est refusée, et le message nomme ce chantier pour que vous sachiez où chercher. Ce qui ne figure pas sur la liste de ce chantier est quand même accepté : la ligne devient orange avec un avertissement, et vous pouvez la garder avec « Ajouter en supplément » ou la retirer avec « Annuler l\'action ». Les articles supplémentaires ne sont jamais bloqués.',
         tip: 'Vous restez désormais connecté pendant quatre heures d\'inactivité réelle, et lire un PDF ou attendre une réponse de l\'application compte comme une utilisation : un long chargement ne vous déconnecte plus en plein scan.',
       },
       {

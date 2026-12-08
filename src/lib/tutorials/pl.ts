@@ -29,7 +29,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dokończ konfigurację firmy',
-        content: 'Po weryfikacji e-maila przejdziesz przez 3-etapową konfigurację: Dane firmy (nazwa, kraj, adres, NIP), Branding (wybierz kolor marki; nadaje on barwę całemu PDF-owi) oraz Waluta (domyślna waluta dla ofert). Wypełnij jak najwięcej pól. Wszystkie te dane pojawią się w Twoich ofertach.',
+        content: 'Jeśli CueQuote zapyta, jak będziesz go używać, wybierz „Jestem firmą AV” lub „Planuję wydarzenie”. Następnie wypełnij jeden krótki formularz: nazwa firmy, kraj i domyślna waluta. CueQuote podpowiada walutę na podstawie kraju. Firmy AV wybierają też, co oferują, i mogą zaznaczyć „Mam cennik do wgrania”. Kliknij „Zacznij”. Kolor marki, adres i NIP możesz dodać później w Ustawieniach.',
       },
       {
         title: 'Prześlij logo firmy',
@@ -52,7 +52,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Pobierz PDF',
         content: 'Kliknij ikonę pobierania w nagłówku oferty, aby wygenerować profesjonalny PDF. Twój kolor marki, logo, dane firmy i wszystkie pozycje zostaną sformatowane w dopracowany, wielostronicowy dokument z okładką, tabelami sprzętu, podsumowaniem, harmonogramem płatności, miejscem na akceptację i podpis oraz regulaminem.',
-        tip: 'Wypróbuj różne szablony PDF (Nowoczesny, Wyrazisty, Klasyczny, Minimalny) w Ustawieniach, aby znaleźć ten pasujący do Twojej marki.',
+        tip: 'W Ustawieniach jest 8 szablonów PDF, między innymi Nowoczesny, Wyrazisty, Klasyczny i Minimalny. Wypróbuj kilka, aby znaleźć ten pasujący do Twojej marki.',
       },
     ],
   },
@@ -75,7 +75,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Rozpocznij nową ofertę',
-        content: 'Kliknij „Nowa oferta” na pasku bocznym lub w Panelu. Wejdziesz w 3-etapowy kreator: Opis → Generowanie → Przegląd. Pierwszy krok to miejsce, w którym opowiadasz AI o swoim wydarzeniu.',
+        content: 'Kliknij „Nowa oferta” u góry Panelu. Wejdziesz w 3-etapowy kreator: Opis → Generowanie → Przegląd. Pierwszy krok to miejsce, w którym opowiadasz AI o swoim wydarzeniu.',
       },
       {
         title: 'Napisz szczegółowy opis wydarzenia',
@@ -112,25 +112,25 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Przejrzyj wygenerowaną ofertę',
-        content: 'Po zakończeniu generacji zobaczysz wszystkie pozycje pogrupowane według kategorii z pełnym podsumowaniem. AI generuje również dopasowane pozycje w cenie (np. „Profesjonalny montaż i demontaż”), wykluczenia (np. „Wynajem agregatu dla obiektu plenerowego”) oraz sugerowane warunki płatności na podstawie kontekstu wydarzenia. Kliknij „Przegląd i zapis”, aby zapisać ofertę i otworzyć pełny edytor.',
+        content: 'Po zakończeniu generacji zobaczysz wszystkie pozycje pogrupowane według kategorii z pełnym podsumowaniem. AI generuje również dopasowane pozycje w cenie (np. „Profesjonalny montaż i demontaż”), wykluczenia (np. „Wynajem agregatu dla obiektu plenerowego”) oraz sugerowane warunki płatności na podstawie kontekstu wydarzenia. Kliknij „Przegląd i zapis”, aby przejść do etapu przeglądu. Następnie kliknij „Zapisz i otwórz edytor”, aby zapisać ofertę i otworzyć pełny edytor.',
       },
       {
         title: 'Dopracuj w edytorze',
-        content: 'Edytor ma dwie zakładki: „Sprzęt” dla pozycji (edycja ilości, dni, cen, dodawanie/usuwanie wierszy) oraz „Warunki i szczegóły” dla tego, co jest w cenie, wykluczeń, harmonogramu płatności i regulaminu. Wartość pozycji to ilość × cena jednostkowa × dni, więc aby wynająć coś na dłużej, zmieniasz liczbę dni, a nie cenę. Wszystko, co wygenerowała AI, jest w pełni edytowalne: traktuj to jako inteligentny punkt wyjścia, nie produkt końcowy. Aby dać rabat na jedną pozycję, wpisz procent w polu Rabat %: cena jednostkowa zostaje ceną z katalogu, a klient widzi rabat.',
+        content: 'Dwie najczęściej używane zakładki edytora to „Sprzęt” dla pozycji (edycja ilości, dni, cen, dodawanie/usuwanie wierszy) oraz „Warunki i szczegóły” dla tego, co jest w cenie, wykluczeń, harmonogramu płatności i regulaminu. Wartość pozycji to ilość × cena jednostkowa × dni, więc aby wynająć coś na dłużej, zmieniasz liczbę dni, a nie cenę. Wszystko, co wygenerowała AI, jest w pełni edytowalne: traktuj to jako inteligentny punkt wyjścia, nie produkt końcowy. Aby dać rabat na jedną pozycję, wpisz procent w polu Rabat %: cena jednostkowa zostaje ceną z katalogu, a klient widzi rabat.',
       },
     ],
   },
   {
     slug: 'customizing-pdf-templates',
     title: 'Personalizacja szablonów PDF',
-    description: 'Przełączaj się między 4 profesjonalnymi stylami PDF i stosuj swój kolor marki, aby uzyskać spójny wygląd wszystkich ofert.',
+    description: 'Przełączaj się między 8 profesjonalnymi stylami PDF i stosuj swój kolor marki, aby uzyskać spójny wygląd wszystkich ofert.',
     duration: '2 min',
     difficulty: 'beginner',
     category: 'Branding',
     mode: 'both',
     videoUrl: '/videos/pdf-templates.mp4',
     whatYouLearn: [
-      '4 style szablonów PDF i kiedy używać każdego z nich',
+      '8 stylów szablonów PDF i kiedy używać każdego z nich',
       'Jak kolor marki wpływa na cały PDF',
       'Podgląd szablonów przed wysłaniem',
     ],
@@ -146,11 +146,11 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wybierz szablon PDF',
-        content: 'Wyświetlane są cztery karty szablonów z minipodglądami. Nowoczesny: jasny nagłówek z kartami i tabelami w paski, czysty i profesjonalny. Wyrazisty: ciemny nagłówek z mocnym akcentem koloru marki. Klasyczny: tradycyjny styl papieru firmowego bez dużego bloku nagłówka, formalny i stonowany. Minimalny: bardzo czysty, z cienkimi liniami i maksymalną ilością białej przestrzeni.',
+        content: 'Wyświetlanych jest osiem kart szablonów z minipodglądami. Nowoczesny: jasny nagłówek z kartami i tabelami w paski, czysty i profesjonalny. Wyrazisty: ciemny nagłówek z mocnym akcentem koloru marki. Klasyczny: tradycyjny styl papieru firmowego bez dużego bloku nagłówka, formalny i stonowany. Minimalny: bardzo czysty, z cienkimi liniami i maksymalną ilością białej przestrzeni. Ekskluzywny: ciemny styl premium ze złotem. Kreatywny: żywy, z marką na pierwszym planie. Techniczny: precyzyjny układ siatki. Kompaktowy: gęsty, z maksimum informacji na stronie.',
       },
       {
         title: 'Poznaj każdy szablon',
-        content: 'Nowoczesny sprawdza się dla większości firm AV: łączy profesjonalizm z atrakcyjnością wizualną. Wyrazisty jest świetny, gdy Twój kolor marki jest mocny i chcesz zrobić wrażenie. Klasyczny pasuje do klientów korporacyjnych, którzy wolą tradycyjne formatowanie dokumentów. Minimalny dobrze pasuje do ekskluzywnych, butikowych firm AV.',
+        content: 'Nowoczesny sprawdza się dla większości firm AV: łączy profesjonalizm z atrakcyjnością wizualną. Wyrazisty jest świetny, gdy Twój kolor marki jest mocny i chcesz zrobić wrażenie. Klasyczny pasuje do klientów korporacyjnych, którzy wolą tradycyjne formatowanie dokumentów. Minimalny dobrze pasuje do ekskluzywnych, butikowych firm AV. Ekskluzywny pasuje do wydarzeń premium. Kreatywny jest dla marek, które lubią mocny kolor. Techniczny sprawdza się przy szczegółowych listach sprzętu, a Kompaktowy przy długich ofertach.',
       },
       {
         title: 'Zapisz i sprawdź podgląd',
@@ -159,7 +159,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Zmień szablon w dowolnym momencie',
         content: 'Szablony możesz zmienić w każdej chwili w Ustawieniach. Zmiana obowiązuje natychmiast dla wszystkich przyszłych pobrań PDF. Istniejące udostępnione oferty użyją nowego szablonu przy kolejnym wyświetleniu. Dzięki temu możesz eksperymentować, aż znajdziesz idealny wygląd.',
-        tip: 'Wypróbuj wszystkie 4 szablony na prawdziwej ofercie przed wyborem. Minipodglądy dają wskazówkę, ale pełny PDF to najlepszy sposób na decyzję.',
+        tip: 'Wypróbuj kilka z 8 szablonów na prawdziwej ofercie przed wyborem. Minipodglądy dają wskazówkę, ale pełny PDF to najlepszy sposób na decyzję.',
       },
     ],
   },
@@ -208,15 +208,11 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Importuj z arkusza',
-        content: 'Aby zaimportować dane masowo, kliknij przycisk importu i prześlij plik XLSX. Arkusz powinien zawierać kolumny: nazwa, kategoria, jednostka i cena. To najszybszy sposób zapełnienia katalogu, jeśli masz już listę sprzętu w Excelu lub Arkuszach Google.',
-      },
-      {
-        title: 'Zarządzaj aktywnymi pozycjami',
-        content: 'Każda pozycja ma przełącznik aktywny/nieaktywny. Dezaktywacja zachowuje pozycję w bazie, ale ukrywa ją przed AI podczas generowania ofert. Używaj tego dla sprzętu sezonowego lub chwilowo niedostępnego. Możesz ją ponownie aktywować w każdej chwili.',
+        content: 'Masz listę w Excelu? Użyj przycisku „Wgraj cennik”: odczytuje on pliki Excela bez żadnych przeróbek. Przycisk „Importuj CSV” przyjmuje tylko pliki CSV. Zapisz arkusz jako CSV rozdzielany przecinkami, z angielskimi nagłówkami kolumn: name, category, unit, price (nazwa, kategoria, jednostka, cena). Przed zapisaniem CueQuote pokaże, co zostanie dodane lub zaktualizowane.',
       },
       {
         title: 'Jak katalog zasila generowanie AI',
-        content: 'Kiedy tworzysz ofertę, AI otrzymuje cały Twój aktywny katalog jako kontekst. Dopasowuje sprzęt z opisu wydarzenia do pozycji w katalogu, używając dokładnie Twoich nazw i cen. Jeśli wydarzenie wymaga czegoś spoza katalogu, AI dodaje pozycję z prefiksem [CUSTOM] i szacunkową ceną. Następnie możesz ręcznie zaktualizować cenę.',
+        content: 'Kiedy tworzysz ofertę, AI otrzymuje cały Twój katalog jako kontekst. Dopasowuje sprzęt z opisu wydarzenia do pozycji w katalogu, używając dokładnie Twoich nazw i cen. Jeśli wydarzenie wymaga czegoś spoza katalogu, AI dodaje pozycję z prefiksem [CUSTOM] i szacunkową ceną. Następnie możesz ręcznie zaktualizować cenę.',
         tip: 'Katalog z 50-100 pozycjami pokrywa większość potrzeb AV. Zacznij od kluczowego sprzętu i rozbudowuj z czasem.',
       },
     ],
@@ -238,11 +234,11 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Przejdź do Klientów',
-        content: 'Kliknij „Klienci” na pasku bocznym. Ta strona pokazuje wszystkich Twoich klientów na przeszukiwalnej liście. Każda karta klienta pokazuje nazwę, osobę kontaktową, e-mail, typ oraz liczbę wysłanych mu ofert.',
+        content: 'Kliknij „Klienci” na pasku bocznym. Ta strona pokazuje wszystkich Twoich klientów na przeszukiwalnej liście. Każda karta klienta pokazuje nazwę, typ, osobę kontaktową i e-mail.',
       },
       {
         title: 'Dodaj nowego klienta',
-        content: 'Kliknij „Dodaj klienta” i uzupełnij: nazwę klienta/firmy, osobę kontaktową, adres e-mail, numer telefonu i ewentualne notatki. Wszystkie te dane pojawią się w PDF-ie oferty w sekcji „Przygotowano dla”. Upewnij się, że są poprawne.',
+        content: 'Kliknij „Dodaj klienta” i uzupełnij: nazwę klienta/firmy, osobę kontaktową, adres e-mail, numer telefonu i ewentualne notatki. Nazwa, osoba kontaktowa, e-mail i telefon pojawią się w PDF-ie oferty w sekcji „Przygotowano dla”, więc upewnij się, że są poprawne. Notatki są tylko do użytku wewnętrznego: klient nigdy ich nie widzi.',
       },
       {
         title: 'Wybierz właściwy typ klienta',
@@ -259,7 +255,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Edytuj dane klienta',
-        content: 'Kliknij przycisk edycji na karcie dowolnego klienta, aby zaktualizować jego dane. Zmiany dotyczą wszystkich przyszłych ofert; istniejące oferty zachowują dane z momentu ich utworzenia. Dzięki temu wysłane oferty pozostają dokładne nawet po zmianie danych kontaktowych klienta.',
+        content: 'Kliknij przycisk edycji na karcie dowolnego klienta, aby zaktualizować jego dane. Zmiany będą widoczne także w istniejących ofertach, gdy Ty lub klient ponownie je otworzycie albo pobierzecie PDF. Wcześniej pobrane pliki PDF się nie zmienią.',
       },
     ],
   },
@@ -281,7 +277,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Otwórz zakładkę Warunki i szczegóły',
-        content: 'Otwórz dowolną ofertę w edytorze. Pod nagłówkiem zobaczysz dwie zakładki: „Sprzęt” (domyślna, z pozycjami) oraz „Warunki i szczegóły”. Kliknij „Warunki i szczegóły”, aby przejść do edytora warunków. Każda sekcja jest wstępnie uzupełniona przez AI na podstawie opisu wydarzenia lub z domyślnych ustawień firmy, jeśli warunki AI nie zostały wygenerowane.',
+        content: 'Otwórz dowolną ofertę w edytorze. Pod nagłówkiem zobaczysz kilka zakładek. Dwie najczęściej używane to „Sprzęt” (domyślna, z pozycjami) oraz „Warunki i szczegóły”. Kliknij „Warunki i szczegóły”, aby przejść do edytora warunków. Każda sekcja jest wstępnie uzupełniona przez AI na podstawie opisu wydarzenia lub z domyślnych ustawień firmy, jeśli warunki AI nie zostały wygenerowane.',
       },
       {
         title: 'Edytuj pozycje w cenie',
@@ -367,7 +363,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Śledź zaangażowanie klienta',
-        content: 'Po tym, jak klient obejrzy Twoją ofertę, edytor oferty wyświetla panel analityczny z łącznym czasem przeglądania, głębokością przewijania, liczbą wizyt, pobraniami PDF oraz rozbiciem czasu na poszczególne sekcje. Wykorzystaj te dane, aby skutecznie kontynuować rozmowy.',
+        content: 'W planie Pro i wyższych, gdy klient obejrzy Twoją ofertę, edytor oferty wyświetla panel analityczny z łącznym czasem przeglądania, głębokością przewijania, liczbą wizyt, pobraniami PDF oraz rozbiciem czasu na poszczególne sekcje. Wykorzystaj te dane, aby skutecznie kontynuować rozmowy.',
       },
       {
         title: 'Pobierz PDF w dowolnym momencie',
@@ -379,7 +375,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Regeneracja ofert',
-        content: 'Musisz zaktualizować ofertę? Użyj opcji „Regeneruj ofertę” z menu „Więcej akcji”, zamiast tworzyć nową. Wybierz Pełna (zamień wszystkie pozycje), Inteligentna (zachowaj swoje edycje) lub Z pliku (wgraj zaktualizowaną specyfikację). Twój klient, daty, obiekt i warunki zostają zachowane. Regeneracja zużywa jedną generację AI z miesięcznego limitu.',
+        content: 'Musisz zaktualizować ofertę? Użyj opcji „Regeneruj ofertę” z menu „Więcej akcji”, zamiast tworzyć nową. Wybierz Pełna (zamień wszystkie pozycje), Inteligentna (zachowaj swoje edycje) lub Z pliku (wgraj zaktualizowaną specyfikację). Twój klient, daty, obiekt i warunki zostają zachowane. Regeneracja zużywa jedną generację AI z miesięcznego limitu. Regeneracja jest dostępna w planie Pro i wyższych.',
       },
       {
         title: 'Przypomnienia o ważności wysyłają się same',
@@ -431,7 +427,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Monitoruj zużycie',
-        content: 'Strona Płatności pokazuje, ile ofert wykorzystałeś w tym miesiącu. Licznik ofert resetuje się w dniu rozliczeniowym. Jeśli osiągniesz limit, możesz przejść na wyższy plan.',
+        content: 'Strona Płatności pokazuje, ile ofert utworzono w tym miesiącu i ile generacji AI wykorzystano. Oba liczniki zerują się 1. dnia każdego miesiąca, a nie w dniu rozliczeniowym. W planie Free nowa firma AV ma łącznie 3 szkice i ta pula się nie odnawia. Jeśli osiągniesz limit, możesz przejść na wyższy plan.',
       },
     ],
   },
@@ -447,13 +443,13 @@ export const TUTORIALS_PL: Tutorial[] = [
     whatYouLearn: [
       'Jak klienci rejestrują się w portalu',
       'Co klienci widzą na swoim pulpicie w portalu',
-      'Zarządzanie dostępem i uprawnieniami klientów',
+      'Sprawdzanie, którzy klienci mają dostęp do portalu',
       'Odbieranie dostępu klientom w razie potrzeby',
     ],
     steps: [
       {
         title: 'Proces rejestracji klienta',
-        content: 'Gdy wysyłasz ofertę, klient otrzymuje zaproszenie do utworzenia konta w portalu. Klika link w e-mailu, ustawia hasło i uzyskuje dostęp do swojego osobistego pulpitu. Jeśli klient ma już konto, nowa oferta pojawia się automatycznie.',
+        content: 'Portal klienta jest dostępny w planie Pro i wyższych. Nie wysyłasz zaproszenia: w tych planach strona udostępniania każdej oferty ma na dole link „Otwórz Portal Klienta”. Klient klika go, zakłada konto na adres e-mail zapisany w jego danych w CueQuote, potwierdza ten adres i się loguje. Nowe oferty i faktury, które mu wyślesz, pojawią się w portalu automatycznie.',
       },
       {
         title: 'Co widzą klienci',
@@ -461,7 +457,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zarządzanie dostępem klientów',
-        content: 'W CueQuote przejdź do Klientów i wybierz klienta, aby zobaczyć status jego portalu. Możesz ponownie wysłać zaproszenie, zresetować hasło lub całkowicie odebrać dostęp. Odebranie dostępu natychmiast wyłącza logowanie; klient nie będzie mógł przeglądać ofert ani faktur, dopóki nie przywrócisz mu dostępu.',
+        content: 'Przejdź do Klientów. Klienci z kontem w portalu mają znacznik „Portal”. Otwórz klienta, aby zobaczyć datę jego rejestracji. Aby odebrać mu dostęp do portalu, kliknij „Revoke Access”. Zmiana działa natychmiast, ale wysłane wcześniej linki do ofert nadal działają. Aby odebrać dostęp na stałe, najpierw usuń lub zmień adres e-mail zapisany w danych klienta.',
       },
     ],
   },
@@ -574,11 +570,11 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Wejdź na stronę Zespół',
-        content: 'Przejdź do Zespołu z paska bocznego. Zobaczysz listę wszystkich obecnych członków zespołu z ich imionami, e-mailami, rolami i datą dołączenia.',
+        content: 'Przejdź do Zespołu z paska bocznego. Zobaczysz listę wszystkich obecnych członków zespołu z ich imionami i nazwiskami oraz rolami.',
       },
       {
         title: 'Zaproś nowego członka',
-        content: 'Kliknij „Zaproś” i wpisz adres e-mail osoby. Wybierz rolę: Właściciel (pełny dostęp wraz z płatnościami), Administrator (pełny dostęp oprócz płatności), Sprzedaż (tworzenie ofert, zarządzanie klientami i katalogiem) lub Obserwator (Panel tylko do odczytu). Rola Magazyn pojawia się na tej liście po włączeniu jej w Ustawieniach, w sekcji Funkcje.',
+        content: 'Kliknij „Zaproś” i wpisz adres e-mail osoby. Wybierz rolę: Administrator (pełny dostęp oprócz płatności), Sprzedaż (tworzenie ofert, zarządzanie klientami i katalogiem) lub Obserwator (Panel tylko do odczytu). Rola Magazyn pojawia się na tej liście po włączeniu jej w Ustawieniach, w sekcji Funkcje. Roli Właściciel (pełny dostęp wraz z płatnościami) nie ma na liście: właściciel może ją nadać dopiero po dołączeniu danej osoby.',
         tip: 'Użyj roli Sprzedaż dla osób przygotowujących wyceny: mogą tworzyć oferty i zarządzać klientami, ale nie mogą zmieniać płatności ani ustawień firmy.',
       },
       {
@@ -737,12 +733,12 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Znajdź zlecenie na stronie Zlecenia',
-        content: 'Zlecenia to osobna pozycja na pasku bocznym. Lista obejmuje wszystkie wygrane oferty z datą wydarzenia oraz wypożyczenia, naprawy i inne zlecenia bez oferty, ułożone według dat, ze stanem: Nierozpoczęte, Pakowanie, Wydane, Częściowo zwrócone, Zwrócone lub Zaległe. Zaległe zlecenia trafiają na górę niezależnie od daty, bo to nimi trzeba się zająć. Widać najbliższe 60 dni; „Poprzednie zlecenia” pokazują ostatnie 60, a „Nadchodzące zlecenia” przywracają widok. Otwórz zlecenie, aby zobaczyć jego listę pakowania, przyciski skanowania i Zakończ zwrot.',
+        content: 'Zlecenia to osobna pozycja na pasku bocznym. Lista obejmuje wszystkie wygrane oferty z datą wydarzenia oraz wypożyczenia, naprawy i inne zlecenia bez oferty, ułożone według dat. Zlecenia ze śledzonym sprzętem mają też stan: Nierozpoczęte, Pakowanie, Wydane, Częściowo zwrócone, Zwrócone lub Zaległe. Zlecenie bez oferty pokazuje stan dopiero po zeskanowaniu wydania sprzętu. Zaległe zlecenia trafiają na górę niezależnie od daty, bo to nimi trzeba się zająć. Widać najbliższe 60 dni; „Poprzednie zlecenia” pokazują ostatnie 60, a „Nadchodzące zlecenia” przywracają widok. Otwórz zlecenie, aby zobaczyć jego listę pakowania, przyciski skanowania i Zakończ zwrot.',
         tip: 'Wygranej oferty bez daty wydarzenia nie da się jeszcze spakować. Uzupełnij datę na ofercie, a lista pakowania sama się wypełni.',
       },
       {
         title: 'Zeskanuj wydanie sprzętu',
-        content: 'Otwórz zlecenie i kliknij „Skanuj wydanie”. Lista pakowania pokazuje, czego zlecenie potrzebuje, co jest już spakowane i co zostało do spakowania. Zeskanuj etykietę aparatem telefonu, użyj skanera kodów kreskowych na Bluetooth lub USB albo wpisz numer ewidencyjny i kliknij Dodaj. Przy pozycjach zbiorczych pojawia się pytanie o ilość. Sztuka wydana już na inne zlecenie zostanie odrzucona, a komunikat poda nazwę tamtego zlecenia, więc wiesz, gdzie szukać. Coś spoza listy tego zlecenia i tak zostanie przyjęte: wiersz robi się bursztynowy z ostrzeżeniem, a Ty możesz go zachować przyciskiem „Dodaj jako dodatkowe” albo użyć „Cofnij”. Nic nigdy nie jest blokowane.',
+        content: 'Otwórz zlecenie i kliknij „Skanuj wydanie”. Lista pakowania pokazuje, czego zlecenie potrzebuje, co jest już spakowane i co zostało do spakowania. Zeskanuj etykietę aparatem telefonu, użyj skanera kodów kreskowych na Bluetooth lub USB albo wpisz numer ewidencyjny i kliknij Dodaj. Przy pozycjach zbiorczych pojawia się pytanie o ilość. Sztuka wydana już na inne zlecenie zostanie odrzucona, a komunikat poda nazwę tamtego zlecenia, więc wiesz, gdzie szukać. Coś spoza listy tego zlecenia i tak zostanie przyjęte: wiersz robi się bursztynowy z ostrzeżeniem, a Ty możesz go zachować przyciskiem „Dodaj jako dodatkowe” albo użyć „Cofnij”. Dodatkowe pozycje nigdy nie są blokowane.',
         tip: 'Zostajesz teraz zalogowany przez cztery godziny rzeczywistej bezczynności, a czytanie PDF-a czy czekanie na odpowiedź aplikacji liczy się jako praca, więc długie pakowanie nie wyloguje Cię w trakcie skanowania.',
       },
       {

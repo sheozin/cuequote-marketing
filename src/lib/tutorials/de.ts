@@ -29,7 +29,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Unternehmens-Onboarding abschließen',
-        content: 'Nach der Verifizierung Ihrer E-Mail-Adresse werden Sie durch ein dreistufiges Onboarding geführt: Firmendetails (Name, Land, Adresse, USt-IdNr.), Branding (Wahl Ihrer Markenfarbe, diese färbt Ihr gesamtes PDF) und Währung (Ihre Standardwährung für Angebote). Füllen Sie so viel wie möglich aus: all diese Informationen erscheinen auf Ihren Angeboten.',
+        content: 'Wenn CueQuote fragt, wie Sie es nutzen werden, wählen Sie "Ich bin ein AV-Unternehmen" oder "Ich plane eine Veranstaltung". Füllen Sie dann ein kurzes Formular aus: Firmenname, Land und Standardwährung. CueQuote schlägt die Währung anhand Ihres Landes vor. AV-Unternehmen wählen außerdem, was sie anbieten, und können "Ich habe eine Preisliste zum Hochladen" ankreuzen. Klicken Sie auf "Loslegen". Markenfarbe, Adresse und USt-IdNr. können Sie später in den Einstellungen ergänzen.',
       },
       {
         title: 'Firmenlogo hochladen',
@@ -52,7 +52,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'PDF herunterladen',
         content: 'Klicken Sie auf das Download-Symbol in der Angebotskopfzeile, um ein professionelles PDF zu erstellen. Ihre Markenfarbe, Ihr Logo, Ihre Firmendetails und alle Positionen werden in einem hochwertigen, mehrseitigen Dokument formatiert, mit Deckblatt, Equipment-Tabellen, Summen, Zahlungsplan, Unterschriftenblock für die Annahme sowie AGB.',
-        tip: 'Testen Sie verschiedene PDF-Vorlagen (Modern, Kräftig, Klassisch, Minimal) in den Einstellungen, um die passende für Ihre Marke zu finden.',
+        tip: 'In den Einstellungen finden Sie 8 PDF-Vorlagen, darunter Modern, Kräftig, Klassisch und Minimal. Testen Sie einige, um die passende für Ihre Marke zu finden.',
       },
     ],
   },
@@ -75,7 +75,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Neues Angebot starten',
-        content: 'Klicken Sie in der Seitenleiste oder im Dashboard auf "Neues Angebot". Sie gelangen in den dreistufigen Assistenten: Beschreiben → Generieren → Prüfen. Im ersten Schritt teilen Sie der KI mit, worum es bei Ihrem Event geht.',
+        content: 'Klicken Sie oben im Dashboard auf "Neues Angebot". Sie gelangen in den dreistufigen Assistenten: Beschreiben → Generieren → Prüfen. Im ersten Schritt teilen Sie der KI mit, worum es bei Ihrem Event geht.',
       },
       {
         title: 'Eine detaillierte Eventbeschreibung verfassen',
@@ -112,25 +112,25 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Das generierte Angebot prüfen',
-        content: 'Nach Abschluss der Generierung sehen Sie alle Positionen nach Kategorie gruppiert mit einer vollständigen Zwischensumme. Die KI generiert außerdem sinnvolle Einschlüsse (z. B. "Professioneller Auf- und Abbau"), Ausschlüsse (z. B. "Generator-Miete für Outdoor-Veranstaltungsort") und vorgeschlagene Zahlungsbedingungen basierend auf dem Eventkontext. Klicken Sie auf "Überprüfen & Speichern", um das Angebot zu speichern und den vollständigen Editor zu öffnen.',
+        content: 'Nach Abschluss der Generierung sehen Sie alle Positionen nach Kategorie gruppiert mit einer vollständigen Zwischensumme. Die KI generiert außerdem sinnvolle Einschlüsse (z. B. "Professioneller Auf- und Abbau"), Ausschlüsse (z. B. "Generator-Miete für Outdoor-Veranstaltungsort") und vorgeschlagene Zahlungsbedingungen basierend auf dem Eventkontext. Klicken Sie auf "Überprüfen & Speichern", um den Prüfschritt zu öffnen. Klicken Sie dann auf "Speichern & Editor öffnen", um das Angebot zu speichern und den vollständigen Editor zu öffnen.',
       },
       {
         title: 'Im Editor feinjustieren',
-        content: 'Der Editor hat zwei Tabs: "Ausrüstung" für Positionen (Mengen, Tage und Preise bearbeiten, Zeilen hinzufügen/entfernen) und "Bedingungen & Details" für Einschlüsse, Ausschlüsse, Zahlungsplan und AGB. Der Positionsbetrag ist Menge × Einzelpreis × Tage: Wenn Sie etwas länger mieten, ändern Sie die Tage, nicht den Preis. Alles, was die KI erzeugt hat, ist vollständig editierbar: Betrachten Sie es als intelligenten Ausgangspunkt, nicht als Endprodukt. Für einen Rabatt auf eine Position tragen Sie einen Prozentsatz unter Rabatt % ein: Der Einzelpreis bleibt Ihr Katalogpreis und der Kunde sieht den Rabatt.',
+        content: 'Die zwei Tabs, die Sie im Editor am häufigsten nutzen, sind "Ausrüstung" für Positionen (Mengen, Tage und Preise bearbeiten, Zeilen hinzufügen/entfernen) und "Bedingungen & Details" für Einschlüsse, Ausschlüsse, Zahlungsplan und AGB. Der Positionsbetrag ist Menge × Einzelpreis × Tage: Wenn Sie etwas länger mieten, ändern Sie die Tage, nicht den Preis. Alles, was die KI erzeugt hat, ist vollständig editierbar: Betrachten Sie es als intelligenten Ausgangspunkt, nicht als Endprodukt. Für einen Rabatt auf eine Position tragen Sie einen Prozentsatz unter Rabatt % ein: Der Einzelpreis bleibt Ihr Katalogpreis und der Kunde sieht den Rabatt.',
       },
     ],
   },
   {
     slug: 'customizing-pdf-templates',
     title: 'PDF-Vorlagen anpassen',
-    description: 'Wechseln Sie zwischen 4 professionellen PDF-Stilen und verwenden Sie Ihre Markenfarbe für ein einheitliches Erscheinungsbild aller Angebote.',
+    description: 'Wechseln Sie zwischen 8 professionellen PDF-Stilen und verwenden Sie Ihre Markenfarbe für ein einheitliches Erscheinungsbild aller Angebote.',
     duration: '2 Min.',
     difficulty: 'beginner',
     category: 'Branding',
     mode: 'both',
     videoUrl: '/videos/pdf-templates.mp4',
     whatYouLearn: [
-      'Die 4 PDF-Vorlagenstile und wann man welchen verwendet',
+      'Die 8 PDF-Vorlagenstile und wann man welchen verwendet',
       'Wie die Markenfarbe das gesamte PDF beeinflusst',
       'Vorlagen vor dem Versand in der Vorschau ansehen',
     ],
@@ -146,11 +146,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'PDF-Vorlage auswählen',
-        content: 'Es werden vier Vorlagenkarten mit Mini-Vorschauen angezeigt. Modern: heller Hero-Bereich mit Karten und zebragestreiften Tabellen, klar und professionell. Kräftig: dunkler Hero-Bereich mit starker Betonung der Markenfarbe. Klassisch: traditioneller Briefkopf-Stil ohne Hero-Block, formal und zurückhaltend. Minimal: ultra-sauber mit dünnen Linien und maximalem Weißraum.',
+        content: 'Es werden acht Vorlagenkarten mit Mini-Vorschauen angezeigt. Modern: heller Hero-Bereich mit Karten und zebragestreiften Tabellen, klar und professionell. Kräftig: dunkler Hero-Bereich mit starker Betonung der Markenfarbe. Klassisch: traditioneller Briefkopf-Stil ohne Hero-Block, formal und zurückhaltend. Minimal: ultra-sauber mit dünnen Linien und maximalem Weißraum. Executive: dunkler Premium-Stil mit Gold. Kreativ: farbstark, mit Ihrer Marke im Vordergrund. Technisch: präzises Rasterlayout. Kompakt: dicht, mit möglichst vielen Informationen pro Seite.',
       },
       {
         title: 'Jede Vorlage verstehen',
-        content: 'Modern passt zu den meisten AV-Unternehmen: sie verbindet Professionalität mit visueller Wirkung. Kräftig ist ideal, wenn Ihre Markenfarbe markant ist und Sie Eindruck hinterlassen möchten. Klassisch eignet sich für Corporate-Kunden, die traditionelle Dokumentformate bevorzugen. Minimal funktioniert gut für High-End-Boutique-AV-Unternehmen.',
+        content: 'Modern passt zu den meisten AV-Unternehmen: sie verbindet Professionalität mit visueller Wirkung. Kräftig ist ideal, wenn Ihre Markenfarbe markant ist und Sie Eindruck hinterlassen möchten. Klassisch eignet sich für Corporate-Kunden, die traditionelle Dokumentformate bevorzugen. Minimal funktioniert gut für High-End-Boutique-AV-Unternehmen. Executive passt zu Premium-Events. Kreativ passt zu Marken, die kräftige Farben mögen. Technisch eignet sich für detaillierte Equipment-Listen, Kompakt für lange Angebote.',
       },
       {
         title: 'Speichern und in Vorschau ansehen',
@@ -159,7 +159,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Vorlagen jederzeit wechseln',
         content: 'Sie können Vorlagen jederzeit in den Einstellungen ändern. Die Änderung wird sofort auf alle zukünftigen PDF-Downloads angewendet. Bereits geteilte Angebote verwenden die neue Vorlage beim nächsten Aufruf. So können Sie experimentieren, bis Sie das perfekte Erscheinungsbild gefunden haben.',
-        tip: 'Testen Sie alle 4 Vorlagen mit einem echten Angebot, bevor Sie sich entscheiden. Die Mini-Vorschauen geben einen Hinweis, aber ein vollständiges PDF zu sehen, ist die beste Grundlage für die Wahl.',
+        tip: 'Testen Sie einige der 8 Vorlagen mit einem echten Angebot, bevor Sie sich entscheiden. Die Mini-Vorschauen geben einen Hinweis, aber ein vollständiges PDF zu sehen, ist die beste Grundlage für die Wahl.',
       },
     ],
   },
@@ -208,15 +208,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Aus einer Tabellenkalkulation importieren',
-        content: 'Für den Massenimport klicken Sie auf die Import-Schaltfläche und laden eine XLSX-Datei hoch. Ihre Tabelle sollte Spalten für Name, Kategorie, Einheit und Preis enthalten. Dies ist der schnellste Weg, Ihren Katalog zu füllen, wenn Sie bereits eine Equipment-Liste in Excel oder Google Sheets haben.',
-      },
-      {
-        title: 'Aktive Artikel verwalten',
-        content: 'Jeder Artikel hat einen Aktiv/Inaktiv-Schalter. Wird ein Artikel deaktiviert, bleibt er in Ihrer Datenbank, ist aber während der Angebotserstellung für die KI ausgeblendet. Nutzen Sie dies für saisonales Equipment oder vorübergehend nicht verfügbare Artikel. Sie können jederzeit reaktivieren.',
+        content: 'Liegt Ihre Liste in Excel vor? Nutzen Sie "Preisliste hochladen": Damit können Sie Excel-Dateien unverändert hochladen. Die Schaltfläche "CSV importieren" nimmt nur CSV-Dateien an. Speichern Sie Ihre Tabelle als kommagetrennte CSV-Datei mit diesen englischen Spaltenüberschriften: name, category, unit, price (Name, Kategorie, Einheit, Preis). Vor dem Speichern zeigt CueQuote, was hinzugefügt oder aktualisiert wird.',
       },
       {
         title: 'Wie der Katalog die KI-Generierung speist',
-        content: 'Wenn Sie ein Angebot erstellen, erhält die KI Ihren gesamten aktiven Katalog als Kontext. Sie gleicht Equipment aus der Eventbeschreibung mit Ihren Katalogartikeln ab und verwendet Ihre exakten Bezeichnungen und Preise. Wenn das Event etwas erfordert, das nicht im Katalog steht, fügt die KI es mit dem Präfix [CUSTOM] und einem geschätzten Preis hinzu; den Preis können Sie dann manuell anpassen.',
+        content: 'Wenn Sie ein Angebot erstellen, erhält die KI Ihren gesamten Katalog als Kontext. Sie gleicht Equipment aus der Eventbeschreibung mit Ihren Katalogartikeln ab und verwendet Ihre exakten Bezeichnungen und Preise. Wenn das Event etwas erfordert, das nicht im Katalog steht, fügt die KI es mit dem Präfix [CUSTOM] und einem geschätzten Preis hinzu; den Preis können Sie dann manuell anpassen.',
         tip: 'Ein Katalog mit 50–100 Artikeln deckt die meisten AV-Anforderungen ab. Beginnen Sie mit Ihrem Kern-Equipment und erweitern Sie ihn mit der Zeit.',
       },
     ],
@@ -238,11 +234,11 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Zu Kunden gehen',
-        content: 'Klicken Sie in der Seitenleiste auf "Kunden". Auf dieser Seite sehen Sie alle Ihre Kunden in einer durchsuchbaren Liste. Jede Kundenkarte zeigt Name, Ansprechpartner, E-Mail, Typ sowie die Anzahl der an den Kunden gesendeten Angebote.',
+        content: 'Klicken Sie in der Seitenleiste auf "Kunden". Auf dieser Seite sehen Sie alle Ihre Kunden in einer durchsuchbaren Liste. Jede Kundenkarte zeigt Name, Typ, Ansprechpartner und E-Mail.',
       },
       {
         title: 'Neuen Kunden anlegen',
-        content: 'Klicken Sie auf "Kunde hinzufügen" und füllen Sie aus: Kunden-/Firmenname, Name des Ansprechpartners, E-Mail-Adresse, Telefonnummer und eventuelle Notizen. Alle diese Informationen erscheinen auf dem Angebots-PDF im Abschnitt "Erstellt für"; achten Sie daher auf Korrektheit.',
+        content: 'Klicken Sie auf "Kunde hinzufügen" und füllen Sie aus: Kunden-/Firmenname, Name des Ansprechpartners, E-Mail-Adresse, Telefonnummer und eventuelle Notizen. Name, Ansprechpartner, E-Mail und Telefonnummer erscheinen auf dem Angebots-PDF im Abschnitt "Erstellt für"; achten Sie daher auf korrekte Angaben. Notizen bleiben intern: Kunden sehen sie nie.',
       },
       {
         title: 'Den richtigen Kundentyp wählen',
@@ -259,7 +255,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Kundendaten bearbeiten',
-        content: 'Klicken Sie auf die Bearbeiten-Schaltfläche auf einer Kundenkarte, um die Informationen zu aktualisieren. Änderungen wirken sich auf alle zukünftigen Angebote aus; bestehende Angebote behalten die Daten, die sie zum Zeitpunkt der Erstellung hatten. So bleiben versendete Angebote korrekt, selbst wenn sich die Kontaktdaten des Kunden ändern.',
+        content: 'Klicken Sie auf die Bearbeiten-Schaltfläche auf einer Kundenkarte, um die Informationen zu aktualisieren. Die Änderungen erscheinen auch in bestehenden Angeboten, sobald Sie oder der Kunde diese wieder öffnen oder das PDF herunterladen. Bereits heruntergeladene PDF-Dateien bleiben unverändert.',
       },
     ],
   },
@@ -281,7 +277,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Tab "Bedingungen" öffnen',
-        content: 'Öffnen Sie ein Angebot im Editor. Unterhalb der Kopfzeile sehen Sie zwei Tabs: "Ausrüstung" (Standard, zeigt Positionen) und "Bedingungen & Details". Klicken Sie auf "Bedingungen & Details", um den Bedingungs-Editor zu öffnen. Jeder Abschnitt wird anhand Ihrer Eventbeschreibung von der KI vorausgefüllt oder aus Ihren Unternehmensstandards, wenn keine KI-Bedingungen generiert wurden.',
+        content: 'Öffnen Sie ein Angebot im Editor. Unterhalb der Kopfzeile sehen Sie mehrere Tabs. Die zwei, die Sie am häufigsten nutzen, sind "Ausrüstung" (Standard, zeigt Positionen) und "Bedingungen & Details". Klicken Sie auf "Bedingungen & Details", um den Bedingungs-Editor zu öffnen. Jeder Abschnitt wird anhand Ihrer Eventbeschreibung von der KI vorausgefüllt oder aus Ihren Unternehmensstandards, wenn keine KI-Bedingungen generiert wurden.',
       },
       {
         title: 'Einschlüsse bearbeiten',
@@ -367,7 +363,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Kundenengagement verfolgen',
-        content: 'Nachdem ein Kunde Ihr Angebot angesehen hat, zeigt der Angebots-Editor ein Analyse-Panel mit der Gesamtverweildauer, Scrolltiefe, Aufrufen, PDF-Downloads und einer Aufschlüsselung der Zeit pro Abschnitt. Nutzen Sie diese Erkenntnisse, um gezielt nachzufassen.',
+        content: 'Ab dem Pro-Tarif zeigt der Angebots-Editor, nachdem ein Kunde Ihr Angebot angesehen hat, ein Analyse-Panel mit der Gesamtverweildauer, Scrolltiefe, Aufrufen, PDF-Downloads und einer Aufschlüsselung der Zeit pro Abschnitt. Nutzen Sie diese Erkenntnisse, um gezielt nachzufassen.',
       },
       {
         title: 'Jederzeit das PDF herunterladen',
@@ -379,7 +375,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Angebote neu generieren',
-        content: 'Müssen Sie ein Angebot aktualisieren? Nutzen Sie „Angebot neu generieren“ im Menü „Weitere Aktionen“, anstatt ein neues zu erstellen. Wählen Sie Vollständig (alle Positionen ersetzen), Intelligent (Ihre Bearbeitungen beibehalten) oder Aus Datei (aktualisierte Spezifikation hochladen). Ihr Kunde, Termine, Veranstaltungsort und Konditionen bleiben erhalten. Die Neugenerierung verbraucht eine KI-Generierung aus Ihrem Monatskontingent.',
+        content: 'Müssen Sie ein Angebot aktualisieren? Nutzen Sie „Angebot neu generieren“ im Menü „Weitere Aktionen“, anstatt ein neues zu erstellen. Wählen Sie Vollständig (alle Positionen ersetzen), Intelligent (Ihre Bearbeitungen beibehalten) oder Aus Datei (aktualisierte Spezifikation hochladen). Ihr Kunde, Termine, Veranstaltungsort und Konditionen bleiben erhalten. Die Neugenerierung verbraucht eine KI-Generierung aus Ihrem Monatskontingent. Die Neugenerierung ist ab dem Pro-Tarif verfügbar.',
       },
       {
         title: 'Ablauf-Erinnerungen gehen automatisch raus',
@@ -431,7 +427,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Nutzung überwachen',
-        content: 'Die Abrechnungsseite zeigt, wie viele Angebote Sie in diesem Monat verbraucht haben. Der Angebotszähler wird an Ihrem Abrechnungsdatum zurückgesetzt. Wenn Sie Ihr Limit erreichen, können Sie auf einen höheren Tarif upgraden.',
+        content: 'Die Abrechnungsseite zeigt, wie viele Angebote Sie in diesem Monat erstellt und wie viele KI-Generierungen Sie verbraucht haben. Beide Zähler beginnen am 1. jedes Monats neu, nicht an Ihrem Abrechnungsdatum. Im Free-Tarif hat eine neue AV-Firma insgesamt 3 Entwürfe; diese werden nicht zurückgesetzt. Wenn Sie Ihr Limit erreichen, können Sie auf einen höheren Tarif upgraden.',
       },
     ],
   },
@@ -447,13 +443,13 @@ export const TUTORIALS_DE: Tutorial[] = [
     whatYouLearn: [
       'Wie sich Kunden für das Portal registrieren',
       'Was Kunden in ihrem Portal-Dashboard sehen',
-      'Kundenzugang und Berechtigungen verwalten',
+      'Prüfen, welche Kunden Zugang zum Portal haben',
       'Kundenzugang bei Bedarf widerrufen',
     ],
     steps: [
       {
         title: 'Kundenregistrierung',
-        content: 'Wenn Sie ein Angebot senden, erhält der Kunde eine Einladung zur Erstellung eines Portal-Kontos. Er klickt auf den Link in der E-Mail, legt ein Passwort fest und erhält Zugang zu seinem persönlichen Dashboard. Hat der Kunde bereits ein Konto, erscheint das neue Angebot automatisch.',
+        content: 'Das Kundenportal ist ab dem Pro-Tarif enthalten. Sie versenden keine Einladung: In diesen Tarifen steht unten auf der Freigabeseite jedes Angebots der Link "Kundenportal öffnen". Der Kunde klickt darauf, erstellt ein Konto mit der E-Mail-Adresse aus seinem Kundeneintrag, bestätigt diese Adresse und meldet sich an. Neue Angebote und Rechnungen, die Sie ihm senden, erscheinen dann automatisch im Portal.',
       },
       {
         title: 'Was Kunden sehen',
@@ -461,7 +457,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Kundenzugang verwalten',
-        content: 'Gehen Sie in Ihrem CueQuote-Dashboard zu Kunden und wählen Sie einen Kunden aus, um seinen Portal-Status zu sehen. Sie können die Einladung erneut senden, das Passwort zurücksetzen oder den Zugang vollständig widerrufen. Das Widerrufen des Zugangs deaktiviert die Anmeldung sofort; der Kunde kann Angebote und Rechnungen erst wieder einsehen, wenn Sie den Zugang wiederherstellen.',
+        content: 'Gehen Sie zu Kunden. Kunden mit Portal-Konto tragen das Badge "Portal". Öffnen Sie einen Kunden, um sein Registrierungsdatum zu sehen. Um ihm den Portalzugang zu entziehen, klicken Sie auf "Revoke Access". Das wirkt sofort, bereits gesendete Angebotslinks funktionieren aber weiter. Um den Zugang dauerhaft zu entziehen, entfernen oder ändern Sie zuerst die E-Mail-Adresse im Kundeneintrag.',
       },
     ],
   },
@@ -602,11 +598,11 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Teamseite aufrufen',
-        content: 'Gehen Sie in der Seitenleiste zu Team. Sie sehen eine Liste aller aktuellen Teammitglieder mit Namen, E-Mail-Adressen, Rollen und dem Beitrittsdatum.',
+        content: 'Gehen Sie in der Seitenleiste zu Team. Sie sehen eine Liste aller aktuellen Teammitglieder mit Namen und Rollen.',
       },
       {
         title: 'Neues Mitglied einladen',
-        content: 'Klicken Sie auf „Einladen“ und geben Sie die E-Mail-Adresse der Person ein. Wählen Sie eine Rolle: Inhaber (Vollzugriff einschließlich Abrechnung), Admin (Vollzugriff außer Abrechnung), Vertrieb (Angebote erstellen, Kunden und Katalog verwalten) oder Betrachter (nur Dashboard-Lesezugriff). Die Rolle Lager erscheint in dieser Liste, sobald Sie sie unter Einstellungen, Funktionen einschalten.',
+        content: 'Klicken Sie auf „Einladen“ und geben Sie die E-Mail-Adresse der Person ein. Wählen Sie eine Rolle: Admin (Vollzugriff außer Abrechnung), Vertrieb (Angebote erstellen, Kunden und Katalog verwalten) oder Betrachter (nur Dashboard-Lesezugriff). Die Rolle Lager erscheint in dieser Liste, sobald Sie sie unter Einstellungen, Funktionen einschalten. Die Rolle Inhaber (Vollzugriff einschließlich Abrechnung) steht nicht in der Liste: Ein Inhaber kann sie erst vergeben, wenn die Person beigetreten ist.',
         tip: 'Verwenden Sie die Rolle Vertrieb für Ihr Angebotsteam; es kann Angebote erstellen und Kunden verwalten, aber keine Abrechnungs- oder Unternehmenseinstellungen ändern.',
       },
       {
@@ -779,12 +775,12 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Einen Auftrag auf der Seite Aufträge finden',
-        content: 'Aufträge ist ein eigener Punkt in der Seitenleiste. Die Seite listet jedes gewonnene Angebot mit Veranstaltungsdatum sowie Verleihe, Reparaturen und andere Aufträge ohne Angebot nach Datum auf, mit ihrem Zustand: Nicht begonnen, Wird gepackt, Ausgegeben, Teilweise zurückgegeben, Zurückgegeben oder Überfällig. Überfällige Aufträge stehen unabhängig vom Datum ganz oben, denn um sie muss sich jemand kümmern. Die Seite zeigt die nächsten 60 Tage; „Vergangene Aufträge“ zeigt die letzten 60, „Anstehende Aufträge“ bringt Sie zurück. Öffnen Sie einen Auftrag, um seine Packliste, die Scan-Schaltflächen und Rückgabe abschließen zu sehen.',
+        content: 'Aufträge ist ein eigener Punkt in der Seitenleiste. Die Seite listet jedes gewonnene Angebot mit Veranstaltungsdatum sowie Verleihe, Reparaturen und andere Aufträge ohne Angebot nach Datum auf. Aufträge mit erfasstem Equipment zeigen auch einen Status: Nicht begonnen, Wird gepackt, Ausgegeben, Teilweise zurückgegeben, Zurückgegeben oder Überfällig. Ein Auftrag ohne Angebot zeigt seinen Status, sobald Equipment ausgescannt wurde. Überfällige Aufträge stehen unabhängig vom Datum ganz oben, denn um sie muss sich jemand kümmern. Die Seite zeigt die nächsten 60 Tage; „Vergangene Aufträge“ zeigt die letzten 60, „Anstehende Aufträge“ bringt Sie zurück. Öffnen Sie einen Auftrag, um seine Packliste, die Scan-Schaltflächen und Rückgabe abschließen zu sehen.',
         tip: 'Ein gewonnenes Angebot ohne Eventdatum lässt sich noch nicht packen. Tragen Sie das Datum im Angebot ein, und die Packliste füllt sich.',
       },
       {
         title: 'Technik auscannen',
-        content: 'Öffnen Sie einen Auftrag und klicken Sie auf „Ausgabe scannen“. Die Packliste zeigt, was der Auftrag braucht, was gepackt ist und was noch zu packen ist. Scannen Sie ein Etikett mit der Handykamera, halten Sie einen Bluetooth- oder USB-Barcodescanner darauf, oder tippen Sie die Anlagennummer ein und klicken Sie auf Hinzufügen. Bei Sammelposten wird nach der Menge gefragt. Eine Einheit, die bereits auf einem anderen Auftrag draußen ist, wird abgelehnt, und die Meldung nennt diesen Auftrag, damit Sie wissen, wo Sie suchen müssen. Etwas, das nicht auf der Liste dieses Auftrags steht, wird trotzdem angenommen: Die Zeile wird bernsteinfarben mit einem Hinweis, und Sie können sie mit „Als Zusatz hinzufügen“ behalten oder mit „Rückgängig“ zurücknehmen. Blockiert wird nie etwas.',
+        content: 'Öffnen Sie einen Auftrag und klicken Sie auf „Ausgabe scannen“. Die Packliste zeigt, was der Auftrag braucht, was gepackt ist und was noch zu packen ist. Scannen Sie ein Etikett mit der Handykamera, halten Sie einen Bluetooth- oder USB-Barcodescanner darauf, oder tippen Sie die Anlagennummer ein und klicken Sie auf Hinzufügen. Bei Sammelposten wird nach der Menge gefragt. Eine Einheit, die bereits auf einem anderen Auftrag draußen ist, wird abgelehnt, und die Meldung nennt diesen Auftrag, damit Sie wissen, wo Sie suchen müssen. Etwas, das nicht auf der Liste dieses Auftrags steht, wird trotzdem angenommen: Die Zeile wird bernsteinfarben mit einem Hinweis, und Sie können sie mit „Als Zusatz hinzufügen“ behalten oder mit „Rückgängig“ zurücknehmen. Zusätzliche Artikel werden nie blockiert.',
         tip: 'Sie bleiben jetzt vier Stunden echter Inaktivität angemeldet, und ein geöffnetes PDF oder eine laufende Anfrage zählt als Nutzung, sodass ein langer Packvorgang Sie nicht mitten im Scannen abmeldet.',
       },
       {
