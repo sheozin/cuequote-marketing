@@ -20,7 +20,7 @@ export function PricingToggle({ avLabel, plannerLabel }: { avLabel: string; plan
       <button
         onClick={() => handleSwitch('av')}
         style={{
-          padding: '10px clamp(8px, 2.5vw, 20px)', borderRadius: 10, fontSize: 13, fontWeight: 600,
+          flex: 1, textAlign: 'center', padding: '10px 8px', borderRadius: 10, fontSize: 13, fontWeight: 600,
           border: 'none', cursor: 'pointer', transition: 'all 0.2s',
           background: mode === 'av' ? '#08172E' : 'transparent',
           color: mode === 'av' ? '#fff' : '#4b5563',
@@ -31,7 +31,7 @@ export function PricingToggle({ avLabel, plannerLabel }: { avLabel: string; plan
       <button
         onClick={() => handleSwitch('planner')}
         style={{
-          padding: '10px clamp(8px, 2.5vw, 20px)', borderRadius: 10, fontSize: 13, fontWeight: 600,
+          flex: 1, textAlign: 'center', padding: '10px 8px', borderRadius: 10, fontSize: 13, fontWeight: 600,
           border: 'none', cursor: 'pointer', transition: 'all 0.2s',
           background: mode === 'planner' ? '#10b981' : 'transparent',
           color: mode === 'planner' ? '#fff' : '#4b5563',

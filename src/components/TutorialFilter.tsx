@@ -65,13 +65,15 @@ export function TutorialFilter({ categories, allLabel, filterLabel, companiesLab
             {cat}
           </button>
         ))}
-        <span style={{ width: 1, height: 20, background: '#e5e7eb', margin: '0 4px' }} />
-        <button onClick={() => handleMode('av')} className={chipClass(activeMode === 'av')}>
-          {companiesLabel}
-        </button>
-        <button onClick={() => handleMode('planner')} className={chipClass(activeMode === 'planner')}>
-          {plannerLabel}
-        </button>
+        <span className="hidden md:block" style={{ width: 1, height: 20, background: '#e5e7eb', margin: '0 4px' }} />
+        <span style={{ display: 'flex', gap: 8 }}>
+          <button onClick={() => handleMode('av')} className={chipClass(activeMode === 'av')}>
+            {companiesLabel}
+          </button>
+          <button onClick={() => handleMode('planner')} className={chipClass(activeMode === 'planner')}>
+            {plannerLabel}
+          </button>
+        </span>
       </div>
     </div>
   )
