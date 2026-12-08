@@ -574,7 +574,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Eine Proforma erstellen, wenn es kein Angebot gibt',
-        content: "Eine Proforma fordert eine Zahlung an, ohne eine Steuerrechnung zu sein, genau das Richtige für eine Anzahlung auf telefonisch vereinbarte Arbeit. Klicken Sie auf der Rechnungsseite auf Neue Proforma und füllen Sie sie aus wie eine Rechnung. Sie erhält eine eigene PI-Nummer, damit Ihre INV-Serie lückenlos bleibt, auf sie lassen sich keine Zahlungen erfassen, und sie wird nie an KSeF übermittelt. Bestätigt der Kunde, erstellt In Rechnung umwandeln eine echte Rechnung mit der nächsten Nummer Ihrer Serie und dem heutigen Datum und hält die Proforma damit verknüpft. Hat ihr Angebot bereits Rechnungen, listet CueQuote diese vor dem Ausstellen auf, damit der Kunde nicht doppelt belastet wird.",
+        content: "Eine Proforma fordert eine Zahlung an, ohne eine Steuerrechnung zu sein, genau das Richtige für eine Anzahlung auf telefonisch vereinbarte Arbeit. Klicken Sie auf der Rechnungsseite auf Neue Proforma und füllen Sie sie aus wie eine Rechnung. Sie erhält eine eigene PI-Nummer, damit Ihre INV-Serie lückenlos bleibt, auf sie lassen sich keine Zahlungen erfassen, und sie wird nie an KSeF übermittelt. Bestätigt der Kunde, erstellt die Schaltfläche „Kunde hat bestätigt: Rechnung erstellen“ eine echte Rechnung mit der nächsten Nummer Ihrer Serie und dem heutigen Datum und hält die Proforma damit verknüpft. Hat ihr Angebot bereits Rechnungen, listet CueQuote diese vor dem Ausstellen auf, damit der Kunde nicht doppelt belastet wird.",
         tip: 'Wandeln Sie bei der Bestätigung um, nicht beim Versand. Der Steuerzeitpunkt ist die Zusage des Kunden, und ein zu frühes Umwandeln vergibt eine Nummer für Arbeit, die vielleicht nicht stattfindet.',
       },
       {
@@ -650,7 +650,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Vorlage von Grund auf erstellen',
-        content: 'Klicken Sie auf „Neue Vorlage“ und konfigurieren Sie Eventtyp, Name, Beschreibung und Teilnehmerbereich. Optional können Sie Positionen mit Mengen und Preisen hinzufügen, um eine vollständige Vorlage zu erstellen.',
+        content: 'Klicken Sie auf „Vorlage erstellen“ und konfigurieren Sie Eventtyp, Name, Beschreibung und Teilnehmerbereich. Optional können Sie Positionen mit Mengen und Preisen hinzufügen, um eine vollständige Vorlage zu erstellen.',
         tip: 'Beginnen Sie mit Ihrem häufigsten Eventtyp: Konferenzen, Gala-Dinners oder Produktpräsentationen. Jede Vorlage spart Ihnen 5–10 Minuten pro Angebot.',
       },
       {
