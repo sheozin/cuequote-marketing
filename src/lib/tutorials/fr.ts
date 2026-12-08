@@ -19,7 +19,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Démarrer depuis le calculateur de coûts (facultatif)',
-        content: 'Si vous ne savez pas ce que devrait coûter votre événement, ouvrez d’abord le calculateur de coûts AV sur cuequote.com. Choisissez le pays de l’événement, indiquez le nombre de participants et de jours, puis vidéo, éclairage et scène. Quand l’estimation vous convient, cliquez sur « Continuer avec cette estimation » : votre configuration vous suit à travers l’inscription et votre premier devis s’ouvre déjà rempli.',
+        content: 'Si vous ne savez pas ce que devrait coûter votre événement, ouvrez d’abord le calculateur de coûts AV sur cuequote.com. Choisissez le pays de l’événement, indiquez le nombre de participants et de jours, puis choisissez la vidéo, l’éclairage et la scène. Quand l’estimation vous convient, cliquez sur « Continuer avec cette estimation » : votre configuration vous suit pendant l’inscription et votre premier devis s’ouvre déjà rempli.',
         tip: 'Le matériel et les équipes sont chiffrés séparément selon le marché, donc l’estimation reflète le lieu réel de l’événement plutôt qu’une moyenne mondiale.',
       },
       {
@@ -39,7 +39,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Ajoutez du matériel à votre catalogue',
         content: 'Allez dans Catalogue depuis la barre latérale. Cliquez sur « Ajouter un article » et renseignez les détails de votre matériel : nom, catégorie (Audio, Vidéo, Éclairage, etc.), unité par défaut (jour, pièce, lot) et prix par défaut. Lorsque l\'IA génère des devis, elle utilise VOS prix de catalogue plutôt que des estimations génériques. Plus vous ajoutez d\'articles, plus vos devis deviennent précis.',
-        tip: 'Commencez par les 10 à 20 articles que vous devisez le plus fréquemment. Vous pourrez toujours en ajouter d\'autres plus tard.',
+        tip: 'Commencez par les 10 à 20 articles que vous chiffrez le plus souvent. Vous pourrez toujours en ajouter d\'autres plus tard.',
       },
       {
         title: 'Créez votre premier devis ou budget',
@@ -47,12 +47,12 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Examinez et personnalisez',
-        content: 'Après la génération, examinez les lignes suggérées par l\'IA, organisées par catégorie (Audio, Vidéo, Éclairage, Main-d\'œuvre, Transport). Vous pouvez modifier les quantités, les prix, ajouter ou supprimer des articles, et marquer certains articles comme optionnels. Passez à l\'onglet « Conditions et détails » pour personnaliser les inclusions, les exclusions, les conditions de paiement et les CGV pour ce devis spécifique.',
+        content: 'Après la génération, examinez les lignes suggérées par l\'IA, organisées par catégorie (Audio, Vidéo, Éclairage, Personnel technique, Transport). Vous pouvez modifier les quantités, les prix, ajouter ou supprimer des articles, et marquer certains articles comme optionnels. Passez à l\'onglet « Conditions et détails » pour personnaliser les inclusions, les exclusions, les conditions de paiement et les CGV pour ce devis spécifique.',
       },
       {
         title: 'Téléchargez votre PDF',
         content: 'Cliquez sur l\'icône de téléchargement dans l\'en-tête du devis pour générer un PDF professionnel. La couleur de votre marque, votre logo, les informations sur votre entreprise et toutes les lignes sont mises en forme dans un document multi-pages soigné, avec section de couverture, tableaux de matériel, totaux, échéancier de paiement, bloc de signature d\'acceptation et conditions générales.',
-        tip: 'Essayez différents modèles PDF (Modern, Bold, Classic, Minimal) dans les Paramètres pour trouver celui qui correspond à votre marque.',
+        tip: 'Essayez différents modèles PDF (Moderne, Audacieux, Classique, Minimal) dans les Paramètres pour trouver celui qui correspond à votre marque.',
       },
     ],
   },
@@ -75,16 +75,16 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Démarrez un nouveau devis',
-        content: 'Cliquez sur « Nouveau devis » depuis la barre latérale ou le tableau de bord. Vous accéderez à l\'assistant en 3 étapes : Décrire → Générer → Examiner. La première étape est celle où vous indiquez à l\'IA les informations sur votre événement.',
+        content: 'Cliquez sur « Nouveau devis » depuis la barre latérale ou le tableau de bord. Vous accéderez à l\'assistant en 3 étapes : Décrire → Générer → Vérifier. La première étape est celle où vous indiquez à l\'IA les informations sur votre événement.',
       },
       {
         title: 'Rédigez une description d\'événement détaillée',
-        content: 'Plus vous fournissez de détails, meilleur est le résultat de l\'IA. Incluez : le type d\'événement (conférence, gala, festival), les besoins précis en matériel (par exemple, « 6 micros-cravates Sennheiser EW-D »), les dimensions ou l\'agencement de la salle, et toute exigence particulière (streaming, interprétation simultanée, installation en extérieur). L\'IA suit les règles de cadrage de l\'industrie AV : elle ajoute automatiquement des consoles de mixage lorsque des micros sont spécifiés, des mélangeurs vidéo pour les configurations multi-sources et des structures (truss) pour l\'éclairage en hauteur.',
+        content: 'Plus vous fournissez de détails, meilleur est le résultat de l\'IA. Incluez : le type d\'événement (conférence, gala, festival), les besoins précis en matériel (par exemple, « 6 micros-cravates Sennheiser EW-D »), les dimensions ou l\'agencement de la salle, et toute exigence particulière (streaming, interprétation simultanée, installation en extérieur). L\'IA suit les règles de dimensionnement du secteur AV : elle ajoute automatiquement des consoles de mixage lorsque des micros sont spécifiés, des mélangeurs vidéo pour les configurations multi-sources et des structures (truss) pour l\'éclairage en hauteur.',
         tip: 'Vous pouvez coller directement le brief d\'un client dans le champ de description. L\'IA en extrait ce dont elle a besoin.',
       },
       {
         title: 'Renseignez les détails de l\'événement',
-        content: 'Sous la description, indiquez la date de l\'événement, le nom/la ville du lieu, le nombre de participants attendus et la durée en jours. Ces détails aident l\'IA à prendre des décisions plus pertinentes : les événements sur plusieurs jours voient leur main-d\'œuvre multipliée par le nombre de jours, les événements de grande ampleur (500+ participants) bénéficient de considérations de sécurité supplémentaires, et le lieu aide à déterminer les besoins en transport.',
+        content: 'Sous la description, indiquez la date de l\'événement, le nom/la ville du lieu, le nombre de participants attendus et la durée en jours. Ces détails aident l\'IA à prendre des décisions plus pertinentes : les événements sur plusieurs jours voient leur main-d\'œuvre multipliée par le nombre de jours, les événements de grande ampleur (500+ participants) font l\'objet de précautions de sécurité supplémentaires, et le lieu aide à déterminer les besoins en transport.',
       },
       {
         title: 'Joindre des fichiers d\'exigences',
@@ -93,26 +93,26 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Sélectionnez un client',
-        content: 'Choisissez un client existant ou passez cette étape. Si vous sélectionnez un client, son type (Direct, Agence, Lieu, Corporate) influence les conditions de paiement générées par l\'IA. Les clients de type Agence obtiennent automatiquement des conditions NET-30, tandis que les clients Corporate obtiennent l\'acompte standard de 50 %.',
+        content: 'Choisissez un client existant ou passez cette étape. Si vous sélectionnez un client, son type (Direct, Agency, Venue, Corporate) influence les conditions de paiement générées par l\'IA. Les clients de type Agency obtiennent automatiquement des conditions NET-30, tandis que les clients Corporate obtiennent l\'acompte standard de 50 %.',
         tip: 'Créer les clients au préalable permet que leurs informations se pré-remplissent sur le PDF : nom, personne de contact, e-mail, téléphone.',
       },
       {
         title: 'Choisissez la devise',
-        content: 'Sélectionnez la devise de ce devis dans le menu déroulant (EUR, USD, GBP, PLN, AED, EGP, CHF). Elle peut différer de la devise par défaut de votre entreprise, utile lorsque vous devisez des clients internationaux.',
+        content: 'Sélectionnez la devise de ce devis dans le menu déroulant (EUR, USD, GBP, PLN, AED, EGP, CHF). Elle peut différer de la devise par défaut de votre entreprise, ce qui est utile lorsque vous chiffrez pour des clients internationaux.',
       },
       {
         title: 'Confirmez avant que l\'IA se lance',
-        content: 'Avant que CueQuote ne génère votre devis, une boîte de dialogue de confirmation s\'affiche : « Cela utilisera 1 de vos X devis IA ce mois-ci. Il vous en reste Y sur votre plan <plan>. » Chaque plan dispose d\'un quota mensuel d\'IA. Free : 3, Starter : 10, Pro : 40, Business : 120. Chaque génération (y compris les relances) est décomptée de ce quota, vérifiez donc bien votre description avant de confirmer. Sur les plans illimités, cette boîte de dialogue est ignorée. Avec le forfait Free, une fois les 3 générations IA utilisées, « Créer depuis le catalogue » ouvre toujours un devis vide que vous remplissez depuis votre catalogue, tant que vous n\'avez pas encore créé les 3 devis inclus. Si un devis généré ne s\'enregistre pas, CueQuote le conserve dans votre navigateur pendant 24 heures : rouvrez « Nouveau devis » pour l\'enregistrer sans utiliser une autre génération.',
-        tip: 'Passer 30 secondes de plus à affiner votre description vous fait généralement économiser un créneau entier : l\'IA récompense la précision, et une génération gaspillée vous coûte un devis complet sur votre plafond mensuel.',
+        content: 'Avant que CueQuote ne génère votre devis, une boîte de dialogue de confirmation s\'affiche : « Cela utilisera 1 de vos X générations IA ce mois-ci. Il vous reste Y sur votre forfait <forfait>. » Chaque forfait dispose d\'un quota mensuel d\'IA. Free : 3, Starter : 10, Pro : 40, Business : 120. Chaque génération (y compris les relances) est décomptée de ce quota, vérifiez donc bien votre description avant de confirmer. Avec les forfaits illimités, cette boîte de dialogue n\'apparaît pas. Avec le forfait Free, une fois les 3 générations IA utilisées, « Créer depuis le catalogue » ouvre toujours un devis vide que vous remplissez depuis votre catalogue, tant que vous n\'avez pas encore créé les 3 devis inclus. Si un devis généré ne s\'enregistre pas, CueQuote le conserve dans votre navigateur pendant 24 heures : rouvrez « Nouveau devis » pour l\'enregistrer sans utiliser une autre génération.',
+        tip: 'Passer 30 secondes de plus à affiner votre description vous fait généralement économiser une génération entière : plus vous êtes précis, meilleur est le résultat, et une génération gaspillée vous coûte un devis complet sur votre plafond mensuel.',
       },
       {
         title: 'Regardez l\'IA générer',
-        content: 'Cliquez sur « Générer le devis » et observez l\'IA diffuser les lignes de matériel en temps réel. Les articles apparaissent organisés par catégorie avec leurs quantités, unités et prix. L\'IA utilise les articles et les prix de votre catalogue lorsqu\'ils sont disponibles et propose des prix aux tarifs du marché pour les articles absents de votre catalogue (signalés comme prix estimé). Un total courant se met à jour au fur et à mesure que les articles s\'affichent.',
+        content: 'Cliquez sur « Générer la proposition » et regardez l\'IA afficher les lignes de matériel en temps réel. Les articles apparaissent organisés par catégorie avec leurs quantités, unités et prix. L\'IA utilise les articles et les prix de votre catalogue lorsqu\'ils sont disponibles et propose des prix aux tarifs du marché pour les articles absents de votre catalogue (signalés comme prix estimé). Un total courant se met à jour au fur et à mesure que les articles s\'affichent.',
         tip: 'L\'IA utilise Claude Haiku pour les événements simples (moins de 50 participants, une seule journée) et Claude Sonnet pour les événements complexes, optimisant le coût sans sacrifier la qualité.',
       },
       {
         title: 'Examinez le devis généré',
-        content: 'Une fois la génération terminée, vous verrez toutes les lignes regroupées par catégorie avec un sous-total complet. L\'IA génère également des inclusions pertinentes (par exemple, « Installation et démontage professionnels »), des exclusions (par exemple, « Location de groupe électrogène pour un lieu en extérieur ») et des conditions de paiement suggérées selon le contexte de l\'événement. Cliquez sur « Examiner et enregistrer » pour enregistrer le devis et ouvrir l\'éditeur complet.',
+        content: 'Une fois la génération terminée, vous verrez toutes les lignes regroupées par catégorie avec un sous-total complet. L\'IA génère également des inclusions pertinentes (par exemple, « Installation et démontage professionnels »), des exclusions (par exemple, « Location de groupe électrogène pour un lieu en extérieur ») et des conditions de paiement suggérées selon le contexte de l\'événement. Cliquez sur « Vérifier & Enregistrer » pour enregistrer le devis et ouvrir l\'éditeur complet.',
       },
       {
         title: 'Affinez dans l\'éditeur',
@@ -146,15 +146,15 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Choisissez un modèle PDF',
-        content: 'Quatre cartes de modèle sont affichées avec des mini-aperçus. Modern : en-tête clair avec cartes et tableaux à rayures, épuré et professionnel. Bold : section d\'en-tête sombre mettant fortement en valeur la couleur de marque. Classic : style papier à en-tête traditionnel sans bloc d\'en-tête, formel et discret. Minimal : ultra-épuré avec des lignes fines et un maximum d\'espace blanc.',
+        content: 'Quatre cartes de modèle sont affichées avec des mini-aperçus. Moderne : en-tête clair avec cartes et tableaux à rayures, épuré et professionnel. Audacieux : section d\'en-tête sombre mettant fortement en valeur la couleur de marque. Classique : style papier à en-tête traditionnel sans bloc d\'en-tête, formel et discret. Minimal : ultra-épuré avec des lignes fines et un maximum d\'espace blanc.',
       },
       {
         title: 'Comprenez chaque modèle',
-        content: 'Modern convient à la plupart des entreprises AV : il équilibre professionnalisme et attrait visuel. Bold est idéal lorsque votre couleur de marque est distinctive et que vous souhaitez faire impression. Classic convient aux clients corporate qui préfèrent une mise en forme de document traditionnelle. Minimal s\'adapte bien aux entreprises AV haut de gamme et boutique.',
+        content: 'Moderne convient à la plupart des entreprises AV : il équilibre professionnalisme et attrait visuel. Audacieux est idéal lorsque votre couleur de marque est distinctive et que vous souhaitez faire impression. Classique convient aux clients corporate qui préfèrent une mise en forme de document traditionnelle. Minimal s\'adapte bien aux petites entreprises AV haut de gamme.',
       },
       {
         title: 'Enregistrez et prévisualisez',
-        content: 'Cliquez sur « Enregistrer les modifications » en bas. Ensuite, ouvrez n\'importe quel devis, cliquez sur l\'icône de téléchargement pour générer un PDF. Ouvrez-le pour voir votre modèle avec la couleur de votre marque appliquée partout. Chaque nouveau devis utilisera automatiquement ce modèle.',
+        content: 'Cliquez sur « Enregistrer les modifications » en bas. Ensuite, ouvrez n\'importe quel devis et cliquez sur l\'icône de téléchargement pour générer un PDF. Ouvrez-le pour voir votre modèle avec la couleur de votre marque appliquée partout. Chaque nouveau devis utilisera automatiquement ce modèle.',
       },
       {
         title: 'Changez de modèle à tout moment',
@@ -182,7 +182,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Accédez au Catalogue',
-        content: 'Cliquez sur « Catalogue » dans la barre latérale. Vous verrez votre liste d\'équipements classée par catégorie. Une nouvelle société AV démarre avec un catalogue de départ au prix de référence CueQuote pour son marché, chacun marqué « Prix de référence », pour générer et envoyer une première proposition tout de suite. Remplacez un prix par votre tarif et la mention disparaît ; dès lors, l\'IA utilise votre prix.',
+        content: 'Cliquez sur « Catalogue » dans la barre latérale. Vous verrez votre liste d\'équipements classée par catégorie. Une nouvelle société AV démarre avec un catalogue de départ aux prix de référence CueQuote pour son marché, où chaque prix porte la mention « Prix de référence », ce qui permet de générer et d\'envoyer un premier devis tout de suite. Remplacez un prix par votre tarif et la mention disparaît ; dès lors, l\'IA utilise votre prix.',
       },
       {
         title: 'Laissez-nous charger votre liste de prix',
@@ -196,7 +196,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Comprenez les catégories',
-        content: 'CueQuote propose 10 catégories de matériel : Audio, Vidéo, Éclairage, Interprétation simultanée, Streaming, Affichage numérique, Scénographie, Main-d\'œuvre, Transport et Autre. Les catégories déterminent la façon dont les articles sont regroupés dans les devis et les PDF. L\'IA utilise des règles de cadrage spécifiques à chaque catégorie ; par exemple, elle ajoute automatiquement une console de mixage lorsque des micros figurent dans la catégorie Audio.',
+        content: 'CueQuote propose 10 catégories de matériel : Audio, Vidéo, Éclairage, Interprétation, Streaming, Signalétique, Scénographie, Personnel technique, Transport et Autre. Les catégories déterminent la façon dont les articles sont regroupés dans les devis et les PDF. L\'IA utilise des règles de dimensionnement spécifiques à chaque catégorie ; par exemple, elle ajoute automatiquement une console de mixage lorsque des micros figurent dans la catégorie Audio.',
       },
       {
         title: 'Définissez des prix par défaut précis',
@@ -238,7 +238,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Allez dans Clients',
-        content: 'Cliquez sur « Clients » dans la barre latérale. Cette page affiche tous vos clients dans une liste consultable. Chaque carte client indique son nom, sa personne de contact, son e-mail, son type et le nombre de devis que vous lui avez envoyés.',
+        content: 'Cliquez sur « Clients » dans la barre latérale. Cette page affiche tous vos clients dans une liste avec recherche. Chaque carte client indique son nom, sa personne de contact, son e-mail, son type et le nombre de devis que vous lui avez envoyés.',
       },
       {
         title: 'Ajoutez un nouveau client',
@@ -246,8 +246,8 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Choisissez le bon type de client',
-        content: 'Sélectionnez l\'un des quatre types : Direct (clients finaux réservant directement vos services), Agence (agences événementielles qui gèrent la relation client), Lieu (hôtels ou lieux ayant des besoins AV internes) ou Corporate (entreprises avec des programmes événementiels récurrents). Le type de client n\'est pas qu\'une étiquette : il influence la façon dont l\'IA génère les conditions de paiement.',
-        tip: 'Les clients de type Agence obtiennent automatiquement des conditions de paiement NET-30 (0 % d\'acompte, solde à 30 jours) car les agences paient généralement sur facture. Les clients Corporate obtiennent l\'acompte standard de 50 %.',
+        content: 'Sélectionnez l\'un des quatre types : Direct (clients finaux réservant directement vos services), Agency (agences événementielles qui gèrent la relation client), Venue (hôtels ou lieux ayant des besoins AV internes) ou Corporate (entreprises avec des programmes événementiels récurrents). Le type de client n\'est pas qu\'une étiquette : il influence la façon dont l\'IA génère les conditions de paiement.',
+        tip: 'Les clients de type Agency obtiennent automatiquement des conditions de paiement NET-30 (0 % d\'acompte, solde à 30 jours) car les agences paient généralement sur facture. Les clients Corporate obtiennent l\'acompte standard de 50 %.',
       },
       {
         title: 'Associez les clients aux devis',
@@ -294,7 +294,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Définissez les conditions de paiement',
-        content: "Deux facons de definir l acompte : en pourcentage (0-100) ou en montant convenu, via le petit selecteur a cote du champ. Un montant fixe convient lorsque le chiffre a ete negocie plutot que calcule, et il ne bouge pas quand les lignes changent. Dans les deux cas, l acompte et le solde sont affiches en euros a cote de vos totaux, et la clause de paiement de vos CGV se reecrit pour correspondre, afin qu un devis n annonce jamais deux chiffres differents. Si vous avez redige cette clause vous-meme, elle reste intacte et une note propose de la mettre a jour. Pour répartir le prix en plus de deux paiements, cliquez sur « Ajouter un paiement ». Chaque paiement après l'acompte a son propre pourcentage et sa propre échéance : un nombre de jours avant l'événement, le jour de l'événement, ou un nombre de jours après. Les pourcentages doivent totaliser 100 % avant tout enregistrement ; le PDF, la page de partage et la clause Conditions de paiement listent alors chaque paiement avec son montant. Un échéancier fonctionne avec un acompte en pourcentage ; un acompte à montant fixe conserve la répartition en deux paiements.",
+        content: "Deux façons de définir l'acompte : en pourcentage (0-100) ou en montant convenu, via le petit sélecteur à côté du champ. Un montant fixe convient lorsque le chiffre a été négocié plutôt que calculé, et il ne bouge pas quand les lignes changent. Dans les deux cas, l'acompte et le solde sont affichés en montant à côté de vos totaux, et la clause de paiement de vos CGV se réécrit pour correspondre, afin qu'un devis n'annonce jamais deux chiffres différents. Si vous avez rédigé cette clause vous-meme, elle reste intacte et une note propose de la mettre à jour. Pour répartir le prix en plus de deux paiements, cliquez sur « Ajouter un paiement ». Chaque paiement après l'acompte a son propre pourcentage et sa propre échéance : un nombre de jours avant l'événement, le jour de l'événement, ou un nombre de jours après. Les pourcentages doivent totaliser 100 % avant tout enregistrement ; le PDF, la page de partage et la clause Conditions de paiement listent alors chaque paiement avec son montant. Un échéancier fonctionne avec un acompte en pourcentage ; un acompte à montant fixe conserve la répartition en deux paiements.",
       },
       {
         title: 'Tarification des jours de montage et démontage',
@@ -311,7 +311,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Réinitialisez aux valeurs par défaut de l\'entreprise',
-        content: 'Chaque section comporte un lien « Réinitialiser aux valeurs par défaut » dans son en-tête. Cliquer dessus restaure cette section aux valeurs par défaut de votre entreprise (définies dans Paramètres → Valeurs par défaut des devis). Utile lorsque vous avez personnalisé les conditions pour un client mais souhaitez repartir de zéro pour un autre.',
+        content: 'Chaque section comporte un lien « Réinitialiser les paramètres » dans son en-tête. Cliquer dessus restaure cette section aux valeurs par défaut de votre entreprise (définies dans Paramètres → Paramètres par défaut des devis). Utile lorsque vous avez personnalisé les conditions pour un client mais souhaitez repartir de zéro pour un autre.',
       },
       {
         title: 'Surveillez les avertissements intelligents',
@@ -338,7 +338,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Ouvrez la boîte de dialogue Envoyer',
         content: 'Depuis l\'éditeur de devis, cliquez sur le bouton vert « Envoyer » dans le coin supérieur droit. Une fenêtre s\'ouvre dans laquelle vous pouvez composer l\'e-mail qui accompagnera votre devis. Si un client est associé, son e-mail est pré-rempli.',
-        tip: 'Avec l\'offre Free, une nouvelle société AV peut envoyer un devis client, par e-mail ou par lien, avec le filigrane CueQuote. Le renvoyer est gratuit.',
+        tip: 'Avec le forfait Free, une nouvelle société AV peut envoyer un devis client, par e-mail ou par lien, avec le filigrane CueQuote. Le renvoyer est gratuit.',
       },
       {
         title: 'Message d\'accueil personnalisé : pré-rempli',
@@ -363,7 +363,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Signature électronique à l\'acceptation',
-        content: 'Lors de l\'acceptation, le client dessine sa signature sur un canevas, saisit son nom complet et confirme son accord avec les conditions. La signature dessinée, l\'horodatage et les informations de l\'appareil sont enregistrés comme preuve légale et apparaissent sur le PDF téléchargé.',
+        content: 'Lors de l\'acceptation, le client dessine sa signature dans un cadre, saisit son nom complet et confirme son accord avec les conditions. La signature dessinée, l\'horodatage et les informations de l\'appareil sont enregistrés comme preuve légale et apparaissent sur le PDF téléchargé.',
       },
       {
         title: 'Suivez l\'engagement client',
@@ -375,15 +375,15 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Plan d\'évaluation des risques',
-        content: 'Générez une évaluation des risques alimentée par l\'IA pour votre événement depuis l\'onglet Plan de risques. L\'IA analyse votre équipement, le lieu et le nombre de participants pour identifier les risques et les plans d\'atténuation dans 8 catégories : panne d\'équipement, coupure de courant, réseau, interprétation, météo, équipe, planning et sécurité. Les plans Starter donnent accès à 3 catégories de base ; Pro débloque les 8 avec édition et inclusion dans le PDF.',
+        content: 'Générez avec l\'IA une évaluation des risques pour votre événement depuis l\'onglet Plan de risques. L\'IA analyse votre équipement, le lieu et le nombre de participants pour identifier les risques et les plans d\'atténuation dans 8 catégories : panne d\'équipement, coupure de courant, réseau, interprétation, météo, équipe, planning et sécurité. Les forfaits Starter donnent accès à 3 catégories de base ; Pro débloque les 8 avec édition et inclusion dans le PDF.',
       },
       {
-        title: 'Régénérer les devis',
-        content: 'Besoin de mettre à jour un devis ? Utilisez Régénérer depuis le menu Plus au lieu d\'en créer un nouveau. Choisissez Complète (remplacer tous les articles), Intelligente (conserver vos modifications) ou Depuis un fichier (téléverser un cahier des charges mis à jour). Votre client, dates, lieu et conditions sont préservés. La régénération ne compte pas dans votre quota mensuel de devis.',
+        title: 'Regénérer les devis',
+        content: 'Besoin de mettre à jour un devis ? Utilisez « Regénérer le devis » depuis le menu « Plus d\'actions » au lieu d\'en créer un nouveau. Choisissez Complète (remplacer tous les articles), Intelligente (conserver vos modifications) ou Depuis un fichier (téléverser un cahier des charges mis à jour). Le client, les dates, le lieu et les conditions sont conservés. La régénération utilise une génération IA de votre quota mensuel.',
       },
       {
         title: 'Les rappels d\'expiration partent tout seuls',
-        content: 'Chaque nouveau devis porte une date de validité, fixée à 30 jours par défaut, dans l\'onglet Conditions & Détails. Modifiez-la selon le dossier, ou effacez-la pour un devis sans limite. Trois jours avant cette date, CueQuote envoie à votre client un rappel avec le lien de partage, au nom de votre société et avec les réponses qui vous reviennent, et pose un avis sur votre tableau de bord au même moment. Si la date passe sans réponse, le devis bascule en Expiré et le client en est informé.',
+        content: 'Chaque nouveau devis porte une date de validité, fixée à 30 jours par défaut, dans l\'onglet Conditions et détails. Modifiez-la selon le dossier, ou effacez-la pour un devis sans limite. Trois jours avant cette date, CueQuote envoie à votre client un rappel avec le lien de partage, au nom de votre société ; les réponses vous reviennent. Au même moment, un avis s\'affiche sur votre tableau de bord. Si la date passe sans réponse, le devis bascule en Expiré et le client en est informé.',
         tip: 'Repoussez la date de validité et le rappel se réinitialise : un devis renégocié reçoit son propre avis au lieu de rester silencieux.',
       },
     ],
@@ -391,39 +391,39 @@ export const TUTORIALS_FR: Tutorial[] = [
   {
     slug: 'billing-subscription',
     title: 'Facturation et abonnement',
-    description: 'Comprenez les plans de CueQuote, passez à la version supérieure et gérez votre facturation.',
+    description: 'Comprenez les forfaits de CueQuote, passez au forfait supérieur et gérez votre facturation.',
     duration: '3 min',
     difficulty: 'intermediate',
     category: 'Compte',
     mode: 'both',
     videoUrl: '/videos/billing-and-subscriptions.mp4',
     whatYouLearn: [
-      'Comparer les 4 plans d\'abonnement',
-      'Comment passer à un plan payant',
+      'Comparer les 4 forfaits d\'abonnement',
+      'Comment passer à un forfait payant',
       'Gérer les moyens de paiement et les factures',
     ],
     steps: [
       {
         title: 'Allez dans Facturation',
-        content: 'Cliquez sur « Facturation » dans la barre latérale. La page de facturation affiche votre plan actuel, les devis utilisés ce mois-ci et tous les plans disponibles. Avec le plan Free, une nouvelle société AV peut créer 3 brouillons et envoyer ou télécharger un devis client.',
+        content: 'Cliquez sur « Facturation » dans la barre latérale. La page de facturation affiche votre forfait actuel, les devis utilisés ce mois-ci et tous les forfaits disponibles. Avec le forfait Free, une nouvelle société AV peut créer 3 brouillons et envoyer ou télécharger un devis client.',
       },
       {
-        title: 'Comparez les plans',
-        content: 'Quatre plans sont disponibles : Free (3 brouillons et un devis client pour les nouvelles sociétés AV), Starter à €29 par mois (10 générations IA/mois, devis illimités, image de marque complète, gestion des clients), Pro à €79 par mois (40 générations IA/mois, devis illimités, modèles personnalisés, analytics) et Business à €179 par mois (120 générations IA/mois, devis illimités, accès API, support dédié). Basculez entre facturation mensuelle et annuelle : l\'annuel vous fait économiser 20 %.',
-        tip: 'À partir de Starter, vous envoyez propositions et factures à vos clients sans limite et sans le filigrane CueQuote. Les nouvelles sociétés AV ont un devis client gratuit, avec le filigrane, et peuvent demander le remboursement de leur premier paiement dans les 30 jours.',
+        title: 'Comparez les forfaits',
+        content: 'Quatre forfaits sont disponibles : Free (3 brouillons et un devis client pour les nouvelles sociétés AV), Starter à 29 € par mois (10 générations IA/mois, devis illimités, image de marque complète, gestion des clients), Pro à 79 € par mois (40 générations IA/mois, devis illimités, modèles personnalisés, analyses) et Business à 179 € par mois (120 générations IA/mois, devis illimités, accès API, support dédié). Basculez entre facturation mensuelle et annuelle : l\'annuel vous fait économiser 20 %.',
+        tip: 'À partir de Starter, vous envoyez devis et factures à vos clients sans limite et sans le filigrane CueQuote. Les nouvelles sociétés AV ont un devis client gratuit, avec le filigrane, et peuvent demander le remboursement de leur premier paiement dans les 30 jours.',
       },
       {
-        title: 'Passez à un plan payant',
-        content: 'Cliquez sur « Commencer gratuitement » sur n\'importe quel plan payant. Vous serez redirigé vers Stripe Checkout où vous saisirez vos informations de paiement. Votre abonnement commence immédiatement après le paiement.',
-        tip: 'Vous recevrez un e-mail de confirmation détaillant votre plan et ses fonctionnalités après la mise à niveau.',
+        title: 'Passez à un forfait payant',
+        content: 'Cliquez sur « Passer au supérieur » sur n\'importe quel forfait payant. Vous serez redirigé vers Stripe Checkout où vous saisirez vos informations de paiement. Votre abonnement commence immédiatement après le paiement.',
+        tip: 'Vous recevrez un e-mail de confirmation détaillant votre forfait et ses fonctionnalités après le changement de forfait.',
       },
       {
         title: 'Utiliser un code cadeau ou de lancement',
-        content: 'Vous avez un code cadeau ou un code de lancement CueQuote ? Saisissez-le sur la page Facturation sous Code cadeau ou de lancement et cliquez sur Utiliser, ou indiquez-le à l\'inscription sous Vous avez un code cadeau ou de lancement ?. L\'offre démarre immédiatement et la carte indique sa date de fin ; ensuite, le compte repasse à l\'offre Free, sauf si vous vous abonnez. Un code de lancement ne fonctionne que pour les entreprises de son pays : renseignez d\'abord le pays de votre entreprise dans Paramètres, Entreprise.',
+        content: 'Vous avez un code cadeau ou un code de lancement CueQuote ? Saisissez-le sur la page Facturation sous « Code cadeau ou de lancement » et cliquez sur « Utiliser », ou indiquez-le à l\'inscription sous « Vous avez un code cadeau ou de lancement ? ». Le forfait démarre immédiatement et la carte indique sa date de fin ; ensuite, le compte repasse au forfait Free, sauf si vous vous abonnez. Un code de lancement ne fonctionne que pour les entreprises de son pays : renseignez d\'abord le pays de votre entreprise dans Paramètres, Entreprise.',
       },
       {
         title: 'Gérez votre abonnement',
-        content: 'Une fois abonné, cliquez sur « Gérer la facturation » pour accéder au Portail Client Stripe. Vous pouvez y mettre à jour votre moyen de paiement, consulter et télécharger les factures passées, changer de plan ou annuler votre abonnement. Toutes les modifications prennent effet à la fin de votre cycle de facturation en cours.',
+        content: 'Une fois abonné, cliquez sur « Gérer la facturation » pour accéder au portail client Stripe. Vous pouvez y mettre à jour votre moyen de paiement, consulter et télécharger les factures passées, changer de forfait ou annuler votre abonnement. Toutes les modifications prennent effet à la fin de votre cycle de facturation en cours.',
       },
       {
         title: 'Téléchargez les factures',
@@ -431,7 +431,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Suivez votre utilisation',
-        content: 'La page de facturation indique combien de devis vous avez utilisés ce mois-ci. Le compteur de devis se réinitialise à votre date de facturation. Si vous atteignez votre limite, vous pouvez passer à un plan supérieur.',
+        content: 'La page de facturation indique combien de devis vous avez utilisés ce mois-ci. Le compteur de devis se réinitialise à votre date de facturation. Si vous atteignez votre limite, vous pouvez passer à un forfait supérieur.',
       },
     ],
   },
@@ -468,7 +468,7 @@ export const TUTORIALS_FR: Tutorial[] = [
   {
     slug: 'invoice-payments-corrections',
     title: 'Paiements et corrections de factures',
-    description: 'Enregistrez les paiements partiels, suivez l\'historique des paiements, émettez des factures correctives et gérez le statut des factures.',
+    description: 'Enregistrez les paiements partiels, suivez l\'historique des paiements, émettez des factures rectificatives et gérez le statut des factures.',
     duration: '4 min',
     difficulty: 'intermediate',
     category: 'Factures',
@@ -477,13 +477,13 @@ export const TUTORIALS_FR: Tutorial[] = [
     whatYouLearn: [
       'Enregistrer les paiements complets et partiels sur les factures',
       'Consulter l\'historique des paiements et annuler le statut payé',
-      'Émettre des factures correctives avec suivi avant/après',
+      'Émettre des factures rectificatives avec suivi avant/après',
       'Modifier manuellement le statut d\'une facture',
     ],
     steps: [
       {
         title: 'Enregistrer un paiement',
-        content: 'Ouvrez n\'importe quelle facture et regardez la barre latérale Résumé à droite. Sous « Montant dû », cliquez sur le bouton vert « Enregistrer un paiement ». Saisissez le montant reçu, sélectionnez la date, choisissez un mode de paiement (virement bancaire, espèces, carte, chèque ou autre) et ajoutez éventuellement un numéro de référence. Cliquez sur « Enregistrer le paiement ». La facture passe automatiquement au statut « partiel » si le montant est inférieur au total, ou « payé » si le montant couvre la totalité.',
+        content: 'Ouvrez n\'importe quelle facture et regardez la barre latérale Récapitulatif à droite. Sous « Montant dû », cliquez sur le bouton vert « Enregistrer un paiement ». Saisissez le montant reçu, sélectionnez la date, choisissez un mode de paiement (virement bancaire, espèces, carte, chèque ou autre) et ajoutez éventuellement un numéro de référence. Cliquez sur « Enregistrer le paiement ». La facture passe automatiquement au statut « Partielle » si le montant est inférieur au total, ou « Payée » si le montant couvre la totalité.',
         tip: 'Vous pouvez enregistrer plusieurs paiements partiels au fil du temps. Chacun est suivi séparément dans la section Historique des paiements sous les notes.',
       },
       {
@@ -492,20 +492,20 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Annuler une facture payée',
-        content: 'Si vous avez marqué une facture comme payée par erreur, regardez la barre latérale Résumé. Sous le badge vert « Payé », il y a un lien « Annuler - marquer comme impayé ». Cliquez dessus et confirmez. La facture reviendra à son statut correct en fonction des paiements réellement enregistrés : « partiel » si des paiements existent, « envoyé » si elle avait été précédemment envoyée, ou « brouillon » sinon.',
+        content: 'Si vous avez marqué une facture comme payée par erreur, regardez la barre latérale Récapitulatif. Sous le badge vert « Payée », il y a un lien « Annuler : marquer comme impayée ». Cliquez dessus et confirmez. La facture reviendra à son statut correct en fonction des paiements réellement enregistrés : « Partielle » si des paiements existent, « Envoyée » si elle avait déjà été envoyée, ou « Brouillon » sinon.',
       },
       {
         title: 'Modifier le statut de la facture',
-        content: 'Cliquez sur le badge de statut coloré à côté du numéro de facture (par ex. « Brouillon », « Envoyé »). Un menu déroulant apparaît avec tous les statuts disponibles : Brouillon, Envoyé, Vu, Partiel, Payé, En retard et Annulé. Sélectionnez le nouveau statut ; il est enregistré immédiatement. Lorsque vous passez à « Envoyé », l\'horodatage d\'envoi est enregistré automatiquement.',
+        content: 'Cliquez sur le badge de statut coloré à côté du numéro de facture (par ex. « Brouillon », « Envoyée »). Un menu déroulant apparaît avec tous les statuts disponibles : Brouillon, Envoyée, Consultée, Partielle, Payée, En retard et Annulée. Sélectionnez le nouveau statut ; il est enregistré immédiatement. Lorsque vous passez à « Envoyée », l\'horodatage d\'envoi est enregistré automatiquement.',
         tip: 'Utilisez cette fonction pour marquer manuellement les factures comme « En retard » ou pour rétablir un statut si nécessaire.',
       },
       {
         title: 'Émettre une facture rectificative',
-        content: 'Sur une facture envoyée ou payée, cliquez sur Corriger la facture dans l\'en-tête. Indiquez le motif (par exemple "Articles ajoutés, un prix corrigé") et cliquez sur Créer la correction. La facture rectificative reçoit son propre numéro, COR-0001 (KOR-0001 pour les entreprises en Pologne, en Allemagne, en Autriche et en Suisse), et reprend toutes les lignes de la facture d\'origine.',
+        content: 'Sur une facture envoyée ou payée, cliquez sur Corriger la facture dans l\'en-tête. Indiquez le motif (par exemple « Articles ajoutés, un prix corrigé ») et cliquez sur Créer la correction. La facture rectificative reçoit son propre numéro, COR-0001 (KOR-0001 pour les entreprises en Pologne, en Allemagne, en Autriche et en Suisse), et reprend toutes les lignes de la facture d\'origine.',
       },
       {
         title: 'Modifier la correction',
-        content: 'Modifiez les lignes exactement comme dans une proposition : cliquez sur une ligne pour changer son texte, la quantité, les jours ou le prix, ajoutez des articles de votre catalogue ou supprimez une ligne. Les lignes modifiées portent la mention MODIFIÉ avec l\'ancien total barré, les nouvelles la mention NOUVEAU, et les lignes retirées restent visibles comme SUPPRIMÉ avec un bouton Restaurer.',
+        content: 'Modifiez les lignes exactement comme dans un devis : cliquez sur une ligne pour changer son texte, la quantité, les jours ou le prix, ajoutez des articles de votre catalogue ou supprimez une ligne. Les lignes modifiées portent la mention MODIFIÉ avec l\'ancien total barré, les nouvelles la mention NOUVEAU, et les lignes retirées restent visibles comme SUPPRIMÉ avec un bouton Restaurer.',
         tip: 'Cliquer dans un nombre puis en sortir ne le modifie jamais. Seul ce que vous tapez est enregistré.',
       },
       {
@@ -538,12 +538,12 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ajoutez vos modes de paiement',
-        content: 'Allez dans Paramètres → onglet Paiements. Cliquez sur « Ajouter un mode de paiement » et saisissez vos coordonnées bancaires (titulaire du compte, banque, IBAN, SWIFT) ou votre adresse PayPal. Ces informations apparaîtront sur chaque facture que vous envoyez. Vous pouvez ajouter plusieurs modes et en définir un par défaut.',
+        content: 'Allez dans Paramètres → onglet Paiements. Cliquez sur « Ajouter un moyen de paiement » et saisissez vos coordonnées bancaires (titulaire du compte, banque, IBAN, SWIFT) ou votre adresse PayPal. Ces informations apparaîtront sur chaque facture que vous envoyez. Vous pouvez ajouter plusieurs modes et en définir un par défaut.',
         tip: 'Ajoutez au moins un compte bancaire : la plupart des clients B2B préfèrent le virement bancaire pour les paiements de matériel AV.',
       },
       {
         title: 'Créez une facture à partir d\'un devis',
-        content: "Ouvrez n'importe quel devis envoyé ou accepté et cliquez sur « Créer une facture » dans l'en-tête. Choisissez « Créer une facture d'acompte » pour l'acompte défini (pourcentage ou montant fixe), « Créer la facture de solde » pour tout le reste, ou une facture proforma. Si le devis comporte un échéancier, chaque paiement suivant a son propre bouton, par exemple « Créer la facture du paiement 2 sur 3 », et la facture porte dans son titre le paiement qu'elle réclame, pour que le client sache quelle part il règle. CueQuote copie les coordonnées du client et les prix depuis le devis. Les factures d'acompte, de solde et de paiement tiennent chacune en une seule ligne qui nomme la part et le devis, par exemple « Acompte de 50 % sur la proposition : », « Solde de 50 % sur la proposition : » ou « Paiement 2 sur 3, 30 % sur la proposition : » suivi du titre du devis, au lieu de chaque article à prix réduit. Le Récapitulatif situe cette part dans l'ensemble du contrat : « Valeur totale du contrat », puis « Moins acompte reçu » (« Moins acompte facturé, non encore reçu » tant que l'acompte n'est pas payé) ou « Moins paiements antérieurs », puis « Ce solde » ou « Paiement 2 sur 3 » avec son pourcentage. Un paiement au milieu d'un échéancier affiche aussi « Moins paiements ultérieurs, facturés séparément ». Seule « Créer une facture complète (100%) » copie toutes les lignes.",
+        content: "Ouvrez n'importe quel devis envoyé ou accepté et cliquez sur « Créer une facture » dans l'en-tête. Choisissez « Créer une facture d'acompte » pour l'acompte défini (pourcentage ou montant fixe), « Créer la facture de solde » pour tout le reste, ou une pro forma. Si le devis comporte un échéancier, chaque paiement suivant a son propre bouton, par exemple « Créer la facture du paiement 2 sur 3 », et la facture porte dans son titre le paiement qu'elle réclame, pour que le client sache quelle part il règle. CueQuote copie les coordonnées du client et les prix depuis le devis. Les factures d'acompte, de solde et de paiement tiennent chacune en une seule ligne qui nomme la part et le devis, par exemple « Acompte de 50 % sur la proposition : », « Solde de 50 % sur la proposition : » ou « Paiement 2 sur 3, 30 % sur la proposition : » suivi du titre du devis, au lieu de chaque article à prix réduit. Le Récapitulatif situe cette part dans l'ensemble du contrat : « Valeur totale du contrat », puis « Moins acompte reçu » (« Moins acompte facturé, non encore reçu » tant que l'acompte n'est pas payé) ou « Moins paiements antérieurs », puis « Ce solde » ou « Paiement 2 sur 3 » avec son pourcentage. Un paiement au milieu d'un échéancier affiche aussi « Moins paiements ultérieurs, facturés séparément ». Seule « Créer une facture complète (100%) » copie toutes les lignes.",
       },
       {
         title: "Ne facturez pas le client deux fois",
@@ -564,22 +564,22 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Envoyez et suivez la facture',
-        content: 'Cliquez sur « Envoyer » pour envoyer la facture par e-mail à votre client avec le PDF en pièce jointe. CueQuote ajoute automatiquement un message personnalisé adressé au nom de votre client. Le statut de la facture passe de Brouillon à Envoyé, et CueQuote affiche les destinataires et confirme que le PDF était joint. Pour enregistrer une facture remise autrement, ouvrez le menu à trois points à côté du brouillon dans votre liste de factures et choisissez « Marquer comme envoyée (sans e-mail) » : le statut passe à Envoyé et aucun e-mail n\'est envoyé. Une fois le paiement reçu, cliquez sur « Marquer comme payé » pour l\'enregistrer. Vous pouvez aussi enregistrer des paiements partiels.',
+        content: 'Cliquez sur « Envoyer » pour envoyer la facture par e-mail à votre client avec le PDF en pièce jointe. CueQuote ajoute automatiquement un message personnalisé adressé au nom de votre client. Le statut de la facture passe de Brouillon à Envoyée, et CueQuote affiche les destinataires et confirme que le PDF était joint. Pour enregistrer une facture remise autrement, ouvrez le menu à trois points à côté du brouillon dans votre liste de factures et choisissez « Marquer comme envoyée (sans e-mail) » : le statut passe à Envoyée et aucun e-mail n\'est envoyé. Une fois le paiement reçu, cliquez sur « Marquer comme payée » pour l\'enregistrer. Vous pouvez aussi enregistrer des paiements partiels.',
         tip: 'Ajoutez une note demandant aux clients d\'indiquer le numéro de facture comme référence de paiement ; cela facilite grandement le rapprochement.',
       },
       {
         title: 'Tarification des jours de montage et démontage',
         content: 'CueQuote distingue les jours d\'événement des jours de montage (installation) et de démontage. Le matériel est facturé à un taux configurable pour les jours de montage/démontage : 0 % (gratuit), 50 % (demi-tarif) ou 100 % (plein tarif). La main-d\'œuvre est toujours au plein tarif pour tous les jours. Définissez la valeur par défaut de votre entreprise dans Paramètres > Devis.',
-        tip: 'En Pologne, 50 % du tarif matériel pour les jours de montage est la norme. Dans le Golfe et au MENA, c\'est 100 %. Définissez votre valeur par défaut une fois pour toutes.',
+        tip: 'En Pologne, 50 % du tarif matériel pour les jours de montage est la norme. Dans le Golfe et la région MENA, c\'est 100 %. Définissez votre valeur par défaut une fois pour toutes.',
       },
       {
         title: "Émettre une pro forma quand il n'y a pas de devis",
-        content: "Une pro forma demande un paiement sans être une facture fiscale, ce qu'il vous faut pour un acompte sur un travail convenu par téléphone. Cliquez sur Nouvelle pro forma dans la page Factures et remplissez-la exactement comme une facture. Elle prend son propre numéro PI-, votre série INV- reste sans trou, elle refuse les paiements et n'est jamais transmise à KSeF. Quand le client confirme, Convertir en facture émet une vraie facture avec le numéro suivant de votre série et la date du jour, en gardant la pro forma liée. Si son devis a déjà des factures, CueQuote les liste avant d'émettre la facture, pour que le client ne soit pas facturé deux fois.",
+        content: "Une pro forma demande un paiement sans être une facture fiscale, ce qu'il vous faut pour un acompte sur un travail convenu par téléphone. Cliquez sur Nouvelle pro forma dans la page Factures et remplissez-la exactement comme une facture. Elle prend son propre numéro PI-, votre série INV- reste sans trou, elle refuse les paiements et n'est jamais transmise à KSeF. Quand le client confirme, « Client a confirmé : émettre la facture » émet une vraie facture avec le numéro suivant de votre série et la date du jour, en gardant la pro forma liée. Si son devis a déjà des factures, CueQuote les liste avant d'émettre la facture, pour que le client ne soit pas facturé deux fois.",
         tip: "Convertissez à la confirmation, pas à l'envoi. Le fait générateur est l'accord du client, et convertir trop tôt attribue un numéro de votre série à un travail qui pourrait ne pas avoir lieu.",
       },
       {
         title: "Choisir la devise de la facture",
-        content: "Chaque facture et proforma a sa propre devise, définie dans Détails. Elle part de la devise par défaut des Paramètres, mais vous pouvez en choisir une autre pour un document sans changer votre défaut, par exemple USD pour un client alors que votre comptabilité reste en EGP. Sur un brouillon, vous pouvez encore la changer : CueQuote affiche chaque ligne convertie au taux du jour et ne modifie rien avant votre confirmation. Une facture créée depuis un devis garde la devise du devis : modifiez plutôt le devis.",
+        content: "Chaque facture et chaque pro forma a sa propre devise, définie dans Détails. Elle part de la devise par défaut des Paramètres, mais vous pouvez en choisir une autre pour un document sans changer votre devise par défaut, par exemple USD pour un client alors que votre comptabilité reste en EGP. Sur un brouillon, vous pouvez encore la changer : CueQuote affiche chaque ligne convertie au taux du jour et ne modifie rien avant votre confirmation. Une facture créée depuis un devis garde la devise du devis : modifiez plutôt le devis.",
         tip: "Choisissez la devise avant d'ajouter des lignes. La changer ensuite convertit les prix au taux du jour, qui n'est peut-être pas le montant convenu avec le client.",
       },
     ],
@@ -597,20 +597,20 @@ export const TUTORIALS_FR: Tutorial[] = [
       'Comment inviter des membres d\'équipe dans votre espace de travail',
       'Les cinq rôles et ce que chacun peut faire',
       'Gérer et supprimer des membres d\'équipe',
-      'Comment les données migrent lorsqu\'un membre rejoint l\'équipe',
+      'Ce que devient l\'espace de travail d\'un membre lorsqu\'il rejoint l\'équipe',
     ],
     steps: [
       {
         title: 'Accédez à la page Équipe',
-        content: 'Allez dans Équipe depuis la barre latérale. Vous verrez la liste de tous les membres actuels de l\'équipe avec leurs noms, e-mails, rôles et dates d\'adhésion.',
+        content: 'Allez dans Équipe depuis la barre latérale. Vous verrez la liste de tous les membres actuels de l\'équipe avec leurs noms, e-mails, rôles et dates d\'arrivée.',
       },
       {
         title: 'Invitez un nouveau membre',
-        content: 'Cliquez sur « Inviter un membre » et saisissez l\'adresse e-mail de la personne. Sélectionnez un rôle : Owner (accès complet y compris la facturation), Admin (accès complet sauf la facturation), Sales (créer des devis, gérer les clients et le catalogue) ou Viewer (accès en lecture seule au tableau de bord). Le rôle Warehouse (Entrepôt) apparaît dans cette liste une fois activé dans Paramètres, Fonctionnalités.',
-        tip: 'Utilisez le rôle Sales pour votre équipe commerciale : ils peuvent créer des devis et gérer les clients mais ne peuvent pas modifier la facturation ni les paramètres de l\'entreprise.',
+        content: 'Cliquez sur « Inviter un membre » et saisissez l\'adresse e-mail de la personne. Sélectionnez un rôle : Propriétaire (accès complet y compris la facturation), Admin (accès complet sauf la facturation), Commercial (créer des devis, gérer les clients et le catalogue) ou Lecteur (accès en lecture seule au tableau de bord). Le rôle Entrepôt apparaît dans cette liste une fois activé dans Paramètres, Fonctionnalités.',
+        tip: 'Utilisez le rôle Commercial pour votre équipe de vente : elle peut créer des devis et gérer les clients mais ne peut pas modifier la facturation ni les paramètres de l\'entreprise.',
       },
       {
-        title: 'Le membre d\'équipe rejoint',
+        title: 'Le membre rejoint l\'équipe',
         content: 'La personne invitée reçoit un e-mail avec un lien. Si elle possède déjà un compte CueQuote, elle clique sur le lien, se connecte et voit une page d\'acceptation/refus. Si elle est nouvelle, elle s\'inscrit d\'abord puis accepte l\'invitation.',
       },
       {
@@ -620,17 +620,17 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Modifier les rôles ou supprimer des membres',
-        content: 'Cliquez sur n\'importe quel membre d\'équipe pour modifier son rôle ou le retirer de votre espace de travail. Seuls les owners peuvent gérer les autres membres de l\'équipe. La suppression d\'un membre révoque immédiatement son accès.',
+        content: 'Cliquez sur n\'importe quel membre d\'équipe pour modifier son rôle ou le retirer de votre espace de travail. Seuls les propriétaires peuvent gérer les autres membres de l\'équipe. La suppression d\'un membre révoque immédiatement son accès.',
       },
       {
         title: 'Donnez le rôle Entrepôt au personnel d’entrepôt',
-        content: 'Activez le rôle Entrepôt dans Paramètres, Fonctionnalités, puis invitez votre personnel d’entrepôt en tant qu’Entrepôt. Il voit Chantiers, Inventaire, Équipe, Catalogue et Fournisseurs : quoi préparer, le scan des sorties et retours, qui est sur chaque chantier et comment joindre les fournisseurs. Il ne voit jamais les prix, coûts, devis ni factures, et c’est le système qui l’impose, pas seulement l’écran. Désactiver le rôle plus tard bloque les nouvelles invitations Entrepôt sans toucher aux membres existants, et les Paramètres indiquent qui l’a encore.',
+        content: 'Activez le rôle Entrepôt dans Paramètres, Fonctionnalités, puis invitez votre personnel d’entrepôt en tant qu’Entrepôt. Il voit Chantiers, Inventaire, Équipe, Catalogue et Prestataires : quoi préparer, le scan des sorties et retours, qui est sur chaque chantier et comment joindre les prestataires. Il ne voit jamais les prix, coûts, devis ni factures, et c’est le système qui l’impose, pas seulement l’écran. Désactiver le rôle plus tard bloque les nouvelles invitations Entrepôt sans toucher aux membres existants, et les Paramètres indiquent qui l’a encore.',
       },
     ],
   },
   {
     slug: 'scope-templates',
-    title: 'Modèles de scope',
+    title: 'Modèles de devis',
     description: 'Enregistrez et réutilisez des configurations de devis pour les types d\'événements récurrents afin d\'accélérer la création de devis.',
     duration: '4 min',
     difficulty: 'intermediate',
@@ -640,17 +640,17 @@ export const TUTORIALS_FR: Tutorial[] = [
     whatYouLearn: [
       'Créer des modèles de zéro',
       'Enregistrer des devis existants comme modèles',
-      'Modèles scope-only vs modèles complets (avec postes)',
+      'Modèles descriptifs vs modèles complets (avec postes)',
       'Utiliser les modèles pour accélérer la création de devis',
     ],
     steps: [
       {
         title: 'Accédez à la page Modèles',
-        content: 'Allez dans Modèles depuis la barre latérale. Vous y verrez tous vos modèles enregistrés avec leur type d\'événement, description, plage de participants et s\'ils incluent des postes pré-configurés.',
+        content: 'Allez dans Modèles depuis la barre latérale. Vous y verrez tous vos modèles enregistrés avec leur type d\'événement, leur description, leur fourchette de participants et la présence ou non de postes préconfigurés.',
       },
       {
         title: 'Créez un modèle de zéro',
-        content: 'Cliquez sur « Nouveau modèle » et configurez le type d\'événement, le nom, la description et la plage de participants. Vous pouvez optionnellement ajouter des postes avec des quantités et des prix pour créer un modèle complet.',
+        content: 'Cliquez sur « Créer un modèle » et configurez le type d\'événement, le nom, la description et la fourchette de participants. Vous pouvez aussi ajouter des postes avec des quantités et des prix pour créer un modèle complet.',
         tip: 'Commencez par votre type d\'événement le plus courant : conférences, dîners de gala ou lancements de produits. Chaque modèle vous fait gagner 5 à 10 minutes par devis.',
       },
       {
@@ -662,9 +662,9 @@ export const TUTORIALS_FR: Tutorial[] = [
         content: 'Lors de la création d\'un nouveau devis, vos modèles apparaissent sous forme de cartes de démarrage rapide au-dessus de la description de l\'événement. Cliquez sur un modèle pour pré-remplir la description et les paramètres. S\'il s\'agit d\'un modèle complet avec des postes, vous pouvez ignorer entièrement la génération par IA.',
       },
       {
-        title: 'Modèles scope-only vs modèles complets',
-        content: 'Les modèles scope-only pré-remplissent la description de l\'événement mais utilisent toujours l\'IA pour générer la liste de matériel. Les modèles complets incluent des postes pré-configurés et ignorent la génération IA : cliquez sur « Utiliser le modèle » pour un devis instantané sans coût IA.',
-        tip: 'Utilisez les modèles complets pour les événements que vous devisez de manière identique à chaque fois (par ex. une configuration standard de salle de conférence). Utilisez les modèles scope-only lorsque la description est similaire mais le matériel varie.',
+        title: 'Modèles descriptifs vs modèles complets',
+        content: 'Les modèles descriptifs, sans postes, pré-remplissent la description de l\'événement mais utilisent toujours l\'IA pour générer la liste de matériel. Les modèles complets incluent des postes préconfigurés et ignorent la génération IA : cliquez sur « Utiliser le modèle » pour un devis instantané sans coût IA.',
+        tip: 'Utilisez les modèles complets pour les événements que vous chiffrez de manière identique à chaque fois (par ex. une configuration standard de salle de conférence). Utilisez les modèles descriptifs lorsque la description est similaire mais que le matériel varie.',
       },
     ],
   },
@@ -686,16 +686,16 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Activer les Suggestions intelligentes',
-        content: 'Ouvrez n\'importe quel devis et regardez la barre d\'onglets (Matériel | Conditions et détails | Plan de risques). Sur le côté droit, vous verrez un bouton à bascule « Smart » avec une ampoule. Cliquez dessus pour activer les suggestions ; il devient ambre lorsqu\'il est actif. Votre préférence est enregistrée automatiquement, elle reste activée/désactivée sur tous vos devis.',
+        content: 'Ouvrez n\'importe quel devis et regardez la barre d\'onglets (Équipement | Conditions et détails | Plan de risques). Sur le côté droit, vous verrez un bouton à bascule « Smart » avec une ampoule. Cliquez dessus pour activer les suggestions ; il devient ambre lorsqu\'il est actif. Votre préférence est enregistrée automatiquement et s\'applique à tous vos devis.',
         tip: 'Les Suggestions intelligentes nécessitent au moins 3 devis envoyés avec des articles similaires pour générer des recommandations pertinentes. Plus vous créez de devis, plus elles deviennent précises.',
       },
       {
         title: 'Examiner les articles manquants',
-        content: 'Cliquez sur la bannière « Suggestions intelligentes » au-dessus du tableau de matériel pour la développer. L\'onglet « Articles manquants » affiche les articles que vous incluez fréquemment dans des devis similaires mais que vous n\'avez pas ajoutés à celui-ci. Chaque suggestion montre un pourcentage de confiance (par ex. « 85 % » signifie que vous l\'incluez dans 85 % de vos devis passés), le prix moyen issu de votre historique, et avec quels articles actuels il est habituellement associé. Cliquez sur « Ajouter » pour insérer une suggestion avec son prix moyen.',
+        content: 'Cliquez sur la bannière « Suggestions intelligentes » au-dessus du tableau de matériel pour la développer. L\'onglet « Éléments manquants » affiche les articles que vous incluez fréquemment dans des devis similaires mais que vous n\'avez pas ajoutés à celui-ci. Chaque suggestion montre un pourcentage de confiance (par ex. « 85 % » signifie que vous l\'incluez dans 85 % de vos devis passés), le prix moyen issu de votre historique, et avec quels articles actuels il est habituellement associé. Cliquez sur « Ajouter » pour insérer une suggestion avec son prix moyen.',
       },
       {
         title: 'Vérifier les alertes de tarification',
-        content: 'Passez à l\'onglet « Retarification ». Celui-ci signale les articles de votre devis actuel dont le prix est supérieur ou inférieur de plus de 15 % à votre tarif habituel. Chaque alerte indique votre prix actuel par rapport à la moyenne historique, ainsi que la fourchette min-max de vos devis passés. Une flèche rouge signifie que vous facturez plus que d\'habitude ; une flèche verte signifie moins. Cliquez sur « Utiliser la moyenne » pour appliquer votre prix moyen historique.',
+        content: 'Passez à l\'onglet « Ajustement des prix ». Celui-ci signale les articles de votre devis actuel dont le prix est supérieur ou inférieur de plus de 15 % à votre tarif habituel. Chaque alerte indique votre prix actuel par rapport à la moyenne historique, ainsi que la fourchette min-max de vos devis passés. Une flèche rouge signifie que vous facturez plus que d\'habitude ; une flèche verte signifie moins. Cliquez sur « Utiliser moy. » pour appliquer votre prix moyen historique.',
         tip: 'C\'est particulièrement utile lorsque vous réutilisez des articles d\'un devis à l\'autre ; cela détecte les changements de prix accidentels ou les tarifs obsolètes.',
       },
       {
@@ -719,7 +719,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       'Imprimer des étiquettes QR sur feuilles A4 ou rouleaux',
       'Réparation, perte et récupération, retrait d\'une unité et son historique',
       'Ce que voient les personnes qui scannent une étiquette, et la limite de votre offre',
-      'Comment les devis réservent votre matériel, provisoirement ou fermement',
+      'Comment les devis réservent votre matériel, à titre provisoire ou ferme',
       'Lire une alerte de manque et le badge « Stock insuffisant »',
       'Voir ce qui est disponible chaque jour dans l\'onglet Disponibilité',
       'Trouver un chantier sur la page Chantiers et lire son état',
@@ -729,8 +729,8 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Choisir comment suivre chaque article',
-        content: 'Ouvrez votre catalogue et modifiez un article que vous possédez. Dans Suivi de l\'inventaire, choisissez « Unités suivies, une étiquette chacune » pour le matériel que vous voulez suivre pièce par pièce, comme les micros, projecteurs vidéo ou lyres : chaque unité reçoit son propre numéro d\'inventaire et son étiquette QR. Choisissez « Lot, une étiquette et une quantité » pour ce que vous comptez sans le suivre, comme les câbles ou les colliers. L\'équipe, le transport et les services restent non suivis.',
-        tip: 'Suivez ce que vous aurez un jour besoin de retrouver. Si vous vous demanderiez laquelle est revenue abîmée, suivez les unités.',
+        content: 'Ouvrez votre catalogue et modifiez un article que vous possédez. Dans Suivi de l\'inventaire, choisissez « Unités suivies, une étiquette chacune » pour le matériel que vous voulez suivre pièce par pièce, comme les micros, vidéoprojecteurs ou lyres : chaque unité reçoit son propre numéro d\'inventaire et son étiquette QR. Choisissez « Lot, une étiquette et une quantité » pour ce que vous comptez sans le suivre, comme les câbles ou les colliers. L\'équipe, le transport et les services restent non suivis.',
+        tip: 'Suivez ce que vous aurez un jour besoin de retrouver. S\'il peut vous arriver de demander laquelle est revenue abîmée, suivez les unités.',
       },
       {
         title: 'Lancer l\'assistant de configuration',
@@ -753,11 +753,11 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Ce qui se passe quand on scanne une étiquette',
-        content: 'Une étiquette se scanne avec l\'appareil photo de n\'importe quel téléphone. Un membre connecté de votre équipe arrive directement sur l\'unité. Toute autre personne ne voit que le nom de votre société, le numéro d\'inventaire et comment vous contacter : ni prix, ni clients, ni missions. Si une unité marquée perdue est scannée, la page indique qu\'elle a été signalée manquante et vous êtes alerté. Le téléphone et l\'e-mail affichés se règlent dans Paramètres, onglet Entreprise, carte Inventaire ; laissés vides, ce sont ceux de votre société.',
+        content: 'Une étiquette se scanne avec l\'appareil photo de n\'importe quel téléphone. Un membre connecté de votre équipe arrive directement sur l\'unité. Toute autre personne ne voit que le nom de votre société, le numéro d\'inventaire et comment vous contacter : ni prix, ni clients, ni chantiers. Si une unité marquée perdue est scannée, la page indique qu\'elle a été signalée manquante et vous êtes alerté. Le téléphone et l\'e-mail affichés se règlent dans Paramètres, onglet Entreprise, carte Inventaire ; laissés vides, ce sont ceux de votre société.',
       },
       {
         title: 'Comment les devis réservent le matériel',
-        content: 'Un devis réserve le matériel suivi qu\'il contient pendant sa période de réservation : les jours de montage avant la date de l\'événement, l\'événement lui-même et les jours de démontage qui suivent. Les devis Envoyé, Consulté et En négociation le réservent provisoirement, et les devis gagnés le réservent fermement. Les brouillons, les lignes marquées Facultatif et les devis sans date d\'événement ne réservent rien. Seules les lignes choisies dans le catalogue comptent : une ligne saisie à la main affiche « Non lié à l\'inventaire ». Quand un devis a plusieurs versions, seule la plus récente qui n\'est pas un brouillon réserve du stock.',
+        content: 'Un devis réserve le matériel suivi qu\'il contient pendant sa période de réservation : les jours de montage avant la date de l\'événement, l\'événement lui-même et les jours de démontage qui suivent. Les devis Envoyé, Consulté et En négociation le réservent provisoirement, et les devis gagnés le réservent à titre ferme. Les brouillons, les lignes marquées Facultatif et les devis sans date d\'événement ne réservent rien. Seules les lignes choisies dans le catalogue comptent : une ligne saisie à la main affiche « Non lié à l\'inventaire ». Quand un devis a plusieurs versions, seule la plus récente qui n\'est pas un brouillon réserve du stock.',
         tip: 'Vous voulez qu\'une ligne réserve du stock ? Choisissez-la dans le catalogue plutôt que de la saisir, et renseignez la date de l\'événement.',
       },
       {
@@ -784,12 +784,12 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Scanner la sortie du matériel',
-        content: 'Ouvrez une mission et cliquez sur « Scanner la sortie ». La liste de chargement indique ce dont la mission a besoin, ce qui est chargé et ce qui reste à charger. Scannez une étiquette avec l\'appareil photo du téléphone, visez-la avec une douchette Bluetooth ou USB, ou tapez le numéro d\'inventaire et cliquez sur Ajouter. Les articles en vrac demandent la quantité. Une unité déjà sortie sur une autre mission est refusée, et le message nomme cette mission pour que vous sachiez où chercher. Ce qui ne figure pas sur la liste de cette mission est quand même accepté : la ligne devient orange avec un avertissement, et vous pouvez la garder avec « Ajouter en supplément » ou la retirer avec « Annuler l\'action ». Rien n\'est jamais bloqué.',
+        content: 'Ouvrez un chantier et cliquez sur « Scanner la sortie ». La liste de chargement indique ce dont le chantier a besoin, ce qui est chargé et ce qui reste à charger. Scannez une étiquette avec l\'appareil photo du téléphone, visez-la avec une douchette Bluetooth ou USB, ou tapez le numéro d\'inventaire et cliquez sur Ajouter. Pour les articles en lot, la quantité vous est demandée. Une unité déjà sortie sur un autre chantier est refusée, et le message nomme ce chantier pour que vous sachiez où chercher. Ce qui ne figure pas sur la liste de ce chantier est quand même accepté : la ligne devient orange avec un avertissement, et vous pouvez la garder avec « Ajouter en supplément » ou la retirer avec « Annuler l\'action ». Rien n\'est jamais bloqué.',
         tip: 'Vous restez désormais connecté pendant quatre heures d\'inactivité réelle, et lire un PDF ou attendre une réponse de l\'application compte comme une utilisation : un long chargement ne vous déconnecte plus en plein scan.',
       },
       {
         title: 'Scanner le retour, puis le terminer',
-        content: 'Quand le matériel rentre, ouvrez la même mission et cliquez sur « Scanner le retour ». Cochez « Marquer le retour comme endommagé » et ajoutez une note pour consigner ce qui ne va pas sur une unité dès son arrivée. Mauvais scan ? « Annuler l\'action » l\'inverse, et rien ne disparaît jamais de l\'historique : le mouvement et son annulation y restent tous les deux. Quand le camion est vide, cliquez sur « Terminer le retour » : la liste de tout ce qui est encore sorti s\'affiche et vous marquez chaque pièce comme restée sur place ou perdue, avec une note facultative.',
+        content: 'Quand le matériel rentre, ouvrez le même chantier et cliquez sur « Scanner le retour ». Cochez « Marquer le retour comme endommagé » et ajoutez une note pour consigner ce qui ne va pas sur une unité dès son arrivée. Mauvais scan ? « Annuler l\'action » l\'inverse, et rien ne disparaît jamais de l\'historique : le mouvement et son annulation y restent tous les deux. Quand le camion est vide, cliquez sur « Terminer le retour » : la liste de tout ce qui est encore sorti s\'affiche et vous marquez chaque pièce comme restée sur place ou perdue, avec une note facultative.',
       },
     ],
   },
@@ -799,21 +799,21 @@ export const TUTORIALS_FR: Tutorial[] = [
     description: 'Émettez un bon de commande à un revendeur ou un loueur : son périmètre, son prix, et rien sur votre client.',
     duration: '6 min',
     difficulty: 'intermediate',
-    category: 'Setup',
+    category: 'Configuration',
     mode: 'both',
     videoUrl: '/videos/supplier-work-orders.mp4',
     whatYouLearn: [
-      'Émettre un bon depuis un projet, en mode AV et organisateur',
+      'Émettre un bon depuis un projet, en mode AV ou Planificateur',
       'Ce que voit un prestataire, et les données client qui ne sortent jamais',
       'Assurance vérifiée à votre date de démontage, pas à aujourd\'hui',
       'Accepter, révoquer, et ce qui est conservé sur le bon',
-      'Combien de bons chaque formule garde actifs',
+      'Combien de bons actifs chaque formule autorise',
     ],
     steps: [
       {
         title: 'Ouvrez l\'onglet Prestataires',
-        content: 'Ouvrez un projet comportant des lignes, allez dans l\'onglet Prestataires et cliquez « Sous-traiter ». En mode AV vous cochez des lignes. En mode organisateur vous attribuez une section entière, comme Traiteur, Production ou Transport, d\'un coup.',
-        tip: 'Vous pouvez ajouter un prestataire ici en sous-traitant, ou sur la page Prestataires de la barre latérale (nommée Fournisseurs en mode organisateur) : vous ne partez jamais d\'un annuaire vide à remplir.',
+        content: 'Ouvrez un projet comportant des lignes, allez dans l\'onglet Prestataires et cliquez sur « Sous-traiter ». En mode AV vous cochez des lignes. En mode Planificateur vous attribuez une section entière, comme Traiteur, Production ou Transport, d\'un coup.',
+        tip: 'Vous pouvez ajouter un prestataire ici en sous-traitant, ou sur la page Prestataires de la barre latérale (nommée Fournisseurs en mode Planificateur) : vous ne partez jamais d\'un annuaire vide à remplir.',
       },
       {
         title: 'Choisissez ou créez le prestataire',
@@ -831,7 +831,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Révoquez en cas de changement',
         content: 'Si le projet change ou si le lien a été transféré, cliquez sur « Révoquer » sur le bon dans l\'onglet (un brouillon affiche « Supprimer » à la place). La lecture et l\'acceptation s\'arrêtent aussitôt, et le prestataire voit le même message qu\'avec un lien erroné. Une révocation libère aussi une place : formule gratuite 2 bons actifs, Starter 10, Pro et au-delà illimité.',
-        tip: 'Un lien révoqué qui pourrait encore confirmer une réservation serait pire qu\'un lien montrant encore un nom de lieu, les deux moitiés se ferment donc ensemble.',
+        tip: 'Un lien révoqué qui pourrait encore confirmer une réservation serait pire qu\'un lien montrant encore un nom de lieu, la lecture et l\'acceptation sont donc coupées ensemble.',
       },
     ],
   },
@@ -858,7 +858,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ajouter des membres d\'équipe',
-        content: 'Accédez à Équipe depuis la barre latérale et cliquez sur « Ajouter un membre ». Renseignez le nom, le type (Salarié ou Freelance), le rôle principal (p. ex. Ingénieur du son, Technicien lumière, Technicien AV) et les compétences. Pour les freelances, ajoutez le tarif journalier. C\'est un coût, jamais un prix : une ligne de main-d\'œuvre facturée par jour ou par personne, sans coût saisi, prend le tarif journalier des membres actifs de l\'équipe dont le rôle correspond au nom de la ligne, dans la devise du devis, et apparaît dans « Afficher les coûts et marges ». Le prix client ne change pas. Les membres qui ne peuvent pas voir les coûts voient un tiret à la place, et ne peuvent ni copier les liens d\'équipe ni envoyer les contrats d\'équipe par e-mail. Les salariés ont un salaire fixe et pas de tarif journalier.',
+        content: 'Accédez à Équipe depuis la barre latérale et cliquez sur « Ajouter un membre ». Renseignez le nom, le type (Salarié ou Freelance), le rôle principal (p. ex. Ingénieur du son, Technicien lumière, Technicien AV) et les compétences. Pour les freelances, ajoutez le tarif journalier. C\'est un coût, jamais un prix : une ligne de main-d\'œuvre facturée par jour ou par personne, sans coût saisi, prend le tarif journalier des membres actifs de l\'équipe dont le rôle correspond au nom de la ligne, dans la devise du devis, et apparaît dans « Afficher les coûts et marges ». Le prix client ne change pas. Les membres qui ne peuvent pas voir les coûts voient un tiret à la place des tarifs journaliers, et ne peuvent ni copier les liens d\'équipe ni envoyer les contrats d\'équipe par e-mail. Les salariés ont un salaire fixe et pas de tarif journalier.',
         tip: 'Ajoutez les compétences sous forme de tags séparés par des virgules (p. ex. « mixage façade, coordination HF, Dante »). Cela aide à filtrer l\'équipe par compétence pour les événements spécialisés.',
       },
       {
@@ -893,14 +893,14 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Modifier une réservation',
-        content: 'Modifier une affectation (le crayon à côté d\'une personne : rôle, dates, heure de convocation, notes, chef d\'équipe) conserve le lien de la personne et sa confirmation, et son lien indique ce qui a changé et à quelle date afin qu\'elle puisse le vérifier avec vous. « Changer la personne » dans la même fenêtre émet un nouveau lien et efface l\'ancien : le lien de l\'ancienne personne cesse de fonctionner. « Désassigner » demande confirmation puis désactive aussitôt le lien de cette personne. La fiche d\'un membre (« Modifier le membre ») contient aussi les compétences et certifications avec dates d\'expiration, la ville de résidence, la conduite, la taille de t-shirt, le contact d\'urgence et des notes.',
+        content: 'Modifier une affectation (le crayon à côté d\'une personne : rôle, dates, heure de convocation, notes, chef d\'équipe) conserve le lien de la personne et sa confirmation, et son lien indique ce qui a changé et à quelle date afin qu\'elle puisse le vérifier avec vous. « Changer la personne » dans la même fenêtre émet un nouveau lien et efface l\'ancien : le lien de l\'ancienne personne cesse de fonctionner. « Désassigner » demande confirmation puis désactive aussitôt le lien de cette personne. La fiche d\'un membre (« Modifier le membre ») contient aussi les compétences et certifications avec dates d\'expiration, la ville de résidence, si la personne conduit, la taille de t-shirt, le contact d\'urgence et des notes.',
       },
     ],
   },
   {
     slug: 'crew-badges',
     title: "Badges d'équipe et étiquettes nominatives",
-    description: "Configurez zones d'accès et catégories de badges, puis imprimez une étiquette nominative pour chaque personne d'un dossier ou d'un événement équipe, sur n'importe quelle imprimante d'étiquettes.",
+    description: "Configurez zones d'accès et catégories de badges, puis imprimez les étiquettes nominatives d'un chantier ou événement équipe sur toute imprimante d'étiquettes.",
     duration: "6 min",
     difficulty: 'intermediate',
     category: 'Configuration',
@@ -950,14 +950,14 @@ export const TUTORIALS_FR: Tutorial[] = [
     description: 'Choisissez une mise en page de badge à vos couleurs, réglez le verso et exportez un PDF que votre imprimeur peut utiliser tel quel.',
     duration: "4 min",
     difficulty: 'intermediate',
-    category: 'Setup',
+    category: 'Configuration',
     mode: 'av',
     videoUrl: '/videos/badge-print-file.mp4',
     whatYouLearn: [
       'Choisir une mise en page affichée avec votre logo et vos couleurs',
       'Le verso : titre, code d\'équipe, slogan et QR code',
       'La couleur d\'impression CMJN de chaque catégorie',
-      'Exporter le fichier d\'impression depuis les paramètres ou un dossier',
+      'Exporter le fichier d\'impression depuis les Paramètres ou un chantier',
       'Ce que reçoit l\'imprimeur : fond perdu, traits de coupe et découpe',
     ],
     steps: [
@@ -981,8 +981,8 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Exporter le fichier',
-        content: 'Cliquez sur Fichier d\'impression sous Catégories de badges pour un modèle par catégorie. Dans un dossier ou un événement d\'équipe, le fichier contient un modèle par catégorie et jeu de zones réservé, avec le nombre de cartes. Lisez les vérifications, téléchargez le PDF et envoyez-le à votre imprimeur.',
-        tip: 'Demandez une épreuve imprimée avant le tirage complet et vérifiez la couleur, la découpe et la fente du cordon.',
+        content: 'Cliquez sur Fichier d\'impression sous Catégories de badges pour un modèle par catégorie. Dans un chantier ou un événement équipe, le fichier contient un modèle par catégorie et jeu de zones réservé, avec le nombre de cartes. Lisez les vérifications, téléchargez le PDF et envoyez-le à votre imprimeur.',
+        tip: 'Demandez une épreuve imprimée avant le tirage complet et vérifiez la couleur, la découpe et la fente pour le tour de cou.',
       },
     ],
   },
@@ -1013,7 +1013,7 @@ export const TUTORIALS_FR: Tutorial[] = [
         content: 'Chaque fournisseur a une fiche avec le nom ou le logo de l\'entreprise, un badge (« Meilleur rapport qualité/prix », « Équilibré », « Premium » ou « Prix le plus bas »), le prix total avec sa devise, le nombre de postes, de catégories et de postes optionnels, et un score de valeur de 0 à 100. Le score de valeur évalue le prix, le périmètre et les conditions de paiement (la formule est dans la dernière étape). La fiche au meilleur score de valeur a un cadre vert et le badge « Meilleur rapport qualité/prix » ; chaque fiche qui n\'est pas la moins chère indique son écart avec le total le plus bas.',
       },
       {
-        title: 'Comparer les postes de coût',
+        title: 'Comparer les postes',
         content: 'Faites défiler jusqu\'au tableau de comparaison des postes. Les postes sont regroupés par catégorie (Audio, Vidéo, Éclairage, etc.) et rapprochés d\'un fournisseur à l\'autre par leur nom. Lorsqu\'un poste est chiffré différemment, le prix le plus bas est en vert avec une pastille « -N % » et le plus élevé en rouge avec « +N % ». Les postes qu\'un fournisseur n\'a pas inclus affichent « Non inclus », ce qui aide à repérer les écarts de périmètre entre les devis.',
         tip: 'Un fournisseur dont le total est plus bas mais avec plusieurs cases « Non inclus » peut être moins cher parce qu\'il a omis des postes, pas parce qu\'il est plus efficace. Examinez bien les écarts.',
       },
@@ -1074,7 +1074,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Configurer la visibilité des coûts',
-        content: 'Allez dans Paramètres, ouvrez l\'onglet « Devis » et trouvez la carte « Coûts et marges ». Cochez « Masquer les coûts à l\'équipe » pour que seuls le propriétaire et l\'administrateur voient les données de coût. Tant que c\'est coché, le réglage « Visibilité des coûts » apparaît : « Propriétaire & Admin uniquement » ou « Propriétaire, Admin & Commercial », qui permet aussi au rôle Commercial de voir les coûts et les marges (disponible à partir de l\'offre Pro). Décochez « Masquer les coûts à l\'équipe » et tous les membres de l\'équipe, sauf l\'entrepôt, voient les coûts. Les prix de revient ne sont jamais affichés sur les pages de partage ni dans les PDF destinés aux clients. Le même réglage décide qui voit les tarifs journaliers de l\'équipe. Cliquez sur « Enregistrer les modifications » pour conserver votre choix.',
+        content: 'Allez dans Paramètres, ouvrez l\'onglet « Devis » et trouvez la carte « Coûts et marges ». Cochez « Masquer les coûts à l\'équipe » pour que seuls le propriétaire et l\'administrateur voient les données de coût. Tant que c\'est coché, le réglage « Visibilité des coûts » apparaît : « Propriétaire & Admin uniquement » ou « Propriétaire, Admin & Commercial », qui permet aussi au rôle Commercial de voir les coûts et les marges (disponible à partir de l\'offre Pro). Décochez « Masquer les coûts à l\'équipe » et tous les membres de l\'équipe, sauf le rôle Entrepôt, voient les coûts. Les prix de revient ne sont jamais affichés sur les pages de partage ni dans les PDF destinés aux clients. Le même réglage décide qui voit les tarifs journaliers de l\'équipe. Cliquez sur « Enregistrer les modifications » pour conserver votre choix.',
         tip: 'Commencez par « Propriétaire & Admin uniquement » si votre équipe commerciale est nouvelle. Vous pourrez l\'ouvrir à toute l\'équipe une fois que chacun comprendra le fonctionnement des objectifs de marge.',
       },
       {
@@ -1098,8 +1098,8 @@ export const TUTORIALS_FR: Tutorial[] = [
   },
   {
     slug: 'vendor-management',
-    title: 'Gestion des prestataires AV',
-    description: 'Ajoutez des prestataires AV à votre réseau, gérez vos contacts et suivez vos relations fournisseurs, pour toujours savoir qui appeler quand vous avez besoin de matériel.',
+    title: 'Gestion des fournisseurs',
+    description: 'Ajoutez des fournisseurs à votre réseau, gérez les contacts et suivez vos relations, pour toujours savoir qui appeler quand vous cherchez du matériel.',
     duration: '4 min',
     difficulty: 'beginner',
     category: 'Planificateur',
@@ -1107,11 +1107,11 @@ export const TUTORIALS_FR: Tutorial[] = [
     videoUrl: '/videos/vendor-management.mp4',
     icon: '🏪',
     whatYouLearn: [
-      'Ajouter des entreprises et des contacts à votre liste de prestataires AV',
+      'Ajouter des entreprises et des contacts à votre liste de fournisseurs',
       'Classer les fournisseurs dans les mêmes sections que vos budgets, comme Lieu et site, Traiteur et Production',
       'Noter les fournisseurs et garder des notes internes',
       'Demander des devis aux fournisseurs depuis l\'onglet Prestataires d\'un budget',
-      'Maintenir une liste de prestataires privilégiés organisée et à jour',
+      'Maintenir une liste de fournisseurs privilégiés organisée et à jour',
     ],
     steps: [
       {
@@ -1149,7 +1149,7 @@ export const TUTORIALS_FR: Tutorial[] = [
   },
   {
     slug: 'quote-comparison',
-    title: 'Comparer les devis des prestataires',
+    title: 'Comparer les devis des fournisseurs',
     description: 'Demandez à plusieurs fournisseurs de chiffrer la même section de votre budget, chacun sur son propre lien, comparez leurs réponses ligne par ligne et attribuez la section. Les devis reçus par e-mail s\'enregistrent sur la page Devis reçus.',
     duration: '5 min',
     difficulty: 'intermediate',
@@ -1203,7 +1203,7 @@ export const TUTORIALS_FR: Tutorial[] = [
   {
     slug: 'market-rate-budgets',
     title: 'Estimations budgétaires aux tarifs du marché',
-    description: 'Découvrez comment l\'IA de CueQuote établit des fourchettes de budget aux tarifs du marché, pour planifier avant de contacter les prestataires.',
+    description: 'Découvrez comment l\'IA de CueQuote établit des fourchettes de budget aux tarifs du marché, pour planifier avant de contacter les fournisseurs.',
     duration: '4 min',
     difficulty: 'beginner',
     category: 'Planificateur',
@@ -1222,11 +1222,11 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Créer un budget et demander une estimation',
         content: 'Dans la barre latérale, ouvrez Budgets sous Planification et cliquez sur Nouveau budget. Donnez un titre au budget et décrivez l\'événement dans le champ de description, ou choisissez un type d\'événement sous Démarrage rapide pour pré-remplir une description. Ajoutez la Date de l\'événement, le Lieu, la Ville et le Pays (le pays fixe les tarifs du marché utilisés pour le chiffrage), les Participants attendus et, si vous en avez un, Votre budget (facultatif). Cliquez ensuite sur Générer le budget de production. Plus vous donnez de détails, plus la fourchette est précise.',
-        tip: 'Même une description sommaire comme « conférence d\'entreprise pour 300 personnes, scène principale, salles de sous-groupes » donne à l\'IA suffisamment de contexte pour produire une fourchette utile. Vous pouvez affiner plus tard.',
+        tip: 'Même une description sommaire comme « conférence d\'entreprise pour 300 personnes, scène principale, salles de sous-commission » donne à l\'IA suffisamment de contexte pour produire une fourchette utile. Vous pouvez affiner plus tard.',
       },
       {
         title: 'Comprendre la fourchette basse et haute',
-        content: 'CueQuote renvoie une estimation budgétaire sous forme de fourchette plutôt que d\'un chiffre unique, par exemple « 27 290 € à 67 770 € ». Chaque ligne a un prix bas et un prix haut pour la ligne entière, calculés à partir des tarifs du marché du pays de votre événement, et l\'Aperçu du budget les additionne en une fourchette totale. La fourchette est large là où un prix dépend d\'éléments que l\'IA ne peut pas connaître, comme le lieu ou le jour de la semaine. Vos devis réels devraient s\'y situer ou s\'en approcher, selon vos prestataires et le cahier des charges final. Une note sur l\'écran de génération rappelle que les prix sont des estimations du marché, des repères pour planifier et comparer des devis, pas un devis.',
+        content: 'CueQuote renvoie une estimation budgétaire sous forme de fourchette plutôt que d\'un chiffre unique, par exemple « 27 290 € à 67 770 € ». Chaque ligne a un prix bas et un prix haut pour la ligne entière, calculés à partir des tarifs du marché du pays de votre événement, et l\'Aperçu du budget les additionne en une fourchette totale. La fourchette est large là où un prix dépend d\'éléments que l\'IA ne peut pas connaître, comme le lieu ou le jour de la semaine. Vos devis réels devraient s\'y situer ou s\'en approcher, selon vos fournisseurs et le cahier des charges final. Une note sur l\'écran de génération rappelle que les prix sont des estimations du marché, des repères pour planifier et comparer des devis, pas un devis.',
       },
       {
         title: 'Lire le détail par section',
@@ -1235,12 +1235,12 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Consulter l\'équipe recommandée',
-        content: 'L\'estimation inclut une liste Équipe recommandée : des rôles (par exemple technicien AV, concepteur lumière, technicien vidéo et régisseur), le nombre de personnes par rôle et une fourchette de tarif journalier, avec en bas le Coût estimé de l\'équipe. Les suggestions reposent sur l\'événement tel que vous l\'avez décrit. Utilisez-les comme guide de staffing pour briefer les prestataires ou relire les lignes d\'équipe des devis reçus.',
+        content: 'L\'estimation inclut une liste Équipe recommandée : des rôles (par exemple technicien AV, concepteur lumière, technicien vidéo et régisseur), le nombre de personnes par rôle et une fourchette de tarif journalier, avec en bas le Coût estimé de l\'équipe. Les suggestions reposent sur l\'événement tel que vous l\'avez décrit. Utilisez-les comme repère de dimensionnement de l\'équipe pour briefer les fournisseurs ou relire les lignes d\'équipe des devis reçus.',
       },
       {
         title: 'Utiliser l\'estimation dans les échanges avec le client',
-        content: 'Partagez le budget avec votre client tôt dans la planification pour vous aligner sur les dépenses avant d\'aller sur le marché. Cliquez sur Enregistrer & Ouvrir l\'éditeur pour le conserver, puis partagez-le depuis l\'éditeur par lien ou en PDF. Fixer d\'emblée les attentes budgétaires du client évite des discussions difficiles à l\'arrivée des devis réels.',
-        tip: 'Si le budget déclaré par le client est nettement inférieur à l\'extrémité basse de votre estimation, signalez-le immédiatement. Mieux vaut ajuster le périmètre ou les attentes avant d\'envoyer des appels d\'offres qu\'après leur réception.',
+        content: 'Partagez le budget avec votre client tôt dans la planification pour vous aligner sur les dépenses avant de consulter les fournisseurs. Cliquez sur Enregistrer & Ouvrir l\'éditeur pour le conserver, puis partagez-le depuis l\'éditeur par lien ou en PDF. Fixer d\'emblée les attentes budgétaires du client évite des discussions difficiles à l\'arrivée des devis réels.',
+        tip: 'Si le budget déclaré par le client est nettement inférieur à l\'extrémité basse de votre estimation, signalez-le immédiatement. Mieux vaut ajuster le périmètre ou les attentes avant d\'envoyer les demandes de devis qu\'après la réponse des fournisseurs.',
       },
       {
         title: 'Savoir quand passer de l\'estimation au devis réel',
@@ -1250,7 +1250,7 @@ export const TUTORIALS_FR: Tutorial[] = [
   },
   {
     slug: 'feedback-support',
-    title: 'Retours & Support',
+    title: 'Commentaires et support',
     description: 'Signalez des bugs, demandez des fonctionnalités ou obtenez de l\'aide, sans quitter l\'application.',
     duration: '3 min',
     difficulty: 'beginner',
@@ -1309,7 +1309,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Consulter la barre de suggestions',
-        content: 'Après la génération, si des articles ne sont pas dans votre catalogue, une barre ambrée « N nouveaux articles absents de votre catalogue » apparaît à l\'étape Révision. Cliquez dessus (« Cliquez pour vérifier ») pour développer la liste des nouveaux articles, chacun avec son prix par unité et une catégorie que vous pouvez modifier. La même barre apparaît aussi dans l\'éditeur, au-dessus des lignes, pour les lignes non liées à un article du catalogue.',
+        content: 'Après la génération, si des articles ne sont pas dans votre catalogue, une barre ambrée « N nouveaux articles absents de votre catalogue » apparaît à l\'étape Vérifier. Cliquez dessus (« Cliquez pour vérifier ») pour développer la liste des nouveaux articles, chacun avec son prix par unité et une catégorie que vous pouvez modifier. La même barre apparaît aussi dans l\'éditeur, au-dessus des lignes, pour les lignes non liées à un article du catalogue.',
         tip: 'Le prix suggéré est basé sur les tarifs du marché ; ajustez-le après l\'avoir ajouté au catalogue.',
       },
       {
@@ -1335,7 +1335,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       'Lire le plan par section et renommer les sections soi-même',
       'Lire la vue d\'ensemble du budget avec la fourchette basse-haute',
       'Comprendre les recommandations d\'équipe et les rôles',
-      'Utiliser le calendrier événementiel pour la planification',
+      'Utiliser la chronologie de l\'événement pour la planification',
       'Appliquer les conseils pro lors du travail avec les prestataires AV',
       'Comprendre les inclusions et exclusions',
       'Chiffrer les jours de montage et de démontage comme un organisateur les paie',
@@ -1350,7 +1350,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Consulter la vue d\'ensemble du budget',
         content: 'La carte supérieure, Aperçu du budget, affiche votre budget total estimé sous forme de fourchette du bas vers le haut, par exemple 12 500 € - 18 200 €, à côté du Total du budget et du Coût total de l\'équipe. Les prix viennent des tarifs du marché du pays de votre événement. Ce sont des repères pour planifier et comparer des devis, pas un devis : confirmez-les auprès des prestataires avant de vous engager.',
-        tip: 'Utilisez la fourchette pour fixer les attentes du client avant d\'aller sur le marché. Si le budget du client est sous la borne basse, discutez d\'une réduction du périmètre avant de demander des devis.',
+        tip: 'Utilisez la fourchette pour fixer les attentes du client avant de consulter les prestataires. Si le budget du client est sous la borne basse, discutez d\'une réduction du périmètre avant de demander des devis.',
       },
       {
         title: 'Vérifier l\'équipe recommandée',
@@ -1367,7 +1367,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Indiquez au plan le temps dont vous disposez pour monter et démonter',
         content: 'Dans le formulaire de nouveau budget, les jours de montage et de démontage sont les jours où le lieu est à vous avant et après l\'événement. En mode Planificateur, ils sont chiffrés là où un organisateur paie réellement, c\'est-à-dire l\'occupation du lieu et le temps des équipes, et non comme des jours de location de matériel supplémentaires, d\'où l\'absence d\'option de tarif matériel à côté. Si l\'événement ne peut raisonnablement pas être démonté le dernier soir et que vous avez laissé le démontage à zéro, le plan vous le signale.',
-        tip: 'Demandez au lieu ses créneaux de load-in et de load-out avant de remplir ces champs. Une salle que vous n\'obtenez qu\'à 6h le jour J n\'a rien à voir, budgétairement, avec une salle disponible la veille au soir.',
+        tip: 'Demandez au lieu ses créneaux d\'installation et de démontage avant de remplir ces champs. Une salle que vous n\'obtenez qu\'à 6 h le jour J n\'a rien à voir, budgétairement, avec une salle disponible la veille au soir.',
       },
       {
         title: 'Lisez le plan par section, et nommez les sections vous-même',
@@ -1377,12 +1377,12 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Gardez les notes de planification utiles pendant l\'édition',
         content: 'Ouvrez le budget : les notes de planification, sous le titre À confirmer, se trouvent au-dessus de vos lignes dans l\'onglet Plan, comme des points à trancher et non du texte à faire défiler. Cochez-en un une fois confirmé, ou marquez-le non applicable. Si vous changez ensuite le nombre de participants, de jours, le budget ou la date, le panneau nomme précisément ce qui a bougé, ce qui vous montre que le conseil reposait sur d\'autres chiffres.',
-        tip: 'Les notes sont les questions auxquelles l\'IA ne pouvait pas répondre à votre place : alimentation électrique, créneau de load-in, autorisations. C\'est généralement là qu\'une estimation devient un vrai budget.',
+        tip: 'Les notes sont les questions auxquelles l\'IA ne pouvait pas répondre à votre place : alimentation électrique, créneau d\'installation, autorisations. C\'est généralement là qu\'une estimation devient un vrai budget.',
       },
       {
         title: 'Vérifiez les prix signalés et les manques de périmètre',
         content: 'Le même panneau signale deux autres choses. Une vérification des prix compare chaque ligne à ce que cet élément coûte habituellement dans la région de votre événement, en jugeant séparément les tarifs matériel et les tarifs équipe, si bien qu\'un tarif journalier saisi comme horaire saute aux yeux. Une liste de périmètre montre tout ce que votre brief joint demandait et que le plan ne couvre pas encore, comme le traiteur, les autorisations, la photographie ou le transport des invités, et chaque entrée disparaît dès que vous ajoutez la ligne qui la comble.',
-        tip: 'Les fourchettes de prix sont volontairement larges. Elles attrapent un zéro manquant, pas 15% de divergence d\'opinion. Lisez un signalement comme « à revérifier », pas « c\'est faux ».',
+        tip: 'Les fourchettes de prix sont volontairement larges. Elles repèrent un zéro oublié, pas un désaccord de 15 %. Lisez un signalement comme « à revérifier », pas « c\'est faux ».',
       },
     ],
   },
@@ -1407,7 +1407,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Garder le déroulé et l\'équipe avec le budget',
-        content: 'Ouvrez un budget planificateur enregistré. Dans l\'onglet Plan, le panneau du planificateur conserve la Chronologie de l\'événement et l\'Équipe recommandée issues du plan IA. Cliquez sur Modifier le déroulé pour modifier, ajouter ou supprimer des lignes ; chaque modification est enregistrée quand vous quittez le champ. Cochez Afficher dans le PDF et sur la page de partage pour que la personne qui valide voie le déroulé, ou décochez pour le garder pour vous.',
+        content: 'Ouvrez un budget enregistré en mode Planificateur. Dans l\'onglet Plan, le panneau du planificateur conserve la Chronologie de l\'événement et l\'Équipe recommandée issues du plan IA. Cliquez sur Modifier le déroulé pour modifier, ajouter ou supprimer des lignes ; chaque modification est enregistrée quand vous quittez le champ. Cochez Afficher dans le PDF et sur la page de partage pour que la personne qui valide voie le déroulé, ou décochez pour le garder pour vous.',
         tip: 'L\'Équipe recommandée porte la mention Visible par vous seul. Elle n\'apparaît jamais dans le PDF ni sur la page de partage.',
       },
       {
@@ -1425,11 +1425,11 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Les bons de commande comptent comme engagés',
-        content: 'Les bons de commande de l\'onglet Fournisseurs du budget, y compris celui créé quand vous attribuez un devis fournisseur, comptent comme engagés dans leur section, sauf s\'ils sont refusés ou annulés. Un bon de commande dont vous ne pouvez pas voir le coût est compté sans montant, et le suivi indique combien il y en a.',
+        content: 'Les bons de commande de l\'onglet Prestataires du budget, y compris celui créé quand vous attribuez le devis d\'un prestataire, comptent comme engagés dans leur section, sauf s\'ils sont refusés ou annulés. Un bon de commande dont vous ne pouvez pas voir le coût est compté sans montant, et le suivi indique combien il y en a.',
       },
       {
         title: 'Noter ce que vous avez payé',
-        content: 'Ouvrez les éléments engagés. Chacun est marqué Devis enregistré ou Bon de commande. Cliquez sur Marquer payé, saisissez le montant payé et la date de paiement, puis enregistrez. Modifier le paiement le change, Non payé le supprime.',
+        content: 'Ouvrez Éléments engagés. Chacun est marqué Devis enregistré ou Bon de commande. Cliquez sur Marquer payé, saisissez le montant payé et la date de paiement, puis enregistrez. Modifier le paiement le change, Non payé le supprime.',
         tip: 'Les montants dans une autre devise que celle du budget ne sont jamais convertis. Ils sont exclus de tous les chiffres et listés sous le suivi.',
       },
       {
@@ -1443,12 +1443,12 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Créez un échéancier de paiement',
-        content: 'Sous chaque élément engagé se trouve un Échéancier de paiement. Cliquez sur Ajouter une échéance, donnez-lui un libellé comme Acompte, choisissez un montant ou un % du total, fixez la date d\'échéance et le nombre de jours avant lequel vous voulez un rappel, puis enregistrez. Chaque échéance se marque payée séparément, et l\'élément affiche le montant payé à ce jour et la prochaine échéance, ou celle qui est en retard.',
+        content: 'Sous chaque élément engagé se trouve un Échéancier de paiement. Cliquez sur Ajouter une échéance, donnez-lui un libellé comme Acompte, choisissez un montant ou un % du total, fixez la date d\'échéance et le nombre de jours d\'avance pour le rappel, puis enregistrez. Chaque échéance se marque payée séparément, et l\'élément affiche le montant payé à ce jour et la prochaine échéance, ou celle qui est en retard.',
         tip: 'Les échéances payées comptent dans Payé. Une échéance payée ne peut pas être supprimée tant que son paiement n\'est pas annulé.',
       },
       {
         title: 'Ajoutez une date limite d\'annulation',
-        content: 'Cliquez sur Ajouter une date limite d\'annulation sur l\'élément, saisissez la dernière date à laquelle vous pouvez annuler, une note comme Annulation gratuite jusqu\'à cette date, et le nombre de jours avant lequel vous voulez un rappel. Une fois la date passée, l\'élément l\'indique.',
+        content: 'Cliquez sur Ajouter une date limite d\'annulation sur l\'élément, saisissez la dernière date à laquelle vous pouvez annuler, une note comme Annulation gratuite jusqu\'à cette date, et le nombre de jours d\'avance pour le rappel. Une fois la date passée, l\'élément l\'indique.',
       },
       {
         title: 'Suivez ce qui arrive à échéance',
@@ -1476,7 +1476,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ajoutez une tâche',
-        content: 'Ouvrez un budget planificateur enregistré. La liste Tâches se trouve dans le panneau planificateur de l\'onglet Plan. Cliquez sur Ajouter une tâche, écrivez ce qu\'il faut faire et, si vous voulez, fixez une échéance, un responsable de votre espace de travail et une note. Le responsable, c\'est vous, sauf si vous choisissez quelqu\'un d\'autre. Cliquez sur Enregistrer la tâche.',
+        content: 'Ouvrez un budget enregistré en mode Planificateur. La liste Tâches se trouve dans le panneau planificateur de l\'onglet Plan. Cliquez sur Ajouter une tâche, écrivez ce qu\'il faut faire et, si vous voulez, fixez une échéance, un responsable de votre espace de travail et une note. Le responsable, c\'est vous, sauf si vous choisissez quelqu\'un d\'autre. Cliquez sur Enregistrer la tâche.',
       },
       {
         title: 'Transformez un conseil en tâche',
@@ -1535,14 +1535,14 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Garder les prix à jour',
-        content: 'Les prix multidevises sont statiques ; ils ne se mettent pas à jour automatiquement avec les variations de change. Passez-les en revue régulièrement (un rythme trimestriel est bon) et mettez à jour ceux qui se sont nettement écartés des tarifs du marché. Pour les articles que vous sous-louez, alignez les prix en devise de votre catalogue sur la devise de facturation de votre fournisseur afin de protéger vos marges.',
+        content: 'Les prix multidevises sont statiques ; ils ne se mettent pas à jour automatiquement avec les variations de change. Passez-les en revue régulièrement (un rythme trimestriel convient bien) et mettez à jour ceux qui se sont nettement écartés des tarifs du marché. Pour les articles que vous sous-louez, alignez les prix en devise de votre catalogue sur la devise de facturation de votre fournisseur afin de protéger vos marges.',
         tip: 'Ajoutez un rappel trimestriel dans votre calendrier pour passer en revue vos 20 principaux articles du catalogue dans toutes les devises. Cinq minutes d\'entretien des prix évitent les mauvaises surprises de marge sur les gros devis.',
       },
     ],
   },
   {
     slug: 'proposal-approval-workflow',
-    title: 'Workflow de validation des devis',
+    title: 'Circuit de validation des devis',
     description: 'Activez la validation interne pour que les devis soient examinés et approuvés par un responsable avant d\'atteindre les clients.',
     duration: '5 min',
     difficulty: 'intermediate',
@@ -1561,7 +1561,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Activer la validation dans les Paramètres',
         content: 'Allez dans Paramètres depuis la barre latérale et ouvrez l\'onglet « Devis ». La carte « Circuit de validation des devis » (seuls les propriétaires et administrateurs la voient) comporte un interrupteur ; activez-le et cliquez sur « Enregistrer les modifications ». Dès lors, chaque nouveau devis que vous créez attend l\'approbation, et son bouton « Envoyer » n\'apparaît qu\'une fois approuvé par un propriétaire ou un administrateur. Les devis créés avant l\'activation ne sont pas concernés.',
-        tip: 'Activez la validation quand une équipe commerciale crée des devis ; elle donne aux responsables un contrôle qualité avant que rien n\'atteigne les clients.',
+        tip: 'Activez la validation quand une équipe commerciale crée des devis ; elle donne aux responsables un contrôle qualité avant tout envoi aux clients.',
       },
       {
         title: 'Un nouveau devis attend l\'approbation',
@@ -1588,7 +1588,7 @@ export const TUTORIALS_FR: Tutorial[] = [
   },
   {
     slug: 'price-sync',
-    title: 'Synchronisation des prix : Aligner catalogue et devis',
+    title: 'Synchronisation des prix : aligner catalogue et devis',
     description: 'Détectez et corrigez automatiquement les écarts de prix entre votre catalogue de matériel et vos devis actifs.',
     duration: '3 min',
     difficulty: 'intermediate',
@@ -1598,23 +1598,23 @@ export const TUTORIALS_FR: Tutorial[] = [
     icon: '🔄',
     whatYouLearn: [
       'Comment repérer les écarts de prix entre le catalogue et les lignes du devis',
-      'Utiliser « Utiliser le prix du catalogue » pour mettre à jour le devis',
-      'Utiliser « Mettre à jour le catalogue » pour définir le prix du devis comme nouveau standard',
-      'Alignement en masse de tous les éléments non concordants en une seule fois',
+      'Choisir « Utiliser le prix du catalogue » pour mettre à jour le devis',
+      'Choisir « Mettre à jour le catalogue » pour définir le prix du devis comme nouveau standard',
+      'Aligner en une seule fois tous les éléments non concordants',
     ],
     steps: [
       {
         title: 'Ouvrir un devis : la bannière de synchronisation apparaît',
         content: 'Ouvrez n\'importe quel devis dans l\'éditeur. Si un ou plusieurs prix de lignes diffèrent de votre catalogue de matériel, une bannière bleue « Synchronisation des prix » apparaît au-dessus du tableau des lignes. La bannière indique le nombre d\'éléments non synchronisés.',
-        tip: 'La synchronisation des prix est particulièrement utile juste après la génération par IA ; l\'IA correspond les éléments du catalogue mais peut parfois utiliser des prix légèrement différents.',
+        tip: 'La synchronisation des prix est particulièrement utile juste après la génération par IA ; l\'IA fait correspondre les articles du catalogue mais peut parfois utiliser des prix légèrement différents.',
       },
       {
         title: 'Examiner les écarts',
-        content: 'Cliquez sur la bannière pour développer le panneau de synchronisation des prix. Chaque élément non concordant est listé avec son nom, le prix actuel dans le devis, le prix du catalogue et le pourcentage d\'écart. Les éléments avec un écart supérieur à 10% sont mis en évidence en rouge ; les écarts plus faibles apparaissent en orange.',
+        content: 'Cliquez sur la bannière pour développer le panneau de synchronisation des prix. Chaque élément non concordant est listé avec son nom, le prix actuel dans le devis, le prix du catalogue et le pourcentage d\'écart. Les éléments avec un écart supérieur à 10 % sont mis en évidence en rouge ; les écarts plus faibles apparaissent en orange.',
       },
       {
         title: 'Choisir une action par élément',
-        content: 'Pour chaque élément non concordant, choisissez l\'une des deux actions : « Utiliser le prix du catalogue » met à jour la ligne du devis pour correspondre au catalogue ; utilisez ceci quand le catalogue est correct. « Mettre à jour le catalogue » définit le prix du devis comme nouveau standard dans le catalogue ; utilisez ceci quand vous avez intentionnellement changé le prix pour cette mission.',
+        content: 'Pour chaque élément non concordant, choisissez l\'une des deux actions : « Utiliser le prix du catalogue » met à jour la ligne du devis pour correspondre au catalogue ; utilisez ceci quand le catalogue est correct. « Mettre à jour le catalogue » définit le prix du devis comme nouveau standard dans le catalogue ; utilisez ceci quand vous avez intentionnellement changé le prix pour ce chantier et souhaitez en faire votre tarif par défaut.',
         tip: 'Utilisez « Mettre à jour le catalogue » avec parcimonie : cela change le prix pour tous les futurs devis. Utilisez-le uniquement pour un nouveau tarif délibéré, pas pour des remises ponctuelles.',
       },
       {
@@ -1634,21 +1634,21 @@ export const TUTORIALS_FR: Tutorial[] = [
     videoUrl: '/videos/production-budget-planning.mp4',
     whatYouLearn: [
       'Basculer vers le mode Planificateur pour la budgétisation de la production événementielle',
-      'Décrire votre événement pour obtenir des estimations de budget générées avec précision par l\'IA',
+      'Décrire votre événement pour obtenir de l\'IA des estimations budgétaires précises',
       'Lire le détail du budget par section',
       'Comprendre les fourchettes budgétaires et les recommandations d\'équipe',
-      'Utiliser le calendrier de production et les conseils pour les conversations avec les fournisseurs',
+      'Utiliser la chronologie de production et les conseils pro dans vos échanges avec les fournisseurs',
     ],
     steps: [
       {
         title: 'Basculer vers le mode Planificateur',
-        content: 'En haut de la barre latérale, cliquez sur « Planificateur » dans le sélecteur AV / Planificateur. L\'interface passe du mode propositions des sociétés AV au mode planification de production événementielle. Le mode Planificateur utilise des tarifs du marché au lieu de votre catalogue, ce qui convient aux professionnels de l\'événementiel qui veulent un avis budgétaire indépendant.',
+        content: 'En haut de la barre latérale, cliquez sur « Planificateur » dans le sélecteur AV / Planificateur. L\'interface passe du mode devis des sociétés AV au mode planification de production événementielle. Le mode Planificateur utilise des tarifs du marché au lieu de votre catalogue, ce qui convient aux professionnels de l\'événementiel qui veulent un avis budgétaire indépendant.',
         tip: 'Vous pouvez changer de mode à tout moment. La liste des Budgets affiche ceux du mode en cours ; cochez Afficher tous les modes pour voir les autres.',
       },
       {
         title: 'Créer un nouveau budget de production',
         content: 'Dans la barre latérale, Budgets se trouve sous Planification. Cliquez sur « Nouveau budget » et décrivez votre événement en langage naturel. Indiquez : le type d\'événement (conférence, gala, festival, etc.), le nom et le type du lieu, le nombre de participants attendus, la date et la durée, et ce dont vous avez besoin (présentations, musique live, streaming, interprétation simultanée, branding). Cliquez ensuite sur « Générer le budget de production ». Plus vous donnez de détails, plus le plan généré par l\'IA est précis.',
-        tip: 'Vous pouvez joindre un RFP ou un brief d\'événement avec « Importer le cahier des charges » (PDF, Word, Excel, CSV ou images). Après la génération, la vérification liste ce que le brief demandait et que le plan ne couvre pas.',
+        tip: 'Vous pouvez joindre un appel d\'offres ou un brief d\'événement avec « Importer le cahier des charges » (PDF, Word, Excel, CSV ou images). Après la génération, la vérification liste ce que le brief demandait et que le plan ne couvre pas.',
       },
       {
         title: 'Choisir un modèle',
@@ -1663,7 +1663,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Consulter l\'équipe recommandée et la chronologie',
         content: 'Faites défiler pour examiner la section Équipe recommandée (rôles, nombre de personnes par rôle, tarifs journaliers) et la Chronologie de l\'événement (jour de montage, jour du show et étapes de démontage suggérés, avec horaires). Servez-vous-en pour vos demandes de devis et pour fixer avec le client des attentes réalistes sur la main-d\'œuvre et le calendrier. Cliquez sur « Enregistrer & Ouvrir l\'éditeur » pour conserver le plan ; depuis l\'éditeur, vous pouvez le télécharger en PDF pour le partager avec les parties prenantes.',
-        tip: 'Partagez tôt la fourchette budgétaire avec votre client pour vous aligner sur les dépenses avant d\'aller sur le marché ; cela évite le choc des prix à l\'arrivée des devis.',
+        tip: 'Partagez tôt la fourchette budgétaire avec votre client pour vous aligner sur les dépenses avant de consulter les fournisseurs ; cela évite les mauvaises surprises à l\'arrivée des devis.',
       },
     ],
   },
@@ -1673,7 +1673,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     description: 'Concevez visuellement le plan de salle de votre événement : choisissez un modèle de lieu, placez des formes d\'équipements AV, ajoutez le plan au PDF du devis ou téléchargez-le en PNG.',
     duration: '4 min',
     difficulty: 'intermediate',
-    category: 'Proposals',
+    category: 'Devis',
     mode: 'av',
     videoUrl: '/videos/event-layout-designer.mp4',
     whatYouLearn: [
@@ -1686,25 +1686,25 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ouvrez l\'onglet Plan de salle',
-        content: 'Ouvrez n\'importe quel devis dans l\'éditeur et cliquez sur "Plan de salle" dans la barre d\'onglets (Équipement, Conditions et détails, Plan de risques, Commentaires, Plan de salle). Un devis sans plan affiche "Aucun plan d’événement", avec "Partir de zéro" et un bouton par modèle de lieu. Un devis avec un plan enregistré s\'ouvre directement dans le concepteur.',
+        content: 'Ouvrez n\'importe quel devis dans l\'éditeur et cliquez sur « Plan de salle » dans la barre d\'onglets (Équipement, Conditions et détails, Plan de risques, Commentaires, Plan de salle). Un devis sans plan affiche « Aucun plan d’événement », avec « Partir de zéro » et un bouton par modèle de lieu. Un devis avec un plan enregistré s\'ouvre directement dans le concepteur.',
       },
       {
         title: 'Choisissez un modèle de lieu',
-        content: 'Cliquez sur un bouton de modèle sur l\'écran vide, ou sur "Templates" dans la barre d\'outils une fois le concepteur ouvert. Les modèles sont Theater / Keynote, Classroom, Boardroom, U-Shape, Banquet / Gala, Cocktail Reception et Conference Breakout. Un modèle dessine la scène, les places assises et d\'autres éléments pour ce type de salle, pour que vous ne partiez pas de zéro. Choisir un modèle dans la barre d\'outils remplace ce qui se trouve sur le canevas.',
+        content: 'Cliquez sur un bouton de modèle sur l\'écran vide, ou sur « Templates » dans la barre d\'outils une fois le concepteur ouvert. Les modèles sont Theater / Keynote, Classroom, Boardroom, U-Shape, Banquet / Gala, Cocktail Reception et Conference Breakout. Un modèle dessine la scène, les places assises et d\'autres éléments pour ce type de salle, pour que vous ne partiez pas de zéro. Choisir un modèle dans la barre d\'outils remplace ce qui se trouve sur le canevas.',
         tip: 'Les modèles sont des points de départ, pas des plans fixes : chaque élément peut être déplacé, redimensionné ou supprimé après le chargement.',
       },
       {
         title: 'Ajoutez des formes d\'équipements AV',
-        content: 'Cliquez sur "AV Shapes" dans la barre d\'outils. Les formes sont regroupées par catégorie : Venue, Audio, Video, Lighting & Rigging, Infrastructure et Seating & Furniture. Cliquez sur une forme pour la placer au milieu du canevas, puis faites-la glisser à sa place. Utilisez les poignées pour la redimensionner et la poignée de rotation pour orienter correctement enceintes ou écrans.',
+        content: 'Cliquez sur « AV Shapes » dans la barre d\'outils. Les formes sont regroupées par catégorie : Venue, Audio, Video, Lighting & Rigging, Infrastructure et Seating & Furniture. Cliquez sur une forme pour la placer au milieu du canevas, puis faites-la glisser à sa place. Utilisez les poignées pour la redimensionner et la poignée de rotation pour orienter correctement enceintes ou écrans.',
       },
       {
         title: 'Enregistrez le plan',
-        content: 'Cliquez sur "Save" dans la barre d\'outils au-dessus du canevas. Le plan est enregistré avec ce devis et vous le retrouvez en rouvrant l\'onglet Plan de salle. L\'enregistrement n\'affecte pas vos lignes d\'équipement ; c\'est un complément visuel du devis, pas un document séparé. L\'enregistrement et l\'export sont disponibles à partir du plan Pro.',
+        content: 'Cliquez sur « Save » dans la barre d\'outils au-dessus du canevas. Le plan est enregistré avec ce devis et vous le retrouvez en rouvrant l\'onglet Plan de salle. L\'enregistrement n\'affecte pas vos lignes d\'équipement ; c\'est un complément visuel du devis, pas un document séparé. L\'enregistrement et l\'export sont disponibles à partir du forfait Pro.',
       },
       {
         title: 'Exportez en PDF ou PNG',
-        content: 'Cliquez sur "Export to PDF" pour ajouter le plan au PDF du devis sous forme de page paysage ; cela enregistre aussi le plan. Cliquez sur "Download PNG" pour obtenir l\'image sous forme de fichier pour des e-mails, des présentations ou WhatsApp.',
-        tip: 'Cliquez de nouveau sur "Export to PDF" après avoir modifié le plan : la page du PDF du devis montre le plan tel qu\'il était lors du dernier export.',
+        content: 'Cliquez sur « Export to PDF » pour ajouter le plan au PDF du devis sous forme de page paysage ; cela enregistre aussi le plan. Cliquez sur « Download PNG » pour obtenir l\'image sous forme de fichier pour des e-mails, des présentations ou WhatsApp.',
+        tip: 'Cliquez de nouveau sur « Export to PDF » après avoir modifié le plan : la page du PDF du devis montre le plan tel qu\'il était lors du dernier export.',
       },
     ],
   },
@@ -1714,7 +1714,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     description: 'Activez l\'authentification à deux facteurs (2FA) sur votre compte avec une application d\'authentification.',
     duration: '3 min',
     difficulty: 'beginner',
-    category: 'Account',
+    category: 'Compte',
     mode: 'both',
     videoUrl: '',
     whatYouLearn: [
@@ -1744,7 +1744,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     description: 'Joignez des PDF numérisés ou des images à un devis et laissez CueQuote extraire automatiquement le texte pour que l\'IA puisse lire et utiliser les fiches techniques et les listes d\'équipement.',
     duration: '3 min',
     difficulty: 'beginner',
-    category: 'Proposals',
+    category: 'Devis',
     mode: 'both',
     videoUrl: '/videos/ocr-file-attachments.mp4',
     whatYouLearn: [
@@ -1776,7 +1776,7 @@ export const TUTORIALS_FR: Tutorial[] = [
   },
   {
     slug: 'real-time-comment-notifications',
-    title: 'Notifications de Commentaires en Temps Réel',
+    title: 'Notifications de commentaires en temps réel',
     description: 'Recevez des notifications instantanées lorsque les clients commentent vos devis partagés pour ne jamais manquer un retour important.',
     duration: '2 min',
     difficulty: 'beginner',
@@ -1813,10 +1813,10 @@ export const TUTORIALS_FR: Tutorial[] = [
   {
     slug: 'website-quote-form',
     title: 'Ajoutez un formulaire de devis à votre site',
-    description: 'Vos visiteurs décrivent leur événement sur votre propre site et obtiennent aussitôt une fourchette budgétaire ; vous récupérez le contact et une proposition chiffrée en brouillon.',
+    description: 'Vos visiteurs décrivent leur événement sur votre site et voient aussitôt une fourchette budgétaire ; vous recevez le contact et un brouillon de devis chiffré.',
     duration: '4 min',
     difficulty: 'beginner',
-    category: 'Setup',
+    category: 'Configuration',
     mode: 'av',
     videoUrl: '/videos/website-quote-form.mp4',
     whatYouLearn: [
@@ -1828,8 +1828,8 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Créer le formulaire dans les Paramètres',
-        content: 'Ouvrez les Paramètres et trouvez « Formulaire de devis pour le site web ». Cliquez sur « Configurer le formulaire », donnez-lui un nom comme « Site principal » et listez les domaines sur lesquels il tournera. Saisissez votresociete.fr et www.votresociete.fr si votre site répond aux deux : le formulaire ne fonctionne que sur les domaines listés, et un www manquant est la première raison pour laquelle il semble ne rien faire.',
-        tip: 'Le widget est disponible à partir du plan Pro.',
+        content: 'Ouvrez les Paramètres et trouvez « Formulaire de devis pour le site web ». Cliquez sur « Configurer le formulaire », donnez-lui un nom comme « Site principal » et listez les domaines sur lesquels il fonctionnera. Saisissez votresociete.fr et www.votresociete.fr si votre site répond aux deux : le formulaire ne fonctionne que sur les domaines listés, et un www manquant est la première raison pour laquelle il semble ne rien faire.',
+        tip: 'Le widget est disponible à partir du forfait Pro.',
       },
       {
         title: 'Copier la balise script',
@@ -1848,7 +1848,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Traiter la demande',
-        content: 'Vous recevez immédiatement un e-mail avec les coordonnées du visiteur, la fourchette affichée et un bouton vers le brouillon. Dans CueQuote vous trouverez une proposition entièrement chiffrée, le client déjà rattaché. Vérifiez les prix, ajustez, envoyez.',
+        content: 'Vous recevez immédiatement un e-mail avec les coordonnées du visiteur, la fourchette affichée et un bouton vers le brouillon. Dans CueQuote vous trouverez un devis entièrement chiffré, avec le client déjà rattaché. Vérifiez les prix, ajustez, envoyez.',
         tip: 'Les visiteurs ne voient que des fourchettes. Vos prix unitaires et votre liste de matériel n\'apparaissent jamais sur votre site public.',
       },
     ],
@@ -1856,10 +1856,10 @@ export const TUTORIALS_FR: Tutorial[] = [
   {
     slug: 'webhooks',
     title: 'Envoyer les événements de devis à votre CRM',
-    description: 'Recevez un rappel signé instantané lorsqu’un client consulte, accepte ou refuse un devis, pour que vos propres systèmes restent à jour sans que personne ne resaisisse quoi que ce soit.',
+    description: 'Recevez un appel webhook signé dès qu’un client consulte, accepte ou refuse un devis : vos propres systèmes restent à jour sans aucune ressaisie.',
     duration: '5 min',
     difficulty: 'advanced',
-    category: 'Setup',
+    category: 'Configuration',
     mode: 'av',
     videoUrl: '/videos/webhooks.mp4',
     whatYouLearn: [
@@ -1886,12 +1886,12 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Répondez rapidement',
-        content: 'Renvoyez n’importe quel statut 2xx dès que vous avez accepté la charge utile, puis faites le travail lent ensuite. Nous abandonnons après 10 secondes, et un dépassement est enregistré comme un échec.',
-        tip: 'Traitez votre gestionnaire comme idempotent : appuyez-vous sur l’identifiant du devis et l’événement plutôt que de supposer que chaque événement arrive exactement une fois.',
+        content: 'Renvoyez n’importe quel statut 2xx dès que vous avez accepté la charge utile, puis faites le travail lent. Nous abandonnons après 10 secondes, et un dépassement est enregistré comme un échec.',
+        tip: 'Rendez votre gestionnaire idempotent : appuyez-vous sur l’identifiant du devis et l’événement plutôt que de supposer que chaque événement arrive exactement une fois.',
       },
       {
         title: 'Surveillez les échecs',
-        content: 'Dans les Paramètres, chaque point de terminaison indique combien de livraisons ont été envoyées ces 7 derniers jours et combien ont échoué. Un badge rouge « En échec » signifie qu’au moins une livraison des 7 derniers jours a échoué : votre point de terminaison a renvoyé une erreur, redirigé ou expiré.',
+        content: 'Dans les Paramètres, chaque point de terminaison indique combien de livraisons ont été envoyées ces 7 derniers jours et combien ont échoué. Un badge rouge « En échec » signifie qu’au moins une livraison des 7 derniers jours a échoué : votre point de terminaison a renvoyé une erreur, redirigé la requête ou dépassé le délai.',
         tip: 'Cela vaut un coup d’œil de temps en temps : quand une intégration CRM casse en silence, rien d’autre ne vous prévient ; les devis cessent simplement d’arriver.',
       },
     ],
@@ -1956,36 +1956,36 @@ export const TUTORIALS_FR: Tutorial[] = [
       'Voir ce qu\'un fournisseur détient et ce qui manque pour ce chantier',
       'Faire déposer des certificats sans créer de compte',
       'Valider un dépôt avant qu\'il ne compte',
-      'Pourquoi le contrôle est daté sur votre démontage',
+      'Pourquoi le contrôle se fait à la date de votre démontage',
       'Les rappels d\'expiration et qui les reçoit',
     ],
     steps: [
       {
         title: 'Voir ce qui manque',
-        content: 'Ouvrez l\'onglet Prestataires d\'un chantier, cliquez sur « Sous-traiter » et choisissez un prestataire. Sous son nom figure si ses documents requis sont valables pour ce chantier, sinon ce qui manque, par exemple « absent du dossier » ou une expiration avant la fin du chantier. Le contrôle est daté sur le jour où votre équipe est sur site, pas sur aujourd\'hui. Les documents déjà déposés y sont aussi listés.',
+        content: 'Ouvrez l\'onglet Prestataires d\'un chantier, cliquez sur « Sous-traiter » et choisissez un fournisseur. Sous son nom, vous voyez si ses documents requis sont valables pour ce chantier et, sinon, ce qui manque, par exemple « absent du dossier » ou une expiration avant la fin du chantier. Le contrôle se fait à la date où votre équipe est sur site, pas à la date du jour. Les documents déjà déposés y sont aussi listés.',
         tip: 'Une couverture valable à la réservation et expirée la semaine de l\'événement est exactement le cas visé. Contrôler par rapport à aujourd\'hui la laisserait passer.',
       },
       {
         title: 'Demander ce qui manque',
-        content: 'Si un document manque ou expire avant la fin du chantier, l\'envoi de l\'ordre est bloqué et il reste en brouillon. Cliquez sur « Le demander au fournisseur » : la fenêtre « Demander des documents » s\'ouvre avec ce qui manque déjà coché. Ajoutez ce que vous voulez au dossier, cliquez sur « Créer le lien » et envoyez-le au prestataire.',
+        content: 'Si un document manque ou expire avant la fin du chantier, l\'envoi de l\'ordre de travail est bloqué et il reste en brouillon. Cliquez sur « Le demander au fournisseur » : la fenêtre « Demander des documents » s\'ouvre avec ce qui manque déjà coché. Ajoutez ce que vous voulez au dossier, cliquez sur « Créer le lien » et envoyez-le au fournisseur.',
         tip: 'Demandez ce dont vous avez réellement besoin. Tout demander à chaque fois apprend au fournisseur à ignorer vos demandes.',
       },
       {
         title: 'Le fournisseur dépose',
-        content: 'Il ouvre le lien sans compte ni mot de passe et dépose chaque certificat avec sa date d\'expiration et, s\'il en a une, sa date de délivrance. L\'expiration est obligatoire : une attestation sans date ne peut pas satisfaire un contrôle daté sur le démontage, l\'accepter serait un dépôt sans effet.',
+        content: 'Il ouvre le lien sans compte ni mot de passe et dépose chaque certificat avec sa date d\'expiration et, s\'il en a une, sa date de délivrance. L\'expiration est obligatoire : une attestation sans date ne peut pas satisfaire un contrôle fait à la date du démontage ; l\'accepter ne changerait rien.',
       },
       {
         title: 'Valider avant que cela compte',
-        content: 'Un dépôt reste « En attente de votre vérification ». Il ne lève le blocage qu\'après votre validation, pour qu\'un fournisseur ne débloque pas son propre chantier avec un PDF vide. Choisissez le prestataire dans la fenêtre « Sous-traiter », ouvrez un document avec « Voir » puis cliquez sur « Valider » ou « Refuser ». Un document refusé ne compte pas et apparaît comme « Refusé ».',
+        content: 'Un dépôt reste « En attente de votre vérification ». Il ne lève le blocage qu\'après votre validation, pour qu\'un fournisseur ne débloque pas son propre chantier avec un PDF vide. Choisissez le fournisseur dans la fenêtre « Sous-traiter », ouvrez un document avec « Voir » puis cliquez sur « Valider » ou « Refuser ». Un document refusé ne compte pas et apparaît comme « Refusé ».',
         tip: 'C\'est délibéré. L\'écran ne présente jamais un document comme satisfaisant une exigence que la base de données ne reconnaît pas.',
       },
       {
-        title: 'Bloqué ? Demandez plutôt que passer outre',
-        content: 'Si un ordre est bloqué, vous avez trois issues : l\'envoyer quand même avec un motif enregistré sur l\'ordre, changer de fournisseur, ou « Le demander au fournisseur », ce qui crée le lien de dépôt sans toucher au brouillon. Seule la dernière règle vraiment le problème.',
+        title: 'Bloqué ? Demandez plutôt que de passer outre',
+        content: 'Si un ordre de travail est bloqué, vous avez trois issues : l\'envoyer quand même avec un motif enregistré sur l\'ordre, changer de fournisseur, ou « Le demander au fournisseur », ce qui crée le lien de dépôt sans toucher au brouillon. Seule la dernière règle vraiment le problème.',
       },
       {
         title: 'Rappels d\'expiration',
-        content: 'À partir de Pro, vous êtes prévenu à 30 jours, à 7 jours et le jour même, mais uniquement pour les fournisseurs avec qui vous avez réellement travaillé dans l\'année et pour les documents que vous avez validés. Le propriétaire et les administrateurs reçoivent une notification dans l\'application, et le propriétaire aussi un e-mail. Un certificat qui expire chez quelqu\'un utilisé une fois en 2024 n\'est pas une information, et un rappel qui crie pour rien finit filtré.',
+        content: 'À partir de Pro, vous êtes prévenu à 30 jours, à 7 jours et le jour même, mais uniquement pour les fournisseurs avec qui vous avez réellement travaillé dans l\'année et pour les documents que vous avez validés. Le propriétaire et les administrateurs reçoivent une notification dans l\'application, et le propriétaire aussi un e-mail. Un certificat qui expire chez un fournisseur sollicité une seule fois en 2024 n\'est pas une information, et un rappel qui alerte pour rien finit à la corbeille.',
         tip: 'Le dossier lui-même (dépôt, conservation, validation et blocage à l\'envoi) est gratuit dans toutes les formules. Les formules payantes ajoutent l\'étendue (la formule gratuite suit un type de document, Starter trois) et les rappels automatiques.',
       },
     ],

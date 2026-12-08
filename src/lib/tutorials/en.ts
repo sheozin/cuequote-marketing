@@ -102,7 +102,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Confirm before the AI runs',
-        content: 'Before CueQuote generates your proposal, it shows a confirmation dialog: "This will use 1 of your X AI proposals this month. You have Y remaining on your <plan> plan." Each plan has a monthly AI quota. Free: 3, Starter: 10, Pro: 40, Business: 120. Every generation (including retries) counts against that quota, so double-check your description before confirming. On unlimited plans the dialog is skipped. On the Free plan, once the 3 AI generations are used, "Build from catalog" still opens an empty proposal that you fill from your catalog, as long as you have not yet created the 3 proposals included. If a generated proposal does not save, CueQuote keeps it in your browser for 24 hours: open "New Proposal" again to save it without using another generation.',
+        content: 'Before CueQuote generates your proposal, it shows a confirmation dialog: "This will use 1 of your X AI generations this month. You have Y remaining on your <plan> plan." Each plan has a monthly AI quota. Free: 3, Starter: 10, Pro: 40, Business: 120. Every generation (including retries) counts against that quota, so double-check your description before confirming. On unlimited plans the dialog is skipped. On the Free plan, once the 3 AI generations are used, "Build from catalog" still opens an empty proposal that you fill from your catalog, as long as you have not yet created the 3 proposals included. If a generated proposal does not save, CueQuote keeps it in your browser for 24 hours: open "New Proposal" again to save it without using another generation.',
         tip: 'Spending 30 extra seconds tightening your description usually saves a whole slot; the AI rewards specificity, and a wasted generation costs you a full proposal from your monthly cap.',
       },
       {
@@ -380,7 +380,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Regenerate proposals',
-        content: 'Need to update a proposal? Use Regenerate from the More menu instead of creating a new one. Choose Full (replace all items), Smart (keep your edits), or From File (upload an updated spec). Your client, dates, venue, and terms are preserved. Regenerating does not count against your monthly proposal quota.',
+        content: 'Need to update a proposal? Use Regenerate from the More menu instead of creating a new one. Choose Full (replace all items), Smart (keep your edits), or From File (upload an updated spec). Your client, dates, venue, and terms are preserved. Regenerating uses one AI generation from your monthly allowance.',
       },
       {
         title: 'Expiry reminders go out for you',
@@ -415,7 +415,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Upgrade to a paid plan',
-        content: 'Click "Start Free" on any paid plan. You\'ll be redirected to Stripe Checkout where you enter your payment details. Your subscription starts immediately after checkout.',
+        content: 'Click "Upgrade" on any paid plan. You\'ll be redirected to Stripe Checkout where you enter your payment details. Your subscription starts immediately after checkout.',
         tip: 'You\'ll receive a confirmation email with your plan details and features after upgrading.',
       },
       {
@@ -493,7 +493,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Revert a paid invoice',
-        content: 'If you accidentally marked an invoice as paid, look at the Summary sidebar: below the green "Paid" badge, there\'s an "Undo - mark as unpaid" link. Click it and confirm. The invoice will revert to its correct status based on actual recorded payments: "partial" if some payments exist, "sent" if it was previously sent, or "draft" otherwise.',
+        content: 'If you accidentally marked an invoice as paid, look at the Summary sidebar: below the green "Paid" badge, there\'s an "Undo: mark as unpaid" link. Click it and confirm. The invoice will revert to its correct status based on actual recorded payments: "partial" if some payments exist, "sent" if it was previously sent, or "draft" otherwise.',
       },
       {
         title: 'Change invoice status',
@@ -575,7 +575,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Raise a proforma when there is no proposal',
-        content: "A proforma requests payment without being a tax invoice, which is what you want for a deposit on work agreed by phone. Click New Proforma on the Invoices page and fill it in exactly like an invoice. It takes its own PI- number so your INV- series stays gapless, it refuses payments, and it is never filed to KSeF. When the client confirms, Convert to invoice issues a real invoice with the next number in your series and today's date, and keeps the proforma linked to it. If its proposal already has invoices, CueQuote lists them before it issues the invoice, so the client is not billed twice.",
+        content: "A proforma requests payment without being a tax invoice, which is what you want for a deposit on work agreed by phone. Click New Proforma on the Invoices page and fill it in exactly like an invoice. It takes its own PI- number so your INV- series stays gapless, it refuses payments, and it is never filed to KSeF. When the client confirms, \"Client confirmed: issue invoice\" issues a real invoice with the next number in your series and today's date, and keeps the proforma linked to it. If its proposal already has invoices, CueQuote lists them before it issues the invoice, so the client is not billed twice.",
         tip: 'Convert on confirmation, not when you send it. The tax point is the client agreeing, and converting early puts a number into your series for work that may not happen.',
       },
       {
@@ -598,7 +598,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       'How to invite team members to your workspace',
       'The five roles and what each can access',
       'Managing and removing team members',
-      'How data migrates when a member joins',
+      'What happens to their own workspace when a member joins',
     ],
     steps: [
       {
@@ -607,7 +607,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Invite a new member',
-        content: 'Click "Invite Member" and enter the person\'s email address. Select a role: Owner (full access including billing), Admin (full access except billing), Sales (create proposals, manage clients and catalog), or Viewer (read-only dashboard access). The Warehouse role appears in this list once you turn it on in Settings, Features.',
+        content: 'Click "Invite" and enter the person\'s email address. Select a role: Owner (full access including billing), Admin (full access except billing), Sales (create proposals, manage clients and catalog), or Viewer (read-only dashboard access). The Warehouse role appears in this list once you turn it on in Settings, Features.',
         tip: 'Use the Sales role for your quoting team; they can create proposals and manage clients but can\'t change billing or company settings.',
       },
       {
@@ -651,7 +651,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Create a template from scratch',
-        content: 'Click "New Template" and configure the event type, name, description, and attendee range. You can optionally add line items with quantities and prices to create a full template.',
+        content: 'Click "Create Template" and configure the event type, name, description, and attendee range. You can optionally add line items with quantities and prices to create a full template.',
         tip: 'Start with your most common event type: conferences, gala dinners, or product launches. Each template saves you 5-10 minutes per proposal.',
       },
       {

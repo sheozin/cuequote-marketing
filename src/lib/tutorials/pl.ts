@@ -24,12 +24,12 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zarejestruj się w CueQuote',
-        content: 'Wejdź na app.cuequote.com i kliknij „Utwórz konto”. Wpisz imię i nazwisko, adres e-mail oraz hasło (minimum 8 znaków). Otrzymasz e-mail z potwierdzeniem. Kliknij link, aby zweryfikować konto. Ekran potwierdzenia automatycznie Cię przekieruje po weryfikacji.',
+        content: 'Wejdź na app.cuequote.com i kliknij „Załóż konto”. Wpisz imię i nazwisko, adres e-mail oraz hasło (minimum 8 znaków). Otrzymasz e-mail z potwierdzeniem. Kliknij link, aby zweryfikować konto. Ekran potwierdzenia automatycznie Cię przekieruje po weryfikacji.',
         tip: 'Użyj służbowego adresu e-mail, aby klienci widzieli profesjonalnego nadawcę podczas udostępniania ofert.',
       },
       {
-        title: 'Dokończ wdrożenie firmy',
-        content: 'Po weryfikacji e-maila przejdziesz przez 3-etapowe wdrożenie: Dane firmy (nazwa, kraj, adres, NIP), Branding (wybierz kolor marki; nadaje on barwę całemu PDF-owi) oraz Waluta (domyślna waluta dla ofert). Wypełnij jak najwięcej pól. Wszystkie te dane pojawią się w Twoich ofertach.',
+        title: 'Dokończ konfigurację firmy',
+        content: 'Po weryfikacji e-maila przejdziesz przez 3-etapową konfigurację: Dane firmy (nazwa, kraj, adres, NIP), Branding (wybierz kolor marki; nadaje on barwę całemu PDF-owi) oraz Waluta (domyślna waluta dla ofert). Wypełnij jak najwięcej pól. Wszystkie te dane pojawią się w Twoich ofertach.',
       },
       {
         title: 'Prześlij logo firmy',
@@ -38,7 +38,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dodaj sprzęt do katalogu',
-        content: 'Przejdź do Katalogu z paska bocznego. Kliknij „Dodaj element” i wpisz dane sprzętu: nazwę, kategorię (Audio, Wideo, Oświetlenie itd.), domyślną jednostkę (dzień, szt., komplet) oraz domyślną cenę. Gdy AI generuje oferty, używa cen z TWOJEGO katalogu zamiast ogólnych szacunków. Im więcej dodasz pozycji, tym dokładniejsze będą wyceny.',
+        content: 'Przejdź do Katalogu z paska bocznego. Kliknij „Dodaj pozycję” i wpisz dane sprzętu: nazwę, kategorię (Audio, Wideo, Oświetlenie itd.), domyślną jednostkę (dzień, szt., zestaw) oraz domyślną cenę. Gdy AI generuje oferty, używa cen z TWOJEGO katalogu zamiast ogólnych szacunków. Im więcej dodasz pozycji, tym dokładniejsze będą wyceny.',
         tip: 'Zacznij od 10-20 najczęściej wycenianych pozycji. Zawsze możesz dodać więcej później.',
       },
       {
@@ -47,12 +47,12 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Przejrzyj i dostosuj',
-        content: 'Po wygenerowaniu przejrzyj zaproponowane przez AI pozycje pogrupowane według kategorii (Audio, Wideo, Oświetlenie, Obsługa, Transport). Możesz edytować ilości, ceny, dodawać lub usuwać pozycje oraz oznaczać je jako opcjonalne. Przełącz się na zakładkę „Warunki i szczegóły”, aby dostosować to, co jest w cenie, wykluczenia, warunki płatności i regulamin dla tej konkretnej oferty.',
+        content: 'Po wygenerowaniu przejrzyj zaproponowane przez AI pozycje pogrupowane według kategorii (Audio, Wideo, Oświetlenie, Obsługa techniczna, Transport). Możesz edytować ilości, ceny, dodawać lub usuwać pozycje oraz oznaczać je jako opcjonalne. Przełącz się na zakładkę „Warunki i szczegóły”, aby dostosować to, co jest w cenie, wykluczenia, warunki płatności i regulamin dla tej konkretnej oferty.',
       },
       {
         title: 'Pobierz PDF',
         content: 'Kliknij ikonę pobierania w nagłówku oferty, aby wygenerować profesjonalny PDF. Twój kolor marki, logo, dane firmy i wszystkie pozycje zostaną sformatowane w dopracowany, wielostronicowy dokument z okładką, tabelami sprzętu, podsumowaniem, harmonogramem płatności, miejscem na akceptację i podpis oraz regulaminem.',
-        tip: 'Wypróbuj różne szablony PDF (Modern, Bold, Classic, Minimal) w Ustawieniach, aby znaleźć ten pasujący do Twojej marki.',
+        tip: 'Wypróbuj różne szablony PDF (Nowoczesny, Wyrazisty, Klasyczny, Minimalny) w Ustawieniach, aby znaleźć ten pasujący do Twojej marki.',
       },
     ],
   },
@@ -69,22 +69,22 @@ export const TUTORIALS_PL: Tutorial[] = [
       'Jak pisać skuteczne opisy wydarzeń dla AI',
       'Jak AI dobiera sprzęt na podstawie Twojego katalogu',
       'Miesięczny limit generacji AI i jak go nie marnować',
-      'Zrozumienie procesu generowania strumieniowego',
+      'Jak przebiega generowanie oferty na żywo',
       'Jak kontekst wydarzenia wpływa na wygenerowane warunki',
     ],
     steps: [
       {
         title: 'Rozpocznij nową ofertę',
-        content: 'Kliknij „Nowa oferta” na pasku bocznym lub pulpicie. Wejdziesz w 3-etapowy kreator: Opisz → Generuj → Przejrzyj. Pierwszy krok to miejsce, w którym opowiadasz AI o swoim wydarzeniu.',
+        content: 'Kliknij „Nowa oferta” na pasku bocznym lub w Panelu. Wejdziesz w 3-etapowy kreator: Opis → Generowanie → Przegląd. Pierwszy krok to miejsce, w którym opowiadasz AI o swoim wydarzeniu.',
       },
       {
         title: 'Napisz szczegółowy opis wydarzenia',
         content: 'Im więcej szczegółów podasz, tym lepszy wynik AI. Uwzględnij: typ wydarzenia (konferencja, gala, festiwal), konkretne wymagania sprzętowe (np. „6 mikrofonów krawatowych Sennheiser EW-D”), rozmiar lub układ sali oraz wszelkie wymagania szczególne (streaming, tłumaczenie symultaniczne, realizacja na zewnątrz). AI stosuje zasady branży AV: automatycznie dodaje stoły mikserskie, gdy wskazane są mikrofony, mikser wideo przy wielu źródłach obrazu oraz konstrukcje kratowe pod oświetlenie nad sceną.',
-        tip: 'Możesz wkleić brief klienta bezpośrednio w polu opisu. AI wyciągnie to, czego potrzebuje.',
+        tip: 'Możesz wkleić brief klienta bezpośrednio w pole opisu. AI wyciągnie to, czego potrzebuje.',
       },
       {
         title: 'Uzupełnij szczegóły wydarzenia',
-        content: 'Pod opisem ustaw datę wydarzenia, nazwę/miasto obiektu, spodziewaną liczbę uczestników oraz czas trwania w dniach. Te dane pomagają AI podejmować lepsze decyzje: wydarzenia wielodniowe mają pracę ludzką mnożoną przez liczbę dni, duże wydarzenia (500+ uczestników) otrzymują dodatkowe zabezpieczenia, a miejsce pomaga określić wymagania transportowe.',
+        content: 'Pod opisem ustaw datę wydarzenia, nazwę obiektu i miasto, spodziewaną liczbę uczestników oraz czas trwania w dniach. Te dane pomagają AI podejmować lepsze decyzje: przy wydarzeniach wielodniowych koszt obsługi jest mnożony przez liczbę dni, przy dużych (500+ uczestników) uwzględniane są dodatkowe kwestie bezpieczeństwa, a miejsce pomaga określić wymagania transportowe.',
       },
       {
         title: 'Załącz pliki z wymaganiami',
@@ -98,25 +98,25 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wybierz walutę',
-        content: 'Wybierz walutę dla tej oferty z listy rozwijanej (EUR, USD, GBP, PLN, AED, EGP, CHF). Może być inna niż domyślna dla Twojej firmy, przydatne przy wycenach dla klientów zagranicznych.',
+        content: 'Wybierz walutę dla tej oferty z listy rozwijanej (EUR, USD, GBP, PLN, AED, EGP, CHF). Może być inna niż domyślna dla Twojej firmy, co przydaje się przy wycenach dla klientów zagranicznych.',
       },
       {
         title: 'Potwierdź przed uruchomieniem AI',
-        content: 'Zanim CueQuote wygeneruje ofertę, pokaże okno potwierdzenia: „To wykorzysta 1 z X Twoich ofert AI w tym miesiącu. Zostało Ci Y w planie <plan>”. Każdy plan ma miesięczny limit AI. Free: 3, Starter: 10, Pro: 40, Business: 120. Każda generacja (w tym ponowne próby) zmniejsza ten limit, więc sprawdź dokładnie opis przed potwierdzeniem. W planach bez limitu okno jest pomijane. Na planie Free, po wykorzystaniu 3 generowań AI, przycisk „Zbuduj z katalogu” nadal otwiera pustą ofertę, którą wypełniasz pozycjami z katalogu, o ile nie utworzono jeszcze 3 ofert zawartych w planie. Jeśli wygenerowanej oferty nie uda się zapisać, CueQuote przechowuje ją w przeglądarce przez 24 godziny: otwórz ponownie „Nowa oferta”, aby ją zapisać bez zużywania kolejnej generacji.',
-        tip: 'Poświęcenie 30 dodatkowych sekund na doprecyzowanie opisu zwykle oszczędza cały slot. AI nagradza konkret, a zmarnowana generacja to pełna oferta z Twojego miesięcznego limitu.',
+        content: 'Zanim CueQuote wygeneruje ofertę, pokaże okno potwierdzenia: „Spowoduje to wykorzystanie 1 z X generacji AI w tym miesiącu. Pozostało Ci Y na planie <plan>”. Każdy plan ma miesięczny limit AI. Free: 3, Starter: 10, Pro: 40, Business: 120. Każda generacja (w tym ponowne próby) zmniejsza ten limit, więc sprawdź dokładnie opis przed potwierdzeniem. W planach bez limitu okno jest pomijane. W planie Free, po wykorzystaniu 3 generacji AI, przycisk „Zbuduj z katalogu” nadal otwiera pustą ofertę, którą wypełniasz pozycjami z katalogu, o ile nie utworzono jeszcze 3 ofert zawartych w planie. Jeśli wygenerowanej oferty nie uda się zapisać, CueQuote przechowuje ją w przeglądarce przez 24 godziny: otwórz ponownie „Nowa oferta”, aby ją zapisać bez zużywania kolejnej generacji.',
+        tip: 'Poświęcenie 30 dodatkowych sekund na doprecyzowanie opisu zwykle oszczędza całą generację. Im konkretniejszy opis, tym lepszy wynik, a zmarnowana generacja to jedna oferta mniej w Twoim miesięcznym limicie.',
       },
       {
         title: 'Obserwuj generowanie przez AI',
-        content: 'Kliknij „Wygeneruj ofertę” i obserwuj, jak AI strumieniuje pozycje sprzętu w czasie rzeczywistym. Pozycje pojawiają się pogrupowane według kategorii, z ilościami, jednostkami i cenami. AI korzysta z Twoich pozycji katalogowych i cen, gdy są dostępne, a dla pozycji spoza katalogu proponuje ceny rynkowe (oznaczone jako szacunkowe). Suma bieżąca aktualizuje się w miarę pojawiania się pozycji.',
+        content: 'Kliknij „Generuj ofertę” i obserwuj, jak AI w czasie rzeczywistym dodaje pozycje sprzętu. Pozycje pojawiają się pogrupowane według kategorii, z ilościami, jednostkami i cenami. AI korzysta z Twoich pozycji katalogowych i cen, gdy są dostępne, a dla pozycji spoza katalogu proponuje ceny rynkowe (oznaczone jako szacunkowe). Suma bieżąca aktualizuje się w miarę pojawiania się pozycji.',
         tip: 'AI używa Claude Haiku dla prostych wydarzeń (poniżej 50 osób, jednodniowych) i Claude Sonnet dla złożonych, optymalizując koszty bez utraty jakości.',
       },
       {
         title: 'Przejrzyj wygenerowaną ofertę',
-        content: 'Po zakończeniu generacji zobaczysz wszystkie pozycje pogrupowane według kategorii z pełnym podsumowaniem. AI generuje również inteligentne pozycje w cenie (np. „Profesjonalny montaż i demontaż”), wykluczenia (np. „Wynajem agregatu dla obiektu plenerowego”) oraz sugerowane warunki płatności na podstawie kontekstu wydarzenia. Kliknij „Przejrzyj i zapisz”, aby zapisać ofertę i otworzyć pełny edytor.',
+        content: 'Po zakończeniu generacji zobaczysz wszystkie pozycje pogrupowane według kategorii z pełnym podsumowaniem. AI generuje również dopasowane pozycje w cenie (np. „Profesjonalny montaż i demontaż”), wykluczenia (np. „Wynajem agregatu dla obiektu plenerowego”) oraz sugerowane warunki płatności na podstawie kontekstu wydarzenia. Kliknij „Przegląd i zapis”, aby zapisać ofertę i otworzyć pełny edytor.',
       },
       {
         title: 'Dopracuj w edytorze',
-        content: 'Edytor ma dwie zakładki: „Sprzęt” dla pozycji (edycja ilości, dni, cen, dodawanie/usuwanie wierszy) oraz „Warunki i szczegóły” dla tego, co jest w cenie, wykluczeń, harmonogramu płatności i regulaminu. Wartość pozycji to ilość × cena jednostkowa × dni, więc aby wynająć coś na dłużej, zmieniasz liczbę dni, a nie cenę. Wszystko, co wygenerowało AI, jest w pełni edytowalne: traktuj to jako inteligentny punkt wyjścia, nie produkt końcowy. Aby dać rabat na jedną pozycję, wpisz procent w polu Rabat %: cena jednostkowa zostaje ceną z katalogu, a klient widzi rabat.',
+        content: 'Edytor ma dwie zakładki: „Sprzęt” dla pozycji (edycja ilości, dni, cen, dodawanie/usuwanie wierszy) oraz „Warunki i szczegóły” dla tego, co jest w cenie, wykluczeń, harmonogramu płatności i regulaminu. Wartość pozycji to ilość × cena jednostkowa × dni, więc aby wynająć coś na dłużej, zmieniasz liczbę dni, a nie cenę. Wszystko, co wygenerowała AI, jest w pełni edytowalne: traktuj to jako inteligentny punkt wyjścia, nie produkt końcowy. Aby dać rabat na jedną pozycję, wpisz procent w polu Rabat %: cena jednostkowa zostaje ceną z katalogu, a klient widzi rabat.',
       },
     ],
   },
@@ -137,36 +137,36 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Przejdź do Ustawień',
-        content: 'Kliknij „Ustawienia” na pasku bocznym, aby otworzyć stronę ustawień firmy. Przewiń do sekcji „Branding oferty”. Tutaj kontrolujesz wygląd każdego PDF-a.',
+        content: 'Kliknij „Ustawienia” na pasku bocznym, aby otworzyć stronę ustawień firmy. Przewiń do sekcji „Branding ofert”. Tutaj kontrolujesz wygląd każdego PDF-a.',
       },
       {
         title: 'Ustaw kolor marki',
         content: 'Kliknij próbnik kolorów lub wpisz kod hex bezpośrednio. Twój kolor marki nadaje ton całemu projektowi PDF: pasek akcentujący na górze, paski tytułów sekcji, etykiety kategorii, wyróżnienie sumy, kolory punktorów oraz obramowanie pola akceptacji. Wybierz kolor reprezentujący Twoją firmę.',
-        tip: 'Testuj z kolorem o średnim nasyceniu. Bardzo jasne mogą być niewidoczne, a bardzo ciemne mogą wyglądać ciężko.',
+        tip: 'Wypróbuj kolor o średnim nasyceniu. Bardzo jasne kolory mogą być niewidoczne, a bardzo ciemne mogą wyglądać ciężko.',
       },
       {
         title: 'Wybierz szablon PDF',
-        content: 'Wyświetlane są cztery karty szablonów z mini-podglądami. Modern: jasny hero z kartami i tabelami w paski zebry, czysty i profesjonalny. Bold: ciemna sekcja hero z mocnym akcentem koloru marki. Classic: tradycyjny styl papieru firmowego bez bloku hero, formalny i stonowany. Minimal: ultra-czysty, z cienkimi liniami i maksymalną ilością białej przestrzeni.',
+        content: 'Wyświetlane są cztery karty szablonów z minipodglądami. Nowoczesny: jasny nagłówek z kartami i tabelami w paski, czysty i profesjonalny. Wyrazisty: ciemny nagłówek z mocnym akcentem koloru marki. Klasyczny: tradycyjny styl papieru firmowego bez dużego bloku nagłówka, formalny i stonowany. Minimalny: bardzo czysty, z cienkimi liniami i maksymalną ilością białej przestrzeni.',
       },
       {
         title: 'Poznaj każdy szablon',
-        content: 'Modern sprawdza się dla większości firm AV: łączy profesjonalizm z atrakcyjnością wizualną. Bold jest świetny, gdy Twój kolor marki jest wyrazisty i chcesz zrobić wrażenie. Classic pasuje klientom korporacyjnym, którzy wolą tradycyjne formatowanie dokumentów. Minimal dobrze pasuje do ekskluzywnych, butikowych firm AV.',
+        content: 'Nowoczesny sprawdza się dla większości firm AV: łączy profesjonalizm z atrakcyjnością wizualną. Wyrazisty jest świetny, gdy Twój kolor marki jest mocny i chcesz zrobić wrażenie. Klasyczny pasuje do klientów korporacyjnych, którzy wolą tradycyjne formatowanie dokumentów. Minimalny dobrze pasuje do ekskluzywnych, butikowych firm AV.',
       },
       {
         title: 'Zapisz i sprawdź podgląd',
-        content: 'Kliknij „Zapisz zmiany” na dole. Następnie przejdź do dowolnej oferty, kliknij ikonę pobierania, aby wygenerować PDF. Otwórz go, aby zobaczyć swój szablon z kolorem marki zastosowanym w całym dokumencie. Każda nowa oferta będzie automatycznie używać tego szablonu.',
+        content: 'Kliknij „Zapisz zmiany” na dole. Następnie przejdź do dowolnej oferty i kliknij ikonę pobierania, aby wygenerować PDF. Otwórz go, aby zobaczyć swój szablon z kolorem marki zastosowanym w całym dokumencie. Każda nowa oferta będzie automatycznie używać tego szablonu.',
       },
       {
         title: 'Zmień szablon w dowolnym momencie',
         content: 'Szablony możesz zmienić w każdej chwili w Ustawieniach. Zmiana obowiązuje natychmiast dla wszystkich przyszłych pobrań PDF. Istniejące udostępnione oferty użyją nowego szablonu przy kolejnym wyświetleniu. Dzięki temu możesz eksperymentować, aż znajdziesz idealny wygląd.',
-        tip: 'Wypróbuj wszystkie 4 szablony na prawdziwej ofercie przed wyborem. Mini-podglądy dają wskazówkę, ale pełny PDF to najlepszy sposób na decyzję.',
+        tip: 'Wypróbuj wszystkie 4 szablony na prawdziwej ofercie przed wyborem. Minipodglądy dają wskazówkę, ale pełny PDF to najlepszy sposób na decyzję.',
       },
     ],
   },
   {
     slug: 'managing-equipment-catalog',
     title: 'Zarządzanie katalogiem sprzętu',
-    description: 'Zbuduj bazę sprzętu, aby AI generowało dokładne oferty z Twoimi rzeczywistymi cenami.',
+    description: 'Zbuduj bazę sprzętu, aby AI generowała dokładne oferty z Twoimi rzeczywistymi cenami.',
     duration: '5 min',
     difficulty: 'intermediate',
     category: 'Konfiguracja',
@@ -176,13 +176,13 @@ export const TUTORIALS_PL: Tutorial[] = [
       'Jak dodawać i organizować pozycje sprzętu',
       'Zrozumienie kategorii sprzętu',
       'Jak katalog zasila oferty generowane przez AI',
-      'Śledzenie cen kosztowych i marż na sprzęt podnajmowany',
+      'Śledzenie cen zakupu i marż dla sprzętu z podnajmu',
       'Masowy import z arkuszy kalkulacyjnych',
     ],
     steps: [
       {
         title: 'Przejdź do Katalogu',
-        content: 'Kliknij „Katalog” na pasku bocznym. Zobaczysz listę sprzętu pogrupowaną według kategorii. Nowa firma AV zaczyna z katalogiem startowym wycenionym według cen referencyjnych CueQuote dla swojego rynku, każda oznaczona jako „Cena referencyjna”, więc możesz od razu wygenerować i wysłać pierwszą ofertę. Zmień dowolną cenę na swoją stawkę, a oznaczenie zniknie; od tej pory AI używa Twojej ceny.',
+        content: 'Kliknij „Katalog” na pasku bocznym. Zobaczysz listę sprzętu pogrupowaną według kategorii. Nowa firma AV zaczyna z katalogiem startowym wycenionym według cen referencyjnych CueQuote dla swojego rynku, a każda pozycja ma oznaczenie „Cena referencyjna”, więc możesz od razu wygenerować i wysłać pierwszą ofertę. Zmień dowolną cenę na swoją stawkę, a oznaczenie zniknie; od tej pory AI używa Twojej ceny.',
       },
       {
         title: 'Pozwól nam wczytać Twój cennik',
@@ -191,12 +191,12 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dodaj pierwszą pozycję',
-        content: 'Kliknij „Dodaj element” (lub przycisk „+”). Uzupełnij nazwę pozycji (np. „Sennheiser EW-D mikrofon krawatowy”), wybierz kategorię (Audio), wybierz domyślną jednostkę (szt., dzień, komplet, m², metr, wydarzenie, wyjazd) i wpisz domyślną cenę wynajmu. To cena, której AI użyje, gdy włączy tę pozycję do oferty.',
-        tip: 'Używaj konkretnych nazw modeli. „Sennheiser EW-D krawatowy” jest lepsze niż „Mikrofon bezprzewodowy”, pokazuje klientom, że masz wysokiej jakości sprzęt.',
+        content: 'Kliknij „Dodaj pozycję” (lub przycisk „+”). Uzupełnij nazwę pozycji (np. „Mikrofon krawatowy Sennheiser EW-D”), wybierz kategorię (Audio), wybierz domyślną jednostkę (szt., dzień, zestaw, m², metr, wydarzenie, kurs) i wpisz domyślną cenę wynajmu. To cena, której AI użyje, gdy włączy tę pozycję do oferty.',
+        tip: 'Używaj konkretnych nazw modeli. „Mikrofon krawatowy Sennheiser EW-D” jest lepszy niż „Mikrofon bezprzewodowy”: pokazuje klientom, że masz wysokiej jakości sprzęt.',
       },
       {
         title: 'Poznaj kategorie',
-        content: 'CueQuote ma 10 kategorii sprzętu: Audio, Wideo, Oświetlenie, Tłumaczenie symultaniczne, Streaming, Digital Signage, Scena, Obsługa, Transport i Inne. Kategorie decydują o sposobie grupowania pozycji w ofertach i PDF-ach. AI stosuje reguły specyficzne dla kategorii, na przykład automatycznie dodaje stół mikserski, gdy w kategorii Audio są mikrofony.',
+        content: 'CueQuote ma 10 kategorii sprzętu: Audio, Wideo, Oświetlenie, Tłumaczenie symultaniczne, Streaming, Oznakowanie, Scena, Obsługa techniczna, Transport i Inne. Kategorie decydują o sposobie grupowania pozycji w ofertach i PDF-ach. AI stosuje reguły specyficzne dla kategorii, na przykład automatycznie dodaje stół mikserski, gdy w kategorii Audio są mikrofony.',
       },
       {
         title: 'Ustaw dokładne domyślne ceny',
@@ -204,7 +204,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Śledź koszty i marże',
-        content: 'Dla pozycji podnajmowanych od innych dostawców dodaj cenę kosztową w katalogu. Edytor ofert wyświetla wewnętrzny panel marży z Przychodem, Kosztem, Zyskiem i Marżą %, nigdy niewidoczny dla klientów. Zostaw koszt pusty dla własnego sprzętu.',
+        content: 'Dla pozycji podnajmowanych od innych dostawców dodaj w katalogu cenę zakupu. Edytor ofert wyświetla wewnętrzny panel marży z pozycjami Przychód, Twój koszt, Zysk i Marża, nigdy niepokazywany klientom. Zostaw koszt pusty dla własnego sprzętu.',
       },
       {
         title: 'Importuj z arkusza',
@@ -212,7 +212,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zarządzaj aktywnymi pozycjami',
-        content: 'Każda pozycja ma przełącznik aktywny/nieaktywny. Dezaktywacja zachowuje pozycję w bazie, ale ukrywa ją przed AI podczas generowania ofert. Używaj tego dla sprzętu sezonowego lub chwilowo niedostępnego. Możesz ponownie aktywować w każdej chwili.',
+        content: 'Każda pozycja ma przełącznik aktywny/nieaktywny. Dezaktywacja zachowuje pozycję w bazie, ale ukrywa ją przed AI podczas generowania ofert. Używaj tego dla sprzętu sezonowego lub chwilowo niedostępnego. Możesz ją ponownie aktywować w każdej chwili.',
       },
       {
         title: 'Jak katalog zasila generowanie AI',
@@ -242,20 +242,20 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dodaj nowego klienta',
-        content: 'Kliknij „Dodaj klienta” i uzupełnij: nazwę klienta/firmy, osobę kontaktową, adres e-mail, numer telefonu i ewentualne notatki. Wszystkie te dane pojawią się w PDF-ie oferty w sekcji „Dla”. Upewnij się, że są poprawne.',
+        content: 'Kliknij „Dodaj klienta” i uzupełnij: nazwę klienta/firmy, osobę kontaktową, adres e-mail, numer telefonu i ewentualne notatki. Wszystkie te dane pojawią się w PDF-ie oferty w sekcji „Przygotowano dla”. Upewnij się, że są poprawne.',
       },
       {
         title: 'Wybierz właściwy typ klienta',
         content: 'Wybierz jeden z czterech typów: Direct (klienci końcowi rezerwujący usługi bezpośrednio), Agency (agencje eventowe zarządzające relacją z klientem), Venue (hotele lub obiekty z własnymi potrzebami AV) lub Corporate (firmy z cyklicznymi programami eventowymi). Typ klienta to nie tylko etykieta: wpływa na to, jak AI generuje warunki płatności.',
-        tip: 'Klienci Agency automatycznie otrzymują warunki NET-30 (0% zaliczki, saldo w 30 dni), ponieważ agencje zwykle płacą na fakturę. Klienci Corporate otrzymują standardową zaliczkę 50%.',
+        tip: 'Klienci Agency automatycznie otrzymują warunki NET-30 (0% zaliczki, reszta w 30 dni), ponieważ agencje zwykle płacą na podstawie faktury. Klienci Corporate otrzymują standardową zaliczkę 50%.',
       },
       {
         title: 'Łącz klientów z ofertami',
-        content: 'Przy tworzeniu nowej oferty możesz wybrać istniejącego klienta z listy. Nazwa klienta, osoba kontaktowa, e-mail i telefon pojawią się na okładce PDF-a i w sekcji „Dla”. Możesz też utworzyć nowego klienta bezpośrednio w procesie tworzenia oferty.',
+        content: 'Przy tworzeniu nowej oferty możesz wybrać istniejącego klienta z listy. Nazwa klienta, osoba kontaktowa, e-mail i telefon pojawią się na okładce PDF-a i w sekcji „Przygotowano dla”. Możesz też utworzyć nowego klienta bezpośrednio w procesie tworzenia oferty.',
       },
       {
         title: 'Zobacz historię ofert klienta',
-        content: 'Kliknij dowolnego klienta, aby zobaczyć wszystkie powiązane z nim oferty. Daje to szybki przegląd relacji: ile ofert wysłano, ich statusy (szkic, wysłana, wygrana, przegrana) oraz łączną wartość. Przydatne, gdy powracający klient prosi o nową wycenę.',
+        content: 'Kliknij dowolnego klienta, aby zobaczyć wszystkie powiązane z nim oferty. Daje to szybki przegląd relacji: ile ofert wysłano, ich statusy (Szkic, Wysłano, Wygrana, Przegrana) oraz łączną wartość. Przydatne, gdy powracający klient prosi o nową wycenę.',
       },
       {
         title: 'Edytuj dane klienta',
@@ -280,34 +280,34 @@ export const TUTORIALS_PL: Tutorial[] = [
     ],
     steps: [
       {
-        title: 'Otwórz zakładkę Warunki',
+        title: 'Otwórz zakładkę Warunki i szczegóły',
         content: 'Otwórz dowolną ofertę w edytorze. Pod nagłówkiem zobaczysz dwie zakładki: „Sprzęt” (domyślna, z pozycjami) oraz „Warunki i szczegóły”. Kliknij „Warunki i szczegóły”, aby przejść do edytora warunków. Każda sekcja jest wstępnie uzupełniona przez AI na podstawie opisu wydarzenia lub z domyślnych ustawień firmy, jeśli warunki AI nie zostały wygenerowane.',
       },
       {
         title: 'Edytuj pozycje w cenie',
-        content: 'Sekcja „Co obejmuje oferta” zawiera wszystko, co jest zawarte w ofercie. Każda pozycja to pole tekstowe. Edytuj bezpośrednio klikając. Usuwaj pozycje przyciskiem X, dodawaj nowe za pomocą „+ Dodaj pozycję w cenie”. Typowe pozycje w cenie: sprzęt wymieniony powyżej, profesjonalny montaż i demontaż, wsparcie techniczne na miejscu, ubezpieczenie sprzętu.',
+        content: 'Sekcja „Co jest w cenie” wymienia wszystko, co obejmuje oferta. Każda pozycja to pole tekstowe. Kliknij je, aby edytować. Usuwaj pozycje przyciskiem X, dodawaj nowe za pomocą „+ Dodaj włączenie”. Typowe pozycje w cenie: sprzęt wymieniony powyżej, profesjonalny montaż i demontaż, wsparcie techniczne na miejscu, ubezpieczenie sprzętu.',
       },
       {
         title: 'Edytuj wykluczenia',
-        content: 'Sekcja „Czego nie obejmuje oferta” wyjaśnia, co jest poza zakresem. Zapobiega to późniejszym sporom. Typowe wykluczenia: opłaty obiektowe i pozwolenia, przyłącza energetyczne ponad standard, tworzenie treści (grafika, wideo), zmiany zgłoszone na mniej niż 48 godzin przed wydarzeniem. AI dodaje wykluczenia kontekstowe: wydarzenia plenerowe otrzymują „Wynajem agregatu”, międzynarodowe „Cło i opłaty importowe”.',
-        tip: 'Jasne wykluczenia są równie ważne jak pozycje w cenie. Chronią Cię przed rozszerzaniem zakresu i ustawiają właściwe oczekiwania klienta.',
+        content: 'Sekcja „Co nie jest w cenie” wyjaśnia, co jest poza zakresem. Zapobiega to późniejszym sporom. Typowe wykluczenia: opłaty obiektowe i pozwolenia, przyłącza energetyczne ponad standard, tworzenie treści (grafika, wideo), zmiany zgłoszone na mniej niż 48 godzin przed wydarzeniem. AI dodaje wykluczenia kontekstowe: wydarzenia plenerowe otrzymują „Wynajem agregatu”, międzynarodowe „Cło i opłaty importowe”.',
+        tip: 'Jasne wykluczenia są równie ważne jak pozycje w cenie. Chronią Cię przed rozszerzaniem zakresu i pomagają ustalić właściwe oczekiwania klienta.',
       },
       {
         title: 'Ustaw warunki płatności',
-        content: "Dwa sposoby ustawienia zaliczki: jako procent (0-100) albo jako uzgodniona kwota, przelaczane malym selektorem obok pola. Stala kwota przydaje sie, gdy wartosc byla negocjowana, a nie wyliczona, i nie zmienia sie przy edycji pozycji. W obu przypadkach zaliczka i saldo sa pokazane jako kwoty obok podsumowania, a klauzula warunkow platnosci w regulaminie sama sie aktualizuje, wiec oferta nigdy nie podaje dwoch roznych kwot. Jesli napisales te klauzule samodzielnie, pozostaje nietknieta, a system proponuje jej aktualizacje. Aby podzielić cenę na więcej niż dwie płatności, kliknij „Dodaj płatność”. Każda płatność po zaliczce ma własny procent i termin: określoną liczbę dni przed wydarzeniem, w dniu wydarzenia lub określoną liczbę dni po nim. Procenty muszą sumować się do 100%, zanim cokolwiek zostanie zapisane, a PDF, strona udostępniania i klauzula Warunki płatności wymieniają wtedy każdą płatność z kwotą. Harmonogram działa z zaliczką procentową; zaliczka w stałej kwocie zachowuje podział na dwie płatności.",
+        content: "Dwa sposoby ustawienia zaliczki: jako procent (0-100) albo jako uzgodniona kwota, przełączane małym selektorem obok pola. Stała kwota przydaje się, gdy wartość była negocjowana, a nie wyliczona, i nie zmienia się przy edycji pozycji. W obu przypadkach zaliczka i reszta są pokazane jako kwoty obok podsumowania, a klauzula Warunki płatności w regulaminie sama się aktualizuje, więc oferta nigdy nie podaje dwóch różnych kwot. Jeśli napisałeś tę klauzulę samodzielnie, pozostaje nietknięta, a system proponuje jej aktualizację. Aby podzielić cenę na więcej niż dwie płatności, kliknij „Dodaj płatność”. Każda płatność po zaliczce ma własny procent i termin: określoną liczbę dni przed wydarzeniem, w dniu wydarzenia lub określoną liczbę dni po nim. Procenty muszą sumować się do 100%, zanim cokolwiek zostanie zapisane, a PDF, strona udostępniania i klauzula Warunki płatności wymieniają wtedy każdą płatność z kwotą. Harmonogram działa z zaliczką procentową; zaliczka w stałej kwocie zachowuje podział na dwie płatności.",
       },
       {
         title: 'Wycena dni montażu i demontażu',
-        content: 'Skonfiguruj, jak naliczany jest sprzęt w dni montażu i demontażu. Wybierz 0% (gratis), 50% (połowa stawki) lub 100% (pełna stawka) w Ustawieniach. Każda oferta może nadpisać wartość domyślną. Praca ludzka jest zawsze naliczana w pełnej stawce za wszystkie dni.',
-        tip: 'Większość firm AV nalicza 50% za dni montażu/demontażu; klienci tego oczekują, a pokrywa to czas, w którym sprzęt jest zajęty bez pełnego wykorzystania na pokazie.',
+        content: 'Skonfiguruj, jak naliczany jest sprzęt w dni montażu i demontażu. Wybierz 0% (gratis), 50% (połowa stawki) lub 100% (pełna stawka) w Ustawieniach. Każda oferta może nadpisać wartość domyślną. Robocizna jest zawsze naliczana w pełnej stawce za wszystkie dni.',
+        tip: 'Większość firm AV nalicza 50% za dni montażu/demontażu; klienci tego oczekują, a pokrywa to czas, w którym sprzęt jest zajęty bez pełnego wykorzystania podczas wydarzenia.',
       },
       {
-        title: 'Edytuj Regulamin',
+        title: 'Edytuj regulamin',
         content: 'Sekcja regulaminu jest rozwijana: kliknij tytuł dowolnej sekcji, aby ją rozwinąć i edytować. Domyślne sekcje to Ważność oferty, Warunki płatności, Polityka anulowania, Sprzęt i szkody oraz Dostępność. Możesz edytować tytuł i pełny tekst każdej sekcji, dodawać nowe lub usuwać te, których nie potrzebujesz.',
       },
       {
         title: 'Używaj znacznika {company_name}',
-        content: 'W tekście regulaminu wpisz {company_name}, a zostanie on automatycznie zastąpiony rzeczywistą nazwą Twojej firmy w PDF-ie. Na przykład: „Cały sprzęt pozostaje własnością {company_name}” stanie się „Cały sprzęt pozostaje własnością AVE Events” w wygenerowanym PDF-ie.',
+        content: 'W tekście regulaminu wpisz {company_name}, a znacznik zostanie automatycznie zastąpiony rzeczywistą nazwą Twojej firmy w PDF-ie. Na przykład: „Cały sprzęt pozostaje własnością {company_name}” stanie się „Cały sprzęt pozostaje własnością AVE Events” w wygenerowanym PDF-ie.',
       },
       {
         title: 'Przywróć ustawienia domyślne firmy',
@@ -315,7 +315,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zwracaj uwagę na inteligentne ostrzeżenia',
-        content: 'Żółte banery ostrzegawcze pojawiają się na górze zakładki Warunki, gdy coś może wymagać uwagi. Ostrzeżenia obejmują: 0% zaliczki w ofertach powyżej 5 000 (ryzykowne), puste pozycje w cenie (mogą prowadzić do sporów), brak regulaminu (nieprofesjonalne) oraz lokalizację obiektu różną od adresu firmy (rozważ warunki międzynarodowe). Mają charakter informacyjny. Możesz je odrzucić, jeśli nie dotyczą Twojej oferty.',
+        content: 'Żółte banery ostrzegawcze pojawiają się na górze zakładki Warunki i szczegóły, gdy coś może wymagać uwagi. Ostrzeżenia obejmują: 0% zaliczki w ofertach powyżej 5 000 (ryzykowne), brak pozycji w cenie (może prowadzić do sporów), brak regulaminu (nieprofesjonalne) oraz lokalizację obiektu różną od adresu firmy (rozważ warunki międzynarodowe). Mają charakter informacyjny. Możesz je zamknąć, jeśli nie dotyczą Twojej oferty.',
       },
     ],
   },
@@ -342,16 +342,16 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Spersonalizowane powitanie: wypełniane automatycznie',
-        content: 'CueQuote automatycznie wypełnia spersonalizowane powitanie skierowane do klienta po imieniu, z odwołaniem do tytułu oferty. Informuje klienta, aby użył linku do przeglądu i odpowiedzi, a podpis zawiera nazwę Twojej firmy. Możesz edytować lub wyczyścić wiadomość przed wysłaniem. E-mail zawiera logo firmy, szczegóły oferty, łączną cenę oraz wyróżniony przycisk „Zobacz ofertę”.',
+        content: 'CueQuote automatycznie wypełnia spersonalizowane powitanie z imieniem klienta i tytułem oferty. Prosi ono klienta o przejrzenie oferty i odpowiedź przez link, a podpis zawiera nazwę Twojej firmy. Możesz edytować lub wyczyścić wiadomość przed wysłaniem. E-mail zawiera logo firmy, szczegóły oferty, łączną cenę oraz wyróżniony przycisk „View Full Proposal”.',
       },
       {
         title: 'Wyślij lub skopiuj link',
         content: 'Kliknij „Wyślij”, aby dostarczyć e-mail, lub kliknij ikonę linku, aby skopiować URL udostępniania. Link działa bez logowania: każdy, kto go ma, może zobaczyć ofertę. Użyj opcji kopiowania linku do WhatsAppa, Slacka lub innych komunikatorów.',
-        tip: 'Status oferty zmienia się automatycznie na „Wysłana” po wysyłce e-mailem.',
+        tip: 'Status oferty zmienia się automatycznie na „Wysłano” po wysyłce e-mailem.',
       },
       {
         title: 'Śledź, kiedy klienci przeglądają',
-        content: 'Po powrocie do pulpitu i listy ofert zobaczysz aktualizacje statusów. Gdy klient otworzy Twoją ofertę, status zmieni się na „Wyświetlona” i zobaczysz datę pierwszego i ostatniego wyświetlenia oraz łączną liczbę wyświetleń. Podpowiada to, czy Twoja oferta jest aktywnie analizowana.',
+        content: 'Po powrocie do Panelu i listy ofert zobaczysz aktualizacje statusów. Gdy klient otworzy Twoją ofertę, status zmieni się na „Wyświetlono” i zobaczysz datę pierwszego i ostatniego wyświetlenia oraz łączną liczbę wyświetleń. Podpowiada to, czy Twoja oferta jest aktywnie analizowana.',
       },
       {
         title: 'Klient przegląda ofertę',
@@ -359,11 +359,11 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Klient akceptuje lub odrzuca',
-        content: 'Na dole strony udostępniania klient widzi przyciski „Zaakceptuj ofertę” oraz „Odrzuć”. Gdy kliknie Zaakceptuj, status oferty w Twoim pulpicie zmieni się na „Wygrana”. Jeśli odrzuci, stanie się „Przegrana”. Otrzymasz powiadomienie o każdej odpowiedzi, a status będzie widoczny na liście ofert.',
+        content: 'Na dole strony udostępniania klient widzi przyciski „Zaakceptuj ofertę” oraz „Odrzuć”. Gdy kliknie Zaakceptuj, status oferty w Twoim Panelu zmieni się na „Wygrana”. Jeśli odrzuci, stanie się „Przegrana”. Otrzymasz powiadomienie o każdej odpowiedzi, a status będzie widoczny na liście ofert.',
       },
       {
         title: 'E-podpis przy akceptacji',
-        content: 'Podczas akceptacji klient rysuje podpis na płótnie, wpisuje imię i nazwisko oraz potwierdza, że zgadza się z warunkami. Narysowany podpis, znacznik czasu i dane urządzenia są zapisywane jako dowód prawny i pojawiają się w pobranym pliku PDF.',
+        content: 'Podczas akceptacji klient rysuje podpis w polu podpisu, wpisuje imię i nazwisko oraz potwierdza, że zgadza się z warunkami. Narysowany podpis, znacznik czasu i dane urządzenia są zapisywane jako dowód prawny i pojawiają się w pobranym pliku PDF.',
       },
       {
         title: 'Śledź zaangażowanie klienta',
@@ -371,27 +371,27 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Pobierz PDF w dowolnym momencie',
-        content: 'Kliknij ikonę pobierania w nagłówku oferty, aby wygenerować PDF. PDF zawiera wszystko: okładkę z brandingiem firmy, zakres prac, tabele sprzętu według kategorii, kartę podsumowań, pozycje w cenie/wykluczenia, harmonogram płatności, blok podpisu oraz pełny regulamin. Udostępniaj PDF jako załącznik lub drukuj na spotkania osobiste.',
+        content: 'Kliknij ikonę pobierania w nagłówku oferty, aby wygenerować PDF. PDF zawiera wszystko: okładkę z brandingiem firmy, zakres prac, tabele sprzętu według kategorii, kartę podsumowania, pozycje w cenie/wykluczenia, harmonogram płatności, blok podpisu oraz pełny regulamin. Udostępniaj PDF jako załącznik lub drukuj na spotkania osobiste.',
       },
       {
         title: 'Plan oceny ryzyka',
-        content: 'Wygeneruj opartą na AI ocenę ryzyka dla swojego wydarzenia z zakładki Plan ryzyka. AI analizuje Twój sprzęt, obiekt i liczbę uczestników, aby zidentyfikować zagrożenia i plany łagodzące w 8 kategoriach: awaria sprzętu, przerwa w zasilaniu, sieć, tłumaczenie, pogoda, ekipa, harmonogram i bezpieczeństwo. Plan Starter obejmuje 3 podstawowe kategorie; Pro odblokowuje wszystkie 8 z możliwością edycji i włączenia do PDF.',
+        content: 'Wygeneruj opartą na AI ocenę ryzyka dla swojego wydarzenia w zakładce Plan ryzyka. AI analizuje Twój sprzęt, obiekt i liczbę uczestników, aby wskazać zagrożenia i działania zaradcze w 8 kategoriach: awaria sprzętu, przerwa w zasilaniu, sieć, tłumaczenie, pogoda, ekipa, harmonogram i bezpieczeństwo. Plan Starter obejmuje 3 podstawowe kategorie; Pro odblokowuje wszystkie 8 z możliwością edycji i włączenia do PDF.',
       },
       {
         title: 'Regeneracja ofert',
-        content: 'Musisz zaktualizować ofertę? Użyj opcji Regeneruj z menu Więcej zamiast tworzenia nowej. Wybierz Pełna (zamień wszystkie pozycje), Inteligentna (zachowaj swoje edycje) lub Z pliku (wgraj zaktualizowaną specyfikację). Twój klient, daty, obiekt i warunki zostają zachowane. Regeneracja nie wlicza się do miesięcznego limitu ofert.',
+        content: 'Musisz zaktualizować ofertę? Użyj opcji „Regeneruj ofertę” z menu „Więcej akcji”, zamiast tworzyć nową. Wybierz Pełna (zamień wszystkie pozycje), Inteligentna (zachowaj swoje edycje) lub Z pliku (wgraj zaktualizowaną specyfikację). Twój klient, daty, obiekt i warunki zostają zachowane. Regeneracja zużywa jedną generację AI z miesięcznego limitu.',
       },
       {
         title: 'Przypomnienia o ważności wysyłają się same',
-        content: 'Każda nowa oferta ma datę ważności, domyślnie 30 dni do przodu, w zakładce Warunki i szczegóły. Zmień ją według potrzeb albo wyczyść, jeśli oferta ma być bezterminowa. Trzy dni przed tą datą CueQuote wysyła klientowi przypomnienie z linkiem, w imieniu Twojej firmy, a odpowiedzi wracają do Ciebie. W tym samym momencie dostajesz powiadomienie na pulpicie. Jeśli termin minie bez odpowiedzi, oferta zmienia status na Wygasła, a klient zostaje o tym poinformowany.',
+        content: 'Każda nowa oferta ma datę ważności, domyślnie 30 dni naprzód, w zakładce Warunki i szczegóły. Zmień ją według potrzeb albo wyczyść, jeśli oferta ma być bezterminowa. Trzy dni przed tą datą CueQuote wysyła klientowi przypomnienie z linkiem, w imieniu Twojej firmy, a odpowiedzi wracają do Ciebie. W tym samym momencie dostajesz powiadomienie w Panelu. Jeśli termin minie bez odpowiedzi, oferta zmienia status na Wygasła, a klient zostaje o tym poinformowany.',
         tip: 'Przedłuż datę ważności, a przypomnienie zresetuje się, więc renegocjowana oferta dostanie własne powiadomienie zamiast zamilknąć.',
       },
     ],
   },
   {
     slug: 'billing-subscription',
-    title: 'Rozliczenia i subskrypcja',
-    description: 'Poznaj plany CueQuote, ulepsz swoje konto i zarządzaj rozliczeniami.',
+    title: 'Płatności i subskrypcja',
+    description: 'Poznaj plany CueQuote, ulepsz swoje konto i zarządzaj płatnościami.',
     duration: '3 min',
     difficulty: 'intermediate',
     category: 'Konto',
@@ -404,26 +404,26 @@ export const TUTORIALS_PL: Tutorial[] = [
     ],
     steps: [
       {
-        title: 'Przejdź do Rozliczeń',
-        content: 'Kliknij „Rozliczenia” na pasku bocznym. Strona rozliczeń pokazuje Twój bieżący plan, ofert wykorzystanych w tym miesiącu oraz wszystkie dostępne plany. Na planie Free nowa firma AV może utworzyć 3 szkice i wysłać lub pobrać jedną ofertę dla klienta.',
+        title: 'Przejdź do Płatności',
+        content: 'Kliknij „Płatności” na pasku bocznym. Strona Płatności pokazuje Twój bieżący plan, liczbę ofert wykorzystanych w tym miesiącu oraz wszystkie dostępne plany. W planie Free nowa firma AV może utworzyć 3 szkice i wysłać lub pobrać jedną ofertę dla klienta.',
       },
       {
         title: 'Porównaj plany',
-        content: 'Dostępne są cztery plany: Free (3 szkice i jedna oferta dla klienta dla nowych firm AV), Starter za €29 miesięcznie (10 generacji AI/miesiąc, oferty bez limitu, pełny branding, zarządzanie klientami), Pro za €79 miesięcznie (40 generacji AI/miesiąc, oferty bez limitu, niestandardowe szablony, analityka) oraz Business za €179 miesięcznie (120 generacji AI/miesiąc, oferty bez limitu, dostęp do API, dedykowane wsparcie). Przełączaj między rozliczeniem miesięcznym i rocznym. Rocznie oszczędzasz 20%.',
+        content: 'Dostępne są cztery plany: Free (3 szkice i jedna oferta dla klienta dla nowych firm AV), Starter za 29 € miesięcznie (10 generacji AI/miesiąc, oferty bez limitu, pełny branding, zarządzanie klientami), Pro za 79 € miesięcznie (40 generacji AI/miesiąc, oferty bez limitu, niestandardowe szablony, analityka) oraz Business za 179 € miesięcznie (120 generacji AI/miesiąc, oferty bez limitu, dostęp do API, dedykowane wsparcie). Przełączaj między rozliczeniem miesięcznym i rocznym. Rocznie oszczędzasz 20%.',
         tip: 'Od planu Starter wysyłasz klientom oferty i faktury bez limitu i bez znaku wodnego CueQuote. Nowe firmy AV mają jedną darmową ofertę dla klienta, ze znakiem wodnym, i mogą poprosić o zwrot pierwszej płatności w ciągu 30 dni.',
       },
       {
-        title: 'Ulepsz do planu płatnego',
-        content: 'Kliknij „Zacznij za darmo” w dowolnym planie płatnym. Zostaniesz przekierowany do Stripe Checkout, gdzie wpiszesz dane płatności. Twoja subskrypcja rozpocznie się natychmiast po dokonaniu płatności.',
+        title: 'Przejdź na plan płatny',
+        content: 'Kliknij „Uaktualnij” przy dowolnym planie płatnym. Zostaniesz przekierowany do Stripe Checkout, gdzie wpiszesz dane płatności. Twoja subskrypcja rozpocznie się natychmiast po dokonaniu płatności.',
         tip: 'Po ulepszeniu planu otrzymasz e-mail potwierdzający z danymi planu i funkcjami.',
       },
       {
         title: 'Zrealizuj kod prezentowy lub startowy',
-        content: 'Masz kod prezentowy lub startowy od CueQuote? Wpisz go na stronie Płatności w polu Kod prezentowy lub startowy i kliknij Zrealizuj albo podaj go podczas rejestracji w polu Masz kod prezentowy lub startowy?. Plan zaczyna działać od razu, a karta pokazuje datę jego zakończenia; potem konto wraca do planu Free, chyba że wykupisz subskrypcję. Kod startowy działa tylko dla firm z jego kraju, więc najpierw ustaw kraj firmy w Ustawienia, Firma.',
+        content: 'Masz kod prezentowy lub startowy od CueQuote? Wpisz go na stronie Płatności w polu Kod prezentowy lub startowy i kliknij Zrealizuj albo podaj go podczas rejestracji w polu „Masz kod prezentowy lub startowy?”. Plan zaczyna działać od razu, a karta pokazuje datę jego zakończenia; potem konto wraca do planu Free, chyba że wykupisz subskrypcję. Kod startowy działa tylko dla firm z jego kraju, więc najpierw ustaw kraj firmy w Ustawieniach, w zakładce Firma.',
       },
       {
         title: 'Zarządzaj subskrypcją',
-        content: 'Po subskrypcji kliknij „Zarządzaj rozliczeniami”, aby przejść do Portalu Klienta Stripe. Tutaj możesz zaktualizować metodę płatności, zobaczyć i pobrać dotychczasowe faktury, zmienić plan lub anulować subskrypcję. Wszystkie zmiany obowiązują od końca bieżącego cyklu rozliczeniowego.',
+        content: 'Po wykupieniu subskrypcji kliknij „Zarządzaj płatnościami”, aby przejść do Portalu Klienta Stripe. Tutaj możesz zaktualizować metodę płatności, zobaczyć i pobrać dotychczasowe faktury, zmienić plan lub anulować subskrypcję. Wszystkie zmiany obowiązują od końca bieżącego cyklu rozliczeniowego.',
       },
       {
         title: 'Pobieraj faktury',
@@ -431,7 +431,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Monitoruj zużycie',
-        content: 'Strona rozliczeń pokazuje, ile ofert wykorzystałeś w tym miesiącu. Licznik ofert resetuje się w dniu rozliczeniowym. Jeśli osiągniesz limit, możesz przejść na wyższy plan.',
+        content: 'Strona Płatności pokazuje, ile ofert wykorzystałeś w tym miesiącu. Licznik ofert resetuje się w dniu rozliczeniowym. Jeśli osiągniesz limit, możesz przejść na wyższy plan.',
       },
     ],
   },
@@ -446,7 +446,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     videoUrl: '/videos/client-portal.mp4',
     whatYouLearn: [
       'Jak klienci rejestrują się w portalu',
-      'Co klienci widzą w swoim pulpicie portalu',
+      'Co klienci widzą na swoim pulpicie w portalu',
       'Zarządzanie dostępem i uprawnieniami klientów',
       'Odbieranie dostępu klientom w razie potrzeby',
     ],
@@ -461,7 +461,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zarządzanie dostępem klientów',
-        content: 'W pulpicie CueQuote przejdź do Klientów i wybierz klienta, aby zobaczyć status jego portalu. Możesz ponownie wysłać zaproszenie, zresetować hasło lub całkowicie odebrać dostęp. Odebranie dostępu natychmiast wyłącza logowanie; klient nie będzie mógł przeglądać ofert ani faktur, dopóki nie przywrócisz mu dostępu.',
+        content: 'W CueQuote przejdź do Klientów i wybierz klienta, aby zobaczyć status jego portalu. Możesz ponownie wysłać zaproszenie, zresetować hasło lub całkowicie odebrać dostęp. Odebranie dostępu natychmiast wyłącza logowanie; klient nie będzie mógł przeglądać ofert ani faktur, dopóki nie przywrócisz mu dostępu.',
       },
     ],
   },
@@ -476,16 +476,16 @@ export const TUTORIALS_PL: Tutorial[] = [
     videoUrl: '/videos/invoice-payments.mp4',
     whatYouLearn: [
       'Rejestrowanie pełnych i częściowych płatności',
-      'Przeglądanie historii płatności i cofanie statusu opłaconej',
+      'Przeglądanie historii płatności i cofanie statusu Opłacona',
       'Wystawianie faktur korygujących z porównaniem przed/po',
       'Ręczna zmiana statusu faktury',
     ],
     steps: [
-      { title: 'Zapisz płatność', content: 'Otwórz fakturę i spójrz na panel Podsumowanie po prawej. Pod "Kwota do zapłaty" kliknij zielony przycisk "Zapisz płatność". Wpisz kwotę, datę, metodę płatności i opcjonalnie numer referencyjny. Kliknij "Zapisz". Faktura automatycznie zmieni status na "częściowa" lub "opłacona".', tip: 'Możesz rejestrować wiele częściowych płatności. Każda jest śledzona osobno w sekcji Historia płatności.' },
-      { title: 'Historia płatności', content: 'Przewiń w dół pod sekcję Notatki, aby zobaczyć kartę Historia płatności. Każda płatność pokazuje kwotę, datę, metodę i notatki. Suma wszystkich płatności jest wyświetlana na dole. Możesz usunąć błędnie wprowadzone płatności klikając ikonę kosza.' },
-      { title: 'Cofnij status opłaconej', content: 'Jeśli przypadkowo oznaczyłeś fakturę jako opłaconą, pod zielonym znaczkiem "Opłacona" znajdziesz link "Cofnij - oznacz jako nieopłaconą". Kliknij i potwierdź. Faktura wróci do prawidłowego statusu na podstawie rzeczywistych płatności.' },
-      { title: 'Zmień status faktury', content: 'Kliknij kolorowy znaczek statusu obok numeru faktury. Pojawi się lista rozwijana ze wszystkimi statusami: Szkic, Wysłana, Wyświetlona, Częściowa, Opłacona, Przeterminowana, Anulowana. Wybierz nowy status; zapisze się natychmiast.' },
-      { title: 'Wystaw fakturę korygującą', content: 'Na wysłanej lub opłaconej fakturze kliknij Koryguj fakturę w nagłówku. Podaj powód (np. "Dodatkowe pozycje, poprawiona jedna cena") i kliknij Utwórz korektę. Faktura korygująca dostaje własny numer, KOR-0001 dla firm z Polski, Niemiec, Austrii i Szwajcarii (COR-0001 w innych krajach), i zawiera wszystkie pozycje faktury pierwotnej.' },
+      { title: 'Zapisz płatność', content: 'Otwórz fakturę i spójrz na panel Podsumowanie po prawej. Pod „Kwota do zapłaty” kliknij zielony przycisk „Zapisz płatność”. Wpisz kwotę, datę, metodę płatności (przelew bankowy, gotówka, karta, czek lub inne) i opcjonalnie numer referencyjny. Kliknij „Zapisz płatność”. Faktura automatycznie zmieni status na „Częściowa”, jeśli kwota jest niższa od sumy, lub „Opłacona”, jeśli pokrywa całość.', tip: 'Możesz rejestrować wiele częściowych płatności. Każda jest śledzona osobno w sekcji Historia płatności.' },
+      { title: 'Historia płatności', content: 'Przewiń w dół pod sekcję Notatki, aby zobaczyć kartę Historia płatności. Każda płatność pokazuje kwotę, datę, metodę i notatki. Suma wszystkich płatności jest wyświetlana na dole. Możesz usunąć błędnie wprowadzone płatności, klikając ikonę kosza.' },
+      { title: 'Cofnij status Opłacona', content: 'Jeśli przypadkowo oznaczyłeś fakturę jako opłaconą, pod zielonym znaczkiem „Opłacona” znajdziesz link „Cofnij: oznacz jako nieopłaconą”. Kliknij i potwierdź. Faktura wróci do prawidłowego statusu na podstawie rzeczywistych płatności.' },
+      { title: 'Zmień status faktury', content: 'Kliknij kolorowy znaczek statusu obok numeru faktury. Pojawi się lista rozwijana ze wszystkimi statusami: Szkic, Wysłana, Wyświetlona, Częściowa, Opłacona, Zaległa, Anulowana. Wybierz nowy status; zapisze się natychmiast. Przy zmianie na Wysłana automatycznie zapisuje się czas wysłania.' },
+      { title: 'Wystaw fakturę korygującą', content: 'Na wysłanej lub opłaconej fakturze kliknij Koryguj fakturę w nagłówku. Podaj powód (np. „Dodatkowe pozycje, poprawiona jedna cena”) i kliknij Utwórz korektę. Faktura korygująca dostaje własny numer, KOR-0001 dla firm z Polski, Niemiec, Austrii i Szwajcarii (COR-0001 w innych krajach), i zawiera wszystkie pozycje faktury pierwotnej.' },
       { title: 'Edytuj korektę', content: 'Edytuj pozycje dokładnie jak w ofercie: kliknij pozycję, aby zmienić opis, ilość, dni lub cenę, dodaj pozycje z katalogu albo usuń pozycję. Zmienione pozycje mają oznaczenie ZMIENIONE i przekreśloną starą kwotę, nowe oznaczenie NOWE, a usunięte pozostają widoczne jako USUNIĘTE z przyciskiem Przywróć.', tip: 'Kliknięcie w pole liczby i wyjście z niego nigdy jej nie zmienia. Zapisywane jest tylko to, co wpiszesz.' },
       { title: 'Sprawdź, ile zapłaci klient', content: 'W Podsumowaniu pozycja Zapłacono w ramach INV-xxxx pokazuje, ile klient już zapłacił do faktury pierwotnej, a Kwota do zapłaty to tylko różnica. Jeśli nowa suma jest niższa od wpłaty, faktura pokazuje kwotę do zwrotu dla klienta.' },
       { title: 'Wyślij i zapisz płatność', content: 'Wyślij fakturę korygującą. PDF i e-mail wskazują korygowaną fakturę wraz z jej datą, a faktura pierwotna przestaje wysyłać przypomnienia. Gdy klient zapłaci różnicę, kliknij Zapisz płatność na fakturze korygującej. Nigdy nie zapisuj ponownie wpłaty do faktury pierwotnej.', tip: 'Korekt nie można jeszcze wysłać do KSeF z CueQuote. Prześlij je swoją zwykłą drogą.' },
@@ -504,18 +504,18 @@ export const TUTORIALS_PL: Tutorial[] = [
       'Jak tworzyć faktury z ofert',
       'Konfiguracja metod płatności (przelew, PayPal)',
       'Wysyłanie faktur i śledzenie płatności',
-      'Faktura zaliczkowa vs pełna',
+      'Faktura zaliczkowa a faktura na całość',
       'Wycena dni montażu i demontażu',
     ],
     steps: [
       {
         title: 'Dodaj metody płatności',
-        content: 'Przejdź do Ustawienia → zakładka Płatności. Kliknij „Dodaj metodę płatności" i wpisz dane bankowe (nazwa rachunku, bank, IBAN, SWIFT) lub adres PayPal. Te dane pojawią się na każdej wysyłanej fakturze. Możesz dodać wiele metod i ustawić jedną jako domyślną.',
+        content: 'Przejdź do Ustawienia → zakładka Płatności. Kliknij „Dodaj metodę płatności” i wpisz dane bankowe (nazwa konta, bank, IBAN, SWIFT) lub adres PayPal. Te dane pojawią się na każdej wysyłanej fakturze. Możesz dodać wiele metod i ustawić jedną jako domyślną.',
         tip: 'Dodaj przynajmniej jedno konto bankowe. Większość klientów B2B preferuje przelew za sprzęt AV.',
       },
       {
         title: 'Utwórz fakturę z oferty',
-        content: "Otwórz dowolną ofertę, która została wysłana lub zaakceptowana, i kliknij „Utwórz fakturę” w nagłówku. Wybierz „Utwórz fakturę zaliczkową” dla ustawionej zaliczki (procentowej lub w stałej kwocie), „Utwórz fakturę końcową” dla całej reszty albo fakturę proforma. Jeśli oferta ma harmonogram płatności, każda kolejna płatność ma własny przycisk, np. „Utwórz fakturę za płatność 2 z 3”, a faktura nosi w tytule płatność, której dotyczy, więc klient wie, którą część opłaca. CueQuote kopiuje z oferty dane klienta i ceny. Faktury zaliczkowe, końcowe i za kolejne płatności mają po jednej pozycji z nazwą części i oferty, np. „Zaliczka 50% na poczet oferty:”, „Płatność końcowa 50% na poczet oferty:” lub „Płatność 2 z 3, 30% na poczet oferty:” z tytułem oferty, zamiast wszystkich pozycji po obniżonej cenie. Podsumowanie pokazuje tę część na tle całego zlecenia: „Całkowita wartość zlecenia”, potem „Minus otrzymana zaliczka” („Minus zaliczka zafakturowana, jeszcze nieotrzymana”, dopóki zaliczka nie wpłynie) lub „Minus wcześniejsze płatności”, a na końcu „Ta płatność końcowa” albo „Płatność 2 z 3” z procentem. Płatność w środku harmonogramu pokazuje też „Minus późniejsze płatności, fakturowane osobno”. Wszystkie pozycje kopiuje tylko „Utwórz fakturę na całość (100%)”.",
+        content: "Otwórz dowolną ofertę, która została wysłana lub zaakceptowana, i kliknij „Utwórz fakturę” w nagłówku. Wybierz „Utwórz fakturę zaliczkową” dla ustawionej zaliczki (procentowej lub w stałej kwocie), „Utwórz fakturę końcową” dla całej reszty albo fakturę pro forma. Jeśli oferta ma harmonogram płatności, każda kolejna płatność ma własny przycisk, np. „Utwórz fakturę za płatność 2 z 3”, a faktura nosi w tytule płatność, której dotyczy, więc klient wie, którą część opłaca. CueQuote kopiuje z oferty dane klienta i ceny. Faktury zaliczkowe, końcowe i za kolejne płatności mają po jednej pozycji z nazwą części i oferty, np. „Zaliczka 50% na poczet oferty:”, „Płatność końcowa 50% na poczet oferty:” lub „Płatność 2 z 3, 30% na poczet oferty:” z tytułem oferty, zamiast wszystkich pozycji po obniżonej cenie. Podsumowanie pokazuje tę część na tle całego zlecenia: „Całkowita wartość zlecenia”, potem „Minus otrzymana zaliczka” („Minus zaliczka zafakturowana, jeszcze nieotrzymana”, dopóki zaliczka nie wpłynie) lub „Minus wcześniejsze płatności”, a na końcu „Ta płatność końcowa” albo „Płatność 2 z 3” z procentem. Płatność w środku harmonogramu pokazuje też „Minus późniejsze płatności, fakturowane osobno”. Wszystkie pozycje kopiuje tylko „Utwórz fakturę na całość (100%)”.",
       },
       {
         title: "Nie obciążaj klienta dwa razy",
@@ -528,30 +528,30 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wybierz metodę płatności',
-        content: 'Wybierz z listy, którą metodę płatności wyświetlić na fakturze. Dane wybranej metody (IBAN, SWIFT itp.) pojawią się w sekcji „Instrukcje płatności" w PDF-ie faktury, wraz z numerem faktury jako referencją.',
+        content: 'Wybierz z listy, którą metodę płatności wyświetlić na fakturze. Dane wybranej metody (IBAN, SWIFT itp.) pojawią się w sekcji „Dane do płatności” w PDF-ie faktury, wraz z numerem faktury jako referencją.',
       },
       {
         title: 'Pobierz PDF faktury',
-        content: 'Kliknij przycisk pobierania, aby wygenerować profesjonalny PDF faktury. Zawiera branding firmy, formalny nagłówek „FAKTURA", tabelę pozycji, sumy z VAT, instrukcje płatności z danymi bankowymi oraz numer referencyjny. Gdy faktura jest oznaczona jako opłacona, pojawia się zielony znak wodny „OPŁACONA".',
+        content: 'Kliknij przycisk pobierania, aby wygenerować profesjonalny PDF faktury. Zawiera branding firmy, formalny nagłówek „FAKTURA”, tabelę pozycji, sumy z VAT, dane do płatności z numerem konta oraz numer referencyjny. Gdy faktura jest oznaczona jako opłacona, pojawia się zielony znak wodny „OPŁACONA”.',
       },
       {
         title: 'Wyślij i śledź fakturę',
-        content: 'Kliknij „Wyślij", aby wysłać fakturę e-mailem do klienta z załączonym PDF. CueQuote automatycznie dodaje spersonalizowane powitanie z imieniem klienta. Status faktury zmienia się ze Szkic na Wysłana, a CueQuote pokazuje, na jakie adresy ją wysłano, i potwierdza, że PDF był załączony. Aby odnotować fakturę dostarczoną w inny sposób, otwórz menu z trzema kropkami przy szkicu na liście faktur i wybierz „Oznacz jako wysłaną (bez e-maila)”: status zmieni się na Wysłana, a żaden e-mail nie zostanie wysłany. Po otrzymaniu płatności kliknij „Oznacz jako opłaconą". Możesz też rejestrować płatności częściowe.',
-        tip: 'Dodaj notatkę z prośbą, aby klienci podawali numer faktury jako tytuł przelewu, to bardzo ułatwia uzgadnianie płatności.',
+        content: 'Kliknij „Wyślij”, aby wysłać fakturę e-mailem do klienta z załączonym PDF-em. CueQuote automatycznie dodaje spersonalizowane powitanie z imieniem klienta. Status faktury zmienia się z „Szkic” na „Wysłana”, a CueQuote pokazuje, na jakie adresy ją wysłano, i potwierdza, że PDF był załączony. Aby odnotować fakturę dostarczoną w inny sposób, otwórz menu z trzema kropkami przy szkicu na liście faktur i wybierz „Oznacz jako wysłaną (bez e-maila)”: status zmieni się na Wysłana, a żaden e-mail nie zostanie wysłany. Po otrzymaniu płatności kliknij „Oznacz jako opłaconą”. Możesz też rejestrować płatności częściowe.',
+        tip: 'Dodaj notatkę z prośbą, aby klienci podawali numer faktury w tytule przelewu; to bardzo ułatwia uzgadnianie płatności.',
       },
       {
         title: 'Wycena dni montażu i demontażu',
-        content: 'CueQuote rozdziela dni eventowe od dni montażu (instalacja) i demontażu (rozbiórka). Sprzęt jest naliczany według konfigurowalnej stawki za dni montażu/demontażu: 0% (gratis), 50% (połowa stawki) lub 100% (pełna stawka). Praca ludzka jest zawsze naliczana w pełnej stawce za wszystkie dni. Ustaw domyślną wartość firmy w Ustawienia > Oferty.',
-        tip: 'W Polsce 50% stawki za sprzęt w dni montażowe to standard. W regionie Zatoki Perskiej i MENA standardem jest 100%. Ustaw domyślnie raz i zapomnij.',
+        content: 'CueQuote rozdziela dni wydarzenia od dni montażu i demontażu. Sprzęt jest naliczany według konfigurowalnej stawki za dni montażu/demontażu: 0% (gratis), 50% (połowa stawki) lub 100% (pełna stawka). Robocizna jest zawsze naliczana w pełnej stawce za wszystkie dni. Ustaw domyślną wartość firmy w Ustawienia > Oferty.',
+        tip: 'W Polsce 50% stawki za sprzęt w dni montażowe to standard. W regionie Zatoki Perskiej i MENA standardem jest 100%. Ustaw wartość domyślną raz i zapomnij.',
       },
       {
         title: 'Wystaw pro formę, gdy nie ma oferty',
-        content: "Pro forma prosi o zapłatę, nie będąc fakturą podatkową, co jest tym, czego potrzebujesz przy zaliczce za pracę uzgodnioną przez telefon. Kliknij Nowa pro forma na stronie Faktury i wypełnij ją dokładnie jak fakturę. Dostaje własny numer PI-, więc seria INV- pozostaje bez luk, odmawia płatności i nigdy nie trafia do KSeF. Gdy klient potwierdzi, Konwertuj na fakturę wystawia prawdziwą fakturę z kolejnym numerem serii i dzisiejszą datą, zachowując powiązanie z pro formą. Jeśli oferta tej pro formy ma już faktury, CueQuote pokazuje je przed wystawieniem faktury, aby klient nie został obciążony dwa razy.",
-        tip: 'Konwertuj przy potwierdzeniu, nie przy wysyłce. Obowiązek podatkowy powstaje, gdy klient się zgodzi, a zbyt wczesna konwersja wprowadza do serii numer za pracę, która może się nie odbyć.',
+        content: "Pro forma prosi o zapłatę, nie będąc fakturą podatkową, i właśnie tego potrzebujesz przy zaliczce za pracę uzgodnioną przez telefon. Kliknij Nowa pro forma na stronie Faktury i wypełnij ją dokładnie jak fakturę. Dostaje własny numer PI-, więc seria INV- pozostaje bez luk, nie przyjmuje płatności i nigdy nie trafia do KSeF. Gdy klient potwierdzi, przycisk „Klient potwierdził: wystaw fakturę” wystawia prawdziwą fakturę z kolejnym numerem serii i dzisiejszą datą, zachowując powiązanie z pro formą. Jeśli oferta tej pro formy ma już faktury, CueQuote pokazuje je przed wystawieniem faktury, aby klient nie został obciążony dwa razy.",
+        tip: 'Wystaw fakturę po potwierdzeniu, nie przy wysyłce pro formy. Obowiązek podatkowy powstaje, gdy klient się zgodzi, a zbyt wczesne wystawienie wprowadza do serii numer za pracę, która może się nie odbyć.',
       },
       {
         title: "Wybierz walutę faktury",
-        content: "Każda faktura i proforma ma własną walutę, ustawianą w Szczegółach. Domyślnie jest to waluta z Ustawień, ale możesz wybrać inną dla jednego dokumentu bez zmiany waluty domyślnej, na przykład USD dla jednego klienta, gdy Twoje księgi są w EGP. W wersji roboczej nadal możesz ją zmienić: CueQuote pokazuje każdą pozycję przeliczoną po dzisiejszym kursie i niczego nie zmienia przed zatwierdzeniem. Faktura utworzona z oferty zachowuje walutę oferty, więc zmień ją w ofercie.",
+        content: "Każda faktura i pro forma ma własną walutę, ustawianą w Szczegółach. Domyślnie jest to waluta z Ustawień, ale możesz wybrać inną dla jednego dokumentu bez zmiany waluty domyślnej, na przykład USD dla jednego klienta, gdy Twoje księgi są w EGP. W wersji roboczej nadal możesz ją zmienić: CueQuote pokazuje każdą pozycję przeliczoną po dzisiejszym kursie i niczego nie zmienia przed zatwierdzeniem. Faktura utworzona z oferty zachowuje walutę oferty, więc zmień ją w ofercie.",
         tip: "Wybierz walutę przed dodaniem pozycji. Późniejsza zmiana przelicza ceny po dzisiejszym kursie, co może nie być kwotą uzgodnioną z klientem.",
       },
     ],
@@ -566,37 +566,37 @@ export const TUTORIALS_PL: Tutorial[] = [
     mode: 'both',
     videoUrl: '/videos/team-management.mp4',
     whatYouLearn: [
-      'Jak zapraszać członków zespołu do workspace',
+      'Jak zapraszać członków zespołu do przestrzeni roboczej',
       'Pięć ról i co każda z nich daje',
       'Zarządzanie członkami zespołu i ich usuwanie',
-      'Jak dane migrują po dołączeniu członka',
+      'Co dzieje się z własną przestrzenią roboczą członka po dołączeniu',
     ],
     steps: [
       {
         title: 'Wejdź na stronę Zespół',
-        content: 'Przejdź do Zespół z paska bocznego. Zobaczysz listę wszystkich obecnych członków zespołu z ich imionami, e-mailami, rolami i datą dołączenia.',
+        content: 'Przejdź do Zespołu z paska bocznego. Zobaczysz listę wszystkich obecnych członków zespołu z ich imionami, e-mailami, rolami i datą dołączenia.',
       },
       {
         title: 'Zaproś nowego członka',
-        content: 'Kliknij „Zaproś członka" i wpisz adres e-mail osoby. Wybierz rolę: Owner (pełny dostęp wraz z rozliczeniami), Admin (pełny dostęp oprócz rozliczeń), Sales (tworzenie ofert, zarządzanie klientami i katalogiem) lub Viewer (dostęp tylko do odczytu pulpitu). Rola Warehouse (Magazyn) pojawia się na tej liście po włączeniu jej w Ustawieniach, w sekcji Funkcje.',
-        tip: 'Użyj roli Sales dla swojego zespołu wyceniającego: mogą tworzyć oferty i zarządzać klientami, ale nie mogą zmieniać rozliczeń ani ustawień firmy.',
+        content: 'Kliknij „Zaproś” i wpisz adres e-mail osoby. Wybierz rolę: Właściciel (pełny dostęp wraz z płatnościami), Administrator (pełny dostęp oprócz płatności), Sprzedaż (tworzenie ofert, zarządzanie klientami i katalogiem) lub Obserwator (Panel tylko do odczytu). Rola Magazyn pojawia się na tej liście po włączeniu jej w Ustawieniach, w sekcji Funkcje.',
+        tip: 'Użyj roli Sprzedaż dla osób przygotowujących wyceny: mogą tworzyć oferty i zarządzać klientami, ale nie mogą zmieniać płatności ani ustawień firmy.',
       },
       {
         title: 'Członek zespołu dołącza',
         content: 'Zaproszona osoba otrzymuje e-mail z linkiem. Jeśli ma już konto CueQuote, klika link, loguje się i widzi stronę akceptacji/odrzucenia. Jeśli jest nowa, najpierw się rejestruje, a następnie akceptuje zaproszenie.',
       },
       {
-        title: 'Dodawany jest workspace, nic się nie scala',
-        content: 'Gdy członek zespołu zaakceptuje zaproszenie, Twoja firma staje się kolejnym workspace, do którego należy. Jego własna firma i wszystkie jej dane pozostają dokładnie takie, jakie były: nic nie jest przenoszone ani usuwane. Jego rola w Twoim zespole pochodzi z zaproszenia. Przełącza się między workspace\'ami z menu workspace w pasku bocznym, które pojawia się, gdy należy do dwóch lub więcej workspace\'ów.',
-        tip: 'To znaczy, że nowi pracownicy mogą dalej wyceniać na własnym koncie i przełączyć się na workspace Twojego zespołu, gdy tylko będzie potrzebny.',
+        title: 'Dochodzi przestrzeń robocza, nic nie jest scalane',
+        content: 'Gdy członek zespołu zaakceptuje zaproszenie, Twoja firma staje się kolejną przestrzenią roboczą, do której należy. Jego własna firma i wszystkie jej dane pozostają dokładnie takie, jakie były: nic nie jest przenoszone ani usuwane. Jego rola w Twoim zespole pochodzi z zaproszenia. Przełącza się między przestrzeniami roboczymi w menu przestrzeni roboczych na pasku bocznym, które pojawia się, gdy należy do co najmniej dwóch.',
+        tip: 'To znaczy, że nowi pracownicy mogą dalej wyceniać na własnym koncie i przełączyć się na przestrzeń roboczą Twojego zespołu z paska bocznego, gdy tylko będzie potrzebna.',
       },
       {
         title: 'Zmień role lub usuń członków',
-        content: 'Kliknij dowolnego członka zespołu, aby zmienić jego rolę lub usunąć go z workspace. Tylko właściciele mogą zarządzać innymi członkami zespołu. Usunięcie członka natychmiast odbiera mu dostęp.',
+        content: 'Kliknij dowolnego członka zespołu, aby zmienić jego rolę lub usunąć go z przestrzeni roboczej. Tylko właściciele mogą zarządzać innymi członkami zespołu. Usunięcie członka natychmiast odbiera mu dostęp.',
       },
       {
         title: 'Nadaj pracownikom magazynu rolę Magazyn',
-        content: 'Włącz rolę Magazyn w Ustawieniach, w sekcji Funkcje, a potem zaproś pracowników magazynu z rolą Magazyn. Widzą Zlecenia, Magazyn, Ekipę, Katalog i Dostawców: co spakować, skanowanie wydań i zwrotów, kto jest przy zleceniu i jak skontaktować się z dostawcą. Nigdy nie widzą cen, kosztów, ofert ani faktur, a pilnuje tego system, nie tylko ekran. Późniejsze wyłączenie roli blokuje nowe zaproszenia, ale nie zmienia obecnych członków, a Ustawienia pokazują, kto ją nadal ma.',
+        content: 'Włącz rolę Magazyn w Ustawieniach, w sekcji Funkcje, a potem zaproś pracowników magazynu z rolą Magazyn. Widzą Zlecenia, Inwentarz, Ekipę, Katalog i Podwykonawców: co spakować, skanowanie wydań i zwrotów, kto jest przy zleceniu i jak skontaktować się z podwykonawcą. Nigdy nie widzą cen, kosztów, ofert ani faktur, a pilnuje tego system, nie tylko ekran. Późniejsze wyłączenie roli blokuje nowe zaproszenia, ale nie zmienia obecnych członków, a Ustawienia pokazują, kto ją nadal ma.',
       },
     ],
   },
@@ -611,32 +611,32 @@ export const TUTORIALS_PL: Tutorial[] = [
     videoUrl: '/videos/scope-templates.mp4',
     whatYouLearn: [
       'Tworzenie szablonów od podstaw',
-      'Zapisywanie istniejących ofert jako szablony',
-      'Szablony samego zakresu vs pełne szablony (z pozycjami)',
+      'Zapisywanie istniejących ofert jako szablonów',
+      'Szablony samego zakresu a pełne szablony (z pozycjami)',
       'Używanie szablonów do przyspieszenia wyceniania',
     ],
     steps: [
       {
         title: 'Wejdź na stronę Szablony',
-        content: 'Przejdź do Szablony z paska bocznego. Zobaczysz wszystkie zapisane szablony z typem wydarzenia, opisem, zakresem liczby uczestników oraz informacją, czy zawierają wstępnie skonfigurowane pozycje.',
+        content: 'Przejdź do Szablonów z paska bocznego. Zobaczysz wszystkie zapisane szablony z typem wydarzenia, opisem, zakresem liczby uczestników oraz informacją, czy zawierają wstępnie skonfigurowane pozycje.',
       },
       {
         title: 'Utwórz szablon od podstaw',
-        content: 'Kliknij „Nowy szablon" i skonfiguruj typ wydarzenia, nazwę, opis oraz zakres liczby uczestników. Opcjonalnie możesz dodać pozycje z ilościami i cenami, tworząc pełny szablon.',
+        content: 'Kliknij „Utwórz szablon” i skonfiguruj typ wydarzenia, nazwę, opis oraz zakres liczby uczestników. Opcjonalnie możesz dodać pozycje z ilościami i cenami, tworząc pełny szablon.',
         tip: 'Zacznij od najczęstszego typu wydarzenia: konferencje, gale lub premiery produktów. Każdy szablon oszczędza 5-10 minut na ofertę.',
       },
       {
         title: 'Zapisz ofertę jako szablon',
-        content: 'Otwórz dowolną ukończoną ofertę w edytorze i kliknij „Zapisz jako szablon". Wszystkie pozycje, ilości i ceny zostaną zapisane. Nadaj mu opisową nazwę i zapisz.',
+        content: 'Otwórz dowolną ukończoną ofertę w edytorze i kliknij „Zapisz jako szablon”. Wszystkie pozycje, ilości i ceny zostaną zapisane. Nadaj szablonowi opisową nazwę i zapisz.',
       },
       {
         title: 'Użyj szablonu przy tworzeniu oferty',
         content: 'Przy tworzeniu nowej oferty Twoje szablony pojawiają się jako karty szybkiego startu nad polem opisu wydarzenia. Kliknij, aby wstępnie wypełnić opis i ustawienia. Jeśli to pełny szablon z pozycjami, możesz całkowicie pominąć generowanie AI.',
       },
       {
-        title: 'Szablon zakresu vs pełny szablon',
-        content: 'Szablony samego zakresu wstępnie wypełniają opis wydarzenia, ale nadal używają AI do wygenerowania listy sprzętu. Pełne szablony zawierają wstępnie skonfigurowane pozycje i pomijają generowanie AI. Kliknij „Użyj szablonu", aby natychmiast utworzyć ofertę bez kosztu AI.',
-        tip: 'Używaj pełnych szablonów dla wydarzeń, które wyceniasz identycznie za każdym razem (np. standardowa konfiguracja sali konferencyjnej). Używaj szablonów zakresu, gdy opis jest podobny, ale sprzęt się zmienia.',
+        title: 'Szablon samego zakresu a pełny szablon',
+        content: 'Szablony samego zakresu wstępnie wypełniają opis wydarzenia, ale nadal używają AI do wygenerowania listy sprzętu. Pełne szablony zawierają wstępnie skonfigurowane pozycje i pomijają generowanie AI. Kliknij „Użyj szablonu”, aby natychmiast utworzyć ofertę bez kosztu AI.',
+        tip: 'Używaj pełnych szablonów dla wydarzeń, które wyceniasz identycznie za każdym razem (np. standardowa konfiguracja sali konferencyjnej). Używaj szablonów samego zakresu, gdy opis jest podobny, ale sprzęt się zmienia.',
       },
     ],
   },
@@ -656,10 +656,10 @@ export const TUTORIALS_PL: Tutorial[] = [
       'Rozbudowa katalogu na podstawie danych z ofert',
     ],
     steps: [
-      { title: 'Włącz sugestie', content: 'Otwórz ofertę i spójrz na pasek zakładek. Po prawej stronie znajdziesz przycisk "Smart" z ikoną żarówki. Kliknij, aby włączyć; zmieni kolor na bursztynowy. Preferencja zapisuje się automatycznie.', tip: 'Sugestie wymagają minimum 3 wysłanych ofert z podobnymi pozycjami.' },
-      { title: 'Brakujące pozycje', content: 'Rozwiń panel "Inteligentne sugestie" nad tabelą sprzętu. Zakładka "Brakujące pozycje" pokazuje elementy, które zwykle dodajesz, ale pominąłeś w tej ofercie. Każda sugestia ma procent pewności i średnią cenę z historii. Kliknij "Dodaj", aby wstawić pozycję.' },
-      { title: 'Korekta cen', content: 'Zakładka "Korekta cen" sygnalizuje pozycje wycenione powyżej lub poniżej 15% Twojej zwykłej stawki. Pokazuje cenę aktualną vs średnią historyczną plus zakres min-max. Kliknij "Użyj śr." aby zastosować średnią cenę.' },
-      { title: 'Braki w katalogu', content: 'Zakładka "Dodaj do katalogu" pokazuje pozycje użyte w 2+ ofertach, ale nieobecne w katalogu. Kliknij "Dodaj do katalogu", aby utworzyć wpis z wypełnioną średnią ceną.' },
+      { title: 'Włącz sugestie', content: 'Otwórz ofertę i spójrz na pasek zakładek. Po prawej stronie znajdziesz przycisk „Smart” z ikoną żarówki. Kliknij, aby włączyć; zmieni kolor na bursztynowy. Preferencja zapisuje się automatycznie.', tip: 'Sugestie wymagają minimum 3 wysłanych ofert z podobnymi pozycjami.' },
+      { title: 'Brakujące pozycje', content: 'Rozwiń panel „Inteligentne sugestie” nad tabelą sprzętu. Zakładka „Brakujące pozycje” pokazuje pozycje, które zwykle dodajesz, a których brakuje w tej ofercie. Każda sugestia ma procent pewności i średnią cenę z historii. Kliknij „Dodaj”, aby wstawić pozycję.' },
+      { title: 'Korekta cen', content: 'Zakładka „Korekta cen” sygnalizuje pozycje wycenione o ponad 15% wyżej lub niżej niż Twoja zwykła stawka. Pokazuje cenę aktualną i średnią historyczną oraz zakres min-max. Kliknij „Użyj śr.”, aby zastosować średnią cenę.' },
+      { title: 'Braki w katalogu', content: 'Zakładka „Dodaj do katalogu” pokazuje pozycje użyte w 2+ ofertach, ale nieobecne w katalogu. Kliknij „Dodaj do katalogu”, aby utworzyć wpis z wypełnioną średnią ceną.' },
     ],
   },
   {
@@ -757,12 +757,12 @@ export const TUTORIALS_PL: Tutorial[] = [
     description: 'Wystaw zlecenie dealerowi albo wypożyczalni: ich zakres, ich cena i nic o Twoim kliencie.',
     duration: '6 min',
     difficulty: 'intermediate',
-    category: 'Setup',
+    category: 'Konfiguracja',
     mode: 'both',
     videoUrl: '/videos/supplier-work-orders.mp4',
     whatYouLearn: [
-      'Wystawianie zlecenia z wnętrza realizacji, w trybie AV i planisty',
-      'Co widzi podwykonawca i jakie dane klienta nigdy nie wychodzą',
+      'Wystawianie zlecenia bezpośrednio z realizacji, w trybie AV i Planer',
+      'Co widzi podwykonawca i jakich danych klienta nigdy nie zobaczy',
       'OC sprawdzane względem daty demontażu, nie względem dzisiaj',
       'Akceptacja, unieważnianie i co zapisuje się przy zleceniu',
       'Ile zleceń może być aktywnych w każdym planie',
@@ -770,8 +770,8 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Otwórz zakładkę Podwykonawcy',
-        content: 'Otwórz realizację z pozycjami, przejdź na zakładkę Podwykonawcy i kliknij „Zleć podwykonawcy”. W trybie AV zaznaczasz pojedyncze pozycje. W trybie planisty przyznajesz całą sekcję, na przykład Catering, Produkcja lub Transport, za jednym razem.',
-        tip: 'Podwykonawcę możesz dodać tutaj przy zlecaniu pracy albo na stronie Podwykonawcy w pasku bocznym (w trybie planisty nazywa się Dostawcy), więc nie zaczynasz od pustej kartoteki do wypełnienia.',
+        content: 'Otwórz realizację z pozycjami, przejdź do zakładki Podwykonawcy i kliknij „Zleć podwykonawcy”. W trybie AV zaznaczasz pojedyncze pozycje. W trybie Planer przyznajesz całą sekcję, na przykład Catering, Produkcja lub Transport, za jednym razem.',
+        tip: 'Podwykonawcę możesz dodać tutaj przy zlecaniu pracy albo na stronie Podwykonawcy w pasku bocznym (w trybie Planer nazywa się Dostawcy), więc nie zaczynasz od pustej kartoteki do wypełnienia.',
       },
       {
         title: 'Wybierz albo utwórz podwykonawcę',
@@ -779,17 +779,17 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Sprawdź wysyłany zakres',
-        content: 'Tekst zakresu powstaje z wybranych pozycji, więc opisuje to, co dostarcza podwykonawca, a nie czym jest wydarzenie. Możesz go zmienić: to jest to, co podpisuje. Jeśli wskazuje Twojego klienta, CueQuote odmówi wystawienia i pokaże słowo lub pozycję do poprawy.',
+        content: 'Tekst zakresu powstaje z wybranych pozycji, więc opisuje to, co dostarcza podwykonawca, a nie czym jest wydarzenie. Możesz go zmienić: to właśnie ten tekst podpisuje podwykonawca. Jeśli wskazuje Twojego klienta, CueQuote odmówi wystawienia i pokaże słowo lub pozycję do poprawy.',
         tip: 'Opisy pozycji pisane są dla klienta i trafiają na zlecenie. Dlatego sprawdzamy także je, nie tylko tekst, który wpisałeś.',
       },
       {
         title: 'Wyślij link i odbierz odpowiedź',
-        content: 'Kliknij przycisk na dole okna. Jeśli podwykonawca ma zapisany adres e-mail, przycisk zaczyna się od „Wystaw i wyślij na” z tym adresem, a CueQuote wysyła mu link e-mailem. W przeciwnym razie brzmi „Wystaw i skopiuj link”, a link wysyłasz sam przyciskiem „Kopiuj link” przy zleceniu na zakładce. Podwykonawca otwiera go bez logowania i widzi swój zakres, swoją cenę, obiekt, okno montażu i kontakt na miejscu, nigdy klienta końcowego ani Twojej ceny sprzedaży. Akceptuje wpisując imię i nazwisko (albo odrzuca), a data, godzina i odpowiedź zapisują się przy zleceniu.',
+        content: 'Kliknij przycisk na dole okna. Jeśli podwykonawca ma zapisany adres e-mail, przycisk zaczyna się od „Wystaw i wyślij na” z tym adresem, a CueQuote wysyła mu link e-mailem. W przeciwnym razie brzmi „Wystaw i skopiuj link”, a link wysyłasz sam przyciskiem „Kopiuj link” przy zleceniu w zakładce. Podwykonawca otwiera go bez logowania i widzi swój zakres, swoją cenę, obiekt, okno montażu i kontakt na miejscu, nigdy klienta końcowego ani Twojej ceny sprzedaży. Akceptuje, wpisując imię i nazwisko (albo odrzuca), a data, godzina i odpowiedź zapisują się przy zleceniu.',
       },
       {
         title: 'Unieważnij, gdy coś się zmieni',
-        content: 'Jeśli realizacja się zmieni albo link zostanie przekazany dalej, kliknij „Unieważnij” przy zleceniu na zakładce (szkic ma zamiast tego „Usuń”). Odczyt i akceptacja przestają działać natychmiast, a podwykonawca widzi ten sam komunikat co przy błędnym linku. Unieważnienie zwalnia też miejsce: plan darmowy trzyma 2 aktywne zlecenia, Starter 10, Pro i wyżej bez limitu.',
-        tip: 'Unieważniony link, który wciąż mógłby potwierdzić rezerwację, byłby gorszy niż taki, który wciąż pokazuje nazwę obiektu, dlatego zamykają się obie połowy naraz.',
+        content: 'Jeśli realizacja się zmieni albo link zostanie przekazany dalej, kliknij „Unieważnij” przy zleceniu w zakładce (szkic ma zamiast tego „Usuń”). Odczyt i akceptacja przestają działać natychmiast, a podwykonawca widzi ten sam komunikat co przy błędnym linku. Unieważnienie zwalnia też miejsce: w planie darmowym możesz mieć 2 aktywne zlecenia, w Starter 10, a w Pro i wyższych bez limitu.',
+        tip: 'Unieważniony link, który wciąż mógłby potwierdzić rezerwację, byłby gorszy niż taki, który wciąż pokazuje nazwę obiektu, dlatego odczyt i akceptacja są blokowane jednocześnie.',
       },
     ],
   },
@@ -816,29 +816,29 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Dodaj członków ekipy',
-        content: 'Przejdź do sekcji Ekipa z paska bocznego i kliknij „Dodaj członka ekipy". Uzupełnij imię i nazwisko, typ (Pracownik lub Freelancer), główną rolę (np. Realizator dźwięku, Technik oświetlenia, Technik AV) i umiejętności. Dla freelancerów dodaj stawkę dzienną. To koszt, nigdy cena: pozycja robocizny liczona za dzień lub za osobę, bez wpisanego kosztu, dostaje stawkę dzienną aktywnych członków ekipy, których rola pasuje do nazwy pozycji, w walucie oferty, i pojawia się w „Pokaż koszty i marże". Cena dla klienta się nie zmienia. Członkowie zespołu, którzy nie mogą widzieć kosztów, zamiast stawki widzą kreskę i nie mogą kopiować linków dla ekipy ani wysyłać umów e-mailem. Pracownicy mają stałą pensję i nie mają stawki dziennej.',
-        tip: 'Dodawaj umiejętności jako tagi oddzielone przecinkami (np. „miks FOH, koordynacja RF, Dante"). Ułatwia to filtrowanie ekipy według kompetencji przy specjalistycznych wydarzeniach.',
+        content: 'Przejdź do sekcji Ekipa z paska bocznego i kliknij „Dodaj członka ekipy”. Uzupełnij imię i nazwisko, typ (Pracownik lub Freelancer), główną rolę (np. Realizator dźwięku, Technik oświetlenia, Technik AV) i umiejętności. Dla freelancerów dodaj stawkę dzienną. To koszt, nigdy cena: pozycja robocizny liczona za dzień lub za osobę, bez wpisanego kosztu, dostaje stawkę dzienną aktywnych członków ekipy, których rola pasuje do nazwy pozycji, w walucie oferty, i pojawia się w „Pokaż koszty i marże”. Cena dla klienta się nie zmienia. Członkowie zespołu, którzy nie mogą widzieć kosztów, zamiast stawki widzą kreskę i nie mogą kopiować linków dla ekipy ani wysyłać umów e-mailem. Pracownicy mają stałą pensję i nie mają stawki dziennej.',
+        tip: 'Dodawaj umiejętności jako tagi oddzielone przecinkami (np. „miks FOH, koordynacja RF, Dante”). Ułatwia to filtrowanie ekipy według kompetencji przy specjalistycznych wydarzeniach.',
       },
       {
         title: 'Filtruj i zarządzaj listą ekipy',
-        content: 'Strona Ekipa pokazuje wszystkich członków w liście z wyszukiwarką; wyszukiwanie obejmuje imię i nazwisko oraz rolę. Przyciski Pracownik i Freelancer filtrują według typu, a Sound, Lighting i Video według umiejętności. W menu „..." w wierszu „Oznacz jako nieaktywny" wyłącza osobę z obsady, na przykład sezonowego freelancera: pojawia się jako Nieaktywny i nie można jej przypisać, dopóki nie wybierzesz „Oznacz jako aktywny".',
+        content: 'Strona Ekipa pokazuje wszystkich członków na liście z wyszukiwarką; wyszukiwanie obejmuje imię i nazwisko oraz rolę. Przyciski Pracownik i Freelancer filtrują według typu, a Sound, Lighting i Video według umiejętności. W menu „...” w wierszu „Oznacz jako nieaktywny” wyłącza osobę z obsady, na przykład sezonowego freelancera: pojawia się jako Nieaktywny i nie można jej przypisać, dopóki nie wybierzesz „Oznacz jako aktywny”.',
       },
       {
         title: 'Przypisz ekipę do wydarzenia',
-        content: 'Kliknij „Przypisz do wydarzenia" w wierszu członka ekipy. Wybierz wygraną ofertę w polu „Wybierz wydarzenie"; daty uzupełnią się na podstawie daty i długości wydarzenia z oferty. W polu „Rola na wydarzeniu" możesz zmienić rolę na to konkretne wydarzenie (np. przypisz swojego realizatora dźwięku jako „Lead Tech"), ustawić godzinę zbiórki i zaznaczyć „Kierownik ekipy na tym zleceniu". Dla freelancerów możesz też ustawić uzgodnioną stawkę dzienną. Jeden członek ekipy może być przypisany do wielu wydarzeń, które się nie nakładają.',
+        content: 'Kliknij „Przypisz do wydarzenia” w wierszu członka ekipy. Wybierz wygraną ofertę w polu „Wybierz wydarzenie”; daty uzupełnią się na podstawie daty i długości wydarzenia z oferty. Możesz też zmienić rolę na to konkretne wydarzenie w polu „Rola na wydarzeniu” (np. przypisz swojego realizatora dźwięku jako „Lead Tech”), ustawić godzinę zbiórki i zaznaczyć „Kierownik ekipy na tym zleceniu”. Dla freelancerów możesz też ustawić uzgodnioną stawkę dzienną. Jeden członek ekipy może być przypisany do wielu wydarzeń, które się nie nakładają.',
         tip: 'Okno przypisania nie ostrzega o nakładających się datach, więc przed potwierdzeniem sprawdź w kalendarzu tygodnia, jakie ma już rezerwacje dana osoba.',
       },
       {
         title: 'Wyślij link ekipy',
-        content: 'Przy każdym wygranym wydarzeniu w „Wydarzenia wymagające ekipy" oraz na stronie zlecenia w sekcji Przypisana ekipa każda przypisana osoba ma ikonę linku („Kopiuj indywidualny link"). Kliknij ją i wyślij link tej osobie. Każda osoba ma własny link: pokazuje jej zbiórkę, obiekt, harmonogram i listę sprzętu, bez cen dla klienta. Ma informować ekipę bez ujawniania Twoich warunków handlowych.',
+        content: 'Przy każdym wygranym wydarzeniu w „Wydarzenia wymagające ekipy” oraz na stronie zlecenia w sekcji Przypisana ekipa każda przypisana osoba ma ikonę linku („Kopiuj indywidualny link”). Kliknij ją i wyślij link tej osobie. Każda osoba ma własny link: pokazuje jej zbiórkę, obiekt, harmonogram i listę sprzętu, bez cen dla klienta. Ma informować ekipę bez ujawniania Twoich warunków handlowych.',
       },
       {
         title: 'Zobacz kalendarz ekipy',
-        content: '„Dostępność w tym tygodniu" pokazuje ten tydzień, od poniedziałku do piątku, dla aktywnej ekipy: zielony oznacza, że osoba jest wolna tego dnia, a kolorowa komórka, że jest przypisana, po jednym kolorze na wydarzenie. Pod spodem „Wydarzenia wymagające ekipy" wymienia wygrane wydarzenia z oznaczeniem „N potrzebnych" lub „Ekipa skompletowana" (docelowo trzy osoby z ekipy na wydarzenie), kto jest na każdym z nich i przycisk +, by dodać kolejną osobę. Karty podsumowania u góry pokazują Łączna ekipa, Dostępni w tym tygodniu, Przypisani do wydarzeń oraz Pracownicy / Freelancerzy.',
+        content: '„Dostępność w tym tygodniu” pokazuje ten tydzień, od poniedziałku do piątku, dla aktywnej ekipy: zielony oznacza, że osoba jest wolna tego dnia, a kolorowa komórka, że jest przypisana, po jednym kolorze na wydarzenie. Pod spodem „Wydarzenia wymagające ekipy” wymienia wygrane wydarzenia z oznaczeniem „N potrzebnych” lub „Ekipa skompletowana” (docelowo trzy osoby z ekipy na wydarzenie), kto jest na każdym z nich i przycisk +, by dodać kolejną osobę. Karty podsumowania u góry pokazują Łączna ekipa, Dostępni w tym tygodniu, Przypisani do wydarzeń oraz Pracownicy / Freelancerzy.',
       },
       {
-        title: 'Co widzi ekipa na swoim linku',
-        content: 'Każda przypisana osoba dostaje własny link. Otwiera się z godziną zbiórki, obiektem z przyciskiem otwierającym go w mapach oraz dwoma sposobami dodania zlecenia do kalendarza: „Dodaj do Kalendarza Google" lub „Apple lub Outlook (plik .ics)". Harmonogram pokazuje prawdziwe daty, a nie liczbę dni. Sprzęt jest pogrupowany na „Sprzęt do załadunku", „Druk i materiały" oraz „Ludzie i usługi", pokolorowany według kategorii tak jak w edytorze oferty, a każda pozycja rozwija się, pokazując pełny opis. Nigdzie nie ma cen dla klienta; freelancer widzi własną uzgodnioną stawkę dzienną i łączne wynagrodzenie.',
+        title: 'Co widzi ekipa po otwarciu linku',
+        content: 'Każda przypisana osoba dostaje własny link. Otwiera się z godziną zbiórki, obiektem z przyciskiem otwierającym go w mapach oraz dwoma sposobami dodania zlecenia do kalendarza: „Dodaj do Kalendarza Google” lub „Apple lub Outlook (plik .ics)”. Harmonogram pokazuje prawdziwe daty, a nie liczbę dni. Sprzęt jest pogrupowany na „Sprzęt do załadunku”, „Druk i materiały” oraz „Ludzie i usługi”, pokolorowany według kategorii tak jak w edytorze oferty, a każda pozycja rozwija się, pokazując pełny opis. Nigdzie nie ma cen dla klienta; freelancer widzi własną uzgodnioną stawkę dzienną i łączne wynagrodzenie.',
       },
       {
         title: 'Wspólne odhaczanie pakowania',
@@ -846,12 +846,12 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Pobierz kartę ekipy w PDF',
-        content: 'Karta ekipy to jeden dokument do wydruku, do pobrania ze strony zlecenia w sekcji Zlecenia („Karta ekipy PDF") i z samego linku ekipy („Pobierz kartę ekipy (PDF)"). Zawiera dane karty zbiórki, każdą pozycję z pełnym opisem, kto potwierdził i kiedy, oraz puste linie na podpisy przy przekazaniu. Odhaczenia ekipy i sumy ze skanera leżą obok siebie i nigdy nie są łączone w jedną liczbę: odhaczenie to to, co zaznaczyła ekipa, skan to to, co fizycznie opuściło magazyn.',
-        tip: 'Wydrukuj ją i zbierz podpisy przy przekazaniu. Każda kopia jest opatrzona chwilą utworzenia, więc dwa wydruki tego samego zlecenia można odróżnić.',
+        content: 'Karta ekipy to jeden dokument do wydruku, do pobrania ze strony zlecenia w sekcji Zlecenia („Karta ekipy PDF”) i z samego linku ekipy („Pobierz kartę ekipy (PDF)”). Zawiera dane karty zbiórki, każdą pozycję z pełnym opisem, kto potwierdził i kiedy, oraz puste linie na podpisy przy przekazaniu. Odhaczenia ekipy i sumy ze skanera są pokazane obok siebie i nigdy nie są łączone w jedną liczbę: odhaczenie to to, co zaznaczyła ekipa, skan to to, co fizycznie opuściło magazyn.',
+        tip: 'Wydrukuj ją i zbierz podpisy przy przekazaniu. Każda kopia jest opatrzona datą i godziną utworzenia, więc dwa wydruki tego samego zlecenia można odróżnić.',
       },
       {
         title: 'Zmień rezerwację',
-        content: 'Edycja przypisania (ołówek obok osoby: rola, daty, godzina zbiórki, notatki, kto jest kierownikiem ekipy) zachowuje link osoby i jej potwierdzenie, a jej link pokazuje, co i kiedy się zmieniło, by mogła to z Tobą sprawdzić. „Zmień osobę" w tym samym oknie wydaje nowy link i unieważnia stary, więc link poprzedniej osoby przestaje działać. „Odepnij" prosi o potwierdzenie, a potem od razu unieważnia link tej osoby. Karta członka ekipy („Edytuj członka ekipy") zawiera też umiejętności i certyfikaty z datami ważności, miasto zamieszkania, czy prowadzi samochód, rozmiar koszulki, kontakt awaryjny i notatki.',
+        content: 'Edycja przypisania (ołówek obok osoby: rola, daty, godzina zbiórki, notatki, kto jest kierownikiem ekipy) zachowuje link osoby i jej potwierdzenie, a jej link pokazuje, co i kiedy się zmieniło, by mogła to z Tobą sprawdzić. „Zmień osobę” w tym samym oknie wydaje nowy link i unieważnia stary, więc link poprzedniej osoby przestaje działać. „Odepnij” prosi o potwierdzenie, a potem od razu unieważnia link tej osoby. Karta członka ekipy („Edytuj członka ekipy”) zawiera też umiejętności i certyfikaty z datami ważności, miasto zamieszkania, czy prowadzi samochód, rozmiar koszulki, kontakt awaryjny i notatki.',
       },
     ],
   },
@@ -875,7 +875,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Ustaw strefy i kategorie',
-        content: 'Otwórz Ustawienia, a potem Identyfikatory. Dopóki nic nie jest ustawione, kliknij Dodaj standardowy zestaw, aby dodać sześć stref dostępu (Stage, FOH, Control, BOH, Load-in, Registration) i dwie kategorie, Ekipa AV i Personel, albo dodaj własne. Każda kategoria ma kolor, strefy przyznawane domyślnie i może być domyślna dla personelu lub freelancerów.',
+        content: 'Otwórz Ustawienia, a potem Identyfikatory. Dopóki nic nie jest ustawione, kliknij Dodaj standardowy zestaw, aby dodać sześć stref dostępu (Stage, FOH, Control, BOH, Load-in, Registration) i dwie kategorie, Ekipa AV i Personel, albo dodaj własne. Każda kategoria ma kolor, strefy przyznawane domyślnie i może być domyślna dla pracowników lub freelancerów.',
         tip: 'Każda kategoria ma podgląd identyfikatora z Twoim logo i kolorami, więc widzisz efekt przed drukiem.',
       },
       {
@@ -885,11 +885,11 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Otwórz listę ekipy na zleceniu',
         content: 'Na zleceniu karta Identyfikatory i etykiety pokazuje wszystkich przypisanych. Każdy dostaje kategorię dla swojego typu, chyba że wybierzesz inną. Ustaw numer albo kliknij Ponumeruj ekipę, a kliknięciem strefy przyznaj ją lub odbierz danej osobie.',
-        tip: 'Strefy z kategorii przywracają domyślne strefy kategorii, więc późniejsza zmiana kategorii obejmie też tę osobę.',
+        tip: 'Przycisk „Strefy z kategorii” przywraca osobie domyślne strefy kategorii, więc późniejsza zmiana kategorii obejmie też tę osobę.',
       },
       {
         title: 'Podgląd i druk',
-        content: 'Kliknij ikonę oka (Podgląd identyfikatora), aby zobaczyć identyfikator. Kliknij ikonę drukarki (Drukuj etykietę) dla jednej etykiety albo przycisk „Drukuj N etykiety" dla wszystkich. W oknie druku wybierz rozmiar i najpierw kliknij Drukuj etykietę testową: jeśli jest przesunięta, przesuń ją o milimetr lub dwa, a laptop to zapamięta.',
+        content: 'Kliknij ikonę oka (Podgląd identyfikatora), aby zobaczyć identyfikator. Kliknij ikonę drukarki (Drukuj etykietę) dla jednej etykiety albo przycisk „Drukuj N etykiety” dla wszystkich. W oknie druku wybierz rozmiar i najpierw kliknij Drukuj etykietę testową: jeśli jest przesunięta, przesuń ją o milimetr lub dwa, a laptop to zapamięta.',
         tip: 'Imiona, które nie zmieszczą się w czytelnym rozmiarze, są oznaczane przed drukiem, a nie drukowane drobno.',
       },
       {
@@ -898,7 +898,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Import listy ekipy',
-        content: 'Kliknij Import CSV z kolumnami name, email, role, category, crew number i zones; wymagane jest tylko imię i nazwisko (name). Osoby z Twojej ekipy są dopasowywane po e-mailu, potem po nazwisku; pozostałe zostaną dodane. Podgląd pokazuje, co stanie się z każdym wierszem, a błędne wiersze są wypisane z powodem, zanim cokolwiek zostanie zapisane.',
+        content: 'Kliknij Import CSV i wczytaj plik z kolumnami name, email, role, category, crew number i zones; wymagane jest tylko imię i nazwisko (name). Osoby z Twojej ekipy są dopasowywane po e-mailu, potem po imieniu i nazwisku; pozostałe zostaną dodane. Podgląd pokazuje, co stanie się z każdym wierszem, a błędne wiersze są wypisane z powodem, zanim cokolwiek zostanie zapisane.',
       },
     ],
   },
@@ -908,7 +908,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     description: 'Wybierz układ identyfikatora w swoich kolorach, ustaw odwrocie karty i wyeksportuj PDF, którego drukarnia użyje bez poprawek.',
     duration: "4 min",
     difficulty: 'intermediate',
-    category: 'Setup',
+    category: 'Konfiguracja',
     mode: 'av',
     videoUrl: '/videos/badge-print-file.mp4',
     whatYouLearn: [
@@ -926,11 +926,11 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Ustaw linię cięcia',
-        content: 'Gdy układ jest wybrany, ustaw Narożniki karty jako zaokrąglone lub proste oraz Nazwę linii cięcia używaną przez drukarnię: Die, CutContour lub Thru-cut. W razie wątpliwości zapytaj ich przed wysłaniem pliku.',
+        content: 'Gdy układ jest wybrany, ustaw Narożniki karty jako zaokrąglone lub proste oraz Nazwę linii cięcia używaną przez drukarnię: Die, CutContour lub Thru-cut. W razie wątpliwości zapytaj drukarnię przed wysłaniem pliku.',
       },
       {
         title: 'Dodaj branding',
-        content: 'W sekcji Branding identyfikatora wgraj białą lub jasną wersję logo na kolorowe pola („Logo na kolorowe tło"), wpisz hasło na odwrocie i ustaw link w kodzie QR. Zostaw link pusty, aby użyć strony WWW. Kliknij Zapisz w tej sekcji.',
+        content: 'W sekcji Branding identyfikatora wgraj białą lub jasną wersję logo na kolorowe pola („Logo na kolorowe tło”), wpisz hasło na odwrocie i ustaw link w kodzie QR. Zostaw link pusty, aby użyć strony WWW. Kliknij Zapisz w tej sekcji.',
       },
       {
         title: 'Uzupełnij kategorie',
@@ -955,10 +955,10 @@ export const TUTORIALS_PL: Tutorial[] = [
     videoUrl: '/videos/proposal-comparison.mp4',
     whatYouLearn: [
       'Dodawanie ofert do porównania za pomocą linków udostępniania lub tokenów',
-      'Przeglądanie kart dostawców z oceną wartości',
+      'Przeglądanie kart dostawców z wynikiem wartości',
       'Porównywanie pozycji z różnicami cen w procentach',
       'Zestawianie warunków płatności i polityki anulowania',
-      'Czytanie podsumowania i wag oceny wartości',
+      'Czytanie podsumowania i wag wyniku wartości',
     ],
     steps: [
       {
@@ -971,13 +971,13 @@ export const TUTORIALS_PL: Tutorial[] = [
         content: 'Każdy dostawca ma kartę z nazwą firmy lub logo, plakietką („Najlepsza wartość”, „Zrównoważona”, „Premium” albo „Najniższa cena”), łączną ceną z walutą, liczbą pozycji, kategorii i pozycji opcjonalnych oraz wynikiem wartości od 0 do 100. Wynik wartości ocenia cenę, zakres i warunki płatności (wzór jest w ostatnim kroku). Karta z najwyższym wynikiem wartości ma zieloną ramkę i plakietkę „Najlepsza wartość”, a każda karta, która nie jest najtańsza, pokazuje, o ile jest droższa od najniższej sumy.',
       },
       {
-        title: 'Porównuj pozycje kosztowe',
+        title: 'Porównaj pozycje',
         content: 'Przewiń do tabeli porównania pozycji. Pozycje są pogrupowane według kategorii (Audio, Wideo, Oświetlenie itd.) i dopasowane między dostawcami według nazwy. Gdy ceny pozycji się różnią, najniższa jest zielona ze znacznikiem „-N%”, a najwyższa czerwona ze znacznikiem „+N%”. Pozycje, których dostawca nie uwzględnił, mają napis „Brak w ofercie”, co pomaga zauważyć luki w zakresie między ofertami.',
         tip: 'Dostawca z niższą sumą, ale z kilkoma polami „Brak w ofercie”, może być tańszy, bo pominął pozycje, a nie dlatego, że jest wydajniejszy. Sprawdź luki uważnie.',
       },
       {
         title: 'Porównaj warunki',
-        content: 'Sekcja Warunki zestawia obok siebie dla każdego dostawcy: Zaliczka, Termin płatności, Ważna do, Obsługa na miejscu, Anulowanie (30+ dni) i Ubezpieczenie. Zielony znaczek wskazuje lepszą wartość w wierszu, a czerwony krzyżyk słabszą. Obsługa na miejscu, Anulowanie i Ubezpieczenie są odczytywane z tekstu warunków każdej oferty. To często tu oferty różnią się najbardziej; tańsza oferta z 100% zaliczką z góry może być bardziej ryzykowna niż nieco droższa z 30% zaliczką przy akceptacji.',
+        content: 'Sekcja Warunki zestawia obok siebie dla każdego dostawcy: Zaliczka, Termin płatności, Ważna do, Obsługa na miejscu, Anulowanie (30+ dni) i Ubezpieczenie. Zielony znak wyboru wskazuje lepszą wartość w wierszu, a czerwony krzyżyk słabszą. Obsługa na miejscu, Anulowanie i Ubezpieczenie są odczytywane z tekstu warunków każdej oferty. Często to właśnie tu oferty różnią się najbardziej; tańsza oferta ze 100% zaliczki z góry może być bardziej ryzykowna niż nieco droższa z 30% zaliczki przy akceptacji.',
       },
       {
         title: 'Przeczytaj podsumowanie',
@@ -1016,7 +1016,7 @@ export const TUTORIALS_PL: Tutorial[] = [
   {
     slug: 'costing-margins',
     title: 'Koszty i marże',
-    description: 'Konfiguruj widoczność kosztów, ustalaj cele marżowe, wprowadzaj ceny kosztowe, monitoruj alerty marżowe i śledź zyski. Koszty nigdy nie są pokazywane klientom.',
+    description: 'Ustal widoczność kosztów i cele marżowe, wprowadzaj ceny zakupu i śledź zysk z każdej oferty. Klienci nigdy nie widzą kosztów.',
     duration: '5 min',
     difficulty: 'advanced',
     category: 'Konfiguracja',
@@ -1041,7 +1041,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dodaj ceny zakupu',
-        content: 'Koszty pochodzą z dwóch miejsc. W Katalogu edytuj pozycję i wpisz „Twój koszt (opcjonalnie)” dla sprzętu z podnajmu lub kupionego; lista katalogu ma też kolumny Koszt i Marża oraz link „Dodaj koszt” przy pozycjach bez kosztu. Gdy dodasz taką pozycję do oferty, jej koszt jest kopiowany do wiersza. Zostaw koszt pusty dla sprzętu, który w całości posiadasz. Wiersze pracy uzupełniają się z Twojej ekipy: wiersz wyceniony za dzień lub za osobę bez kosztu bierze „Stawka dzienna” aktywnych członków ekipy, których rola pasuje do jego nazwy, w walucie oferty. Wygrywa najbardziej szczegółowa rola, a przy kilku osobach brana jest mediana. Koszt już wpisany w wierszu lub koszt pozycji katalogu zawsze ma pierwszeństwo, a cena dla klienta nigdy się nie zmienia. Sama tabela pozycji nie ma kolumny kosztu.',
+        content: 'Koszty pochodzą z dwóch miejsc. W Katalogu edytuj pozycję i wpisz „Twój koszt (opcjonalnie)” dla sprzętu z podnajmu lub kupionego; lista katalogu ma też kolumny Koszt i Marża oraz link „Dodaj koszt” przy pozycjach bez kosztu. Gdy dodasz taką pozycję do oferty, jej koszt jest kopiowany do wiersza. Zostaw koszt pusty dla sprzętu, który w całości posiadasz. Wiersze pracy uzupełniają się z Twojej ekipy: wiersz wyceniony za dzień lub za osobę bez kosztu bierze wartość „Stawka dzienna” aktywnych członków ekipy, których rola pasuje do jego nazwy, w walucie oferty. Wygrywa najbardziej szczegółowa rola, a przy kilku osobach brana jest mediana. Koszt już wpisany w wierszu lub koszt pozycji katalogu zawsze ma pierwszeństwo, a cena dla klienta nigdy się nie zmienia. Sama tabela pozycji nie ma kolumny kosztu.',
         tip: 'Sprzęt z podnajmu prawie zawsze potrzebuje ceny zakupu. Wpisz stawkę dostawcy, aby panel marży pokazywał prawdziwy zysk po zapłaceniu mu.',
       },
       {
@@ -1056,16 +1056,16 @@ export const TUTORIALS_PL: Tutorial[] = [
   },
   {
     slug: 'vendor-management',
-    title: 'Zarządzanie dostawcami AV',
+    title: 'Zarządzanie dostawcami',
     description: 'Dodawaj firmy AV do swojej sieci kontaktów, zarządzaj danymi dostawców i śledź relacje. Zawsze wiesz, do kogo zadzwonić, gdy potrzebujesz sprzętu.',
     duration: '4 min',
     difficulty: 'beginner',
-    category: 'Planner',
+    category: 'Planer',
     mode: 'planner',
     videoUrl: '/videos/vendor-management.mp4',
     icon: '🏪',
     whatYouLearn: [
-      'Dodawanie firm i kontaktów do listy dostawców AV',
+      'Dodawanie firm i kontaktów do listy dostawców',
       'Przypisywanie dostawców do tych samych sekcji co w budżetach, na przykład Obiekt i teren, Catering i Produkcja',
       'Ocenianie dostawców i zapisywanie wewnętrznych uwag',
       'Zapytania ofertowe do dostawców z zakładki Podwykonawcy w budżecie',
@@ -1083,7 +1083,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Ustaw kategorię i ocenę',
-        content: 'W tym samym formularzu wybierz Kategoria. W trybie Planera kategorie to sekcje, na które dzielą się Twoje budżety, od Obiekt i teren po Pozostałe, więc firma cateringowa trafia do Catering, a firma nagłośnieniowa do Produkcja. Dostawcy zapisani wcześniej jako AV / Produkcja są widoczni w Produkcja, a Fotografia w Obsługa medialna. Od kategorii zależą przyciski i liczniki na stronie Dostawcy. Kliknij gwiazdki w polu Ocena, aby dać od jednej do pięciu gwiazdek; ponowne kliknięcie tej samej gwiazdki usuwa ocenę. Ocena jest widoczna na liście.',
+        content: 'W tym samym formularzu wybierz kategorię w polu Kategoria. W trybie Planer kategorie to sekcje, na które dzielą się Twoje budżety, od Obiekt i teren po Pozostałe, więc firma cateringowa trafia do sekcji Catering, a firma nagłośnieniowa do sekcji Produkcja. Dostawcy zapisani wcześniej jako AV / Produkcja są widoczni w sekcji Produkcja, a zapisani jako Fotografia w sekcji Obsługa medialna. Od kategorii zależą przyciski i liczniki na stronie Dostawcy. Kliknij gwiazdki w polu Ocena, aby dać od jednej do pięciu gwiazdek; ponowne kliknięcie tej samej gwiazdki usuwa ocenę. Ocena jest widoczna na liście.',
       },
       {
         title: 'Dodaj uwagi',
@@ -1111,13 +1111,13 @@ export const TUTORIALS_PL: Tutorial[] = [
     description: 'Poproś kilku dostawców o wycenę tej samej sekcji budżetu, każdego przez jego własny link, porównaj odpowiedzi pozycja po pozycji i przyznaj sekcję. Oferty otrzymane e-mailem zapisuj na stronie Otrzymane oferty.',
     duration: '5 min',
     difficulty: 'intermediate',
-    category: 'Planner',
+    category: 'Planer',
     mode: 'planner',
     videoUrl: '/videos/quote-comparison.mp4',
     icon: '📊',
     whatYouLearn: [
       'Zapytanie kilku dostawców o wycenę sekcji z zakładki Podwykonawcy',
-      'Co dostawca wypełnia na swoim linku',
+      'Co dostawca wypełnia po otwarciu swojego linku',
       'Porównanie odpowiedzi obok siebie z wyróżnioną najniższą ceną w każdej pozycji',
       'Przyznanie oferty i wysłanie zlecenia, które dostawca akceptuje przez link',
       'Zapisywanie ofert otrzymanych poza CueQuote na stronie Otrzymane oferty',
@@ -1131,11 +1131,11 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wybierz dostawców i sekcję',
-        content: 'W polu „Kogo zapytać” zaznacz dostawców. Wybierz Sekcję, na przykład Catering lub Produkcja, i zaznacz pozycje w polu „Co wycenić”. Tekst w polu „Co przeczyta dostawca” powstaje z tych pozycji i nigdy nie wymienia Twojego klienta: jeśli CueQuote znajdzie w nim nazwę klienta, nie wyśle zapytania. Ustaw „Wycena potrzebna do”, w razie potrzeby dodaj „Wiadomość” i kliknij „Wyślij zapytanie”. Wysyłane są ilości i daty, Twoje ceny nie.',
+        content: 'W polu „Kogo zapytać” zaznacz dostawców. Wybierz sekcję, na przykład Catering lub Produkcję, i zaznacz pozycje w polu „Co wycenić”. Tekst w polu „Co przeczyta dostawca” powstaje z tych pozycji i nigdy nie wymienia Twojego klienta: jeśli CueQuote znajdzie w nim nazwę klienta, nie wyśle zapytania. Ustaw „Wycena potrzebna do”, w razie potrzeby dodaj „Wiadomość” i kliknij „Wyślij zapytanie”. Wysyłane są ilości i daty, Twoje ceny nie.',
         tip: 'Każdy dostawca dostaje własny link. Dostawcy z zapisanym adresem e-mail otrzymują go mailem. Pozostałym wyślij go sam, używając „Kopiuj link” w oknie „Zapytania wysłane”.',
       },
       {
-        title: 'Co dostawca robi na swoim linku',
+        title: 'Co dostawca robi po otwarciu linku',
         content: 'Dostawca otwiera link bez logowania, wpisuje cenę jednostkową dla każdej pozycji, może oznaczyć pozycję, której nie zrealizuje, dodaje uwagi i czas realizacji, a potem wysyła wycenę ze swoim imieniem i nazwiskiem. Może poprawiać cenę, dopóki nie przyznasz zlecenia, albo odmówić z podaniem powodu. Dostajesz powiadomienie w aplikacji, gdy dostawca po raz pierwszy wyśle wycenę i gdy odmówi.',
       },
       {
@@ -1145,11 +1145,11 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Przyznaj sekcję',
-        content: 'Kliknij „Przyznaj tę ofertę” przy wybranym dostawcy. Oferta staje się zleceniem po jego cenach, tylko dla pozycji, które wycenił, a przy wycenie pojawia się „Zamieniono na zlecenie”. Zlecenia są widoczne w tej samej zakładce. Nowe zlecenie ma status „Niewysłane”: kliknij przy nim „Wyślij”. CueQuote najpierw sprawdza dokumenty dostawcy, a jeśli czegoś brakuje, możesz wysłać mimo to, podając powód, albo poprosić dostawcę o brakujący dokument. Dostawca dostaje link, e-mailem, jeśli ma adres, na którym akceptuje lub odrzuca zlecenie. Link pokazuje zakres, daty, informacje o miejscu i jego cenę, nigdy Twojego klienta.',
+        content: 'Kliknij „Przyznaj tę ofertę” przy wybranym dostawcy. Oferta staje się zleceniem po jego cenach, tylko dla pozycji, które wycenił, a przy wycenie pojawia się „Zamieniono na zlecenie”. Zlecenia są widoczne w tej samej zakładce. Nowe zlecenie ma status „Niewysłane”: kliknij przy nim „Wyślij”. CueQuote najpierw sprawdza dokumenty dostawcy, a jeśli czegoś brakuje, możesz wysłać mimo to, podając powód, albo poprosić dostawcę o brakujący dokument. Dostawca dostaje link (e-mailem, jeśli ma zapisany adres), pod którym akceptuje lub odrzuca zlecenie. Link pokazuje zakres, daty, informacje o miejscu i jego cenę, nigdy Twojego klienta.',
       },
       {
         title: 'Zapisuj oferty otrzymane e-mailem',
-        content: 'Oferty, które dostawca przysłał poza CueQuote, trafiają na stronę Otrzymane oferty w menu bocznym. Kliknij „Dodaj ofertę” i uzupełnij Tytuł oferty, Od dostawcy, Kwotę łączną i walutę, Status, Datę otrzymania, link do pliku oraz Uwagi. Jeśli masz budżety, możesz też wybrać Budżet i Sekcję, do których należy oferta; po zmianie statusu na Zaakceptowana liczy się ona jako zobowiązana w tym budżecie. Każdą ofertę oznaczaj jako Otrzymana, W trakcie przeglądu, Zaakceptowana lub Odrzucona, filtruj po statusie albo wyszukuj. Poza tym powiązaniem ta strona to rejestr: nie porównuje ofert.',
+        content: 'Oferty, które dostawca przysłał poza CueQuote, trafiają na stronę Otrzymane oferty w menu bocznym. Kliknij „Dodaj ofertę” i uzupełnij Tytuł oferty, Od dostawcy, Kwotę łączną i walutę, Status, Datę otrzymania, link do pliku oraz Uwagi. Jeśli masz budżety, możesz też wybrać Budżet i Sekcję, do których należy oferta; po zmianie statusu na Zaakceptowana jej kwota liczy się w tym budżecie jako „Zakontraktowane”. Każdą ofertę oznaczaj jako Otrzymana, W trakcie przeglądu, Zaakceptowana lub Odrzucona, filtruj po statusie albo wyszukuj. Poza tym powiązaniem ta strona to rejestr: nie porównuje ofert.',
         tip: 'Liczba zapisanych ofert jest ograniczona w planach Free i Starter.',
       },
       {
@@ -1164,31 +1164,31 @@ export const TUTORIALS_PL: Tutorial[] = [
     description: 'Zobacz, jak AI CueQuote tworzy widełki budżetowe wydarzeń według stawek rynkowych, i planuj z nimi, zanim skontaktujesz się z dostawcami.',
     duration: '4 min',
     difficulty: 'beginner',
-    category: 'Planner',
+    category: 'Planer',
     mode: 'planner',
     videoUrl: '/videos/market-rate-budgets.mp4',
     icon: '💰',
     whatYouLearn: [
-      'Jak AI generuje dolne i górne widełki budżetu dla wydarzeń',
+      'Jak AI generuje dolną i górną granicę budżetu wydarzenia',
       'Co wpływa na szacunek (kraj, liczba uczestników, dni, obiekt i Twój własny budżet)',
       'Czytanie zestawienia budżetu według sekcji',
       'Wykorzystanie szacunków budżetu na wczesnym etapie planowania',
       'Rozumienie zalecanej ekipy zawartej w szacunku',
-      'Kiedy używać szacunku, a kiedy aktualnej oferty dostawcy',
+      'Kiedy używać szacunku, a kiedy rzeczywistej oferty dostawcy',
     ],
     steps: [
       {
         title: 'Utwórz budżet i poproś o szacunek',
-        content: 'W menu bocznym otwórz Budżety w sekcji Planowanie i kliknij Nowy budżet. Nadaj budżetowi tytuł i opisz wydarzenie w polu opisu albo wybierz typ wydarzenia w Szybki start, aby wstawić opis startowy. Uzupełnij Datę wydarzenia, Obiekt, Miasto i Kraj (kraj ustala stawki rynkowe używane do wyceny), Przewidywaną liczbę uczestników oraz, jeśli go masz, Twój budżet (opcjonalnie). Następnie kliknij Generuj budżet produkcji. Im więcej szczegółów podasz, tym dokładniejsze widełki.',
-        tip: 'Nawet ogólny opis, np. „konferencja korporacyjna dla 300 osób, scena główna, sale breakoutowe”, daje AI wystarczający kontekst, by wygenerować użyteczny zakres. Możesz go doprecyzować później.',
+        content: 'W menu bocznym otwórz Budżety w sekcji Planowanie i kliknij Nowy budżet. Nadaj budżetowi tytuł i opisz wydarzenie w polu opisu albo wybierz typ wydarzenia w sekcji Szybki start, aby wstawić opis startowy. Uzupełnij Datę wydarzenia, Obiekt, Miasto i Kraj (kraj ustala stawki rynkowe używane do wyceny), Przewidywaną liczbę uczestników oraz, jeśli go masz, Twój budżet (opcjonalnie). Następnie kliknij Generuj budżet produkcji. Im więcej szczegółów podasz, tym dokładniejsze widełki.',
+        tip: 'Nawet ogólny opis, np. „konferencja korporacyjna dla 300 osób, scena główna, sale warsztatowe”, daje AI wystarczający kontekst, by wygenerować użyteczny zakres. Możesz go doprecyzować później.',
       },
       {
-        title: 'Zrozum dolne i górne widełki',
+        title: 'Zrozum dolną i górną granicę budżetu',
         content: 'CueQuote zwraca szacunek budżetu jako zakres, a nie jedną liczbę, na przykład „27 290 € do 67 770 €”. Każda pozycja ma dolną i górną cenę za całą pozycję, wyliczoną ze stawek rynkowych kraju Twojego wydarzenia, a Przegląd budżetu sumuje je w łączny zakres. Zakres jest szeroki tam, gdzie cena zależy od rzeczy, których AI nie może znać, jak obiekt czy dzień tygodnia. Rzeczywiste oferty powinny mieścić się w nim lub blisko niego, zależnie od wyboru dostawców i ostatecznej specyfikacji. Notatka na ekranie generowania przypomina, że ceny to szacunki rynkowe, punkty odniesienia do planowania i porównywania ofert, a nie oferta.',
       },
       {
         title: 'Przeczytaj zestawienie według sekcji',
-        content: 'Pod głównym zakresem Zestawienie budżetu grupuje pozycje według sekcji, takich jak Obiekt i teren, Catering, Produkcja i Ekipa i obsługa. Karta każdej sekcji pokazuje liczbę pozycji i własny zakres od-do, a każda pozycja ma ilość i zakres. Tam, gdzie sekcja łączy różne rodzaje pozycji, jak Produkcja, małe podnagłówki, np. Wideo, je rozdzielają. Pomaga to ustalić priorytety: jeśli klient ma stały budżet, widać, gdzie ciąć.',
+        content: 'Pod głównym zakresem Zestawienie budżetu grupuje pozycje według sekcji, takich jak Obiekt i teren, Catering, Produkcja oraz Ekipa i obsługa. Karta każdej sekcji pokazuje liczbę pozycji i własny zakres od-do, a każda pozycja ma ilość i zakres. Tam, gdzie sekcja łączy różne rodzaje pozycji, jak Produkcja, małe podnagłówki, np. Wideo, je rozdzielają. Pomaga to ustalić priorytety: jeśli klient ma stały budżet, widać, gdzie ciąć.',
         tip: 'Dni wydarzenia, Dni montażu i Dni demontażu wpływają na pozycje obiektu i ekipy. Ustaw je w formularzu przed generowaniem, aby te pozycje obejmowały każdy potrzebny dzień.',
       },
       {
@@ -1197,26 +1197,26 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wykorzystaj szacunek w rozmowach z klientem',
-        content: 'Pokaż budżet klientowi na wczesnym etapie planowania, aby uzgodnić wydatki przed wyjściem na rynek. Kliknij Zapisz i otwórz edytor, aby go zachować, a potem udostępnij go z edytora linkiem lub jako PDF. Ustalenie oczekiwań budżetowych klienta z góry zapobiega trudnym rozmowom, gdy przyjdą aktualne oferty.',
+        content: 'Pokaż budżet klientowi na wczesnym etapie planowania, aby uzgodnić wydatki przed wyjściem na rynek. Kliknij Zapisz i otwórz edytor, aby go zachować, a potem udostępnij go z edytora linkiem lub jako PDF. Ustalenie oczekiwań budżetowych klienta z góry zapobiega trudnym rozmowom, gdy przyjdą rzeczywiste oferty.',
         tip: 'Jeśli budżet podany przez klienta jest znacząco poniżej dolnej granicy szacunku, zasygnalizuj to natychmiast. Lepiej dostosować zakres lub oczekiwania przed wysłaniem zapytań ofertowych niż po ich otrzymaniu.',
       },
       {
-        title: 'Wiedz, kiedy przejść od szacunku do aktualnej oferty',
+        title: 'Wiedz, kiedy przejść od szacunku do rzeczywistej oferty',
         content: 'Szacunki budżetu to narzędzia planowania, nie zamiennik ofert dostawców. Używaj ich na wczesnym etapie planowania, w rozmowach o budżecie z klientem i przy wewnętrznych akceptacjach budżetu. Gdy brief wydarzenia jest już ostateczny (obiekt potwierdzony, agenda ustalona, rider techniczny dostępny), zacznij pozyskiwanie ofert: dodaj dostawców na stronie Dostawcy i poproś ich o ceny z zakładki Podwykonawcy w budżecie. Szacunek daje pewność, że otrzymane oferty mieszczą się w rozsądnym zakresie rynkowym.',
       },
     ],
   },
   {
     slug: 'feedback-support',
-    title: 'Zgłoszenia i pomoc techniczna',
-    description: 'Zgłaszaj błędy, wnioskuj o funkcje lub uzyskaj pomoc, bez wychodzenia z aplikacji.',
+    title: 'Opinie i wsparcie',
+    description: 'Zgłaszaj błędy, proponuj funkcje lub uzyskaj pomoc, bez wychodzenia z aplikacji.',
     duration: '3 min',
     difficulty: 'beginner',
     category: 'Podstawy',
     mode: 'both',
     videoUrl: '/videos/feedback-support.mp4',
     whatYouLearn: [
-      'Jak zgłaszać opinie, raporty błędów i wnioski o funkcje',
+      'Jak zgłaszać opinie, błędy i propozycje funkcji',
       'Śledzenie statusu swoich zgłoszeń',
       'Uzyskiwanie wsparcia bezpośrednio z aplikacji',
       'Korzystanie z Centrum pomocy',
@@ -1224,7 +1224,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Przejdź do sekcji Opinie i wsparcie',
-        content: 'Kliknij „Opinie i wsparcie” na pasku bocznym. To Twój bezpośredni kontakt z zespołem CueQuote: możesz zgłaszać błędy, wnioskować o funkcje, prosić o pomoc lub zostawić opinię bez wychodzenia z aplikacji.',
+        content: 'Kliknij „Opinie i wsparcie” na pasku bocznym. To Twój bezpośredni kontakt z zespołem CueQuote: możesz zgłaszać błędy, proponować funkcje, prosić o pomoc lub zostawić opinię bez wychodzenia z aplikacji.',
       },
       {
         title: 'Wybierz typ zgłoszenia',
@@ -1248,35 +1248,35 @@ export const TUTORIALS_PL: Tutorial[] = [
   {
     slug: 'catalog-suggestions',
     title: 'Rozbudowywanie katalogu z pomocą AI',
-    description: 'Gdy AI używa elementów spoza katalogu, dodaj je jednym kliknięciem.',
+    description: 'Gdy AI używa pozycji spoza katalogu, dodaj je jednym kliknięciem.',
     duration: '2 min',
     difficulty: 'beginner',
     category: 'Konfiguracja',
     mode: 'av',
     videoUrl: '/videos/catalog-suggestions.mp4',
     whatYouLearn: [
-      'Jak AI oznacza elementy spoza katalogu',
-      'Dodawanie sugerowanych elementów do katalogu jednym kliknięciem',
+      'Jak AI oznacza pozycje spoza katalogu',
+      'Dodawanie sugerowanych pozycji do katalogu jednym kliknięciem',
       'Dodawanie wszystkich sugestii naraz',
       'Dlaczego ceny katalogowe poprawiają dokładność przyszłych ofert',
     ],
     steps: [
       {
         title: 'Wygeneruj ofertę przy użyciu AI',
-        content: 'Utwórz nową ofertę jak zwykle. Gdy AI uwzględni elementy nieobecne w katalogu, oznaczy je jako [CUSTOM] i użyje szacunkowej ceny rynkowej.',
+        content: 'Utwórz nową ofertę jak zwykle. Gdy AI uwzględni pozycje nieobecne w katalogu, oznaczy je jako [CUSTOM] i użyje szacunkowej ceny rynkowej.',
       },
       {
         title: 'Sprawdź pasek sugestii',
-        content: 'Po wygenerowaniu, jeśli jakichś pozycji nie ma w Twoim katalogu, na etapie Przeglądu pojawia się bursztynowy pasek „N nowych pozycji spoza Twojego katalogu". Kliknij go („Kliknij, aby sprawdzić"), aby rozwinąć listę nowych pozycji, każdą z ceną za jednostkę i kategorią, którą możesz zmienić. Ten sam pasek pojawia się też w edytorze, nad pozycjami, dla linii niepowiązanych z pozycją katalogu.',
+        content: 'Po wygenerowaniu, jeśli jakichś pozycji nie ma w Twoim katalogu, na etapie Przeglądu pojawia się bursztynowy pasek „N nowych pozycji spoza Twojego katalogu”. Kliknij go („Kliknij, aby sprawdzić”), aby rozwinąć listę nowych pozycji, każdą z ceną za jednostkę i kategorią, którą możesz zmienić. Ten sam pasek pojawia się też w edytorze, nad pozycjami, dla pozycji niepowiązanych z katalogiem.',
         tip: 'Sugerowana cena jest oparta na stawkach rynkowych. Możesz ją dostosować do swojej rzeczywistej stawki po dodaniu do katalogu.',
       },
       {
-        title: 'Dodaj elementy do katalogu',
-        content: 'Kliknij „Dodaj do katalogu" przy dowolnej pozycji, aby ją zapisać. Gdy została więcej niż jedna pozycja, „Dodaj wszystkie N do katalogu" zapisuje wszystko naraz. Pozycje są od razu dodawane do katalogu z sugerowaną ceną AI i pokazaną kategorią, a przy każdej pojawia się „Dodano".',
+        title: 'Dodaj pozycje do katalogu',
+        content: 'Kliknij „Dodaj do katalogu” przy dowolnej pozycji, aby ją zapisać. Gdy została więcej niż jedna pozycja, „Dodaj wszystkie N do katalogu” zapisuje wszystko naraz. Pozycje są od razu dodawane do katalogu z sugerowaną ceną AI i pokazaną kategorią, a przy każdej pojawia się „Dodano”.',
       },
       {
         title: 'Przyszłe oferty używają Twoich dokładnych cen',
-        content: 'Gdy elementy są w katalogu, następnym razem AI użyje ceny katalogowej zamiast szacunku. Katalog staje się pełniejszy z każdą wygenerowaną ofertą.',
+        content: 'Gdy pozycje są w katalogu, następnym razem AI użyje ceny katalogowej zamiast szacunku. Katalog staje się pełniejszy z każdą wygenerowaną ofertą.',
       },
     ],
   },
@@ -1286,16 +1286,16 @@ export const TUTORIALS_PL: Tutorial[] = [
     description: 'Czytaj i wykorzystuj plan budżetowy generowany przez AI w trybie Planer.',
     duration: '7 min',
     difficulty: 'beginner',
-    category: 'Planner',
+    category: 'Planer',
     mode: 'planner',
     videoUrl: '/videos/planner-budget-review.mp4',
     whatYouLearn: [
       'Czytanie planu sekcjami i samodzielna zmiana nazw sekcji',
-      'Odczytywanie przeglądu budżetu z zakresem niski-wysoki',
+      'Odczytywanie przeglądu budżetu z zakresem od-do',
       'Rozumienie rekomendacji ekipy i ról',
       'Używanie harmonogramu wydarzenia do planowania',
       'Stosowanie wskazówek podczas pracy z dostawcami AV',
-      'Rozumienie elementów uwzględnionych i wyłączonych',
+      'Co jest wliczone w szacunek, a co nie',
       'Wycena dni montażu i demontażu tak, jak płaci za nie organizator',
       'Rozstrzyganie notatek planowania w edytorze i wychwytywanie, kiedy są nieaktualne',
       'Czytanie kontroli cen rynkowych i listy niepokrytego zakresu',
@@ -1324,8 +1324,8 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Powiedz planowi, ile masz czasu na montaż i demontaż',
-        content: 'W formularzu nowego budżetu Dni montażu i Dni demontażu to dni, w których obiekt jest Twój przed wydarzeniem i po nim. W trybie Planer są wyceniane tam, gdzie organizator naprawdę płaci, czyli za zajętość obiektu i czas ekipy, a nie jako dodatkowe dni wynajmu sprzętu, dlatego nie ma przy nich opcji stawki za sprzęt. Jeśli wydarzenia realnie nie da się sprzątnąć ostatniego wieczoru, a demontaż zostawisz na zero, plan to zgłosi.',
-        tip: 'Zanim to wypełnisz, zapytaj obiekt o okna load-in i load-out. Sala dostępna dopiero o 6 rano w dniu show to zupełnie inny budżet niż taka, którą masz od poprzedniego wieczoru.',
+        content: 'W formularzu nowego budżetu Dni montażu i Dni demontażu to dni, w których obiekt jest Twój przed wydarzeniem i po nim. W trybie Planer są wyceniane tam, gdzie organizator naprawdę płaci, czyli za zajętość obiektu i czas ekipy, a nie jako dodatkowe dni wynajmu sprzętu, dlatego nie ma przy nich opcji stawki za sprzęt. Jeśli wydarzenia realnie nie da się zdemontować ostatniego wieczoru, a demontaż zostawisz na zero, plan to zgłosi.',
+        tip: 'Zanim to wypełnisz, zapytaj obiekt o okna montażu i demontażu. Sala dostępna dopiero o 6 rano w dniu wydarzenia to zupełnie inny budżet niż taka, którą masz od poprzedniego wieczoru.',
       },
       {
         title: 'Czytaj plan sekcjami i nazwij je po swojemu',
@@ -1333,9 +1333,9 @@ export const TUTORIALS_PL: Tutorial[] = [
         tip: 'Zmieniaj nazwy sekcji przed wysłaniem, nie po. Klient czyta Twoje słownictwo, a dopasowanie go do jego własnego arkusza budżetu oszczędza rundę pytań.',
       },
       {
-        title: 'Utrzymuj notatki planowania w użyciu podczas edycji',
-        content: 'Otwórz budżet, a notatki planowania, pod nagłówkiem Do potwierdzenia, znajdziesz nad pozycjami na zakładce Plan, jako rzeczy do rozstrzygnięcia, nie tekst do przewinięcia. Odhacz notatkę, gdy ją potwierdzisz, albo oznacz jako nieistotną. Jeśli później zmienisz liczbę gości, liczbę dni, budżet albo datę, panel poda dokładnie, co się zmieniło, żebyś wiedział, że rada powstała przy innych liczbach.',
-        tip: 'Notatki to pytania, na które AI nie mogła odpowiedzieć za Ciebie: zasilanie, okno load-in, pozwolenia. To zwykle w nich szacunek zamienia się w prawdziwy budżet.',
+        title: 'Korzystaj z notatek planowania podczas edycji',
+        content: 'Otwórz budżet, a notatki planowania, pod nagłówkiem Do potwierdzenia, znajdziesz nad pozycjami w zakładce Plan, jako rzeczy do rozstrzygnięcia, nie tekst do przewinięcia. Odhacz notatkę, gdy ją potwierdzisz, albo oznacz ją jako „Nie dotyczy”. Jeśli później zmienisz liczbę gości, liczbę dni, budżet albo datę, panel poda dokładnie, co się zmieniło, żebyś wiedział, że rada powstała przy innych liczbach.',
+        tip: 'Notatki to pytania, na które AI nie mogła odpowiedzieć za Ciebie: zasilanie, okno montażu, pozwolenia. To zwykle po ich rozstrzygnięciu szacunek zamienia się w prawdziwy budżet.',
       },
       {
         title: 'Sprawdź oznaczone ceny i luki w zakresie',
@@ -1350,7 +1350,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     description: 'Zachowaj harmonogram dnia wydarzenia w budżecie, powiąż z nim oferty dostawców, oznaczaj płatności i sprawdzaj, co zmieniło się od akceptacji.',
     duration: '7 min',
     difficulty: 'intermediate',
-    category: 'Planner',
+    category: 'Planer',
     mode: 'planner',
     videoUrl: '/videos/planner-budget-tracking.mp4',
     whatYouLearn: [
@@ -1365,13 +1365,13 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Zachowaj harmonogram i ekipę w budżecie',
-        content: 'Otwórz zapisany budżet w trybie Planera. W zakładce Plan panel planera zachowuje Harmonogram wydarzenia i Zalecaną ekipę z planu AI. Kliknij Edytuj harmonogram, aby zmienić, dodać lub usunąć wiersze; każda zmiana zapisuje się po opuszczeniu pola. Zaznacz Pokaż w PDF i na stronie udostępnienia, aby harmonogram zobaczyła osoba zatwierdzająca, albo odznacz, aby został tylko dla Ciebie.',
+        content: 'Otwórz zapisany budżet w trybie Planer. W zakładce Plan panel planera zachowuje Harmonogram wydarzenia i Zalecaną ekipę z planu AI. Kliknij Edytuj harmonogram, aby zmienić, dodać lub usunąć wiersze; każda zmiana zapisuje się po opuszczeniu pola. Zaznacz Pokaż w PDF i na stronie udostępnienia, aby harmonogram zobaczyła osoba zatwierdzająca, albo odznacz, aby został tylko dla Ciebie.',
         tip: 'Zalecana ekipa jest oznaczona jako Widoczne tylko dla Ciebie. Nigdy nie pojawia się w PDF ani na stronie udostępnienia.',
       },
       {
         title: 'Odczytaj cztery wartości',
         content: 'Tracker budżetu w tym samym panelu pokazuje: Planowane, czyli sumę pozycji planu bez opcjonalnych; Zakontraktowane, czyli to, na co umówiłeś się z dostawcami; Zapłacone, czyli to, co oznaczyłeś jako zapłacone; oraz Pozostało, czyli budżet docelowy minus kwota zakontraktowana.',
-        tip: 'Pozostało pojawia się tylko wtedy, gdy budżet ma kwotę docelową. W budżecie bez miejsca wydarzenia zobowiązania za miejsce jej nie zmniejszają.',
+        tip: 'Pozostało pojawia się tylko wtedy, gdy budżet ma kwotę docelową. W budżecie bez obiektu zobowiązania za obiekt nie zmniejszają tej wartości.',
       },
       {
         title: 'Dodaj uzgodnioną cenę',
@@ -1383,11 +1383,11 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zlecenia liczą się jako zakontraktowane',
-        content: 'Zlecenia w zakładce Dostawcy budżetu, także to utworzone po przyznaniu oferty dostawcy, liczą się jako zakontraktowane w swojej sekcji, chyba że zostały odrzucone lub anulowane. Zlecenie, którego kosztu nie możesz widzieć, jest liczone bez kwoty, a tracker podaje, ile takich jest.',
+        content: 'Zlecenia w zakładce Podwykonawcy w budżecie, także to utworzone po przyznaniu oferty dostawcy, liczą się jako zakontraktowane w swojej sekcji, chyba że zostały odrzucone lub anulowane. Zlecenie, którego kosztu nie możesz widzieć, jest liczone bez kwoty, a tracker podaje, ile takich jest.',
       },
       {
         title: 'Oznacz, co zapłaciłeś',
-        content: 'Otwórz listę zakontraktowanych pozycji. Każda jest oznaczona jako Zapisana oferta lub Zlecenie. Kliknij Oznacz jako zapłacone, wpisz zapłaconą kwotę i datę płatności, i zapisz. Edytuj płatność ją zmienia, a Niezapłacone ją usuwa.',
+        content: 'Otwórz listę zakontraktowanych pozycji. Każda jest oznaczona jako Zapisana oferta lub Zlecenie. Kliknij Oznacz jako zapłacone, wpisz zapłaconą kwotę oraz datę płatności i zapisz. Przycisk Edytuj płatność ją zmienia, a Niezapłacone ją usuwa.',
         tip: 'Kwoty w innej walucie niż budżet nigdy nie są przeliczane. Nie wchodzą do żadnej wartości i są wymienione pod trackerem.',
       },
       {
@@ -1401,12 +1401,12 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Ustal harmonogram płatności',
-        content: 'Pod każdą zakontraktowaną pozycją jest Harmonogram płatności. Kliknij Dodaj ratę, nadaj jej nazwę, na przykład Zaliczka, wybierz kwotę lub % całości, ustaw termin płatności i ile dni wcześniej chcesz dostać przypomnienie, i zapisz. Każdą ratę oznaczasz jako zapłaconą osobno, a pozycja pokazuje, ile dotąd zapłacono, oraz najbliższą ratę do zapłaty albo tę, która jest zaległa.',
+        content: 'Pod każdą zakontraktowaną pozycją jest Harmonogram płatności. Kliknij Dodaj ratę, nadaj jej nazwę, na przykład Zaliczka, wybierz kwotę lub % całości, ustaw termin płatności i ile dni wcześniej chcesz dostać przypomnienie, a potem zapisz. Każdą ratę oznaczasz jako zapłaconą osobno, a pozycja pokazuje, ile dotąd zapłacono, oraz najbliższą ratę do zapłaty albo tę, która jest zaległa.',
         tip: 'Zapłacone raty wliczają się do wartości Zapłacone. Zapłaconej raty nie można usunąć, dopóki nie cofniesz jej płatności.',
       },
       {
         title: 'Dodaj termin anulacji',
-        content: 'Kliknij Dodaj termin anulacji przy pozycji, wpisz ostatni dzień, w którym możesz anulować, notatkę, na przykład Bezpłatna anulacja do tej daty, oraz ile dni wcześniej chcesz dostać przypomnienie. Gdy termin minie, pozycja to pokazuje.',
+        content: 'Kliknij Dodaj termin anulacji przy pozycji, wpisz ostatni dzień, w którym możesz anulować, notatkę, na przykład Bezpłatna anulacja do tego dnia, oraz ile dni wcześniej chcesz dostać przypomnienie. Gdy termin minie, pozycja to pokazuje.',
       },
       {
         title: 'Pilnuj terminów',
@@ -1421,7 +1421,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     description: 'Prowadź listę zadań przy każdym budżecie, z terminami, osobami odpowiedzialnymi i przypomnieniami, zamieniaj wskazówki AI w zadania i otwieraj wydarzenie w CueDeck na dzień wydarzenia.',
     duration: '4 min',
     difficulty: 'beginner',
-    category: 'Planner',
+    category: 'Planer',
     mode: 'planner',
     videoUrl: '/videos/planner-tasks.mp4',
     whatYouLearn: [
@@ -1434,7 +1434,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Dodaj zadanie',
-        content: 'Otwórz zapisany budżet w trybie Planera. Lista Zadania jest w panelu planera w zakładce Plan. Kliknij Dodaj zadanie, wpisz, co trzeba zrobić, i opcjonalnie ustaw termin, osobę odpowiedzialną z Twojego zespołu oraz notatkę. Odpowiedzialny to Ty, chyba że wybierzesz kogoś innego. Kliknij Zapisz zadanie.',
+        content: 'Otwórz zapisany budżet w trybie Planer. Lista Zadania jest w panelu planera w zakładce Plan. Kliknij Dodaj zadanie, wpisz, co trzeba zrobić, i opcjonalnie ustaw termin, osobę odpowiedzialną z Twojego zespołu oraz notatkę. Odpowiedzialny to Ty, chyba że wybierzesz kogoś innego. Kliknij Zapisz zadanie.',
       },
       {
         title: 'Zamień wskazówkę w zadanie',
@@ -1451,7 +1451,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Przekaż dzień wydarzenia do CueDeck',
-        content: 'Pod panelem planera karta Poprowadź dzień wydarzenia w CueDeck wskazuje nasz siostrzany produkt do rejestracji online, stanowiska i kiosku check-in, druku identyfikatorów i prowadzenia scenariusza na żywo. Kliknij Otwórz CueDeck: otworzy się CueDeck Check-in, a po zalogowaniu okno nowego wydarzenia będzie wypełnione nazwą, datą, miejscem, miastem i liczbą uczestników z Twojego budżetu. W CueDeck nic nie powstaje, dopóki sam nie utworzysz tam wydarzenia.',
+        content: 'Pod panelem planera karta Poprowadź dzień wydarzenia w CueDeck prowadzi do naszego siostrzanego produktu do rejestracji online, stanowiska i kiosku check-in, druku identyfikatorów i prowadzenia scenariusza na żywo. Kliknij Otwórz CueDeck: otworzy się CueDeck Check-in, a po zalogowaniu okno nowego wydarzenia będzie wypełnione nazwą, datą, miejscem, miastem i liczbą uczestników z Twojego budżetu. W CueDeck nic nie powstaje, dopóki sam nie utworzysz tam wydarzenia.',
         tip: 'W linku są tylko te dane wydarzenia, nigdy Twoje imię, klient ani ceny. Kliknij Ukryj, aby usunąć kartę w tej przeglądarce.',
       },
     ],
@@ -1459,7 +1459,7 @@ export const TUTORIALS_PL: Tutorial[] = [
   {
     slug: 'multi-currency-pricing',
     title: 'Wycena w wielu walutach',
-    description: 'Ustaw ceny w poszczególnych walutach w katalogu, aby oferty automatycznie używały właściwego kursu bez ręcznego przeliczania.',
+    description: 'Ustaw ceny w poszczególnych walutach w katalogu, aby oferty automatycznie używały właściwej ceny bez ręcznego przeliczania.',
     duration: '4 min',
     difficulty: 'intermediate',
     category: 'Konfiguracja',
@@ -1484,8 +1484,8 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zrozum, jak generowanie oferty wybiera cenę',
-        content: 'Gdy tworzysz ofertę w walucie innej niż domyślna, AI dostaje Twój katalog z ceną w tej walucie wszędzie tam, gdzie ją ustawiono. Jeśli ustawisz cenę w USD przy pozycji, a oferta jest w USD, użyta zostanie dokładnie ta cena. Dzięki temu Twoje oferty zawsze odzwierciedlają rzeczywiste stawki na każdym rynku, a nie płynące kursy walut.',
-        tip: 'Ustawiaj realistyczne lokalne ceny rynkowe zamiast przeliczać walutę macierzystą. System nagłośnieniowy wynajmowany za 500 €/dzień w Polsce może mieć inną stawkę rynkową, 600 $/dzień w USA.',
+        content: 'Gdy tworzysz ofertę w walucie innej niż domyślna, AI dostaje Twój katalog z ceną w tej walucie wszędzie tam, gdzie ją ustawiono. Jeśli ustawisz cenę w USD przy pozycji, a oferta jest w USD, użyta zostanie dokładnie ta cena. Dzięki temu Twoje oferty zawsze odzwierciedlają rzeczywiste stawki na każdym rynku, a nie zmienne kursy walut.',
+        tip: 'Ustawiaj realistyczne lokalne ceny rynkowe zamiast przeliczać ceny z własnej waluty. System nagłośnieniowy wynajmowany za 500 €/dzień w Polsce może w USA mieć inną stawkę rynkową: 600 $/dzień.',
       },
       {
         title: 'Automatyczne przeliczanie jako rozwiązanie zapasowe',
@@ -1500,7 +1500,7 @@ export const TUTORIALS_PL: Tutorial[] = [
   },
   {
     slug: 'proposal-approval-workflow',
-    title: 'Przepływ zatwierdzania ofert',
+    title: 'Obieg zatwierdzania ofert',
     description: 'Włącz wewnętrzne zatwierdzanie, aby oferty były przeglądane i zatwierdzane przez menedżera przed wysłaniem do klientów.',
     duration: '5 min',
     difficulty: 'intermediate',
@@ -1519,7 +1519,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Włącz zatwierdzanie w Ustawieniach',
         content: 'Przejdź do Ustawień z paska bocznego i otwórz kartę „Oferty”. Sekcja „Obieg zatwierdzania ofert” (widzą ją tylko właściciele i administratorzy) ma przełącznik; włącz go i kliknij „Zapisz zmiany”. Od tej chwili każda nowa oferta, którą utworzysz, czeka na zatwierdzenie, a jej przycisk „Wyślij” pojawia się dopiero po zatwierdzeniu przez właściciela lub administratora. Oferty utworzone przed włączeniem nie są objęte zmianą.',
-        tip: 'Włącz zatwierdzanie, gdy masz zespół sprzedaży tworzący oferty; daje to menedżerom bramkę jakości, zanim cokolwiek trafi do klientów.',
+        tip: 'Włącz zatwierdzanie, gdy masz zespół sprzedaży tworzący oferty; daje to menedżerom kontrolę jakości, zanim cokolwiek trafi do klientów.',
       },
       {
         title: 'Nowa oferta czeka na zatwierdzenie',
@@ -1527,8 +1527,8 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Menedżer przegląda ofertę',
-        content: 'Właściciele i administratorzy otwierają ofertę w zwykłym edytorze i mogą sprawdzić wszystkie pozycje, ceny, warunki, zakres wliczony i wyłączony oraz sumy. Ikona oka na pasku narzędzi otwiera podgląd, a ikona pobierania daje plik PDF, aby zobaczyć dokładnie to, co otrzyma klient. Gdy oferta czeka, menedżerowie widzą na pasku narzędzi przyciski „Zatwierdź”, „Poproś o zmiany” i „Odrzuć”.',
-        tip: 'Dokładnie sprawdź sumę oferty, warunki płatności i warunki umowy: to trzy obszary, które najczęściej wymagają korekty, zanim oferta trafi do klienta.',
+        content: 'Właściciele i administratorzy otwierają ofertę w zwykłym edytorze i mogą sprawdzić wszystkie pozycje, ceny, warunki, pozycje w cenie, wykluczenia i sumy. Ikona oka na pasku narzędzi otwiera podgląd, a ikona pobierania daje plik PDF, aby zobaczyć dokładnie to, co otrzyma klient. Gdy oferta czeka, menedżerowie widzą na pasku narzędzi przyciski „Zatwierdź”, „Poproś o zmiany” i „Odrzuć”.',
+        tip: 'Dokładnie sprawdź sumę oferty, warunki płatności i regulamin: to trzy obszary, które najczęściej wymagają korekty, zanim oferta trafi do klienta.',
       },
       {
         title: 'Zostaw notatki wewnętrzne',
@@ -1536,7 +1536,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zatwierdź, poproś o zmiany lub odrzuć',
-        content: 'Po przeglądzie menedżer klika „Zatwierdź”, „Poproś o zmiany” albo „Odrzuć”. Zatwierdzenie pokazuje zielony baner „Zatwierdzona” z datą i pojawia się przycisk „Wyślij”. „Poproś o zmiany” i „Odrzuć” otwierają okno, w którym menedżer musi napisać notatkę; oferta pokazuje wtedy baner „Poproszono o zmiany” lub „Odrzucona” z tą notatką, a przycisk znów brzmi „Wyślij do zatwierdzenia”. Odrzucona oferta pozostaje szkicem z widoczną notatką menedżera, więc autor wie, co poprawić przed ponownym przesłaniem.',
+        content: 'Po przeglądzie menedżer klika „Zatwierdź”, „Poproś o zmiany” albo „Odrzuć”. Po zatwierdzeniu pojawia się zielony baner „Zatwierdzona” z datą oraz przycisk „Wyślij”. „Poproś o zmiany” i „Odrzuć” otwierają okno, w którym menedżer musi napisać notatkę; oferta pokazuje wtedy baner „Poproszono o zmiany” lub „Odrzucona” z tą notatką, a przycisk znów brzmi „Wyślij do zatwierdzenia”. Odrzucona oferta pozostaje szkicem z widoczną notatką menedżera, więc autor wie, co poprawić przed ponownym przesłaniem.',
       },
       {
         title: 'Banery zatwierdzania w skrócie',
@@ -1556,14 +1556,14 @@ export const TUTORIALS_PL: Tutorial[] = [
     icon: '🔄',
     whatYouLearn: [
       'Jak wykrywać rozbieżności cen między katalogiem a pozycjami oferty',
-      'Używanie „Użyj ceny z katalogu", aby zaktualizować ofertę',
-      'Używanie „Aktualizuj katalog", aby ustawić cenę z oferty jako nowy standard',
+      'Używanie opcji „Użyj ceny z katalogu”, aby zaktualizować ofertę',
+      'Używanie opcji „Aktualizuj katalog”, aby ustawić cenę z oferty jako nowy standard',
       'Masowe dopasowywanie wszystkich rozbieżnych pozycji jednocześnie',
     ],
     steps: [
       {
         title: 'Otwórz ofertę: pojawia się baner synchronizacji cen',
-        content: 'Otwórz dowolną ofertę w edytorze. Jeśli jedna lub więcej cen pozycji różni się od katalogu sprzętu, nad tabelą pozycji pojawi się niebieski baner „Synchronizacja cen". Baner pokazuje liczbę niezsynchronizowanych pozycji.',
+        content: 'Otwórz dowolną ofertę w edytorze. Jeśli jedna lub więcej cen pozycji różni się od katalogu sprzętu, nad tabelą pozycji pojawi się niebieski baner „Synchronizacja cen”. Baner pokazuje liczbę niezsynchronizowanych pozycji.',
         tip: 'Synchronizacja cen jest szczególnie przydatna zaraz po generowaniu AI. AI dopasowuje pozycje katalogu, ale może czasem użyć nieco innych cen.',
       },
       {
@@ -1572,35 +1572,35 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wybierz akcję dla każdej pozycji',
-        content: 'Dla każdej rozbieżnej pozycji wybierz jedną z dwóch akcji: „Użyj ceny z katalogu" aktualizuje pozycję oferty do ceny katalogu. Użyj tego, gdy katalog jest prawidłowy. „Aktualizuj katalog" ustawia cenę z oferty jako nowy standard w katalogu. Użyj tego, gdy celowo zmieniłeś cenę dla tego zlecenia i chcesz, aby stała się nowym domyślnym.',
-        tip: 'Używaj „Aktualizuj katalog" ostrożnie. Zmienia cenę dla wszystkich przyszłych ofert. Używaj tylko przy celowej nowej stawce, nie przy jednorazowych rabatach.',
+        content: 'Dla każdej rozbieżnej pozycji wybierz jedną z dwóch akcji: „Użyj ceny z katalogu” aktualizuje pozycję oferty do ceny katalogu. Użyj tego, gdy katalog jest prawidłowy. „Aktualizuj katalog” ustawia cenę z oferty jako nowy standard w katalogu. Użyj tego, gdy celowo zmieniłeś cenę dla tego zlecenia i chcesz, aby stała się nową ceną domyślną.',
+        tip: 'Używaj opcji „Aktualizuj katalog” ostrożnie. Zmienia cenę dla wszystkich przyszłych ofert. Używaj tylko przy celowej nowej stawce, nie przy jednorazowych rabatach.',
       },
       {
         title: 'Masowe dopasowanie wszystkich pozycji',
-        content: 'Gdy dwie lub więcej pozycji jest niezsynchronizowanych, u góry panelu synchronizacji cen pojawia się przycisk „Dopasuj wszystkie do katalogu". Kliknij go, a CueQuote zaktualizuje po kolei każdą rozbieżną pozycję do ceny katalogu. Każda naprawiona pozycja pokazuje zielone „Zsynchronizowano" ze znacznikiem. Baner znika, gdy wszystkie pozycje są zsynchronizowane.',
+        content: 'Gdy dwie lub więcej pozycji jest niezsynchronizowanych, u góry panelu synchronizacji cen pojawia się przycisk „Dopasuj wszystkie do katalogu”. Kliknij go, a CueQuote zaktualizuje po kolei każdą rozbieżną pozycję do ceny katalogu. Każda naprawiona pozycja pokazuje zielone „Zsynchronizowano” ze znacznikiem. Baner znika, gdy wszystkie pozycje są zsynchronizowane.',
       },
     ],
   },
   {
     slug: 'production-budget-planning',
-    title: 'Planowanie budżetu produkcji dla planistów imprez',
+    title: 'Planowanie budżetu produkcji dla organizatorów wydarzeń',
     description: 'Wygeneruj kompleksowe budżety produkcji wydarzeń z wyceną sekcja po sekcji oraz rekomendacjami ekipy i harmonogramu dostosowanymi do Twojego wydarzenia.',
     duration: '5 min',
     difficulty: 'beginner',
-    category: 'Planista',
+    category: 'Planer',
     mode: 'planner',
     videoUrl: '/videos/production-budget-planning.mp4',
     whatYouLearn: [
-      'Przełączanie do trybu Planer w celu budżetowania produkcji imprezy',
-      'Opisywanie imprezy w celu uzyskania dokładnych szacunków budżetu wygenerowanych przez AI',
+      'Przełączanie się na tryb Planer, aby budżetować produkcję wydarzenia',
+      'Opisywanie wydarzenia w celu uzyskania dokładnych szacunków budżetu wygenerowanych przez AI',
       'Czytanie zestawienia budżetu według sekcji',
-      'Zrozumienie zakresów budżetu i rekomendacji zespołu',
-      'Używanie harmonogramu produkcji i porad dla rozmów z dostawcami',
+      'Zrozumienie zakresów budżetu i rekomendacji ekipy',
+      'Używanie harmonogramu produkcji i porad w rozmowach z dostawcami',
     ],
     steps: [
       {
         title: 'Przełącz się do trybu Planer',
-        content: 'Na górze paska bocznego kliknij „Planer” w przełączniku AV / Planer. To przełącza interfejs z trybu ofert firmy AV na tryb planowania produkcji wydarzenia. Tryb Planer używa cen rynkowych zamiast Twojego katalogu, dlatego jest idealny dla profesjonalistów od wydarzeń, którzy potrzebują niezależnych wskazówek budżetowych.',
+        content: 'Na górze paska bocznego kliknij „Planer” w przełączniku AV / Planer. To przełącza interfejs z trybu ofert firmy AV na tryb planowania produkcji wydarzenia. Tryb Planer używa cen rynkowych zamiast Twojego katalogu, dlatego jest idealny dla profesjonalistów z branży eventowej, którzy potrzebują niezależnych wskazówek budżetowych.',
         tip: 'Możesz przełączać tryby w dowolnym momencie. Lista Budżetów pokazuje budżety bieżącego trybu; zaznacz Pokaż wszystkie tryby, aby zobaczyć pozostałe.',
       },
       {
@@ -1610,59 +1610,59 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wybierz szablon',
-        content: 'W sekcji szybkiego startu wybierz typ wydarzenia najbliższy Twojemu: Konferencja, Wesele, Premiera produktu, Gala, Warsztaty, Koncert, Wydarzenie hybrydowe, Wystawa, Kongres lub walne zgromadzenie, Wyjazd firmowy lub incentive, Gala charytatywna albo Impreza na koniec roku. Szablon wypełnia wstępny opis, liczbę uczestników i liczbę dni, które możesz zmienić przed generowaniem. Możesz też pominąć szablony i napisać własny opis.',
+        content: 'W sekcji Szybki start wybierz typ wydarzenia najbliższy Twojemu: Konferencja, Wesele, Premiera produktu, Gala, Warsztaty, Koncert, Wydarzenie hybrydowe, Wystawa, Kongres lub walne zgromadzenie, Wyjazd firmowy lub incentive, Gala charytatywna albo Impreza na koniec roku. Szablon wypełnia wstępny opis, liczbę uczestników i liczbę dni, które możesz zmienić przed generowaniem. Możesz też pominąć szablony i napisać własny opis.',
         tip: 'Szablon to punkt wyjścia. Przed generowaniem dopasuj opis do swojego wydarzenia.',
       },
       {
         title: 'Przeczytaj zestawienie budżetu',
-        content: 'Po wygenerowaniu otwiera się ekran „Sprawdź swój budżet” z Przeglądem budżetu, a pod nim Zestawieniem budżetu. Każda sekcja budżetu, na przykład Obiekt i teren, Catering czy Produkcja, ma własną kartę z liczbą pozycji i zakresem od-do. Każda karta wylicza swoje pozycje z opisem, ilością i zakresem. Produkcja zbiera razem pozycje audio, wideo, oświetlenia i scenografii, z małymi podnagłówkami tam, gdzie łączy różne rodzaje. Dzięki temu od razu widać, na co idą pieniądze.',
+        content: 'Po wygenerowaniu otwiera się ekran „Sprawdź swój budżet” z Przeglądem budżetu, a pod nim Zestawieniem budżetu. Każda sekcja budżetu, na przykład Obiekt i teren, Catering czy Produkcja, ma własną kartę z liczbą pozycji i zakresem od-do. Każda karta wylicza swoje pozycje z opisem, ilością i zakresem. Produkcja zbiera razem pozycje audio, wideo, oświetlenia i sceny, z małymi podnagłówkami tam, gdzie łączy różne rodzaje. Dzięki temu od razu widać, na co idą pieniądze.',
         tip: 'Każdy zakres odzwierciedla zmienność rynku i to, czego AI nie mogła wiedzieć, na przykład dokładny obiekt. Czytaj sumy jako zakres planistyczny, nie stałą cenę.',
       },
       {
         title: 'Sprawdź rekomendacje ekipy i harmonogram',
-        content: 'Przewiń w dół, aby przejrzeć sekcję Zalecana ekipa (role, liczba osób w roli, stawki dzienne) oraz Harmonogram wydarzenia (sugerowany dzień montażu, dzień show i kroki demontażu z godzinami). Wykorzystaj je przy zapytaniach ofertowych do dostawców i przy ustalaniu z klientem realistycznych oczekiwań co do pracy i terminów. Kliknij „Zapisz i otwórz edytor”, aby zachować plan; z edytora możesz pobrać go jako PDF i udostępnić interesariuszom.',
+        content: 'Przewiń w dół, aby przejrzeć sekcję Zalecana ekipa (role, liczba osób w roli, stawki dzienne) oraz Harmonogram wydarzenia (sugerowany dzień montażu, dzień wydarzenia i kroki demontażu z godzinami). Wykorzystaj je przy zapytaniach ofertowych do dostawców i przy ustalaniu z klientem realistycznych oczekiwań co do pracy i terminów. Kliknij „Zapisz i otwórz edytor”, aby zachować plan; z edytora możesz pobrać go jako PDF i udostępnić interesariuszom.',
         tip: 'Pokaż klientowi zakres budżetu na wczesnym etapie, aby uzgodnić wydatki przed wyjściem na rynek; zapobiega to szokowi cenowemu, gdy przyjdą oferty dostawców.',
       },
     ],
   },
   {
     slug: 'event-layout-designer',
-    title: 'Projektant układu imprezy',
+    title: 'Projektant planu sali',
     description: 'Zaprojektuj wizualnie plan sali eventowej: wybierz szablon miejsca, rozmieść kształty sprzętu AV, dodaj plan do PDF oferty lub pobierz go jako PNG.',
     duration: '4 min',
     difficulty: 'intermediate',
-    category: 'Proposals',
+    category: 'Oferty',
     mode: 'av',
     videoUrl: '/videos/event-layout-designer.mp4',
     whatYouLearn: [
       'Otwieranie zakładki Plan sali w ofercie',
       'Wybieranie szablonu miejsca jako punktu startowego',
-      'Dodawanie i pozycjonowanie kształtów sprzętu AV',
+      'Dodawanie i ustawianie kształtów sprzętu AV',
       'Zapisywanie planu sali w ofercie',
       'Dodawanie planu do PDF oferty lub pobieranie go jako PNG',
     ],
     steps: [
       {
         title: 'Otwórz zakładkę Plan sali',
-        content: 'Otwórz dowolną ofertę w edytorze i kliknij „Plan sali" na pasku zakładek (Sprzęt, Warunki i szczegóły, Plan ryzyka, Komentarze, Plan sali). Oferta bez planu pokazuje „Brak planu wydarzenia", z przyciskiem „Zacznij od pustej" i po jednym przycisku dla każdego szablonu miejsca. Oferta z zapisanym planem otwiera się od razu w projektancie.',
+        content: 'Otwórz dowolną ofertę w edytorze i kliknij „Plan sali” na pasku zakładek (Sprzęt, Warunki i szczegóły, Plan ryzyka, Komentarze, Plan sali). Oferta bez planu pokazuje „Brak planu wydarzenia”, z przyciskiem „Zacznij od pustej” i po jednym przycisku dla każdego szablonu miejsca. Oferta z zapisanym planem otwiera się od razu w projektancie.',
       },
       {
         title: 'Wybierz szablon miejsca',
-        content: 'Kliknij przycisk szablonu na pustym ekranie albo „Templates" na pasku narzędzi, gdy projektant jest już otwarty. Dostępne szablony to Theater / Keynote, Classroom, Boardroom, U-Shape, Banquet / Gala, Cocktail Reception i Conference Breakout. Szablon rysuje scenę, miejsca siedzące i inne elementy dla danego typu sali, więc nie zaczynasz od zera. Wybranie szablonu z paska narzędzi zastępuje to, co jest na płótnie.',
+        content: 'Kliknij przycisk szablonu na pustym ekranie albo „Templates” na pasku narzędzi, gdy projektant jest już otwarty. Dostępne szablony to Theater / Keynote, Classroom, Boardroom, U-Shape, Banquet / Gala, Cocktail Reception i Conference Breakout. Szablon rysuje scenę, miejsca siedzące i inne elementy dla danego typu sali, więc nie zaczynasz od zera. Wybranie szablonu z paska narzędzi zastępuje to, co jest na płótnie.',
         tip: 'Szablony są punktami startowymi, a nie stałymi układami: każdy element można przesunąć, zmienić rozmiar lub usunąć po załadowaniu.',
       },
       {
         title: 'Dodaj kształty sprzętu AV',
-        content: 'Kliknij „AV Shapes" na pasku narzędzi. Kształty są pogrupowane według kategorii: Venue, Audio, Video, Lighting & Rigging, Infrastructure oraz Seating & Furniture. Kliknij kształt, aby umieścić go na środku płótna, a następnie przeciągnij go w odpowiednie miejsce. Uchwytami zmienisz rozmiar, a uchwytem obrotu ustawisz głośniki lub ekrany pod właściwym kątem.',
+        content: 'Kliknij „AV Shapes” na pasku narzędzi. Kształty są pogrupowane według kategorii: Venue, Audio, Video, Lighting & Rigging, Infrastructure oraz Seating & Furniture. Kliknij kształt, aby umieścić go na środku płótna, a następnie przeciągnij go w odpowiednie miejsce. Uchwytami zmienisz rozmiar, a uchwytem obrotu ustawisz głośniki lub ekrany pod właściwym kątem.',
       },
       {
         title: 'Zapisz plan sali',
-        content: 'Kliknij „Save" na pasku narzędzi nad płótnem. Plan jest zapisany w tej ofercie i jest dostępny po ponownym otwarciu zakładki Plan sali. Zapisanie nie wpływa na pozycje sprzętu; jest wizualnym uzupełnieniem oferty, a nie osobnym dokumentem. Zapisywanie i eksport są dostępne w planie Pro i wyższych.',
+        content: 'Kliknij „Save” na pasku narzędzi nad płótnem. Plan jest zapisany w tej ofercie i jest dostępny po ponownym otwarciu zakładki Plan sali. Zapisanie nie wpływa na pozycje sprzętu; jest wizualnym uzupełnieniem oferty, a nie osobnym dokumentem. Zapisywanie i eksport są dostępne w planie Pro i wyższych.',
       },
       {
         title: 'Eksportuj do PDF lub PNG',
-        content: 'Kliknij „Export to PDF", aby dodać plan do PDF oferty jako stronę w orientacji poziomej; to również zapisuje plan. Kliknij „Download PNG", aby pobrać obraz jako plik do e-maili, prezentacji lub WhatsApp.',
-        tip: 'Kliknij „Export to PDF" ponownie po zmianie planu: strona w PDF oferty pokazuje plan w stanie z ostatniego eksportu.',
+        content: 'Kliknij „Export to PDF”, aby dodać plan do PDF oferty jako stronę w orientacji poziomej; to również zapisuje plan. Kliknij „Download PNG”, aby pobrać obraz jako plik do e-maili, prezentacji lub WhatsAppa.',
+        tip: 'Kliknij „Export to PDF” ponownie po zmianie planu: strona w PDF oferty pokazuje plan w stanie z ostatniego eksportu.',
       },
     ],
   },
@@ -1672,7 +1672,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     description: 'Włącz uwierzytelnianie dwuskładnikowe (2FA) dla swojego konta za pomocą aplikacji uwierzytelniającej.',
     duration: '3 min',
     difficulty: 'beginner',
-    category: 'Account',
+    category: 'Konto',
     mode: 'both',
     videoUrl: '',
     whatYouLearn: [
@@ -1683,7 +1683,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Przejdź do strony konta',
-        content: 'Kliknij swoje imię na dole paska bocznego, aby otworzyć „Moje konto”. Przewiń do karty „Uwierzytelnianie dwuskładnikowe”, która leży pod „Zmień hasło”. Dopóki 2FA nie jest włączone, karta pokazuje tylko przycisk „Włącz 2FA”.',
+        content: 'Kliknij swoje imię na dole paska bocznego, aby otworzyć „Moje konto”. Przewiń do karty „Uwierzytelnianie dwuskładnikowe”, która znajduje się pod „Zmień hasło”. Dopóki 2FA nie jest włączone, karta pokazuje tylko przycisk „Włącz 2FA”.',
       },
       {
         title: 'Kliknij Włącz 2FA',
@@ -1699,10 +1699,10 @@ export const TUTORIALS_PL: Tutorial[] = [
   {
     slug: 'ocr-file-attachments',
     title: 'Załączniki z OCR',
-    description: 'Dołącz zeskanowane pliki PDF lub obrazy do oferty i pozwól CueQuote automatycznie wyodrębnić tekst, aby AI mogła odczytać i wykorzystać riderów technicznych i listy sprzętu.',
+    description: 'Dołącz do oferty zeskanowane PDF-y lub obrazy, a CueQuote automatycznie wyodrębni tekst, aby AI mogła wykorzystać ridery techniczne i listy sprzętu.',
     duration: '3 min',
     difficulty: 'beginner',
-    category: 'Proposals',
+    category: 'Oferty',
     mode: 'both',
     videoUrl: '/videos/ocr-file-attachments.mp4',
     whatYouLearn: [
@@ -1723,7 +1723,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Sprawdź, co odczytano',
         content: 'Po zakończeniu odczytu plik pojawia się w wierszu z rozmiarem i liczbą odczytanych znaków, na przykład „273 chars (OCR)”, oraz małą ikoną skanu przy plikach OCR. Jeśli nic nie udało się odczytać, wiersz pokazuje „no text found”, a ostrzeżenie sugeruje wklejenie treści do opisu. Jeśli skan ma niską rozdzielczość lub jest przekrzywiony, niektóre słowa mogą zostać odczytane błędnie, a wyodrębniony tekst nie jest tu pokazywany ani edytowalny, więc zacznij od wyraźnego skanu. Kliknij x w wierszu, aby usunąć plik.',
-        tip: 'Dla najlepszej dokładności OCR używaj skanów o rozdzielczości 300 DPI lub wyższej. Unikaj plików, gdzie tekst nakłada się na grafikę lub używa bardzo małych czcionek.',
+        tip: 'Dla najlepszej dokładności OCR używaj skanów o rozdzielczości 300 DPI lub wyższej. Unikaj plików, w których tekst nakłada się na grafikę lub używa bardzo małych czcionek.',
       },
       {
         title: 'Wygeneruj ofertę z wyodrębnioną zawartością',
@@ -1734,8 +1734,8 @@ export const TUTORIALS_PL: Tutorial[] = [
   },
   {
     slug: 'real-time-comment-notifications',
-    title: 'Powiadomienia w Czasie Rzeczywistym o Komentarzach',
-    description: 'Otrzymuj natychmiastowe powiadomienia, gdy klienci komentują Twoje udostępniane oferty, aby nigdy nie przegapić ważnych uwag.',
+    title: 'Powiadomienia o komentarzach w czasie rzeczywistym',
+    description: 'Otrzymuj natychmiastowe powiadomienia, gdy klienci komentują Twoje udostępnione oferty, aby nigdy nie przegapić ważnych uwag.',
     duration: '2 min',
     difficulty: 'beginner',
     category: 'Oferty',
@@ -1754,12 +1754,12 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dostajesz natychmiastową kartę powiadomienia',
-        content: 'Gdy CueQuote jest otwarte w przeglądarce, w prawym górnym rogu ekranu wsuwa się karta powiadomienia. Pokazuje imię klienta i słowo „commented”, tytuł oferty oraz treść komentarza (do trzech linii). Karta znika sama po 15 sekundach albo możesz ją zamknąć przez x lub „Dismiss”.',
+        content: 'Gdy CueQuote jest otwarte w przeglądarce, w prawym górnym rogu ekranu wsuwa się karta powiadomienia. Pokazuje imię klienta i słowo „commented”, tytuł oferty oraz treść komentarza (do trzech wierszy). Karta znika sama po 15 sekundach albo możesz ją zamknąć przyciskiem x lub „Dismiss”.',
         tip: 'Karta pojawia się tylko wtedy, gdy aplikacja jest otwarta w przeglądarce. Jeśli jest zamknięta, nadal dostajesz e-mail, a powiadomienie czeka pod ikoną dzwonka.',
       },
       {
         title: 'Znajdź komentarze za pomocą ikony dzwonka',
-        content: 'Ikona dzwonka znajduje się na górze paska bocznego, obok logo CueQuote. Czerwona liczba na niej to powiadomienia, które przyszły od ostatniego otwarcia dzwonka. Kliknij dzwonek, aby zobaczyć listę „Powiadomienia”, od najnowszych. Komentarz pojawia się jako linia w rodzaju New comment on „Tytuł oferty”. Kliknij linię, aby otworzyć ofertę w edytorze, a potem kliknij kartę „Komentarze”, żeby przeczytać komentarz. Otwarcie dzwonka zeruje liczbę.',
+        content: 'Ikona dzwonka znajduje się na górze paska bocznego, obok logo CueQuote. Czerwona liczba na niej to powiadomienia, które przyszły od ostatniego otwarcia dzwonka. Kliknij dzwonek, aby zobaczyć listę „Powiadomienia”, od najnowszych. Komentarz pojawia się jako wiersz w rodzaju New comment on „Tytuł oferty”. Kliknij wiersz, aby otworzyć ofertę w edytorze, a potem kliknij kartę „Komentarze”, żeby przeczytać komentarz. Otwarcie dzwonka zeruje liczbę.',
       },
       {
         title: 'Kliknij „View & Reply”, aby odpowiedzieć',
@@ -1771,14 +1771,14 @@ export const TUTORIALS_PL: Tutorial[] = [
   {
     slug: 'website-quote-form',
     title: 'Umieść formularz wyceny na swojej stronie',
-    description: 'Pozwól odwiedzającym opisać wydarzenie na twojej stronie i od razu otrzymać widełki budżetu, a ty dostajesz kontakt i wycenioną ofertę roboczą.',
+    description: 'Pozwól odwiedzającym opisać wydarzenie na Twojej stronie i od razu otrzymać widełki budżetu, a Ty dostajesz kontakt i wycenioną ofertę roboczą.',
     duration: '4 min',
     difficulty: 'beginner',
-    category: 'Setup',
+    category: 'Konfiguracja',
     mode: 'av',
     videoUrl: '/videos/website-quote-form.mp4',
     whatYouLearn: [
-      'Tworzenie klucza widgetu dla twoich domen',
+      'Tworzenie klucza widgetu dla Twoich domen',
       'Wklejanie formularza na stronę',
       'Co widzi odwiedzający, a co pozostaje prywatne',
       'Obsługa napływających zapytań',
@@ -1786,7 +1786,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Utwórz formularz w Ustawieniach',
-        content: 'Otwórz Ustawienia i znajdź „Formularz wyceny na stronie". Kliknij „Skonfiguruj formularz", nadaj nazwę, na przykład „Strona główna", i wypisz domeny, na których ma działać. Podaj zarówno twojafirma.pl, jak i www.twojafirma.pl, jeśli strona odpowiada na obu: formularz działa wyłącznie na wskazanych domenach, a brak wersji www to najczęstszy powód, dla którego wydaje się nie działać.',
+        content: 'Otwórz Ustawienia i znajdź „Formularz wyceny na stronie”. Kliknij „Skonfiguruj formularz”, nadaj mu nazwę, na przykład „Strona główna”, i wypisz domeny, na których ma działać. Podaj zarówno twojafirma.pl, jak i www.twojafirma.pl, jeśli strona działa pod oboma adresami: formularz działa wyłącznie na wskazanych domenach, a brak wersji www to najczęstszy powód, dla którego wydaje się nie działać.',
         tip: 'Widget jest dostępny w planie Pro i wyższych.',
       },
       {
@@ -1796,17 +1796,17 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wklej go na stronę',
-        content: 'Umieść znacznik na stronie w miejscu, gdzie ma pojawić się formularz. W WordPressie użyj bloku Custom HTML, w Squarespace bloku Code, w Wix lub Webflow elementu embed. Formularz pojawi się dokładnie tam, gdzie znacznik, albo we wskazanym miejscu przez data-target.',
-        tip: 'Renderuje się w izolowanym shadow root, więc nie zepsuje układu strony, a twój CSS nie zepsuje jego.',
+        content: 'Umieść znacznik na stronie w miejscu, gdzie ma pojawić się formularz. W WordPressie użyj bloku Custom HTML, w Squarespace bloku Code, w Wix lub Webflow elementu embed. Formularz pojawi się dokładnie tam, gdzie znacznik, albo w miejscu wskazanym przez data-target.',
+        tip: 'Formularz renderuje się w izolowanym shadow root, więc nie zepsuje układu strony, a Twój CSS nie zepsuje jego.',
       },
       {
         title: 'Przetestuj jak odwiedzający',
         content: 'Wejdź na stronę, opisz prawdziwe wydarzenie, podaj liczbę gości oraz własne imię i e-mail, a następnie wyślij. W ciągu minuty powinieneś zobaczyć widełki budżetu z podziałem na kategorie.',
-        tip: 'Jeśli widzisz „This key is not enabled for…", testowana domena nie jest na liście klucza; dodaj ją w Ustawieniach.',
+        tip: 'Jeśli widzisz „This key is not enabled for…”, testowana domena nie jest na liście klucza; dodaj ją w Ustawieniach.',
       },
       {
         title: 'Zajmij się zapytaniem',
-        content: 'Od razu dostajesz e-mail z danymi odwiedzającego, pokazanymi widełkami i przyciskiem do wersji roboczej. W CueQuote czeka w pełni wyceniona oferta z przypisanym klientem. Sprawdź ceny, popraw co trzeba i wyślij.',
+        content: 'Od razu dostajesz e-mail z danymi odwiedzającego, pokazanymi widełkami i przyciskiem do wersji roboczej. W CueQuote czeka w pełni wyceniona oferta z przypisanym klientem. Sprawdź ceny, popraw, co trzeba, i wyślij.',
         tip: 'Odwiedzający widzą wyłącznie widełki. Twoje ceny jednostkowe i lista sprzętu nigdy nie trafiają na publiczną stronę.',
       },
     ],
@@ -1817,7 +1817,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     description: 'Otrzymuj natychmiastowe podpisane wywołanie zwrotne, gdy klient wyświetli, zaakceptuje lub odrzuci ofertę, dzięki czemu Twoje systemy pozostają zsynchronizowane bez ręcznego przepisywania.',
     duration: '5 min',
     difficulty: 'advanced',
-    category: 'Setup',
+    category: 'Konfiguracja',
     mode: 'av',
     videoUrl: '/videos/webhooks.mp4',
     whatYouLearn: [
@@ -1840,12 +1840,12 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Zweryfikuj podpis',
         content: 'Każde żądanie zawiera nagłówek X-CueQuote-Signature ze znacznikiem czasu i HMAC-SHA256 tego znacznika oraz surowej treści, podpisany Twoim sekretem. Przelicz go i porównaj, zanim czemukolwiek zaufasz. Bez tej weryfikacji każdy, kto pozna Twój adres, może wysyłać Ci fałszywe oferty.',
-        tip: 'Haszuj surowe bajty treści. Sparsowanie JSON i ponowne zserializowanie zmienia bajty, a podpis nigdy się nie zgodzi, to najczęstszy błąd.',
+        tip: 'Haszuj surowe bajty treści. Sparsowanie JSON i ponowne zserializowanie zmienia bajty, a podpis nigdy się nie zgodzi; to najczęstszy błąd.',
       },
       {
         title: 'Odpowiadaj szybko',
         content: 'Zwróć dowolny status 2xx, gdy tylko przyjmiesz ładunek, a powolną pracę wykonaj później. Rezygnujemy po 10 sekundach, a przekroczenie czasu jest zapisywane jako błąd.',
-        tip: 'Traktuj swój kod jako idempotentny: opieraj się na identyfikatorze oferty i zdarzeniu, zamiast zakładać, że każde zdarzenie dotrze dokładnie raz.',
+        tip: 'Napisz kod obsługi tak, aby był idempotentny: opieraj się na identyfikatorze oferty i zdarzeniu, zamiast zakładać, że każde zdarzenie dotrze dokładnie raz.',
       },
       {
         title: 'Obserwuj błędy',
@@ -1857,14 +1857,14 @@ export const TUTORIALS_PL: Tutorial[] = [
   {
     slug: 'getting-supplier-quotes',
     title: 'Zbieranie ofert od dostawców',
-    description: 'Zapytaj kilku podwykonawców o cenę, porównaj odpowiedzi obok siebie i przyznaj zlecenie, bez pokazywania im Twoich cen ani Twojego klienta.',
+    description: 'Zapytaj kilku dostawców o cenę, porównaj odpowiedzi obok siebie i przyznaj zlecenie, bez pokazywania im Twoich cen ani Twojego klienta.',
     duration: '5 min',
     difficulty: 'intermediate',
     category: 'Konfiguracja',
     mode: 'both',
     videoUrl: '/videos/getting-supplier-quotes.mp4',
     whatYouLearn: [
-      'Pytanie kilku dostawców o cenę jednym działaniem',
+      'Pytanie kilku dostawców o cenę za jednym razem',
       'Co widzi dostawca po otwarciu linku',
       'Porównywanie ofert, także tych nieporównywalnych wprost',
       'Przyznanie oferty i zamiana jej w zlecenie',
@@ -1873,7 +1873,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Otwórz zakładkę Podwykonawcy i kliknij Zbierz oferty',
-        content: 'Otwórz zlecenie z pozycjami, przejdź do zakładki Podwykonawcy i kliknij „Zbierz oferty”. Przycisk stoi obok „Zleć podwykonawcy” i przed nim, bo pytanie o cenę poprzedza zobowiązanie do jej zapłacenia.',
+        content: 'Otwórz zlecenie z pozycjami, przejdź do zakładki Podwykonawcy i kliknij „Zbierz oferty”. Przycisk znajduje się tuż przed „Zleć podwykonawcy”, bo pytanie o cenę poprzedza zobowiązanie do jej zapłacenia.',
         tip: 'W trybie AV zaznaczasz pojedyncze pozycje. W trybie Planer wybierasz całą sekcję, dokładnie jak przy zleceniach.',
       },
       {
@@ -1883,7 +1883,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Podaj, kiedy potrzebujesz ceny',
         content: 'Ustaw datę „Wycena potrzebna do” i dodaj „Wiadomość”, jeśli cena od czegoś zależy: transport wliczony, obsługa nie, tego typu rzeczy. Opis zakresu powstaje z wybranych pozycji i mówi, co dostawca dostarcza, a nie o czym jest wydarzenie.',
-        tip: 'Jeśli opis lub wiadomość nazywa Twojego klienta, CueQuote odmawia wysyłki i wskazuje słowo do poprawy. Zapytanie opuszcza firmę tak samo jak zlecenie.',
+        tip: 'Jeśli opis lub wiadomość wymienia nazwę Twojego klienta, CueQuote odmawia wysyłki i wskazuje słowo do poprawy. Zapytanie opuszcza firmę tak samo jak zlecenie.',
       },
       {
         title: 'Wyślij i przekaż linki',
@@ -1891,20 +1891,20 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Czytaj porównanie uważnie',
-        content: 'Oferty wracają do tej samej zakładki, od najtańszej, z różnicą do najtańszej podaną w kwocie zamiast zostawioną Tobie do policzenia. Nad kartami tabela „Porównanie” zestawia ceny każdej pozycji obok siebie i wyróżnia najniższą. Pozycje, których dostawca nie zrealizuje, są oznaczone na jego karcie.',
-        tip: 'Oferta bez dwóch z sześciu Twoich pozycji nie jest najtańsza, jest inna. Dlatego jest tam oznaczenie, zamiast pozwolić niższej sumie mówić za siebie.',
+        content: 'Oferty wracają do tej samej zakładki, od najtańszej, z różnicą do najtańszej podaną od razu jako kwota. Nad kartami tabela „Porównanie” zestawia ceny każdej pozycji obok siebie i wyróżnia najniższą. Pozycje, których dostawca nie zrealizuje, są oznaczone na jego karcie.',
+        tip: 'Oferta bez dwóch z sześciu Twoich pozycji nie jest najtańsza, jest inna. Dlatego jest oznaczona, żebyś nie oceniał jej po samej niższej sumie.',
       },
       {
-        title: 'Przyznaj jedną',
+        title: 'Przyznaj jedną z ofert',
         content: '„Przyznaj tę ofertę” zamienia zwycięzcę w szkic zlecenia po cenie, którą ten dostawca faktycznie podał, a nie po Twoim szacunku. Jego link przestaje działać. Szkic pojawia się w tej samej zakładce i wysyłasz go jak każde inne zlecenie: ta sama kontrola ubezpieczenia, ta sama akceptacja, ten sam podpis.',
-        tip: 'Plan darmowy pozwala mieć 6 otwartych zapytań naraz, Starter 30, Pro i wyżej bez limitu. Wycofanie zapytania zwalnia miejsce.',
+        tip: 'Plan darmowy pozwala mieć 6 otwartych zapytań naraz, Starter 30, a Pro i wyższe bez limitu. Wycofanie zapytania zwalnia miejsce.',
       },
     ],
   },
   {
     slug: 'supplier-compliance',
     title: 'Certyfikaty dostawców i alerty o wygaśnięciu',
-    description: 'Zbierz OC, LOLER i pozostałe dokumenty od każdego dostawcy, zweryfikuj je samodzielnie i dowiedz się, zanim wygasną.',
+    description: 'Zbierz OC, LOLER i pozostałe dokumenty od każdego dostawcy, zweryfikuj je samodzielnie i dostań przypomnienie, zanim wygasną.',
     duration: '6 min',
     difficulty: 'intermediate',
     category: 'Konfiguracja',
@@ -1914,37 +1914,37 @@ export const TUTORIALS_PL: Tutorial[] = [
       'Podgląd tego, co dostawca ma i czego brakuje dla tego zlecenia',
       'Prośba o przesłanie certyfikatów bez zakładania konta',
       'Weryfikacja pliku, zanim zacznie się liczyć',
-      'Dlaczego kontrola liczy się względem demontażu',
+      'Dlaczego kontrola liczy się względem daty demontażu',
       'Przypomnienia o wygaśnięciu i kto je dostaje',
     ],
     steps: [
       {
         title: 'Zobacz, czego brakuje',
-        content: 'Otwórz zakładkę Podwykonawcy w zleceniu, kliknij „Zleć podwykonawcy” i wybierz podwykonawcę. Pod jego nazwą widzisz, czy wymagane dokumenty są ważne dla tego zlecenia, a jeśli nie, czego brakuje, na przykład „brak w aktach” albo data wygaśnięcia przed końcem zlecenia. Liczone jest względem dnia, w którym ekipa jest na miejscu, a nie względem dzisiaj. Widać tu też dokumenty, które już przesłał.',
-        tip: 'Ochrona ważna przy rezerwacji i wygasająca w tygodniu wydarzenia to właśnie ten przypadek. Sprawdzanie względem dzisiaj przepuściłoby go bez słowa.',
+        content: 'Otwórz zakładkę Podwykonawcy w zleceniu, kliknij „Zleć podwykonawcy” i wybierz dostawcę. Pod jego nazwą widzisz, czy wymagane dokumenty są ważne dla tego zlecenia, a jeśli nie, czego brakuje, na przykład „brak w aktach” albo data wygaśnięcia przed końcem zlecenia. Ważność jest liczona względem dnia, w którym ekipa jest na miejscu, a nie względem dzisiaj. Widać tu też dokumenty, które już przesłał.',
+        tip: 'Ochrona ważna przy rezerwacji i wygasająca w tygodniu wydarzenia to właśnie sytuacja, którą ta kontrola ma wychwycić. Sprawdzanie względem dzisiaj przepuściłoby ją bez słowa.',
       },
       {
-        title: 'Poproś o brakujące',
-        content: 'Gdy dokumentów brakuje albo wygasają przed końcem zlecenia, wysyłka zlecenia jest zablokowana, a zlecenie zostaje szkicem. Kliknij „Poproś dostawcę”: otwiera się okno „Poproś o dokumenty” z już zaznaczonymi brakującymi pozycjami. Dodaj inne, które chcesz mieć w aktach, kliknij „Utwórz link” i wyślij go podwykonawcy.',
+        title: 'Poproś o brakujące dokumenty',
+        content: 'Gdy dokumentów brakuje albo wygasają przed końcem zlecenia, wysyłka zlecenia jest zablokowana, a zlecenie zostaje szkicem. Kliknij „Poproś dostawcę”: otwiera się okno „Poproś o dokumenty” z już zaznaczonymi brakującymi pozycjami. Dodaj inne, które chcesz mieć w aktach, kliknij „Utwórz link” i wyślij go dostawcy.',
         tip: 'Proś o to, czego naprawdę potrzebujesz. Proszenie za każdym razem o wszystko uczy dostawcę ignorowania Twoich próśb.',
       },
       {
         title: 'Dostawca przesyła',
-        content: 'Otwiera link bez konta i hasła i przesyła każdy certyfikat z datą ważności oraz, jeśli ją ma, datą wystawienia. Data ważności jest wymagana: certyfikat bez niej nie spełni kontroli liczonej względem demontażu, więc przyjęcie go byłoby przesłaniem, które niczego nie zmienia.',
+        content: 'Dostawca otwiera link bez konta i hasła i przesyła każdy certyfikat z datą ważności oraz, jeśli ją ma, datą wystawienia. Data ważności jest wymagana: certyfikat bez niej nie spełni kontroli liczonej względem demontażu, więc jego przesłanie niczego by nie zmieniło.',
       },
       {
         title: 'Zatwierdź, zanim zacznie się liczyć',
-        content: 'Przesłany dokument czeka jako „Czeka na Twoją weryfikację”. Nie odblokowuje wysyłki, dopóki go nie zatwierdzisz, więc dostawca nie odblokuje własnego zlecenia pustym PDF-em. Wybierz podwykonawcę w oknie „Zleć podwykonawcy”, otwórz dokument przyciskiem „Podgląd” i kliknij „Zatwierdź” albo „Odrzuć”. Odrzucony dokument zostaje poza kontrolą i ma status „Odrzucono”.',
+        content: 'Przesłany dokument czeka jako „Czeka na Twoją weryfikację”. Nie odblokowuje wysyłki, dopóki go nie zatwierdzisz, więc dostawca nie odblokuje własnego zlecenia pustym PDF-em. Wybierz dostawcę w oknie „Zleć podwykonawcy”, otwórz dokument przyciskiem „Podgląd” i kliknij „Zatwierdź” albo „Odrzuć”. Odrzucony dokument zostaje poza kontrolą i ma status „Odrzucono”.',
         tip: 'To celowe. Ekran nigdy nie pokazuje dokumentu jako spełniającego wymóg, którego baza danych nie uznaje.',
       },
       {
-        title: 'Zablokowane? Poproś zamiast obchodzić',
-        content: 'Gdy zlecenie jest zablokowane, masz trzy wyjścia: wysłać mimo to z powodem zapisanym przy zleceniu, zmienić dostawcę albo „Poproś dostawcę”, co tworzy link do przesłania, nie ruszając szkicu zlecenia. Tylko ostatnie faktycznie rozwiązuje problem.',
+        title: 'Zablokowane? Poproś o dokument, zamiast obchodzić blokadę',
+        content: 'Gdy zlecenie jest zablokowane, masz trzy wyjścia: wysłać mimo to z powodem zapisanym przy zleceniu, zmienić dostawcę albo kliknąć „Poproś dostawcę”, co tworzy link do przesłania, nie ruszając szkicu zlecenia. Tylko ostatnie faktycznie rozwiązuje problem.',
       },
       {
         title: 'Przypomnienia o wygaśnięciu',
-        content: 'W planie Pro i wyżej dostajesz informację 30 dni wcześniej, 7 dni wcześniej i w dniu wygaśnięcia, ale tylko dla dostawców, z którymi faktycznie pracowałeś w ostatnim roku, i tylko dla dokumentów, które zatwierdziłeś. Powiadomienie w aplikacji dostają właściciel i administratorzy, a właściciel także e-mail. Certyfikat kogoś, kogo użyłeś raz w 2024, to nie wiadomość, a przypominajka, która krzyczy bez powodu, ląduje w koszu.',
-        tip: 'Sam zbiór dokumentów (przesyłanie, przechowywanie, weryfikacja i blokada wysyłki) jest darmowy w każdym planie. Plany płatne dodają zakres (plan darmowy obsługuje jeden typ dokumentu, Starter trzy) i automatyczne przypomnienia.',
+        content: 'W planie Pro i wyższych dostajesz informację 30 dni wcześniej, 7 dni wcześniej i w dniu wygaśnięcia, ale tylko dla dostawców, z którymi faktycznie pracowałeś w ostatnim roku, i tylko dla dokumentów, które zatwierdziłeś. Powiadomienie w aplikacji dostają właściciel i administratorzy, a właściciel także e-mail. Wygasający certyfikat firmy, z którą pracowałeś raz w 2024 roku, to nie wiadomość, a przypominajka, która krzyczy bez powodu, ląduje w koszu.',
+        tip: 'Sam zbiór dokumentów (przesyłanie, przechowywanie, weryfikacja i blokada wysyłki) jest darmowy w każdym planie. Plany płatne dodają większy zakres (plan darmowy obsługuje jeden typ dokumentu, Starter trzy) i automatyczne przypomnienia.',
       },
     ],
   },
