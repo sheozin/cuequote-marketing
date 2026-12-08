@@ -245,8 +245,8 @@
     "businessPlannerF4": "Accès API",
     "businessPlannerF5": "Chargé de compte dédié",
     "businessPlannerF6": "Intégrations personnalisées",
-    "compFreeSends": "Sociétés AV : 1. Organisateurs : 3",
-    "compFreeAi": "Sociétés AV : 3 au total. Organisateurs : 3 par mois",
+    "compFreeSends": "AV : 1\nOrganisateurs : 3",
+    "compFreeAi": "AV : 3 au total\nOrganisateurs : 3",
     "faqQ7": "Puis-je être remboursé ?",
     "faqA7": "Oui. Les nouvelles sociétés AV et de production événementielle peuvent le demander dans les 30 jours suivant leur premier paiement, et nous le remboursons en totalité."
   },

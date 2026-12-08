@@ -245,8 +245,8 @@
     "businessPlannerF4": "Dostęp do API",
     "businessPlannerF5": "Dedykowany opiekun konta",
     "businessPlannerF6": "Własne integracje",
-    "compFreeSends": "Firmy AV: 1. Organizatorzy: 3",
-    "compFreeAi": "Firmy AV: łącznie 3. Organizatorzy: 3 miesięcznie",
+    "compFreeSends": "AV: 1\nOrganizatorzy: 3",
+    "compFreeAi": "AV: łącznie 3\nOrganizatorzy: 3",
     "faqQ7": "Czy mogę dostać zwrot pieniędzy?",
     "faqA7": "Tak. Nowe firmy AV i firmy produkcji eventowej mogą o to poprosić w ciągu 30 dni od pierwszej płatności, a my zwrócimy ją w całości."
   },
@@ -874,7 +874,7 @@
         "Pierwsza bariera dla freelancera AV rozważającego profesjonalne oprogramowanie to przekonanie, że jest ono stworzone dla dużych firm i będzie zbyt skomplikowane lub drogie. To mit. Narzędzia takie jak CueQuote są budowane dokładnie z myślą o jednoosobowych działalnościach i małych firmach, z intuicyjnym interfejsem, który nie wymaga szkoleń, i darmowym planem pozwalającym zacząć bez żadnych kosztów.",
         "Co konkretnie zmienia profesjonalne oprogramowanie w pracy freelancera? Przede wszystkim: czas. Przygotowanie oferty w Wordzie lub Excelu, z ręcznym liczeniem sum, dbaniem o formatowanie i dodawaniem logo, zajmuje 45-60 minut nawet przy routine'owym zleceniu. W CueQuote ta sama oferta powstaje w 5-10 minut: opisujesz event, AI proponuje sprzęt, przeglądasz i ewentualnie koregujesz, eksportujesz PDF z Twoim logo. Zaoszczędzone pół godziny na ofercie to przy 20 ofertach miesięcznie ponad 10 godzin, niemal półtora dnia pracy.",
         "Wiarygodność to drugi wymiar, który oprogramowanie do ofert zmienia dla freelancera. Klient korporacyjny, który dostaje markowy PDF z pozycjami, warunkami, podpisem elektronicznym i możliwością śledzenia, postrzega dostawcę jako profesjonalistę. Klient weselny, który dostaje ofertę jako estetyczny dokument zamiast listy w mailu, czuje, że powierza swój event komuś odpowiedzialnemu. Ta percepcja jest nieproporcjonalnie ważna dla freelancera, który nie może się powołać na brand firmy.",
-        "Darmowy plan CueQuote pozwala freelancerowi zacząć bez żadnego ryzyka finansowego. Nowa firma AV dostaje za darmo 3 szkice i jedną ofertę dla klienta, bez karty. To wystarczy, żeby sprawdzić system na prawdziwym zleceniu. Do następnej oferty dla klienta plan Starter daje 10 generacji AI miesięcznie i oferty bez limitu z pełnym brandingiem, zarządzaniem klientami i e-podpisami, za ułamek tego, co zaoszczędzi się na czasie.",
+        "Darmowy plan CueQuote pozwala freelancerowi zacząć bez żadnego ryzyka finansowego. Nowa firma AV dostaje za darmo 3 szkice i jedną ofertę dla klienta, bez karty. To wystarczy, żeby sprawdzić system na prawdziwym zleceniu. Przy następnej ofercie dla klienta wybierasz plan: Starter daje 10 generacji AI miesięcznie i oferty bez limitu z pełnym brandingiem, zarządzaniem klientami i e-podpisami, za ułamek tego, co zaoszczędzi się na czasie.",
         "Zarządzanie klientami to funkcja, którą freelancerzy często odkrywają jako nieoczekiwanie wartościową. Mając historię wszystkich wysłanych ofert w jednym miejscu (co wyceniałeś dla danego klienta, kiedy, za ile, jakie były wyniki) budujesz bazę wiedzy o swoim rynku. Widzisz, które typy eventów przynoszą najlepsze marże, który klient często pyta ale rzadko zleca, i jakie są Twoje sezonowe wzorce. To informacje, których arkusze kalkulacyjne w różnych folderach nie dają.",
         "E-podpisy elektroniczne to funkcja, która drastycznie skraca czas od oferty do zlecenia. Zamiast wysyłać PDF, czekać aż klient go wydrukuje, podpisze, zeskanuje i odeśle, klient klika przycisk akceptacji w linku, który mu wysłałeś, i podpisuje cyfrowo. Dla freelancera, który często pracuje z klientami w wielu miastach, e-podpis eliminuje logistyczną barierę, która może opóźniać start projektu o kilka dni.",
         "Śledzenie ofert to funkcja, która zmienia strategię follow-upu. Wiedza o tym, że klient otworzył ofertę trzy razy w ciągu dwóch dni, jest sygnałem, że jest zainteresowany, ale coś go powstrzymuje od decyzji, i to idealny moment na telefon z pytaniem, czy ma jakieś pytania. Wiedza, że klient nie otworzył oferty od tygodnia, może sugerować, że wiadomość ugrzęzła w spamie lub klient zapomniał. Śledzenie daje freelancerowi kontekst do działania, zamiast działania w ciemno.",
@@ -2321,7 +2321,7 @@
     "billingPlans": {
       "title": "Rozliczenia i plany",
       "content1": "CueQuote oferuje elastyczne plany dopasowane do wielkości Twojej firmy. Zacznij za darmo i rozwijaj się.",
-      "step1": "Free, dla nowych firm AV: łącznie 3 szkice i jedna oferta dla klienta, wysłana e-mailem lub linkiem online albo pobrana, ze znakiem wodnym CueQuote. Możesz ją zmienić i wysłać ponownie. Do następnej wybierasz plan. Organizatorzy wydarzeń i konta założone przed tą zasadą mają 3 oferty miesięcznie i 3 wysyłki do klientów. 1 użytkownik",
+      "step1": "Free, dla nowych firm AV: łącznie 3 szkice i jedna oferta dla klienta, wysłana e-mailem lub linkiem online albo pobrana, ze znakiem wodnym CueQuote. Możesz ją zmienić i wysłać ponownie. Do następnej wybierasz plan. Organizatorzy wydarzeń i konta założone przed wprowadzeniem tej zasady mają 3 oferty miesięcznie i 3 wysyłki do klientów. 1 użytkownik",
       "step2": "Starter (29 €/mies.): 10 generacji AI/miesiąc, oferty bez limitu, 1 użytkownik, pełny branding, zarządzanie klientami, wysyłka ofert i faktur do klientów e-mailem, linki online dla klientów (podgląd, akceptacja i podpis)",
       "step3": "Pro (79 €/mies.): 40 generacji AI/miesiąc, oferty bez limitu, 5 użytkowników, niestandardowe szablony, priorytetowe wsparcie",
       "step4": "Business (179 €/mies.): 120 generacji AI/miesiąc, oferty bez limitu, 20 użytkowników, dostęp do API, dedykowane wsparcie",
@@ -2403,7 +2403,7 @@
       "tip": "Użyj przycisku \"Wyślij ofertę\", aby wysłać link udostępniania bezpośrednio z CueQuote wraz z osobistą wiadomością. E-mail zawiera podsumowanie oferty z markowym przyciskiem CTA.",
       "content3": "Oferty wygasają same. Każda nowa oferta ma datę ważności, domyślnie 30 dni do przodu, którą możesz zmienić lub wyczyścić w zakładce Warunki i szczegóły. Trzy dni przed tą datą CueQuote wysyła klientowi przypomnienie z linkiem, w imieniu Twojej firmy, a odpowiedzi wracają do Ciebie; w tym samym momencie dostajesz powiadomienie w aplikacji. Jeśli termin minie bez odpowiedzi, oferta zmienia status na Wygasła i klient również zostaje o tym poinformowany.",
       "step6": "Ustaw lub wyczyść datę ważności w zakładce Warunki i szczegóły: to z niej wynika przypomnienie na trzy dni przed oraz samo powiadomienie o wygaśnięciu",
-      "content4": "W planie Free nowa firma AV może wysłać lub pobrać jedną ofertę dla klienta. Organizatorzy wydarzeń i konta założone przed tą zasadą mogą wysłać 3 oferty e-mailem lub linkiem online. Mają znak wodny CueQuote, widzisz, kiedy klient je otworzy, a klient może je zaakceptować online. Ponowne wysłanie tej samej oferty jest bezpłatne. Plany płatne, od Starter, znoszą limit i znak wodny."
+      "content4": "W planie Free nowa firma AV może wysłać lub pobrać jedną ofertę dla klienta. Organizatorzy wydarzeń i konta założone przed wprowadzeniem tej zasady mogą wysłać 3 oferty e-mailem lub linkiem online. Mają znak wodny CueQuote, widzisz, kiedy klient je otworzy, a klient może je zaakceptować online. Ponowne wysłanie tej samej oferty jest bezpłatne. Plany płatne, od Starter, znoszą limit i znak wodny."
     },
     "teamManagement": {
       "title": "Zarządzanie zespołem",

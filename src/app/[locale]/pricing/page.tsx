@@ -371,7 +371,7 @@ export default async function PricingPage() {
                   const renderCell = (val: boolean | string, isPro?: boolean) => {
                     if (val === true) return <td className={isPro ? "pro-col" : ""} style={{ color: "#10b981", fontSize: 16 }}>✓</td>;
                     if (val === false) return <td className={isPro ? "pro-col" : ""} style={{ color: "#d1d5db" }}>—</td>;
-                    return <td className={isPro ? "pro-col" : ""} style={{ fontSize: 13, fontWeight: val === t("compFull", { defaultValue: "Full" }) ? 600 : 400, color: val === t("compFull", { defaultValue: "Full" }) ? "#10b981" : "#374151" }}>{val}</td>;
+                    return <td className={isPro ? "pro-col" : ""} style={{ fontSize: 13, whiteSpace: val.includes("\n") ? "pre" : undefined, fontWeight: val === t("compFull", { defaultValue: "Full" }) ? 600 : 400, color: val === t("compFull", { defaultValue: "Full" }) ? "#10b981" : "#374151" }}>{val}</td>;
                   };
                   return (
                     <tr key={i}>
