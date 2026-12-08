@@ -1011,7 +1011,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Review vendor cards',
-        content: 'Each vendor gets a summary card with the company name or logo, a badge ("Best Value", "Balanced", "Premium" or "Lowest Price"), the total price with its currency, the number of items, categories and optional items, and a value score from 0 to 100. The value score rates price, scope and payment terms (the formula is in the last step). The card with the highest value score gets a green border and the "Best Value" badge; the other cards show how much more they cost.',
+        content: 'Each vendor gets a summary card with the company name or logo, a badge ("Best Value", "Balanced", "Premium" or "Lowest Price"), the total price with its currency, the number of items, categories and optional items, and a value score from 0 to 100. The value score rates price, scope and payment terms (the formula is in the last step). The card with the highest value score gets a green border and the "Best Value" badge; every card that is not the cheapest shows how much more it costs than the lowest total.',
       },
       {
         title: 'Compare line items',
@@ -1700,7 +1700,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Save the layout',
-        content: 'Click "Save" in the toolbar above the canvas. The layout is stored with this proposal and is there when you open the Layout tab again. Saving does not affect your equipment line items; it is a visual companion to the proposal, not a separate document.',
+        content: 'Click "Save" in the toolbar above the canvas. The layout is stored with this proposal and is there when you open the Layout tab again. Saving does not affect your equipment line items; it is a visual companion to the proposal, not a separate document. Saving and exporting are available on Pro and above.',
       },
       {
         title: 'Export to PDF or PNG',
@@ -1757,7 +1757,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Open Attachments on a new proposal',
-        content: 'Start a new proposal and find the "Attachments" section below the event description field. Click the upload area "Upload requirements (PDF, Word, Excel, CSV, images)" and choose a file. Supported files are PDF, Word (.docx), Excel (.xlsx, .xls), CSV, TXT, PNG and JPG. You can attach up to 5 files per proposal; each file can be up to 10 MB.',
+        content: 'Start a new proposal and find the "Attachments" section below the event description field. Click the upload area "Upload requirements (PDF, Word, Excel, CSV, images)" and choose a file. Supported files are PDF, Word (.docx), Excel (.xlsx), CSV, TXT, PNG and JPG. You can attach up to 5 files per proposal; each file can be up to 10 MB.',
       },
       {
         title: 'Upload a scanned PDF or image',

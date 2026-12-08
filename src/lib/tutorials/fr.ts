@@ -784,7 +784,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Scanner la sortie du matériel',
-        content: 'Ouvrez une mission et cliquez sur « Scanner la sortie ». La liste de chargement indique ce dont la mission a besoin, ce qui est chargé et ce qui reste à charger. Scannez une étiquette avec l\'appareil photo du téléphone, visez-la avec une douchette Bluetooth ou USB, ou tapez le numéro d\'inventaire et cliquez sur Ajouter. Les articles en vrac demandent la quantité. Une unité déjà sortie sur une autre mission est refusée, et le message nomme cette mission pour que vous sachiez où chercher. Ce qui ne figure pas sur la liste de cette mission est quand même accepté : la ligne devient orange avec un avertissement, et vous pouvez la garder avec « Ajouter en supplément » ou l\'« Annuler l\'action ». Rien n\'est jamais bloqué.',
+        content: 'Ouvrez une mission et cliquez sur « Scanner la sortie ». La liste de chargement indique ce dont la mission a besoin, ce qui est chargé et ce qui reste à charger. Scannez une étiquette avec l\'appareil photo du téléphone, visez-la avec une douchette Bluetooth ou USB, ou tapez le numéro d\'inventaire et cliquez sur Ajouter. Les articles en vrac demandent la quantité. Une unité déjà sortie sur une autre mission est refusée, et le message nomme cette mission pour que vous sachiez où chercher. Ce qui ne figure pas sur la liste de cette mission est quand même accepté : la ligne devient orange avec un avertissement, et vous pouvez la garder avec « Ajouter en supplément » ou la retirer avec « Annuler l\'action ». Rien n\'est jamais bloqué.',
         tip: 'Vous restez désormais connecté pendant quatre heures d\'inactivité réelle, et lire un PDF ou attendre une réponse de l\'application compte comme une utilisation : un long chargement ne vous déconnecte plus en plein scan.',
       },
       {
@@ -1010,7 +1010,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Consulter les fiches fournisseurs',
-        content: 'Chaque fournisseur a une fiche avec le nom ou le logo de l\'entreprise, un badge (« Meilleur rapport qualité/prix », « Équilibré », « Premium » ou « Prix le plus bas »), le prix total avec sa devise, le nombre de postes, de catégories et de postes optionnels, et un score de valeur de 0 à 100. Le score de valeur évalue le prix, le périmètre et les conditions de paiement (la formule est dans la dernière étape). La fiche au meilleur score de valeur a un cadre vert et le badge « Meilleur rapport qualité/prix » ; les autres fiches indiquent de combien elles sont plus chères.',
+        content: 'Chaque fournisseur a une fiche avec le nom ou le logo de l\'entreprise, un badge (« Meilleur rapport qualité/prix », « Équilibré », « Premium » ou « Prix le plus bas »), le prix total avec sa devise, le nombre de postes, de catégories et de postes optionnels, et un score de valeur de 0 à 100. Le score de valeur évalue le prix, le périmètre et les conditions de paiement (la formule est dans la dernière étape). La fiche au meilleur score de valeur a un cadre vert et le badge « Meilleur rapport qualité/prix » ; chaque fiche qui n\'est pas la moins chère indique son écart avec le total le plus bas.',
       },
       {
         title: 'Comparer les postes de coût',
@@ -1699,7 +1699,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Enregistrez le plan',
-        content: 'Cliquez sur "Save" dans la barre d\'outils au-dessus du canevas. Le plan est enregistré avec ce devis et vous le retrouvez en rouvrant l\'onglet Plan de salle. L\'enregistrement n\'affecte pas vos lignes d\'équipement ; c\'est un complément visuel du devis, pas un document séparé.',
+        content: 'Cliquez sur "Save" dans la barre d\'outils au-dessus du canevas. Le plan est enregistré avec ce devis et vous le retrouvez en rouvrant l\'onglet Plan de salle. L\'enregistrement n\'affecte pas vos lignes d\'équipement ; c\'est un complément visuel du devis, pas un document séparé. L\'enregistrement et l\'export sont disponibles à partir du plan Pro.',
       },
       {
         title: 'Exportez en PDF ou PNG',
@@ -1756,7 +1756,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ouvrir les pièces jointes d\'un nouveau devis',
-        content: 'Commencez un nouveau devis et repérez la section « Pièces jointes » sous le champ de description de l\'événement. Cliquez sur la zone de dépôt « Importer le cahier des charges (PDF, Word, Excel, CSV, images) » et choisissez un fichier. Les fichiers pris en charge sont PDF, Word (.docx), Excel (.xlsx, .xls), CSV, TXT, PNG et JPG. Vous pouvez joindre jusqu\'à 5 fichiers par devis ; chaque fichier peut peser jusqu\'à 10 Mo.',
+        content: 'Commencez un nouveau devis et repérez la section « Pièces jointes » sous le champ de description de l\'événement. Cliquez sur la zone de dépôt « Importer le cahier des charges (PDF, Word, Excel, CSV, images) » et choisissez un fichier. Les fichiers pris en charge sont PDF, Word (.docx), Excel (.xlsx), CSV, TXT, PNG et JPG. Vous pouvez joindre jusqu\'à 5 fichiers par devis ; chaque fichier peut peser jusqu\'à 10 Mo.',
       },
       {
         title: 'Importer un PDF numérisé ou une image',

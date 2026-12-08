@@ -1010,7 +1010,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Anbieterkarten einsehen',
-        content: 'Jeder Anbieter hat eine Karte mit Firmenname oder Logo, einem Etikett („Bestes Preis-Leistungs-Verhältnis“, „Ausgewogen“, „Premium“ oder „Günstigster Preis“), dem Gesamtpreis mit Währung, der Anzahl der Positionen, Kategorien und optionalen Positionen sowie einer Wertbewertung von 0 bis 100. Die Wertbewertung beurteilt Preis, Umfang und Zahlungsbedingungen (die Formel steht im letzten Schritt). Die Karte mit der höchsten Wertbewertung hat einen grünen Rahmen und das Etikett „Bestes Preis-Leistungs-Verhältnis“; die anderen Karten zeigen, um wie viel sie teurer sind.',
+        content: 'Jeder Anbieter hat eine Karte mit Firmenname oder Logo, einem Etikett („Bestes Preis-Leistungs-Verhältnis“, „Ausgewogen“, „Premium“ oder „Günstigster Preis“), dem Gesamtpreis mit Währung, der Anzahl der Positionen, Kategorien und optionalen Positionen sowie einer Wertbewertung von 0 bis 100. Die Wertbewertung beurteilt Preis, Umfang und Zahlungsbedingungen (die Formel steht im letzten Schritt). Die Karte mit der höchsten Wertbewertung hat einen grünen Rahmen und das Etikett „Bestes Preis-Leistungs-Verhältnis“; jede Karte, die nicht die günstigste ist, zeigt, um wie viel sie über dem niedrigsten Gesamtpreis liegt.',
       },
       {
         title: 'Positionen vergleichen',
@@ -1345,7 +1345,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Budgetplan generieren',
-        content: 'Wechseln Sie in den Planer-Modus, öffnen Sie unter Planung die Budgets und klicken Sie auf Neues Budget. Beschreiben Sie Ihre Veranstaltung: Nennen Sie die Location, die Teilnehmerzahl und was Sie brauchen (Präsentationen, Live-Musik, Branding, Simultanübersetzung usw.). Klicken Sie auf Produktionsbudget erstellen, und die KI erstellt einen vollständigen Budgetplan mit Marktpreisen.',
+        content: 'Wechseln Sie in den Planer-Modus, öffnen Sie unter Planung die Budgets und klicken Sie auf Neues Budget. Beschreiben Sie Ihre Veranstaltung: Nennen Sie die Location, die Teilnehmerzahl und was Sie brauchen (Präsentationen, Live-Musik, Branding, Simultandolmetschen usw.). Klicken Sie auf Produktionsbudget erstellen, und die KI erstellt einen vollständigen Budgetplan mit Marktpreisen.',
       },
       {
         title: 'Budget-Übersicht prüfen',
@@ -1647,7 +1647,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Neues Produktionsbudget erstellen',
-        content: 'In der Seitenleiste steht Budgets unter Planung. Klicken Sie auf „Neues Budget“ und beschreiben Sie Ihre Veranstaltung in eigenen Worten. Nennen Sie: Veranstaltungsart (Konferenz, Gala, Festival usw.), Name und Art der Location, erwartete Teilnehmerzahl, Datum und Dauer sowie was Sie brauchen (Präsentationen, Live-Musik, Streaming, Simultanübersetzung, Branding). Klicken Sie dann auf „Produktionsbudget erstellen“. Je mehr Details Sie angeben, desto genauer wird der KI-Plan.',
+        content: 'In der Seitenleiste steht Budgets unter Planung. Klicken Sie auf „Neues Budget“ und beschreiben Sie Ihre Veranstaltung in eigenen Worten. Nennen Sie: Veranstaltungsart (Konferenz, Gala, Festival usw.), Name und Art der Location, erwartete Teilnehmerzahl, Datum und Dauer sowie was Sie brauchen (Präsentationen, Live-Musik, Streaming, Simultandolmetschen, Branding). Klicken Sie dann auf „Produktionsbudget erstellen“. Je mehr Details Sie angeben, desto genauer wird der KI-Plan.',
         tip: 'Sie können eine RFP oder ein Veranstaltungsbriefing mit „Anforderungen hochladen“ anhängen (PDF, Word, Excel, CSV oder Bilder). Nach dem Erstellen listet die Prüfung auf, was das Briefing verlangt hat und der Plan nicht abdeckt.',
       },
       {
@@ -1699,7 +1699,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Speichern Sie das Layout',
-        content: 'Klicken Sie in der Werkzeugleiste über der Zeichenfläche auf "Save". Das Layout wird mit diesem Angebot gespeichert und ist da, wenn Sie den Layout-Tab erneut öffnen. Das Speichern hat keinen Einfluss auf Ihre Equipment-Positionen; es ist eine visuelle Ergänzung zum Angebot, kein separates Dokument.',
+        content: 'Klicken Sie in der Werkzeugleiste über der Zeichenfläche auf "Save". Das Layout wird mit diesem Angebot gespeichert und ist da, wenn Sie den Layout-Tab erneut öffnen. Das Speichern hat keinen Einfluss auf Ihre Equipment-Positionen; es ist eine visuelle Ergänzung zum Angebot, kein separates Dokument. Speichern und Exportieren sind ab dem Pro-Plan verfügbar.',
       },
       {
         title: 'Als PDF oder PNG exportieren',
@@ -1756,7 +1756,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Anhänge in einem neuen Angebot öffnen',
-        content: 'Starten Sie ein neues Angebot und suchen Sie den Bereich „Anhänge“ unter dem Feld für die Veranstaltungsbeschreibung. Klicken Sie auf den Upload-Bereich „Anforderungen hochladen (PDF, Word, Excel, CSV, Bilder)“ und wählen Sie eine Datei. Unterstützt werden PDF, Word (.docx), Excel (.xlsx, .xls), CSV, TXT, PNG und JPG. Sie können bis zu 5 Dateien pro Angebot anhängen; jede Datei darf bis zu 10 MB groß sein.',
+        content: 'Starten Sie ein neues Angebot und suchen Sie den Bereich „Anhänge“ unter dem Feld für die Veranstaltungsbeschreibung. Klicken Sie auf den Upload-Bereich „Anforderungen hochladen (PDF, Word, Excel, CSV, Bilder)“ und wählen Sie eine Datei. Unterstützt werden PDF, Word (.docx), Excel (.xlsx), CSV, TXT, PNG und JPG. Sie können bis zu 5 Dateien pro Angebot anhängen; jede Datei darf bis zu 10 MB groß sein.',
       },
       {
         title: 'Gescanntes PDF oder Bild hochladen',

@@ -968,7 +968,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Przeglądaj karty dostawców',
-        content: 'Każdy dostawca ma kartę z nazwą firmy lub logo, plakietką („Najlepsza wartość”, „Zrównoważona”, „Premium” albo „Najniższa cena”), łączną ceną z walutą, liczbą pozycji, kategorii i pozycji opcjonalnych oraz wynikiem wartości od 0 do 100. Wynik wartości ocenia cenę, zakres i warunki płatności (wzór jest w ostatnim kroku). Karta z najwyższym wynikiem wartości ma zieloną ramkę i plakietkę „Najlepsza wartość”, a pozostałe karty pokazują, o ile są droższe.',
+        content: 'Każdy dostawca ma kartę z nazwą firmy lub logo, plakietką („Najlepsza wartość”, „Zrównoważona”, „Premium” albo „Najniższa cena”), łączną ceną z walutą, liczbą pozycji, kategorii i pozycji opcjonalnych oraz wynikiem wartości od 0 do 100. Wynik wartości ocenia cenę, zakres i warunki płatności (wzór jest w ostatnim kroku). Karta z najwyższym wynikiem wartości ma zieloną ramkę i plakietkę „Najlepsza wartość”, a każda karta, która nie jest najtańsza, pokazuje, o ile jest droższa od najniższej sumy.',
       },
       {
         title: 'Porównuj pozycje kosztowe',
@@ -1657,7 +1657,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zapisz plan sali',
-        content: 'Kliknij „Save" na pasku narzędzi nad płótnem. Plan jest zapisany w tej ofercie i jest dostępny po ponownym otwarciu zakładki Plan sali. Zapisanie nie wpływa na pozycje sprzętu; jest wizualnym uzupełnieniem oferty, a nie osobnym dokumentem.',
+        content: 'Kliknij „Save" na pasku narzędzi nad płótnem. Plan jest zapisany w tej ofercie i jest dostępny po ponownym otwarciu zakładki Plan sali. Zapisanie nie wpływa na pozycje sprzętu; jest wizualnym uzupełnieniem oferty, a nie osobnym dokumentem. Zapisywanie i eksport są dostępne w planie Pro i wyższych.',
       },
       {
         title: 'Eksportuj do PDF lub PNG',
@@ -1714,7 +1714,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Otwórz Załączniki w nowej ofercie',
-        content: 'Rozpocznij nową ofertę i znajdź sekcję „Załączniki” pod polem opisu wydarzenia. Kliknij pole przesyłania „Wgraj wymagania (PDF, Word, Excel, CSV, obrazy)” i wybierz plik. Obsługiwane pliki to PDF, Word (.docx), Excel (.xlsx, .xls), CSV, TXT, PNG i JPG. Możesz dołączyć do 5 plików na ofertę; każdy plik może mieć do 10 MB.',
+        content: 'Rozpocznij nową ofertę i znajdź sekcję „Załączniki” pod polem opisu wydarzenia. Kliknij pole przesyłania „Wgraj wymagania (PDF, Word, Excel, CSV, obrazy)” i wybierz plik. Obsługiwane pliki to PDF, Word (.docx), Excel (.xlsx), CSV, TXT, PNG i JPG. Możesz dołączyć do 5 plików na ofertę; każdy plik może mieć do 10 MB.',
       },
       {
         title: 'Prześlij zeskanowany PDF lub obraz',
