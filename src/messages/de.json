@@ -103,9 +103,9 @@
     "faq": "Häufig gestellte Fragen",
     "freeName": "Kostenlos",
     "freeDesc": "Testen Sie CueQuote ohne Verpflichtung.",
-    "freeF1": "3 Angebote/Monat",
+    "freeF1": "3 Entwürfe zum Ausprobieren",
     "freeF2": "Basis-PDF (mit Wasserzeichen)",
-    "freeF3": "3 Angebote an Kunden senden (mit CueQuote-Wasserzeichen)",
+    "freeF3": "1 Kundenangebot, gesendet oder heruntergeladen (mit CueQuote-Wasserzeichen)",
     "freeF4": "1 Benutzer",
     "starterName": "Starter",
     "starterDesc": "Für Freiberufler und kleine Teams.",
@@ -155,7 +155,6 @@
     "fifteenProposals": "15 Angebote",
     "perProposal15": "3,93 € pro Stück",
     "bestValue": "Bestes Angebot",
-    "brandedPdfsIncluded": "Gebrandete PDFs inklusive",
     "readyTitle": "Bereit, schneller Angebote zu erstellen?",
     "readySubtitle": "Schließen Sie sich Event-Profis an, die Angebote in Minuten statt Stunden erstellen.",
     "noCreditCard": "Keine Kreditkarte erforderlich",
@@ -168,9 +167,9 @@
     "faqQ4": "Bieten Sie jährliche Preise an?",
     "faqA4": "Ja. Jahrestarife sparen 20 %. Der Rabatt wird automatisch angewendet, wenn Sie in der App die jährliche Abrechnung wählen.",
     "faqQ5": "Was passiert, wenn ich mein Monatslimit erreiche?",
-    "faqA5": "In bezahlten Tarifen zählt das Limit nur KI-Generierungen (Generieren, Neugenerieren oder ein Risikoplan), Angebote aus Ihrem Katalog oder einer Vorlage können Sie also weiter erstellen. Für mehr KI-Generierungen upgraden Sie Ihren Tarif. Im Free-Tarif zählt jedes Angebot zu den 3.",
+    "faqA5": "In bezahlten Tarifen zählt das Limit nur KI-Generierungen (Generieren, Neugenerieren oder ein Risikoplan), Angebote aus Ihrem Katalog oder einer Vorlage können Sie also weiter erstellen. Für mehr KI-Generierungen upgraden Sie Ihren Tarif. Im Free-Tarif zählt jeder Entwurf zu den 3.",
     "faqQ6": "Gibt es einen kostenlosen Plan?",
-    "faqA6": "Ja. CueQuote bietet einen Free-Tarif mit 3 Angeboten pro Monat, ohne Kreditkarte und ohne Zeitlimit. Sie können 3 Angebote per E-Mail oder Online-Link an Kunden senden, mit dem CueQuote-Wasserzeichen, und sehen, wann sie geöffnet werden. Die kostenpflichtigen Tarife heben Limit und Wasserzeichen auf.",
+    "faqA6": "Ja. Eine neue AV-Firma erhält 3 Entwürfe und ein Kundenangebot kostenlos, ohne Karte und ohne Zeitlimit. Sie können das Angebot per E-Mail oder Online-Link senden oder herunterladen, mit dem CueQuote-Wasserzeichen, und es danach ändern und erneut senden. Für das nächste Kundenangebot wählen Sie einen Tarif ab 29 € im Monat. Eventplaner erhalten 3 Pläne im Monat und können 3 an Kunden senden.",
     "compareTitle": "Alle Funktionen vergleichen",
     "compareSubtitle": "Sehen Sie genau, was in jedem Tarif enthalten ist",
     "compProposals": "Angebote",
@@ -246,12 +245,15 @@
     "businessPlannerF4": "API-Zugang",
     "businessPlannerF5": "Persönlicher Account-Manager",
     "businessPlannerF6": "Individuelle Integrationen",
-    "compFreeSends": "3 Angebote"
+    "compFreeSends": "AV-Firmen: 1. Planer: 3",
+    "compFreeAi": "AV-Firmen: 3 insgesamt. Planer: 3 im Monat",
+    "faqQ7": "Bekomme ich mein Geld zurück?",
+    "faqA7": "Ja. Neue AV- und Eventproduktionsfirmen können sich innerhalb von 30 Tagen nach der ersten Zahlung melden, und wir erstatten sie vollständig."
   },
   "homePricing": {
-    "freeF1": "3 Angebote/Monat",
+    "freeF1": "3 Entwürfe zum Ausprobieren",
     "freeF2": "Basis-PDF (mit Wasserzeichen)",
-    "freeF3": "3 Angebote an Kunden senden (mit CueQuote-Wasserzeichen)",
+    "freeF3": "1 Kundenangebot, gesendet oder heruntergeladen (mit CueQuote-Wasserzeichen)",
     "freeF4": "1 Benutzer",
     "starterF1": "10 KI-Generierungen/Monat, unbegrenzt Angebote",
     "starterF2": "Volles Branding (Logo + Farben)",
@@ -281,9 +283,9 @@
     "q5": "Kann ich mein eigenes Branding verwenden?",
     "a5": "Ja. Laden Sie Ihr Logo hoch, setzen Sie Ihre Markenfarben, und alle PDFs und Freigabeseiten verwenden Ihr Branding. Ihre Kunden sehen Ihr Unternehmen, nicht CueQuote.",
     "q6": "Bieten Sie einen kostenlosen Tarif an?",
-    "a6": "Ja. Der Free-Tarif umfasst 3 Angebote pro Monat mit einfachem PDF-Export, und Sie können 3 Angebote per E-Mail oder Online-Link an Kunden senden, mit dem CueQuote-Wasserzeichen. Keine Kreditkarte erforderlich.",
+    "a6": "Ja. Eine neue AV-Firma erhält 3 Entwürfe und ein Kundenangebot kostenlos, ohne Karte und ohne Zeitlimit. Sie können das Angebot per E-Mail oder Online-Link senden oder herunterladen, mit dem CueQuote-Wasserzeichen, und es danach ändern und erneut senden. Für das nächste Kundenangebot wählen Sie einen Tarif ab 29 € im Monat. Eventplaner erhalten 3 Pläne im Monat und können 3 an Kunden senden.",
     "q7": "Gibt es einen kostenlosen Plan?",
-    "a7": "CueQuote bietet einen kostenlosen Plan mit 3 Angeboten pro Monat, ohne Kreditkarte, ohne Zeitlimit. Wenn Sie mehr benötigen, wechseln Sie zu einem kostenpflichtigen Plan.",
+    "a7": "Ja. Neue AV-Firmen erhalten 3 Entwürfe und ein Kundenangebot kostenlos, ohne Karte und ohne Zeitlimit. Für das nächste Kundenangebot wählen Sie einen Tarif ab 29 € im Monat, mit Geld zurück, wenn Sie sich innerhalb von 30 Tagen melden.",
     "q8": "Was passiert, wenn ich mein Angebotslimit erreiche?",
     "a8": "Sie können Ihren Tarif jederzeit upgraden. In bezahlten Tarifen zählt das Limit nur KI-Generierungen, Angebote aus Ihrem Katalog können Sie also weiter erstellen.",
     "q9": "Welche Ausrüstungskategorien deckt CueQuote ab?",
@@ -381,7 +383,7 @@
     "responseTime": "Antwortzeit",
     "responseTimeValue": "Innerhalb von 24 Stunden",
     "readyTitle": "Bereit loszulegen?",
-    "readySubtitle": "Überspringen Sie das Formular und starten Sie direkt mit CueQuote. Ihre ersten 3 Angebote sind kostenlos, keine Kreditkarte erforderlich.",
+    "readySubtitle": "Überspringen Sie das Formular und starten Sie direkt mit CueQuote. Kostenlos starten, keine Kreditkarte erforderlich.",
     "readyCta": "Kostenlos starten",
     "name": "Ihr Name",
     "email": "E-Mail-Adresse",
@@ -2281,7 +2283,7 @@
       "step3": "Tippen Sie auf dem Startbildschirm auf die Art der Veranstaltung und geben Sie die Gästezahl ein",
       "step4": "Klicken Sie auf „Mein Angebot erstellen“ (oder „Mein Budget erstellen“). Es dauert etwa eine Minute, das Ergebnis öffnet sich von selbst",
       "step5": "Prüfen Sie die Preise, speichern Sie und öffnen Sie den vollständigen Editor. Nach Ihrem Logo fragen wir bei der ersten Vorschau, beim ersten Download oder Versand",
-      "tip": "Im kostenlosen Plan können Sie bis zu 3 Angebote pro Monat erstellen, keine Kreditkarte erforderlich."
+      "tip": "Eine neue AV-Firma erhält 3 Entwürfe und ein Kundenangebot kostenlos. Keine Kreditkarte erforderlich."
     },
     "creatingProposals": {
       "title": "Angebote erstellen",
@@ -2289,9 +2291,9 @@
       "content2": "Beginnen Sie mit der Beschreibung der Veranstaltung: Veranstaltungsort, Publikumsgröße, Art der benötigten Produktion (Ton, Licht, Video, Bühne) und etwaige besondere Anforderungen. Je mehr Details Sie angeben, desto genauer wird die generierte Ausrüstungsliste.",
       "step1": "Klicken Sie auf ‚Neues Angebot' in Ihrem Dashboard",
       "step2": "Geben Sie die Veranstaltungsbeschreibung ein; seien Sie so spezifisch wie möglich über den Veranstaltungsort und die Anforderungen",
-      "step3": "CueQuotes KI generiert eine vollständige Ausrüstungsliste mit Mengen und Preisen. Oder klicken Sie auf „Aus dem Katalog erstellen“, um die KI zu überspringen und Positionen selbst aus Ihrem Katalog hinzuzufügen. Im Free-Tarif funktioniert „Aus dem Katalog erstellen“ auch nach den 3 KI-Generierungen, bis Sie die 3 im Monat enthaltenen Angebote erstellt haben. Ein generiertes Angebot, das sich nicht speichern ließ, bleibt 24 Stunden in Ihrem Browser erhalten",
+      "step3": "CueQuotes KI generiert eine vollständige Ausrüstungsliste mit Mengen und Preisen. Oder klicken Sie auf „Aus dem Katalog erstellen“, um die KI zu überspringen und Positionen selbst aus Ihrem Katalog hinzuzufügen. Im Free-Tarif funktioniert „Aus dem Katalog erstellen“ auch nach den 3 KI-Generierungen, bis Sie die 3 enthaltenen Angebote erstellt haben. Ein generiertes Angebot, das sich nicht speichern ließ, bleibt 24 Stunden in Ihrem Browser erhalten",
       "step4": "Überprüfen und bearbeiten: Positionen hinzufügen, entfernen oder anpassen; beginnen Sie, einen Positionsnamen einzugeben, um ihn mit Preis aus Ihrem Katalog zu wählen",
-      "step5": "Als PDF herunterladen, oder per E-Mail an den Kunden senden bzw. über einen eindeutigen Link teilen (3 Sendungen im Free-Tarif, unbegrenzt in den kostenpflichtigen Tarifen)",
+      "step5": "Als PDF herunterladen, oder per E-Mail an den Kunden senden bzw. über einen eindeutigen Link teilen (ein Kundenangebot ist für neue AV-Firmen kostenlos, unbegrenzt in den kostenpflichtigen Tarifen)",
       "tip": "Nutzen Sie die Teilen-Link-Funktion, damit Kunden Angebote online einsehen können; sie können direkt über den Link genehmigen.",
       "content3": "Jede Position hat eine Spalte Tage. Der Positionsbetrag ist Menge × Einzelpreis × Tage, sodass der Einzelpreis Ihr Tagessatz aus dem Katalog bleibt und eine längere Miete nur eine Zahl ändert. Auf- oder Abbautage zu einem reduzierten Satz erscheinen als Dezimalzahl, zum Beispiel 2,5 für zwei Veranstaltungstage plus einen Aufbautag zum halben Satz. Im PDF, im Freigabelink und auf Rechnungen erscheint die Spalte Tage nur, wenn mindestens eine Position länger als einen Tag läuft. Jede Position hat außerdem ein Feld Rabatt % für einen Rabatt nur auf diese Position. Der Einzelpreis bleibt Ihr Katalogpreis, der Kunde sieht den Prozentsatz, und ein Rabatt auf das ganze Angebot gilt weiterhin zusätzlich. Die Rabattspalte erscheint im PDF, im Freigabelink und in Excel nur, wenn eine Position einen Rabatt hat."
     },
@@ -2342,7 +2344,7 @@
     "billingPlans": {
       "title": "Abrechnung & Pläne",
       "content1": "CueQuote bietet flexible Pläne passend zu Ihrer Unternehmensgröße. Starten Sie kostenlos und wachsen Sie.",
-      "step1": "Free: 3 Angebote/Monat, 1 Nutzer, einfache PDF-Vorlage. 3 Angebote per E-Mail oder Online-Link an Kunden senden, mit CueQuote-Wasserzeichen; das PDF jederzeit herunterladen",
+      "step1": "Free, für neue AV-Firmen: insgesamt 3 Entwürfe und ein Kundenangebot, per E-Mail oder Online-Link gesendet oder heruntergeladen, mit CueQuote-Wasserzeichen. Sie können es ändern und erneut senden. Für das nächste wählen Sie einen Tarif. Eventplaner und vor dieser Regel eröffnete Konten haben 3 Angebote im Monat und 3 Sendungen an Kunden. 1 Nutzer",
       "step2": "Starter (29 €/Monat): 10 KI-Generierungen/Monat, unbegrenzt Angebote, 1 Benutzer, vollständiges Branding, Kundenverwaltung, Angebote und Rechnungen per E-Mail an Kunden senden, Online-Kundenlinks (ansehen, annehmen und unterschreiben)",
       "step3": "Pro (79 €/Monat): 40 KI-Generierungen/Monat, unbegrenzt Angebote, 5 Benutzer, individuelle Vorlagen, Prioritäts-Support",
       "step4": "Business (179 €/Monat): 120 KI-Generierungen/Monat, unbegrenzt Angebote, 20 Benutzer, API-Zugang, dedizierter Support",
@@ -2377,7 +2379,7 @@
       "content4": "Jede Rechnung und Proforma hat eine eigene Währung, festgelegt unter Details. Sie beginnt mit der Standardwährung aus den Einstellungen, aber Sie können für ein Dokument eine andere wählen, ohne Ihren Standard zu ändern, etwa USD für einen Kunden, während Ihre Buchhaltung in EGP bleibt. Im Entwurf können Sie sie noch ändern: CueQuote zeigt jede Position zum heutigen Kurs umgerechnet und ändert nichts, bevor Sie bestätigen. Eine aus einem Angebot erstellte Rechnung behält dessen Währung, ändern Sie also das Angebot.",
       "step8": "Rechnungspositionen zeigen jeden Artikel mit seinem Namen, und das PDF nennt das abgerechnete Angebot. Um auch die Beschreibungen aus dem Angebot auf neue Rechnungen zu übernehmen, aktivieren Sie Positionsbeschreibungen auf Rechnungen übernehmen unter Einstellungen, Zahlungen.",
       "step9": "„Gesamtrechnung erstellen (100%)“ für ein Angebot, das bereits Rechnungen hat, zeigt zuerst eine Warnung: die bereits erstellten Rechnungen und den Betrag „Noch zu berechnen“. Zuerst angeboten wird „Restbetragsrechnung erstellen“ oder die nächste Zahlung, und „Trotzdem Gesamtrechnung erstellen“ bleibt möglich. Wer aus einer Proforma, deren Angebot bereits berechnet ist, eine Rechnung ausstellt, sieht diese Rechnungen ebenfalls, mit „Rechnung trotzdem ausstellen“",
-      "content5": "Rechnungsstellung ist Teil der kostenpflichtigen Tarife, ab Starter, einschließlich des E-Mail-Versands einer Rechnung an Ihren Kunden und der Freigabe über einen Online-Link. Im Free-Tarif können Sie Angebote erstellen und als PDF herunterladen."
+      "content5": "Rechnungsstellung ist Teil der kostenpflichtigen Tarife, ab Starter, einschließlich des E-Mail-Versands einer Rechnung an Ihren Kunden und der Freigabe über einen Online-Link. Rechnungen sind im Free-Tarif nicht enthalten."
     },
     "paymentTracking": {
       "title": "Zahlungsverfolgung",
@@ -2424,7 +2426,7 @@
       "tip": "Verwenden Sie die Schaltfläche \"Angebot senden\", um den Teilen-Link direkt aus CueQuote mit einer persönlichen Nachricht zu versenden. Die E-Mail enthält eine Zusammenfassung des Angebots mit einer gebrandeten CTA-Schaltfläche.",
       "content3": "Angebote laufen von selbst ab. Jedes neue Angebot hat ein Gültigkeitsdatum, standardmäßig 30 Tage im Voraus, das Sie im Reiter Bedingungen & Details ändern oder löschen können. Drei Tage vor diesem Datum schickt CueQuote Ihrem Kunden eine Erinnerung mit dem Freigabelink, im Namen Ihres Unternehmens und mit Antworten zurück an Sie, und benachrichtigt Sie gleichzeitig in der App. Verstreicht das Datum ohne Antwort, wechselt das Angebot auf Abgelaufen und der Kunde erfährt auch das.",
       "step6": "Setzen oder löschen Sie das Gültigkeitsdatum unter Bedingungen & Details: daraus ergeben sich die Erinnerung drei Tage vorher und der Ablaufhinweis selbst",
-      "content4": "Im Free-Tarif können Sie 3 Angebote per E-Mail oder Online-Link an Kunden senden. Sie tragen das CueQuote-Wasserzeichen, Sie sehen, wann der Kunde sie öffnet, und der Kunde kann online annehmen. Dasselbe Angebot erneut zu senden verbraucht keine weitere Sendung. Die kostenpflichtigen Tarife ab Starter heben Limit und Wasserzeichen auf."
+      "content4": "Im Free-Tarif kann eine neue AV-Firma ein Kundenangebot senden oder herunterladen. Eventplaner und vor dieser Regel eröffnete Konten können 3 Angebote per E-Mail oder Online-Link senden. Sie tragen das CueQuote-Wasserzeichen, Sie sehen, wann der Kunde sie öffnet, und der Kunde kann online annehmen. Dasselbe Angebot erneut zu senden ist kostenlos. Die kostenpflichtigen Tarife ab Starter heben Limit und Wasserzeichen auf."
     },
     "teamManagement": {
       "title": "Teamverwaltung",
@@ -2474,11 +2476,11 @@
       "title": "KI-Generierungskontingent",
       "content1": "Jeder CueQuote-Plan enthält ein monatliches Kontingent für KI-Angebotsgenerierungen. Jedes Mal, wenn Sie ein Angebot mit KI generieren (einschließlich Wiederholungen), wird es von Ihrem monatlichen Limit abgezogen.",
       "content2": "Vor der Generierung zeigt CueQuote einen Bestätigungsdialog an, der Ihnen mitteilt, wie viele Generierungen Sie in diesem Monat noch haben. Dies hilft Ihnen, einen Platz nicht mit einer unvollständigen Beschreibung zu verschwenden. Der Dialog wird für Administrator- und Enterprise-Benutzer übersprungen.",
-      "step1": "Free-Plan: 3 KI-Generierungen pro Monat",
+      "step1": "Free-Plan: 3 KI-Generierungen pro Monat. Neue AV-Firmen können insgesamt 3 Entwürfe erstellen",
       "step2": "Starter-Plan: 10 KI-Generierungen pro Monat",
       "step3": "Pro-Plan: 40 KI-Generierungen pro Monat",
       "step4": "Business-Plan: 120 KI-Generierungen pro Monat",
-      "step5": "Manuelle Bearbeitungen generierter Angebote sind immer kostenlos: Nur neue KI-Generierungen werden gezählt. In bezahlten Tarifen sind Angebote aus dem Katalog oder einer Vorlage kostenlos; ein Risikoplan oder eine Neugenerierung verbraucht eine Generierung. Im Free-Tarif zählt jedes Angebot, und nach den 3 KI-Generierungen können Sie weiterhin „Aus dem Katalog erstellen“ nutzen, bis Sie 3 Angebote im Monat erstellt haben",
+      "step5": "Manuelle Bearbeitungen generierter Angebote sind immer kostenlos: Nur neue KI-Generierungen werden gezählt. In bezahlten Tarifen sind Angebote aus dem Katalog oder einer Vorlage kostenlos; ein Risikoplan oder eine Neugenerierung verbraucht eine Generierung. Im Free-Tarif zählt jedes Angebot, und nach den 3 KI-Generierungen können Sie weiterhin „Aus dem Katalog erstellen“ nutzen, bis Sie die 3 enthaltenen Angebote erstellt haben",
       "tip": "Schreiben Sie eine detaillierte Veranstaltungsbeschreibung, bevor Sie auf Generieren klicken. Je spezifischer Sie sind, desto besser ist das KI-Ergebnis, und desto unwahrscheinlicher ist es, dass Sie erneut generieren müssen."
     },
     "gettingStartedChecklist": {
@@ -2980,7 +2982,7 @@
       },
       "billing": {
         "title": "4. Abonnements & Abrechnung",
-        "content": "CueQuote bietet kostenlose und kostenpflichtige Tarife an. Kostenpflichtige Abonnements werden monatlich oder jährlich über Stripe abgerechnet. Sie können jederzeit kündigen; die Kündigung wird zum Ende des laufenden Abrechnungszeitraums wirksam. Für angebrochene Abrechnungszeiträume erfolgt keine Rückerstattung. Wir behalten uns das Recht vor, die Preise mit einer Frist von 30 Tagen zu ändern."
+        "content": "CueQuote bietet kostenlose und kostenpflichtige Tarife an. Kostenpflichtige Abonnements werden monatlich oder jährlich über Stripe abgerechnet. Sie können jederzeit kündigen; die Kündigung wird zum Ende des laufenden Abrechnungszeitraums wirksam. Für angebrochene Abrechnungszeiträume erfolgt keine Rückerstattung. Wir behalten uns das Recht vor, die Preise mit einer Frist von 30 Tagen zu ändern. Neue AV- und Eventproduktionsfirmen können innerhalb von 30 Tagen nach ihrer ersten Abonnementzahlung (monatlich oder jährlich) deren vollständige Rückerstattung verlangen, per E-Mail an support@cuequote.com."
       },
       "your-data": {
         "title": "5. Ihre Daten",
@@ -3079,8 +3081,8 @@
     "useCase3Desc": "Line-Arrays, Monitorsysteme, Lichtpulte, Rigging und FOH: komplexe Angebote aus einem einzigen Briefing.",
     "testimonialsTitle": "Vertraut von AV-Profis",
     "testimonialsSubtitle": "Sehen Sie, was Produktionsunternehmen über CueQuote sagen.",
-    "pricingTeaser": "Kostenlos starten: 3 Angebote/Monat",
-    "pricingDesc": "Keine Kreditkarte erforderlich. Upgraden Sie, wenn Sie bereit sind.",
+    "pricingTeaser": "Ihr erstes Kundenangebot ist kostenlos",
+    "pricingDesc": "Keine Karte nötig. Wählen Sie einen Tarif ab 29 € im Monat, wenn der nächste Kunde anfragt. Geld zurück, wenn Sie sich innerhalb von 30 Tagen melden.",
     "pricingLink": "Alle Pläne ansehen",
     "compareLink": "Sie vergleichen Tools? Lesen Sie unseren ehrlichen Vergleich von AV-Angebotssoftware",
     "faqLabel": "HÄUFIG GESTELLTE FRAGEN",
@@ -3108,7 +3110,7 @@
     "showcaseCatalogBullet2": "Artikel mit einem Klick duplizieren",
     "showcaseCatalogBullet3": "KI schlägt neue Artikel vor",
     "ctaBottomTitle": "Verlieren Sie keine Deals mehr durch langsame Angebote",
-    "ctaBottomSubtitle": "Starten Sie mit einem echten Kundenbriefing. Kostenloser Tarif, keine Karte nötig.",
+    "ctaBottomSubtitle": "Starten Sie mit einem echten Kundenbriefing. Kostenlos starten, keine Karte nötig.",
     "ctaBottomButton": "Kostenlos starten",
     "quotingLabel": "AV-ANGEBOTE UND KALKULATION",
     "quotingTitle": "Was AV-Angebotssoftware für Sie leisten sollte",
@@ -3342,7 +3344,7 @@
     "planNote": "Einige Funktionen erfordern einen kostenpflichtigen Plan. Was jeder Plan enthält, steht unter Preise.",
     "screenshotAlt": "CueQuote Screenshot: {title}",
     "ctaTitle": "Testen Sie es beim nächsten Angebot",
-    "ctaSubtitle": "Starten Sie mit dem Free-Plan. Keine Karte nötig.",
+    "ctaSubtitle": "Kostenlos starten. Keine Karte nötig.",
     "sections": {
       "quote": {
         "title": "Angebote",

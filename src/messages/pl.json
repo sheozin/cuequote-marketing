@@ -103,9 +103,9 @@
     "faq": "Często zadawane pytania",
     "freeName": "Darmowy",
     "freeDesc": "Wypróbuj CueQuote bez zobowiązań.",
-    "freeF1": "3 oferty/miesiąc",
+    "freeF1": "3 szkice na próbę",
     "freeF2": "Podstawowy PDF (ze znakiem wodnym)",
-    "freeF3": "Wysyłka 3 ofert do klientów (ze znakiem wodnym CueQuote)",
+    "freeF3": "1 oferta dla klienta, wysłana lub pobrana (ze znakiem wodnym CueQuote)",
     "freeF4": "1 użytkownik",
     "starterName": "Starter",
     "starterDesc": "Dla freelancerów i małych zespołów.",
@@ -155,7 +155,6 @@
     "fifteenProposals": "15 ofert",
     "perProposal15": "3,93 € za szt.",
     "bestValue": "Najlepsza wartość",
-    "brandedPdfsIncluded": "Markowe PDF-y w zestawie",
     "readyTitle": "Gotowy wyceniać szybciej?",
     "readySubtitle": "Dołącz do profesjonalistów eventowych, którzy tworzą oferty w minuty, nie godziny.",
     "noCreditCard": "Bez karty kredytowej",
@@ -168,9 +167,9 @@
     "faqQ4": "Czy oferujecie cennik roczny?",
     "faqA4": "Tak. Plany roczne oszczędzają 20%. Rabat jest naliczany automatycznie po wybraniu rozliczenia rocznego w aplikacji.",
     "faqQ5": "Co się stanie, gdy wyczerpię miesięczny limit?",
-    "faqA5": "Na planach płatnych limit liczy tylko generacje AI (generowanie, ponowne generowanie lub plan ryzyka), więc nadal możesz budować oferty z katalogu lub szablonu. Po więcej generacji AI przejdź na wyższy plan. Na planie Free do limitu 3 liczy się każda oferta.",
+    "faqA5": "Na planach płatnych limit liczy tylko generacje AI (generowanie, ponowne generowanie lub plan ryzyka), więc nadal możesz budować oferty z katalogu lub szablonu. Po więcej generacji AI przejdź na wyższy plan. Na planie Free do limitu 3 liczy się każdy szkic.",
     "faqQ6": "Czy jest darmowy plan?",
-    "faqA6": "Tak. CueQuote oferuje plan Free z 3 ofertami miesięcznie, bez karty kredytowej i bez limitu czasu. Możesz wysłać klientom 3 oferty, e-mailem lub linkiem online, ze znakiem wodnym CueQuote, i zobaczyć, kiedy je otworzą. Plany płatne znoszą limit i znak wodny.",
+    "faqA6": "Tak. Nowa firma AV dostaje za darmo 3 szkice i jedną ofertę dla klienta, bez karty i bez limitu czasu. Ofertę możesz wysłać e-mailem lub linkiem online albo pobrać, ze znakiem wodnym CueQuote, a potem zmienić i wysłać ponownie. Do następnej oferty dla klienta wybierasz plan od 29 € miesięcznie. Organizatorzy wydarzeń mają 3 plany miesięcznie i mogą wysłać klientom 3.",
     "compareTitle": "Porównaj wszystkie funkcje",
     "compareSubtitle": "Zobacz dokładnie, co zawiera każdy plan",
     "compProposals": "Oferty",
@@ -246,12 +245,15 @@
     "businessPlannerF4": "Dostęp do API",
     "businessPlannerF5": "Dedykowany opiekun konta",
     "businessPlannerF6": "Własne integracje",
-    "compFreeSends": "3 oferty"
+    "compFreeSends": "Firmy AV: 1. Organizatorzy: 3",
+    "compFreeAi": "Firmy AV: łącznie 3. Organizatorzy: 3 miesięcznie",
+    "faqQ7": "Czy mogę dostać zwrot pieniędzy?",
+    "faqA7": "Tak. Nowe firmy AV i firmy produkcji eventowej mogą o to poprosić w ciągu 30 dni od pierwszej płatności, a my zwrócimy ją w całości."
   },
   "homePricing": {
-    "freeF1": "3 oferty/miesiąc",
+    "freeF1": "3 szkice na próbę",
     "freeF2": "Podstawowy PDF (ze znakiem wodnym)",
-    "freeF3": "Wysyłka 3 ofert do klientów (ze znakiem wodnym CueQuote)",
+    "freeF3": "1 oferta dla klienta, wysłana lub pobrana (ze znakiem wodnym CueQuote)",
     "freeF4": "1 użytkownik",
     "starterF1": "10 generacji AI/miesiąc, oferty bez limitu",
     "starterF2": "Pełny branding (logo + kolory)",
@@ -281,9 +283,9 @@
     "q5": "Czy mogę używać własnego brandingu?",
     "a5": "Tak. Prześlij logo, ustaw kolory marki, a wszystkie PDF-y i strony udostępniania będą używać Twojego brandingu. Klienci widzą Twoją firmę, nie CueQuote.",
     "q6": "Czy oferujecie darmowy plan?",
-    "a6": "Tak. Plan Free obejmuje 3 oferty miesięcznie z podstawowym eksportem PDF, a klientom możesz wysłać 3 oferty e-mailem lub linkiem online, ze znakiem wodnym CueQuote. Bez karty kredytowej.",
+    "a6": "Tak. Nowa firma AV dostaje za darmo 3 szkice i jedną ofertę dla klienta, bez karty i bez limitu czasu. Ofertę możesz wysłać e-mailem lub linkiem online albo pobrać, ze znakiem wodnym CueQuote, a potem zmienić i wysłać ponownie. Do następnej oferty dla klienta wybierasz plan od 29 € miesięcznie. Organizatorzy wydarzeń mają 3 plany miesięcznie i mogą wysłać klientom 3.",
     "q7": "Czy jest darmowy plan?",
-    "a7": "CueQuote oferuje darmowy plan z 3 ofertami miesięcznie, bez karty kredytowej, bez limitu czasowego. Gdy potrzebujesz więcej, przejdź na płatny plan.",
+    "a7": "Tak. Nowe firmy AV dostają za darmo 3 szkice i jedną ofertę dla klienta, bez karty i bez limitu czasu. Do następnej oferty wybierasz plan od 29 € miesięcznie, ze zwrotem pieniędzy, jeśli poprosisz w ciągu 30 dni.",
     "q8": "Co się stanie, gdy wyczerpię limit ofert?",
     "a8": "Możesz w każdej chwili przejść na wyższy plan. Na planach płatnych limit liczy tylko generacje AI, więc nadal możesz budować oferty z katalogu.",
     "q9": "Jakie kategorie sprzętu obejmuje CueQuote?",
@@ -381,7 +383,7 @@
     "responseTime": "Czas odpowiedzi",
     "responseTimeValue": "W ciągu 24 godzin",
     "readyTitle": "Gotowy, by zacząć?",
-    "readySubtitle": "Pomiń formularz i przejdź od razu do CueQuote. Twoje pierwsze 3 oferty są za darmo, bez karty kredytowej.",
+    "readySubtitle": "Pomiń formularz i przejdź od razu do CueQuote. Zaczynasz za darmo, bez karty kredytowej.",
     "readyCta": "Zacznij za darmo",
     "name": "Twoje imię",
     "email": "Adres e-mail",
@@ -2258,7 +2260,7 @@
       "step3": "Na ekranie startowym wybierz rodzaj wydarzenia i wpisz liczbę gości",
       "step4": "Kliknij „Przygotuj moją wycenę” (lub „Przygotuj mój budżet”). Trwa to około minuty, a wynik otworzy się sam",
       "step5": "Sprawdź ceny, zapisz i otwórz pełny edytor. O logo zapytamy przy pierwszym podglądzie, pobraniu lub wysłaniu",
-      "tip": "Na darmowym planie możesz utworzyć do 3 ofert miesięcznie. Karta kredytowa nie jest wymagana."
+      "tip": "Nowa firma AV dostaje za darmo 3 szkice i jedną ofertę dla klienta. Karta kredytowa nie jest wymagana."
     },
     "creatingProposals": {
       "title": "Tworzenie ofert",
@@ -2266,9 +2268,9 @@
       "content2": "Zacznij od opisania wydarzenia: typ miejsca, wielkość widowni, rodzaj potrzebnej produkcji (dźwięk, oświetlenie, wideo, scena) i wszelkie specjalne wymagania. Im więcej szczegółów podasz, tym dokładniejsza będzie wygenerowana lista sprzętu.",
       "step1": "Kliknij «Nowa oferta» na panelu głównym",
       "step2": "Wpisz opis wydarzenia: podaj jak najwięcej szczegółów o miejscu i wymaganiach",
-      "step3": "AI CueQuote generuje kompletną listę sprzętu z ilościami i cenami. Albo kliknij „Zbuduj z katalogu”, aby pominąć AI i samodzielnie dodać pozycje z katalogu. Na planie Free „Zbuduj z katalogu” działa także po wykorzystaniu 3 generowań AI, dopóki nie utworzysz 3 ofert przysługujących w danym miesiącu. Wygenerowana oferta, której nie udało się zapisać, jest przechowywana w przeglądarce przez 24 godziny",
+      "step3": "AI CueQuote generuje kompletną listę sprzętu z ilościami i cenami. Albo kliknij „Zbuduj z katalogu”, aby pominąć AI i samodzielnie dodać pozycje z katalogu. Na planie Free „Zbuduj z katalogu” działa także po wykorzystaniu 3 generowań AI, dopóki nie utworzysz 3 ofert zawartych w planie. Wygenerowana oferta, której nie udało się zapisać, jest przechowywana w przeglądarce przez 24 godziny",
       "step4": "Przejrzyj i edytuj: dodaj, usuń lub zmień dowolne pozycje; zacznij wpisywać nazwę pozycji, aby wybrać ją z katalogu razem z ceną",
-      "step5": "Pobierz jako PDF albo wyślij klientowi e-mailem lub udostępnij unikalnym linkiem (3 wysyłki w planie Free, bez limitu w planach płatnych)",
+      "step5": "Pobierz jako PDF albo wyślij klientowi e-mailem lub udostępnij unikalnym linkiem (jedna oferta dla klienta jest darmowa dla nowych firm AV, bez limitu w planach płatnych)",
       "tip": "Użyj funkcji linku udostępniania, aby klienci mogli przeglądać oferty online. Mogą zatwierdzić je bezpośrednio z linku.",
       "content3": "Każda pozycja ma kolumnę Dni. Wartość pozycji to ilość × cena jednostkowa × dni, więc cena jednostkowa pozostaje Twoją dzienną stawką z katalogu, a zmiana czasu wynajmu to zmiana jednej liczby. Dni montażu lub demontażu liczone po obniżonej stawce widać jako ułamek, na przykład 2,5 dla dwóch dni wydarzenia i jednego dnia montażu za połowę stawki. W PDF, w linku udostępniania i na fakturach kolumna Dni pojawia się tylko wtedy, gdy co najmniej jedna pozycja trwa dłużej niż jeden dzień. Każda pozycja ma też pole Rabat % na rabat tylko dla tej pozycji. Cena jednostkowa zostaje ceną z katalogu, klient widzi procent rabatu, a rabat na całą ofertę nadal działa dodatkowo. Kolumna Rabat pojawia się w PDF, linku udostępniania i Excelu tylko wtedy, gdy któraś pozycja ma rabat."
     },
@@ -2319,7 +2321,7 @@
     "billingPlans": {
       "title": "Rozliczenia i plany",
       "content1": "CueQuote oferuje elastyczne plany dopasowane do wielkości Twojej firmy. Zacznij za darmo i rozwijaj się.",
-      "step1": "Free: 3 oferty/miesiąc, 1 użytkownik, podstawowy szablon PDF. Wysyłka 3 ofert do klientów e-mailem lub linkiem online, ze znakiem wodnym CueQuote; PDF możesz pobrać zawsze",
+      "step1": "Free, dla nowych firm AV: łącznie 3 szkice i jedna oferta dla klienta, wysłana e-mailem lub linkiem online albo pobrana, ze znakiem wodnym CueQuote. Możesz ją zmienić i wysłać ponownie. Do następnej wybierasz plan. Organizatorzy wydarzeń i konta założone przed tą zasadą mają 3 oferty miesięcznie i 3 wysyłki do klientów. 1 użytkownik",
       "step2": "Starter (29 €/mies.): 10 generacji AI/miesiąc, oferty bez limitu, 1 użytkownik, pełny branding, zarządzanie klientami, wysyłka ofert i faktur do klientów e-mailem, linki online dla klientów (podgląd, akceptacja i podpis)",
       "step3": "Pro (79 €/mies.): 40 generacji AI/miesiąc, oferty bez limitu, 5 użytkowników, niestandardowe szablony, priorytetowe wsparcie",
       "step4": "Business (179 €/mies.): 120 generacji AI/miesiąc, oferty bez limitu, 20 użytkowników, dostęp do API, dedykowane wsparcie",
@@ -2354,7 +2356,7 @@
       "content4": "Każda faktura i proforma ma własną walutę, ustawianą w Szczegółach. Domyślnie jest to waluta z Ustawień, ale możesz wybrać inną dla jednego dokumentu bez zmiany waluty domyślnej, na przykład USD dla jednego klienta, gdy Twoje księgi są w EGP. W wersji roboczej nadal możesz ją zmienić: CueQuote pokazuje każdą pozycję przeliczoną po dzisiejszym kursie i niczego nie zmienia przed zatwierdzeniem. Faktura utworzona z oferty zachowuje walutę oferty, więc zmień ją w ofercie.",
       "step8": "Pozycje faktury pokazują nazwę każdej pozycji, a PDF wskazuje ofertę, której dotyczy faktura. Aby kopiować także opisy z oferty na nowe faktury, włącz Dodawaj opisy pozycji na fakturach w Ustawieniach, w zakładce Płatności.",
       "step9": "„Utwórz fakturę na całość (100%)” dla oferty, która ma już faktury, najpierw pokazuje ostrzeżenie: listę wystawionych faktur i kwotę „Pozostało do zafakturowania”, na pierwszym miejscu proponuje „Utwórz fakturę końcową” lub kolejną płatność i nadal pozwala wybrać „Mimo to utwórz fakturę na całość”. Wystawienie faktury z pro formy, której oferta jest już zafakturowana, też pokazuje te faktury, z przyciskiem „Wystaw fakturę mimo to”",
-      "content5": "Fakturowanie jest dostępne w planach płatnych, od planu Starter wzwyż, łącznie z wysyłką faktury do klienta e-mailem i udostępnianiem jej przez link online. W planie Free możesz tworzyć oferty i pobierać je jako PDF."
+      "content5": "Fakturowanie jest dostępne w planach płatnych, od planu Starter wzwyż, łącznie z wysyłką faktury do klienta e-mailem i udostępnianiem jej przez link online. Plan Free nie obejmuje faktur."
     },
     "paymentTracking": {
       "title": "Śledzenie płatności",
@@ -2401,7 +2403,7 @@
       "tip": "Użyj przycisku \"Wyślij ofertę\", aby wysłać link udostępniania bezpośrednio z CueQuote wraz z osobistą wiadomością. E-mail zawiera podsumowanie oferty z markowym przyciskiem CTA.",
       "content3": "Oferty wygasają same. Każda nowa oferta ma datę ważności, domyślnie 30 dni do przodu, którą możesz zmienić lub wyczyścić w zakładce Warunki i szczegóły. Trzy dni przed tą datą CueQuote wysyła klientowi przypomnienie z linkiem, w imieniu Twojej firmy, a odpowiedzi wracają do Ciebie; w tym samym momencie dostajesz powiadomienie w aplikacji. Jeśli termin minie bez odpowiedzi, oferta zmienia status na Wygasła i klient również zostaje o tym poinformowany.",
       "step6": "Ustaw lub wyczyść datę ważności w zakładce Warunki i szczegóły: to z niej wynika przypomnienie na trzy dni przed oraz samo powiadomienie o wygaśnięciu",
-      "content4": "W planie Free możesz wysłać klientom 3 oferty, e-mailem lub linkiem online. Mają znak wodny CueQuote, widzisz, kiedy klient je otworzy, a klient może je zaakceptować online. Ponowne wysłanie tej samej oferty nie zużywa kolejnej wysyłki. Plany płatne, od Starter, znoszą limit i znak wodny."
+      "content4": "W planie Free nowa firma AV może wysłać lub pobrać jedną ofertę dla klienta. Organizatorzy wydarzeń i konta założone przed tą zasadą mogą wysłać 3 oferty e-mailem lub linkiem online. Mają znak wodny CueQuote, widzisz, kiedy klient je otworzy, a klient może je zaakceptować online. Ponowne wysłanie tej samej oferty jest bezpłatne. Plany płatne, od Starter, znoszą limit i znak wodny."
     },
     "teamManagement": {
       "title": "Zarządzanie zespołem",
@@ -2451,11 +2453,11 @@
       "title": "Limit generowania AI",
       "content1": "Każdy plan CueQuote zawiera miesięczny limit generowania ofert przez AI. Każde wygenerowanie oferty przy użyciu AI (w tym powtórzenia) jest odliczane od Twojego miesięcznego limitu.",
       "content2": "Przed generowaniem CueQuote wyświetla okno potwierdzenia informujące, ile generowań pozostało w tym miesiącu. Pomaga to uniknąć marnowania limitu na niekompletny opis. Okno jest pomijane dla użytkowników z rolą administratora i planu enterprise.",
-      "step1": "Plan Free: 3 generowania AI miesięcznie",
+      "step1": "Plan Free: 3 generowania AI miesięcznie. Nowe firmy AV mogą utworzyć łącznie 3 szkice",
       "step2": "Plan Starter: 10 generowań AI miesięcznie",
       "step3": "Plan Pro: 40 generowań AI miesięcznie",
       "step4": "Plan Business: 120 generowań AI miesięcznie",
-      "step5": "Ręczne edycje wygenerowanych ofert są zawsze darmowe: liczą się tylko nowe generowania AI. Na planach płatnych oferty z katalogu lub szablonu są bezpłatne; plan ryzyka lub ponowne generowanie zużywa generację. Na planie Free liczy się każda oferta, a po wykorzystaniu 3 generowań AI nadal możesz użyć „Zbuduj z katalogu”, dopóki nie utworzysz 3 ofert w danym miesiącu",
+      "step5": "Ręczne edycje wygenerowanych ofert są zawsze darmowe: liczą się tylko nowe generowania AI. Na planach płatnych oferty z katalogu lub szablonu są bezpłatne; plan ryzyka lub ponowne generowanie zużywa generację. Na planie Free liczy się każda oferta, a po wykorzystaniu 3 generowań AI nadal możesz użyć „Zbuduj z katalogu”, dopóki nie utworzysz 3 ofert zawartych w planie",
       "tip": "Napisz szczegółowy opis wydarzenia przed kliknięciem Generuj. Im bardziej szczegółowy opis, tym lepszy wynik AI, i mniejsze prawdopodobieństwo konieczności ponownego generowania."
     },
     "gettingStartedChecklist": {
@@ -2957,7 +2959,7 @@
       },
       "billing": {
         "title": "4. Subskrypcje i rozliczenia",
-        "content": "CueQuote oferuje plany bezpłatne i płatne. Płatne subskrypcje są rozliczane miesięcznie lub rocznie za pośrednictwem Stripe. Możesz zrezygnować w dowolnym momencie; rezygnacja staje się skuteczna z końcem bieżącego okresu rozliczeniowego. Nie zwracamy opłat za niepełne okresy rozliczeniowe. Zastrzegamy sobie prawo do zmiany cen z 30-dniowym wyprzedzeniem."
+        "content": "CueQuote oferuje plany bezpłatne i płatne. Płatne subskrypcje są rozliczane miesięcznie lub rocznie za pośrednictwem Stripe. Możesz zrezygnować w dowolnym momencie; rezygnacja staje się skuteczna z końcem bieżącego okresu rozliczeniowego. Nie zwracamy opłat za niepełne okresy rozliczeniowe. Zastrzegamy sobie prawo do zmiany cen z 30-dniowym wyprzedzeniem. Nowe firmy AV i firmy produkcji eventowej mogą poprosić o pełny zwrot pierwszej płatności za subskrypcję, miesięczną lub roczną, w ciągu 30 dni od tej płatności, pisząc na support@cuequote.com."
       },
       "your-data": {
         "title": "5. Twoje dane",
@@ -3056,8 +3058,8 @@
     "useCase3Desc": "Systemy liniowe, monitory sceniczne, konsolety oświetleniowe, rigging i FOH: złożone oferty z jednego briefu.",
     "testimonialsTitle": "Zaufanie profesjonalistów AV",
     "testimonialsSubtitle": "Zobacz, co firmy produkcyjne mówią o CueQuote.",
-    "pricingTeaser": "Zacznij za darmo: 3 oferty/miesiąc",
-    "pricingDesc": "Bez karty kredytowej. Ulepsz, gdy będziesz gotowy.",
+    "pricingTeaser": "Pierwsza oferta dla klienta jest za darmo",
+    "pricingDesc": "Bez karty. Wybierz plan od 29 € miesięcznie, gdy zapyta kolejny klient. Zwrot pieniędzy, jeśli poprosisz w ciągu 30 dni.",
     "pricingLink": "Zobacz wszystkie plany",
     "compareLink": "Porównujesz narzędzia? Przeczytaj nasze uczciwe porównanie oprogramowania do ofert AV",
     "faqLabel": "NAJCZĘŚCIEJ ZADAWANE PYTANIA",
@@ -3085,7 +3087,7 @@
     "showcaseCatalogBullet2": "Duplikuj pozycje jednym kliknięciem",
     "showcaseCatalogBullet3": "AI sugeruje dodanie nowych pozycji",
     "ctaBottomTitle": "Przestań tracić kontrakty przez wolne wyceny",
-    "ctaBottomSubtitle": "Zacznij od jednego prawdziwego briefu od klienta. Darmowy plan, bez karty.",
+    "ctaBottomSubtitle": "Zacznij od jednego prawdziwego briefu od klienta. Zaczynasz za darmo, bez karty.",
     "ctaBottomButton": "Zacznij za darmo",
     "quotingLabel": "WYCENY I KOSZTORYSY AV",
     "quotingTitle": "Co powinno robić oprogramowanie do wycen AV",
@@ -3319,7 +3321,7 @@
     "planNote": "Niektóre funkcje wymagają płatnego planu. Szczegóły każdego planu znajdziesz w cenniku.",
     "screenshotAlt": "Zrzut ekranu CueQuote: {title}",
     "ctaTitle": "Wypróbuj przy następnej ofercie",
-    "ctaSubtitle": "Zacznij od planu Free. Bez karty.",
+    "ctaSubtitle": "Zaczynasz za darmo. Bez karty.",
     "sections": {
       "quote": {
         "title": "Oferty",

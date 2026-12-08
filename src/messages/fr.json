@@ -103,9 +103,9 @@
     "faq": "Questions fréquentes",
     "freeName": "Gratuit",
     "freeDesc": "Essayez CueQuote sans engagement.",
-    "freeF1": "3 devis/mois",
+    "freeF1": "3 brouillons pour essayer",
     "freeF2": "PDF basique (avec filigrane)",
-    "freeF3": "Envoi de 3 propositions aux clients (avec le filigrane CueQuote)",
+    "freeF3": "1 devis client, envoyé ou téléchargé (avec le filigrane CueQuote)",
     "freeF4": "1 utilisateur",
     "starterName": "Starter",
     "starterDesc": "Pour les indépendants et les petites équipes.",
@@ -155,7 +155,6 @@
     "fifteenProposals": "15 devis",
     "perProposal15": "3,93 € chacun",
     "bestValue": "Meilleur rapport qualité-prix",
-    "brandedPdfsIncluded": "PDF personnalisés inclus",
     "readyTitle": "Prêt à établir des devis plus vite ?",
     "readySubtitle": "Rejoignez les professionnels de l'événementiel qui créent des devis en minutes, pas en heures.",
     "noCreditCard": "Aucune carte de crédit requise",
@@ -168,9 +167,9 @@
     "faqQ4": "Proposez-vous une tarification annuelle ?",
     "faqA4": "Oui. Les forfaits annuels offrent 20 % de réduction. La remise est appliquée automatiquement lorsque vous choisissez la facturation annuelle dans l'application.",
     "faqQ5": "Que se passe-t-il quand j'atteins ma limite mensuelle ?",
-    "faqA5": "Dans les forfaits payants, la limite ne compte que les générations IA (génération, régénération ou plan de risques) : vous pouvez donc continuer à créer des devis depuis votre catalogue ou un modèle. Pour plus de générations IA, passez à un forfait supérieur. Avec le forfait Free, chaque devis compte dans les 3.",
+    "faqA5": "Dans les forfaits payants, la limite ne compte que les générations IA (génération, régénération ou plan de risques) : vous pouvez donc continuer à créer des devis depuis votre catalogue ou un modèle. Pour plus de générations IA, passez à un forfait supérieur. Avec le forfait Free, chaque brouillon compte dans les 3.",
     "faqQ6": "Y a-t-il un plan gratuit ?",
-    "faqA6": "Oui. CueQuote propose une offre Free avec 3 propositions par mois, sans carte bancaire et sans limite de durée. Vous pouvez envoyer 3 propositions à vos clients, par e-mail ou lien en ligne, avec le filigrane CueQuote, et voir quand ils les ouvrent. Les offres payantes suppriment la limite et le filigrane.",
+    "faqA6": "Oui. Une nouvelle société AV reçoit gratuitement 3 brouillons et un devis client, sans carte et sans limite de durée. Vous pouvez envoyer le devis par e-mail ou lien en ligne, ou le télécharger, avec le filigrane CueQuote, puis le modifier et le renvoyer. Pour le devis client suivant, vous choisissez une offre à partir de 29 € par mois. Les organisateurs d'événements ont 3 plans par mois et peuvent en envoyer 3 à leurs clients.",
     "compareTitle": "Comparer toutes les fonctionnalités",
     "compareSubtitle": "Découvrez exactement ce qui est inclus dans chaque forfait",
     "compProposals": "Devis",
@@ -246,12 +245,15 @@
     "businessPlannerF4": "Accès API",
     "businessPlannerF5": "Chargé de compte dédié",
     "businessPlannerF6": "Intégrations personnalisées",
-    "compFreeSends": "3 propositions"
+    "compFreeSends": "Sociétés AV : 1. Organisateurs : 3",
+    "compFreeAi": "Sociétés AV : 3 au total. Organisateurs : 3 par mois",
+    "faqQ7": "Puis-je être remboursé ?",
+    "faqA7": "Oui. Les nouvelles sociétés AV et de production événementielle peuvent le demander dans les 30 jours suivant leur premier paiement, et nous le remboursons en totalité."
   },
   "homePricing": {
-    "freeF1": "3 devis/mois",
+    "freeF1": "3 brouillons pour essayer",
     "freeF2": "PDF basique (avec filigrane)",
-    "freeF3": "Envoi de 3 propositions aux clients (avec le filigrane CueQuote)",
+    "freeF3": "1 devis client, envoyé ou téléchargé (avec le filigrane CueQuote)",
     "freeF4": "1 utilisateur",
     "starterF1": "10 générations IA/mois, devis illimités",
     "starterF2": "Branding complet (logo + couleurs)",
@@ -281,9 +283,9 @@
     "q5": "Puis-je utiliser ma propre image de marque ?",
     "a5": "Oui. Téléchargez votre logo, définissez vos couleurs de marque, et tous les PDF et pages de partage utiliseront votre image de marque. Vos clients voient votre entreprise, pas CueQuote.",
     "q6": "Proposez-vous un forfait gratuit ?",
-    "a6": "Oui. L'offre Free comprend 3 propositions par mois avec un export PDF de base, et vous pouvez envoyer 3 propositions à vos clients par e-mail ou lien en ligne, avec le filigrane CueQuote. Aucune carte bancaire requise.",
+    "a6": "Oui. Une nouvelle société AV reçoit gratuitement 3 brouillons et un devis client, sans carte et sans limite de durée. Vous pouvez envoyer le devis par e-mail ou lien en ligne, ou le télécharger, avec le filigrane CueQuote, puis le modifier et le renvoyer. Pour le devis client suivant, vous choisissez une offre à partir de 29 € par mois. Les organisateurs d'événements ont 3 plans par mois et peuvent en envoyer 3 à leurs clients.",
     "q7": "Y a-t-il un plan gratuit ?",
-    "a7": "CueQuote propose un plan gratuit avec 3 devis par mois, sans carte de crédit, sans limite de temps. Quand vous avez besoin de plus, passez à un plan payant.",
+    "a7": "Oui. Les nouvelles sociétés AV reçoivent gratuitement 3 brouillons et un devis client, sans carte et sans limite de durée. Pour le devis suivant, vous choisissez une offre à partir de 29 € par mois, remboursée si vous le demandez dans les 30 jours.",
     "q8": "Que se passe-t-il quand j'atteins ma limite de devis ?",
     "a8": "Vous pouvez passer à un forfait supérieur à tout moment. Dans les forfaits payants, la limite ne compte que les générations IA : vous pouvez donc continuer à créer des devis depuis votre catalogue.",
     "q9": "Quelles catégories d'équipement CueQuote couvre-t-il ?",
@@ -381,7 +383,7 @@
     "responseTime": "Délai de réponse",
     "responseTimeValue": "Sous 24 heures",
     "readyTitle": "Prêt à commencer ?",
-    "readySubtitle": "Passez le formulaire et lancez-vous directement dans CueQuote. Vos 3 premiers devis sont gratuits, aucune carte de crédit requise.",
+    "readySubtitle": "Passez le formulaire et lancez-vous directement dans CueQuote. Gratuit pour commencer, aucune carte de crédit requise.",
     "readyCta": "Commencer gratuitement",
     "name": "Votre nom",
     "email": "Adresse e-mail",
@@ -2283,7 +2285,7 @@
       "step3": "Sur l'écran de départ, choisissez le type d'événement et indiquez le nombre d'invités",
       "step4": "Cliquez sur « Créer mon devis » (ou « Créer mon budget »). Cela prend environ une minute et le résultat s'ouvre tout seul",
       "step5": "Vérifiez les prix, enregistrez et ouvrez l'éditeur complet. Votre logo vous est demandé au premier aperçu, téléchargement ou envoi",
-      "tip": "Vous pouvez créer jusqu'à 3 devis par mois avec le plan gratuit, aucune carte bancaire requise."
+      "tip": "Une nouvelle société AV reçoit gratuitement 3 brouillons et un devis client. Aucune carte bancaire requise."
     },
     "creatingProposals": {
       "title": "Créer des devis",
@@ -2291,9 +2293,9 @@
       "content2": "Commencez par décrire l'événement : le type de lieu, la taille du public, le type de production nécessaire (son, éclairage, vidéo, scène) et toute exigence particulière. Plus vous fournissez de détails, plus la liste d'équipements générée sera précise.",
       "step1": "Cliquez sur « Nouveau devis » depuis votre tableau de bord",
       "step2": "Saisissez la description de l'événement : soyez aussi précis que possible sur le lieu et les exigences",
-      "step3": "L'IA de CueQuote génère une liste complète d'équipements avec quantités et prix. Ou cliquez sur « Créer depuis le catalogue » pour passer l'IA et ajouter vous-même les éléments de votre catalogue. Avec le forfait Free, « Créer depuis le catalogue » fonctionne encore une fois vos 3 générations IA utilisées, jusqu'à ce que vous ayez créé les 3 devis inclus ce mois-ci. Un devis généré qui ne s'enregistre pas est conservé dans votre navigateur pendant 24 heures",
+      "step3": "L'IA de CueQuote génère une liste complète d'équipements avec quantités et prix. Ou cliquez sur « Créer depuis le catalogue » pour passer l'IA et ajouter vous-même les éléments de votre catalogue. Avec le forfait Free, « Créer depuis le catalogue » fonctionne encore une fois vos 3 générations IA utilisées, jusqu'à ce que vous ayez créé les 3 devis inclus. Un devis généré qui ne s'enregistre pas est conservé dans votre navigateur pendant 24 heures",
       "step4": "Vérifiez et modifiez : ajoutez, supprimez ou ajustez les lignes ; commencez à saisir le nom d'un élément pour le choisir dans votre catalogue avec son prix",
-      "step5": "Téléchargez-la en PDF, ou envoyez-la à votre client par e-mail ou partagez-la via un lien unique (3 envois avec l'offre Free, sans limite avec les offres payantes)",
+      "step5": "Téléchargez-la en PDF, ou envoyez-la à votre client par e-mail ou partagez-la via un lien unique (un devis client est gratuit pour les nouvelles sociétés AV, sans limite avec les offres payantes)",
       "tip": "Utilisez la fonction de lien de partage pour permettre aux clients de consulter les devis en ligne : ils peuvent approuver directement depuis le lien.",
       "content3": "Chaque ligne a une colonne Jours. Le total d'une ligne est quantité × prix unitaire × jours : le prix unitaire reste votre tarif journalier du catalogue, et changer la durée de location revient à modifier un seul chiffre. Les jours de montage ou de démontage facturés à un tarif réduit s'affichent en décimal, par exemple 2,5 pour deux jours d'événement et un jour de montage à demi-tarif. Dans le PDF, le lien de partage et les factures, la colonne Jours n'apparaît que si au moins une ligne dure plus d'une journée. Chaque ligne a aussi un champ Remise % pour une remise sur cet article seul. Le prix unitaire reste celui du catalogue, le client voit le pourcentage, et une remise sur tout le devis s'applique toujours en plus. La colonne Remise n'apparaît dans le PDF, le lien de partage et Excel que lorsqu'une ligne en a une."
     },
@@ -2344,7 +2346,7 @@
     "billingPlans": {
       "title": "Facturation et forfaits",
       "content1": "CueQuote propose des forfaits flexibles adaptés à la taille de votre entreprise. Commencez gratuitement et évoluez selon vos besoins.",
-      "step1": "Free : 3 propositions/mois, 1 utilisateur, modèle PDF de base. Envoi de 3 propositions aux clients par e-mail ou lien en ligne, avec le filigrane CueQuote ; téléchargement du PDF à tout moment",
+      "step1": "Free, pour les nouvelles sociétés AV : 3 brouillons au total et un devis client, envoyé par e-mail ou lien en ligne ou téléchargé, avec le filigrane CueQuote. Vous pouvez le modifier et le renvoyer. Pour le suivant, vous choisissez une offre. Les organisateurs d'événements et les comptes ouverts avant cette règle ont 3 propositions par mois et 3 envois aux clients. 1 utilisateur",
       "step2": "Starter (29 €/mois) : 10 générations IA/mois, devis illimités, 1 utilisateur, branding complet, gestion des clients, envoi des devis et des factures aux clients par e-mail, liens client en ligne (consulter, accepter et signer)",
       "step3": "Pro (79 €/mois) : 40 générations IA/mois, devis illimités, 5 utilisateurs, modèles personnalisés, support prioritaire",
       "step4": "Business (179 €/mois) : 120 générations IA/mois, devis illimités, 20 utilisateurs, accès API, support dédié",
@@ -2379,7 +2381,7 @@
       "content4": "Chaque facture et proforma a sa propre devise, définie dans Détails. Elle part de la devise par défaut des Paramètres, mais vous pouvez en choisir une autre pour un document sans changer votre défaut, par exemple USD pour un client alors que votre comptabilité reste en EGP. Sur un brouillon, vous pouvez encore la changer : CueQuote affiche chaque ligne convertie au taux du jour et ne modifie rien avant votre confirmation. Une facture créée depuis un devis garde la devise du devis : modifiez plutôt le devis.",
       "step8": "Les lignes de facture indiquent chaque article par son nom, et le PDF cite la proposition facturée. Pour copier aussi les descriptions de la proposition sur les nouvelles factures, activez Inclure les descriptions des articles sur les factures dans Paramètres, Paiements.",
       "step9": "« Créer une facture complète (100%) » pour un devis qui a déjà des factures affiche d'abord un avertissement : les factures déjà émises et le montant « Reste à facturer ». Il propose d'abord « Créer la facture de solde » ou le paiement suivant, et permet toujours « Créer la facture complète quand même ». Émettre une facture depuis une pro forma dont le devis est déjà facturé liste aussi ces factures, avec « Émettre la facture quand même »",
-      "content5": "La facturation fait partie des plans payants, à partir de Starter, y compris l'envoi d'une facture à votre client par e-mail et son partage via un lien en ligne. Avec le plan Free, vous pouvez créer des devis et les télécharger en PDF."
+      "content5": "La facturation fait partie des plans payants, à partir de Starter, y compris l'envoi d'une facture à votre client par e-mail et son partage via un lien en ligne. Les factures ne font pas partie du plan Free."
     },
     "paymentTracking": {
       "title": "Suivi des paiements",
@@ -2426,7 +2428,7 @@
       "tip": "Utilisez le bouton \"Envoyer le devis\" pour envoyer le lien de partage directement depuis CueQuote avec un message personnalisé. L'e-mail contient un résumé du devis avec un bouton CTA à votre image.",
       "content3": "Les devis expirent d'eux-mêmes. Chaque nouveau devis porte une date de validité, fixée à 30 jours par défaut, que vous pouvez modifier ou effacer dans l'onglet Conditions & Détails. Trois jours avant cette date, CueQuote envoie à votre client un rappel avec le lien de partage, au nom de votre société et avec les réponses qui vous reviennent, et vous prévient dans l'application au même moment. Si la date passe sans réponse, le devis bascule en Expiré et le client en est informé également.",
       "step6": "Définissez ou effacez la date de validité dans Conditions & Détails : le rappel trois jours avant et l'avis d'expiration en découlent tous les deux",
-      "content4": "Avec l'offre Free, vous pouvez envoyer 3 propositions à vos clients, par e-mail ou lien en ligne. Elles portent le filigrane CueQuote, vous voyez quand le client les ouvre, et le client peut accepter en ligne. Renvoyer la même proposition ne consomme pas d'envoi supplémentaire. Les offres payantes, à partir de Starter, suppriment la limite et le filigrane."
+      "content4": "Avec l'offre Free, une nouvelle société AV peut envoyer ou télécharger un devis client. Les organisateurs d'événements et les comptes ouverts avant cette règle peuvent envoyer 3 propositions par e-mail ou lien en ligne. Elles portent le filigrane CueQuote, vous voyez quand le client les ouvre, et le client peut accepter en ligne. Renvoyer la même proposition est gratuit. Les offres payantes, à partir de Starter, suppriment la limite et le filigrane."
     },
     "teamManagement": {
       "title": "Gestion d'équipe",
@@ -2476,11 +2478,11 @@
       "title": "Quota de génération IA",
       "content1": "Chaque plan CueQuote inclut un quota mensuel de génération de devis par IA. Chaque fois que vous générez un devis avec l'IA (y compris les nouvelles tentatives), cela est décompté de votre limite mensuelle.",
       "content2": "Avant de générer, CueQuote affiche une boîte de dialogue de confirmation indiquant combien de générations il vous reste ce mois-ci. Cela vous aide à éviter de gaspiller un créneau sur une description incomplète. Cette boîte de dialogue est masquée pour les utilisateurs administrateur et entreprise.",
-      "step1": "Plan Free : 3 générations IA par mois",
+      "step1": "Plan Free : 3 générations IA par mois. Les nouvelles sociétés AV peuvent créer 3 brouillons au total",
       "step2": "Plan Starter : 10 générations IA par mois",
       "step3": "Plan Pro : 40 générations IA par mois",
       "step4": "Plan Business : 120 générations IA par mois",
-      "step5": "Les modifications manuelles des devis générés sont toujours gratuites : seules les nouvelles générations IA sont comptabilisées. Dans les forfaits payants, les devis créés depuis le catalogue ou un modèle sont gratuits ; un plan de risques ou une régénération utilise une génération. Avec le forfait Free, chaque devis compte, et une fois les 3 générations IA utilisées vous pouvez encore utiliser « Créer depuis le catalogue » jusqu'à avoir créé 3 devis dans le mois",
+      "step5": "Les modifications manuelles des devis générés sont toujours gratuites : seules les nouvelles générations IA sont comptabilisées. Dans les forfaits payants, les devis créés depuis le catalogue ou un modèle sont gratuits ; un plan de risques ou une régénération utilise une génération. Avec le forfait Free, chaque devis compte, et une fois les 3 générations IA utilisées vous pouvez encore utiliser « Créer depuis le catalogue » jusqu'à avoir créé les 3 devis inclus",
       "tip": "Rédigez une description détaillée de l'événement avant de cliquer sur Générer. Plus votre description est précise, meilleur sera le résultat de l'IA, et moins vous aurez besoin de regénérer."
     },
     "gettingStartedChecklist": {
@@ -2982,7 +2984,7 @@
       },
       "billing": {
         "title": "4. Abonnements et facturation",
-        "content": "CueQuote propose des formules gratuites et payantes. Les abonnements payants sont facturés mensuellement ou annuellement via Stripe. Vous pouvez résilier à tout moment ; la résiliation prend effet à la fin de la période de facturation en cours. Aucun remboursement n'est accordé pour les périodes de facturation partielles. Nous nous réservons le droit de modifier les tarifs moyennant un préavis de 30 jours."
+        "content": "CueQuote propose des formules gratuites et payantes. Les abonnements payants sont facturés mensuellement ou annuellement via Stripe. Vous pouvez résilier à tout moment ; la résiliation prend effet à la fin de la période de facturation en cours. Aucun remboursement n'est accordé pour les périodes de facturation partielles. Nous nous réservons le droit de modifier les tarifs moyennant un préavis de 30 jours. Les nouvelles sociétés AV et de production événementielle peuvent demander le remboursement intégral de leur premier paiement d'abonnement, mensuel ou annuel, dans les 30 jours suivant ce paiement, en écrivant à support@cuequote.com."
       },
       "your-data": {
         "title": "5. Vos données",
@@ -3081,8 +3083,8 @@
     "useCase3Desc": "Line arrays, systèmes de retour, consoles d'éclairage, accrochage et régie, devis complexes générés à partir d'un seul brief.",
     "testimonialsTitle": "La confiance des professionnels AV",
     "testimonialsSubtitle": "Découvrez ce que les sociétés de production disent de CueQuote.",
-    "pricingTeaser": "Commencez gratuitement : 3 devis/mois",
-    "pricingDesc": "Sans carte bancaire. Passez à la version supérieure quand vous êtes prêt.",
+    "pricingTeaser": "Votre premier devis client est gratuit",
+    "pricingDesc": "Sans carte. Choisissez une offre à partir de 29 € par mois quand le client suivant vous sollicite. Remboursé si vous le demandez dans les 30 jours.",
     "pricingLink": "Voir tous les plans",
     "compareLink": "Vous comparez des outils ? Lisez notre comparatif honnête des logiciels de devis AV",
     "faqLabel": "QUESTIONS FRÉQUENTES",
@@ -3110,7 +3112,7 @@
     "showcaseCatalogBullet2": "Dupliquez les articles en un clic",
     "showcaseCatalogBullet3": "L'IA suggère d'ajouter de nouveaux articles",
     "ctaBottomTitle": "Arrêtez de perdre des contrats à cause de devis lents",
-    "ctaBottomSubtitle": "Commencez avec un vrai brief client. Forfait gratuit, sans carte bancaire.",
+    "ctaBottomSubtitle": "Commencez avec un vrai brief client. Gratuit pour commencer, sans carte bancaire.",
     "ctaBottomButton": "Commencer gratuitement",
     "quotingLabel": "DEVIS ET CHIFFRAGE AV",
     "quotingTitle": "Ce qu'un logiciel de devis AV doit faire pour vous",
@@ -3344,7 +3346,7 @@
     "planNote": "Certaines fonctionnalités nécessitent un forfait payant. Consultez les tarifs pour le détail de chaque forfait.",
     "screenshotAlt": "Capture d'écran CueQuote : {title}",
     "ctaTitle": "Essayez-le sur votre prochain devis",
-    "ctaSubtitle": "Commencez avec le forfait Free. Sans carte bancaire.",
+    "ctaSubtitle": "Gratuit pour commencer. Sans carte bancaire.",
     "sections": {
       "quote": {
         "title": "Devis",

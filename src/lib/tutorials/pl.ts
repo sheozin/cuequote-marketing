@@ -338,7 +338,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Otwórz okno Wyślij',
         content: 'W edytorze oferty kliknij zielony przycisk „Wyślij” w prawym górnym rogu. Otworzy się okno, w którym możesz napisać e-mail towarzyszący ofercie. Jeśli klient jest powiązany, jego adres e-mail zostanie wstępnie wpisany.',
-        tip: 'W planie Free możesz wysłać 3 oferty, e-mailem lub linkiem, ze znakiem wodnym CueQuote. Ponowne wysłanie tej samej oferty jest bezpłatne.',
+        tip: 'W planie Free nowa firma AV może wysłać jedną ofertę dla klienta, e-mailem lub linkiem, ze znakiem wodnym CueQuote. Ponowne wysłanie jej jest bezpłatne.',
       },
       {
         title: 'Spersonalizowane powitanie: wypełniane automatycznie',
@@ -405,12 +405,12 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Przejdź do Rozliczeń',
-        content: 'Kliknij „Rozliczenia” na pasku bocznym. Strona rozliczeń pokazuje Twój bieżący plan, ofert wykorzystanych w tym miesiącu oraz wszystkie dostępne plany. Jeśli korzystasz z planu Free, możesz utworzyć 3 oferty miesięcznie.',
+        content: 'Kliknij „Rozliczenia” na pasku bocznym. Strona rozliczeń pokazuje Twój bieżący plan, ofert wykorzystanych w tym miesiącu oraz wszystkie dostępne plany. Na planie Free nowa firma AV może utworzyć 3 szkice i wysłać lub pobrać jedną ofertę dla klienta.',
       },
       {
         title: 'Porównaj plany',
-        content: 'Dostępne są cztery plany: Free (3 oferty/mies., podstawowy PDF), Starter za €29 miesięcznie (10 generacji AI/miesiąc, oferty bez limitu, pełny branding, zarządzanie klientami), Pro za €79 miesięcznie (40 generacji AI/miesiąc, oferty bez limitu, niestandardowe szablony, analityka) oraz Business za €179 miesięcznie (120 generacji AI/miesiąc, oferty bez limitu, dostęp do API, dedykowane wsparcie). Przełączaj między rozliczeniem miesięcznym i rocznym. Rocznie oszczędzasz 20%.',
-        tip: 'Od planu Starter wysyłasz klientom oferty i faktury bez limitu i bez znaku wodnego CueQuote. Plan Free obejmuje 3 wysyłki ofert ze znakiem wodnym.',
+        content: 'Dostępne są cztery plany: Free (3 szkice i jedna oferta dla klienta dla nowych firm AV), Starter za €29 miesięcznie (10 generacji AI/miesiąc, oferty bez limitu, pełny branding, zarządzanie klientami), Pro za €79 miesięcznie (40 generacji AI/miesiąc, oferty bez limitu, niestandardowe szablony, analityka) oraz Business za €179 miesięcznie (120 generacji AI/miesiąc, oferty bez limitu, dostęp do API, dedykowane wsparcie). Przełączaj między rozliczeniem miesięcznym i rocznym. Rocznie oszczędzasz 20%.',
+        tip: 'Od planu Starter wysyłasz klientom oferty i faktury bez limitu i bez znaku wodnego CueQuote. Nowe firmy AV mają jedną darmową ofertę dla klienta, ze znakiem wodnym, i mogą poprosić o zwrot pierwszej płatności w ciągu 30 dni.',
       },
       {
         title: 'Ulepsz do planu płatnego',

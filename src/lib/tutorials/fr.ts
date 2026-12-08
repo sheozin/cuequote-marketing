@@ -338,7 +338,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Ouvrez la boîte de dialogue Envoyer',
         content: 'Depuis l\'éditeur de devis, cliquez sur le bouton vert « Envoyer » dans le coin supérieur droit. Une fenêtre s\'ouvre dans laquelle vous pouvez composer l\'e-mail qui accompagnera votre devis. Si un client est associé, son e-mail est pré-rempli.',
-        tip: 'Avec l\'offre Free, vous pouvez envoyer 3 propositions, par e-mail ou par lien, avec le filigrane CueQuote. Renvoyer la même proposition est gratuit.',
+        tip: 'Avec l\'offre Free, une nouvelle société AV peut envoyer un devis client, par e-mail ou par lien, avec le filigrane CueQuote. Le renvoyer est gratuit.',
       },
       {
         title: 'Message d\'accueil personnalisé : pré-rempli',
@@ -405,12 +405,12 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Allez dans Facturation',
-        content: 'Cliquez sur « Facturation » dans la barre latérale. La page de facturation affiche votre plan actuel, les devis utilisés ce mois-ci et tous les plans disponibles. Si vous êtes sur le plan Free, vous pouvez créer 3 devis par mois.',
+        content: 'Cliquez sur « Facturation » dans la barre latérale. La page de facturation affiche votre plan actuel, les devis utilisés ce mois-ci et tous les plans disponibles. Avec le plan Free, une nouvelle société AV peut créer 3 brouillons et envoyer ou télécharger un devis client.',
       },
       {
         title: 'Comparez les plans',
-        content: 'Quatre plans sont disponibles : Free (3 devis/mois, PDF basique), Starter à €29 par mois (10 générations IA/mois, devis illimités, image de marque complète, gestion des clients), Pro à €79 par mois (40 générations IA/mois, devis illimités, modèles personnalisés, analytics) et Business à €179 par mois (120 générations IA/mois, devis illimités, accès API, support dédié). Basculez entre facturation mensuelle et annuelle : l\'annuel vous fait économiser 20 %.',
-        tip: 'À partir de Starter, vous envoyez propositions et factures à vos clients sans limite et sans le filigrane CueQuote. L\'offre Free comprend 3 envois de propositions avec le filigrane.',
+        content: 'Quatre plans sont disponibles : Free (3 brouillons et un devis client pour les nouvelles sociétés AV), Starter à €29 par mois (10 générations IA/mois, devis illimités, image de marque complète, gestion des clients), Pro à €79 par mois (40 générations IA/mois, devis illimités, modèles personnalisés, analytics) et Business à €179 par mois (120 générations IA/mois, devis illimités, accès API, support dédié). Basculez entre facturation mensuelle et annuelle : l\'annuel vous fait économiser 20 %.',
+        tip: 'À partir de Starter, vous envoyez propositions et factures à vos clients sans limite et sans le filigrane CueQuote. Les nouvelles sociétés AV ont un devis client gratuit, avec le filigrane, et peuvent demander le remboursement de leur premier paiement dans les 30 jours.',
       },
       {
         title: 'Passez à un plan payant',

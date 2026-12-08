@@ -38,5 +38,13 @@
     "tutorials": [
       "Reminders arrive by email and in the notification bell"
     ]
+  },
+  "1.87.0": {
+    "docs": {
+      "billingPlans": "3 drafts in total and one client quote"
+    },
+    "tutorials": [
+      "can make 3 drafts and send or download one client quote"
+    ]
   }
 }

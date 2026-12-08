@@ -103,9 +103,9 @@
     "faq": "Frequently Asked Questions",
     "freeName": "Free",
     "freeDesc": "Try CueQuote with no commitment.",
-    "freeF1": "3 proposals/month",
+    "freeF1": "3 drafts to try it",
     "freeF2": "Basic PDF (with watermark)",
-    "freeF3": "Send 3 proposals to clients (with CueQuote watermark)",
+    "freeF3": "1 client quote, sent or downloaded (with CueQuote watermark)",
     "freeF4": "1 user",
     "starterName": "Starter",
     "starterDesc": "For freelancers and small teams.",
@@ -155,7 +155,6 @@
     "fifteenProposals": "15 Proposals",
     "perProposal15": "€3.93 each",
     "bestValue": "Best Value",
-    "brandedPdfsIncluded": "Branded PDFs included",
     "readyTitle": "Ready to quote faster?",
     "readySubtitle": "Join event professionals who create proposals in minutes, not hours.",
     "noCreditCard": "No credit card required",
@@ -168,9 +167,9 @@
     "faqQ4": "Do you offer annual pricing?",
     "faqA4": "Yes. Annual plans save 20%. The discount is applied automatically when you choose annual billing in the app.",
     "faqQ5": "What happens when I hit my monthly limit?",
-    "faqA5": "On paid plans the limit counts AI generations only (generating, regenerating or a risk plan), so you can keep building proposals from your catalog or a template. For more AI generations, upgrade your plan. On the Free plan every proposal counts toward the 3.",
+    "faqA5": "On paid plans the limit counts AI generations only (generating, regenerating or a risk plan), so you can keep building proposals from your catalog or a template. For more AI generations, upgrade your plan. On the Free plan every draft counts toward the 3.",
     "faqQ6": "Is there a free plan?",
-    "faqA6": "Yes. CueQuote offers a free plan with 3 proposals per month, with no credit card and no time limit. You can send 3 proposals to clients, by email or online link, with the CueQuote watermark, and see when they open them. Paid plans remove the limit and the watermark.",
+    "faqA6": "Yes. A new AV company gets 3 drafts and one client quote free, with no card and no time limit. You can send the quote by email or online link, or download it, with the CueQuote watermark, then change it and send it again. For the next client quote you choose a plan, from €29 a month. Event planners get 3 plans a month and can send 3 to clients.",
     "compareTitle": "Compare all features",
     "compareSubtitle": "See exactly what's included in each plan",
     "compProposals": "Proposals",
@@ -246,12 +245,15 @@
     "businessPlannerF4": "API access",
     "businessPlannerF5": "Dedicated account manager",
     "businessPlannerF6": "Custom integrations",
-    "compFreeSends": "3 proposals"
+    "compFreeSends": "AV companies: 1. Planners: 3",
+    "compFreeAi": "AV companies: 3 in total. Planners: 3 a month",
+    "faqQ7": "Can I get my money back?",
+    "faqA7": "Yes. New AV and event production companies can ask within 30 days of their first payment, and we refund it in full."
   },
   "homePricing": {
-    "freeF1": "3 proposals/month",
+    "freeF1": "3 drafts to try it",
     "freeF2": "Basic PDF (with watermark)",
-    "freeF3": "Send 3 proposals to clients (with CueQuote watermark)",
+    "freeF3": "1 client quote, sent or downloaded (with CueQuote watermark)",
     "freeF4": "1 user",
     "starterF1": "10 AI generations/month, unlimited proposals",
     "starterF2": "Full branding (logo + colors)",
@@ -281,9 +283,9 @@
     "q5": "Can I use my own branding?",
     "a5": "Yes. Upload your logo, set your brand colors, and all PDFs and share pages will use your branding. Your clients see your company, not CueQuote.",
     "q6": "Do you offer a free plan?",
-    "a6": "Yes. The free plan includes 3 proposals per month with basic PDF export, and you can send 3 proposals to clients by email or online link, with the CueQuote watermark. No credit card required.",
+    "a6": "Yes. A new AV company gets 3 drafts and one client quote free, with no card and no time limit. You can send the quote by email or online link, or download it, with the CueQuote watermark, then change it and send it again. For the next client quote you choose a plan, from €29 a month. Event planners get 3 plans a month and can send 3 to clients.",
     "q7": "Is there a free plan?",
-    "a7": "CueQuote offers a free plan with 3 proposals per month, no credit card, no time limit. When you're ready for more, upgrade to a paid plan.",
+    "a7": "Yes. New AV companies get 3 drafts and one client quote free, with no card and no time limit. For the next client quote you choose a plan, from €29 a month, with your money back if you ask within 30 days.",
     "q8": "What happens when I hit my proposal limit?",
     "a8": "You can upgrade your plan at any time. On paid plans the limit counts AI generations only, so you can keep building proposals from your catalog.",
     "q9": "What equipment categories does CueQuote cover?",
@@ -381,7 +383,7 @@
     "responseTime": "Response Time",
     "responseTimeValue": "Within 24 hours",
     "readyTitle": "Ready to get started?",
-    "readySubtitle": "Skip the form and jump straight into CueQuote. Your first 3 proposals are free, no credit card required.",
+    "readySubtitle": "Skip the form and jump straight into CueQuote. Free to start, no credit card required.",
     "readyCta": "Start Free",
     "name": "Your name",
     "email": "Email address",
@@ -2314,7 +2316,7 @@
       "step3": "On the start screen, tap your event type and enter the number of guests",
       "step4": "Press Build my quote (or Build my budget). It takes about a minute, and the result opens by itself",
       "step5": "Check the prices, save, and open the full editor. You are asked for your logo the first time you preview, download or send",
-      "tip": "You can create up to 3 proposals per month on the free plan, no credit card required."
+      "tip": "A new AV company gets 3 drafts and one client quote free. No credit card required."
     },
     "creatingProposals": {
       "title": "Creating Proposals",
@@ -2322,9 +2324,9 @@
       "content2": "Start by describing the event: the venue type, audience size, what kind of production is needed (sound, lighting, video, staging), and any special requirements. The more detail you provide, the more accurate the generated equipment list will be.",
       "step1": "Click \"New Proposal\" from your dashboard",
       "step2": "Enter the event description; be as specific as possible about the venue and requirements",
-      "step3": "CueQuote's AI generates a complete equipment list with quantities and pricing. Or click \"Build from catalog\" to skip the AI and add items from your catalog yourself. On the Free plan, \"Build from catalog\" still works once your 3 AI generations are used, until you have created the 3 proposals included that month. A generated proposal that does not save is kept in your browser for 24 hours",
+      "step3": "CueQuote's AI generates a complete equipment list with quantities and pricing. Or click \"Build from catalog\" to skip the AI and add items from your catalog yourself. On the Free plan, \"Build from catalog\" still works once your 3 AI generations are used, until you have created the 3 proposals included. A generated proposal that does not save is kept in your browser for 24 hours",
       "step4": "Review and edit: add, remove, or adjust any line items; start typing an item name to pick it from your catalog with its price",
-      "step5": "Download as a PDF, or email it to your client or share it via a unique link (3 sends on the Free plan, unlimited on paid plans)",
+      "step5": "Download as a PDF, or email it to your client or share it via a unique link (one client quote is free for new AV companies, unlimited on paid plans)",
       "tip": "Use the share link feature to let clients view proposals online; they can approve directly from the link.",
       "content3": "Every line has a Days column. A line's total is quantity × unit price × days, so the unit price stays your catalogue daily rate and changing how long an item is hired means changing one number. Setup or strike days charged at a reduced rate show as a decimal, for example 2.5 for two show days plus one setup day at half rate. On the PDF, the share link and invoices, the Days column only appears when at least one item runs longer than a day. Each line also has a Disc. % field for a discount on that item alone. The unit price stays your catalogue price, the client sees the percentage off, and a discount on the whole proposal still applies on top. The Discount column only appears on the PDF, the share link and Excel when a line has one."
     },
@@ -2375,7 +2377,7 @@
     "billingPlans": {
       "title": "Billing & Plans",
       "content1": "CueQuote offers flexible plans to match your business size. Start free and upgrade as you grow.",
-      "step1": "Free: 3 proposals/month, 1 user, basic PDF template. Send 3 proposals to clients by email or online link, with the CueQuote watermark; download the PDF any time",
+      "step1": "Free, for new AV companies: 3 drafts in total and one client quote, sent by email or online link or downloaded, with the CueQuote watermark. You can change that quote and send it again. For the next one you choose a plan. Event planners, and accounts opened before this rule, have 3 proposals a month and 3 client sends. 1 user",
       "step2": "Starter (€29/mo): 10 AI generations/month, unlimited proposals, 1 user, full branding, client management, email proposals and invoices to clients, online client links (view, accept and sign)",
       "step3": "Pro (€79/mo): 40 AI generations/month, unlimited proposals, 5 users, custom templates, priority support",
       "step4": "Business (€179/mo): 120 AI generations/month, unlimited proposals, 20 users, API access, dedicated support",
@@ -2410,7 +2412,7 @@
       "content4": "Every invoice and proforma has its own currency, set in Details. It starts at the default from Settings, but you can pick another for one document without changing your default, for example USD for one client while your accounts stay in EGP. On a draft you can still change it: CueQuote shows every line converted at today's rate and changes nothing until you confirm. An invoice created from a proposal keeps the proposal's currency, so change the proposal instead.",
       "step8": "Invoice lines show each item by its name, and the PDF names the proposal it bills. To also copy the proposal descriptions onto new invoices, turn on Include item descriptions on invoices in Settings, Payments.",
       "step9": "Clicking \"Create Full Invoice (100%)\" for a proposal that already has invoices shows a warning first: it lists the invoices already raised and the amount \"Still to invoice\", offers \"Create Balance Invoice\" or the next payment first, and still lets you choose \"Create full invoice anyway\". Issuing an invoice from a proforma whose proposal is already invoiced lists those invoices too, with \"Issue the invoice anyway\"",
-      "content5": "Invoicing is part of the paid plans, from Starter up, and that includes emailing an invoice to your client and sharing it through an online link. On the Free plan you can build proposals and download them as PDFs."
+      "content5": "Invoicing is part of the paid plans, from Starter up, and that includes emailing an invoice to your client and sharing it through an online link. Invoices are not part of the Free plan."
     },
     "paymentTracking": {
       "title": "Payment Tracking",
@@ -2457,7 +2459,7 @@
       "tip": "Use the \"Send Proposal\" button to email the share link directly from CueQuote with a personal message. The email includes a summary of the proposal with a branded CTA button.",
       "content3": "Quotes expire on their own. Every new proposal carries a valid-until date, 30 days ahead by default, which you can change or clear in the Terms & Details tab. Three days before that date CueQuote emails your client a reminder with the share link, sent in your company name with replies coming back to you, and notifies you in the app at the same time. If the date passes with no response, the proposal moves to Expired and the client is told that too.",
       "step6": "Set or clear the valid-until date in Terms & Details: the expiry reminder three days out, and the expiry notice itself, both run from it",
-      "content4": "On the Free plan you can send 3 proposals to clients, by email or online link. They carry the CueQuote watermark, you see when the client opens them, and the client can accept online. Sending the same proposal again does not use another send. Paid plans, from Starter up, remove the limit and the watermark."
+      "content4": "On the Free plan a new AV company can send or download one client quote. Event planners, and accounts opened before this rule, can send 3 proposals by email or online link. They carry the CueQuote watermark, you see when the client opens them, and the client can accept online. Sending the same proposal again is free. Paid plans, from Starter up, remove the limit and the watermark."
     },
     "teamManagement": {
       "title": "Team Management",
@@ -2507,11 +2509,11 @@
       "title": "AI Generation Quota",
       "content1": "Each CueQuote plan includes a monthly AI proposal generation quota. Every time you generate a proposal using AI (including retries), it counts against your monthly limit.",
       "content2": "Before generating, CueQuote shows a confirmation dialog telling you how many generations you have remaining this month. This helps you avoid wasting a slot on an incomplete description. The dialog is skipped for admin and enterprise users.",
-      "step1": "Free plan: 3 AI generations per month",
+      "step1": "Free plan: 3 AI generations per month. New AV companies can make 3 drafts in total",
       "step2": "Starter plan: 10 AI generations per month",
       "step3": "Pro plan: 40 AI generations per month",
       "step4": "Business plan: 120 AI generations per month",
-      "step5": "Manual edits to generated proposals are always free: only new AI generations count. On paid plans, proposals built from your catalog or a template are free; a risk plan or a regeneration uses a generation. On the Free plan every proposal counts, and once the 3 AI generations are used you can still use \"Build from catalog\" until you have created 3 proposals that month",
+      "step5": "Manual edits to generated proposals are always free: only new AI generations count. On paid plans, proposals built from your catalog or a template are free; a risk plan or a regeneration uses a generation. On the Free plan every proposal counts, and once the 3 AI generations are used you can still use \"Build from catalog\" until you have created the 3 proposals included",
       "tip": "Write a detailed event description before clicking Generate. The more specific you are, the better the AI output, and the less likely you'll need to regenerate."
     },
     "gettingStartedChecklist": {
@@ -3013,7 +3015,7 @@
       },
       "billing": {
         "title": "4. Subscriptions & Billing",
-        "content": "CueQuote offers free and paid plans. Paid subscriptions are billed monthly or annually via Stripe. You may cancel at any time; cancellation takes effect at the end of the current billing period. Refunds are not provided for partial billing periods. We reserve the right to change pricing with 30 days notice."
+        "content": "CueQuote offers free and paid plans. Paid subscriptions are billed monthly or annually via Stripe. You may cancel at any time; cancellation takes effect at the end of the current billing period. Refunds are not provided for partial billing periods. We reserve the right to change pricing with 30 days notice. New AV and event production companies can ask for a full refund of their first subscription payment, monthly or annual, within 30 days of that payment by writing to support@cuequote.com."
       },
       "your-data": {
         "title": "5. Your Data",
@@ -3112,8 +3114,8 @@
     "useCase3Desc": "Line arrays, monitor systems, lighting consoles, rigging, and FOH setups: complex proposals generated from a single brief.",
     "testimonialsTitle": "Trusted by AV professionals",
     "testimonialsSubtitle": "See what production companies say about CueQuote.",
-    "pricingTeaser": "Start free: 3 proposals/month",
-    "pricingDesc": "No credit card required. Upgrade when you're ready.",
+    "pricingTeaser": "Your first client quote is free",
+    "pricingDesc": "No card needed. Choose a plan when the next client asks, from €29 a month. Money back if you ask within 30 days.",
     "pricingLink": "See all plans",
     "compareLink": "Comparing tools? Read our honest comparison of AV proposal software",
     "faqLabel": "FREQUENTLY ASKED QUESTIONS",
@@ -3141,7 +3143,7 @@
     "showcaseCatalogBullet2": "Duplicate items with one click",
     "showcaseCatalogBullet3": "AI suggests adding new items as you go",
     "ctaBottomTitle": "Stop losing deals to slow quotes",
-    "ctaBottomSubtitle": "Start with one real client brief. Free plan, no card needed.",
+    "ctaBottomSubtitle": "Start with one real client brief. Free to start, no card needed.",
     "ctaBottomButton": "Start Free",
     "quotingLabel": "AV QUOTING AND ESTIMATING",
     "quotingTitle": "What AV quoting software should do for you",
@@ -3375,7 +3377,7 @@
     "planNote": "Some features need a paid plan. See Pricing for what each plan includes.",
     "screenshotAlt": "CueQuote screenshot: {title}",
     "ctaTitle": "Try it on your next quote",
-    "ctaSubtitle": "Start on the Free plan. No card needed.",
+    "ctaSubtitle": "Free to start. No card needed.",
     "sections": {
       "quote": {
         "title": "Quote and win",

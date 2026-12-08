@@ -166,11 +166,12 @@ export default async function PricingPage() {
     { q: t("faqQ4"), a: t("faqA4") },
     { q: t("faqQ5"), a: t("faqA5") },
     { q: t("faqQ6"), a: t("faqA6") },
+    { q: t("faqQ7"), a: t("faqA7") },
   ];
 
   const comparisonRows = [
     { cat: t("compProposals", { defaultValue: "Proposals" }) },
-    { label: t("compAiPerMonth", { defaultValue: "AI generations/month" }), free: "3", starter: "10", pro: "40", business: "120" },
+    { label: t("compAiPerMonth", { defaultValue: "AI generations/month" }), free: t("compFreeAi"), starter: "10", pro: "40", business: "120" },
     { label: t("compManualProposals", { defaultValue: "Proposals from your catalog or a template" }), free: t("compCountedInThree", { defaultValue: "Counted in the 3" }), starter: t("compUnlimited", { defaultValue: "Unlimited" }), pro: t("compUnlimited", { defaultValue: "Unlimited" }), business: t("compUnlimited", { defaultValue: "Unlimited" }) },
     { label: t("compBrandedPdf", { defaultValue: "Your logo & colors on PDFs" }), free: false, starter: true, pro: true, business: true },
     { label: t("compTemplates", { defaultValue: "PDF templates" }), free: "1", starter: "4", pro: "4", business: "4" },

@@ -338,7 +338,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Open the Send dialog',
         content: 'From the proposal editor, click the green "Send" button in the top-right corner. A modal opens where you can compose the email that accompanies your proposal. If a client is linked, their email is pre-filled.',
-        tip: 'On the Free plan you can send 3 proposals, by email or link, with the CueQuote watermark. Sending the same proposal again is free.',
+        tip: 'On the Free plan a new AV company can send one client quote, by email or link, with the CueQuote watermark. Sending it again is free.',
       },
       {
         title: 'Personalized greeting, auto-filled',
@@ -406,12 +406,12 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Go to Billing',
-        content: 'Click "Billing" in the sidebar. The billing page shows your current plan, proposals used this month, and all available plans. If you\'re on the Free plan, you can create 3 proposals per month.',
+        content: 'Click "Billing" in the sidebar. The billing page shows your current plan, proposals used this month, and all available plans. On the Free plan a new AV company can make 3 drafts and send or download one client quote.',
       },
       {
         title: 'Compare plans',
-        content: 'Four plans are available: Free (3 proposals/month, basic PDF), Starter at 29 per month (10 AI generations/month, unlimited proposals, full branding, client management), Pro at 79 per month (40 AI generations/month, unlimited proposals, custom templates, analytics), and Business at 179 per month (120 AI generations/month, unlimited proposals, API access, dedicated support). Toggle between monthly and annual billing; annual saves 20%.',
-        tip: 'Starter and up send proposals and invoices to clients without limits and without the CueQuote watermark. The Free plan includes 3 proposal sends with the watermark.',
+        content: 'Four plans are available: Free (3 drafts and one client quote for new AV companies), Starter at 29 per month (10 AI generations/month, unlimited proposals, full branding, client management), Pro at 79 per month (40 AI generations/month, unlimited proposals, custom templates, analytics), and Business at 179 per month (120 AI generations/month, unlimited proposals, API access, dedicated support). Toggle between monthly and annual billing; annual saves 20%.',
+        tip: 'Starter and up send proposals and invoices to clients without limits and without the CueQuote watermark. New AV companies have one free client quote, with the watermark, and can ask for their first payment back within 30 days.',
       },
       {
         title: 'Upgrade to a paid plan',

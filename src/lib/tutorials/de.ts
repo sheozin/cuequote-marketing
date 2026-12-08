@@ -338,7 +338,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Senden-Dialog öffnen',
         content: 'Klicken Sie im Angebots-Editor oben rechts auf die grüne Schaltfläche "Senden". Es öffnet sich ein Dialog, in dem Sie die E-Mail zu Ihrem Angebot verfassen können. Ist ein Kunde verknüpft, wird dessen E-Mail-Adresse vorausgefüllt.',
-        tip: 'Im Free-Tarif können Sie 3 Angebote per E-Mail oder Link senden, mit dem CueQuote-Wasserzeichen. Dasselbe Angebot erneut zu senden ist kostenlos.',
+        tip: 'Im Free-Tarif kann eine neue AV-Firma ein Kundenangebot per E-Mail oder Link senden, mit dem CueQuote-Wasserzeichen. Es erneut zu senden ist kostenlos.',
       },
       {
         title: 'Personalisierte Begrüßung: automatisch ausgefüllt',
@@ -405,12 +405,12 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Zu Abrechnung gehen',
-        content: 'Klicken Sie in der Seitenleiste auf "Abrechnung". Die Abrechnungsseite zeigt Ihren aktuellen Tarif, die in diesem Monat verbrauchten Angebote und alle verfügbaren Tarife. Im Free-Tarif können Sie 3 Angebote pro Monat erstellen.',
+        content: 'Klicken Sie in der Seitenleiste auf "Abrechnung". Die Abrechnungsseite zeigt Ihren aktuellen Tarif, die in diesem Monat verbrauchten Angebote und alle verfügbaren Tarife. Im Free-Tarif kann eine neue AV-Firma 3 Entwürfe erstellen und ein Kundenangebot senden oder herunterladen.',
       },
       {
         title: 'Tarife vergleichen',
-        content: 'Vier Tarife stehen zur Auswahl: Free (3 Angebote/Monat, Basis-PDF), Starter für €29 pro Monat (10 KI-Generierungen/Monat, unbegrenzt Angebote, vollständiges Branding, Kundenverwaltung), Pro für €79 pro Monat (40 KI-Generierungen/Monat, unbegrenzt Angebote, individuelle Vorlagen, Analytics) und Business für €179 pro Monat (120 KI-Generierungen/Monat, unbegrenzt Angebote, API-Zugriff, Premium-Support). Wechseln Sie zwischen monatlicher und jährlicher Abrechnung; die jährliche spart 20 %.',
-        tip: 'Ab Starter senden Sie Angebote und Rechnungen unbegrenzt und ohne CueQuote-Wasserzeichen an Kunden. Der Free-Tarif umfasst 3 Angebotssendungen mit Wasserzeichen.',
+        content: 'Vier Tarife stehen zur Auswahl: Free (3 Entwürfe und ein Kundenangebot für neue AV-Firmen), Starter für €29 pro Monat (10 KI-Generierungen/Monat, unbegrenzt Angebote, vollständiges Branding, Kundenverwaltung), Pro für €79 pro Monat (40 KI-Generierungen/Monat, unbegrenzt Angebote, individuelle Vorlagen, Analytics) und Business für €179 pro Monat (120 KI-Generierungen/Monat, unbegrenzt Angebote, API-Zugriff, Premium-Support). Wechseln Sie zwischen monatlicher und jährlicher Abrechnung; die jährliche spart 20 %.',
+        tip: 'Ab Starter senden Sie Angebote und Rechnungen unbegrenzt und ohne CueQuote-Wasserzeichen an Kunden. Neue AV-Firmen haben ein kostenloses Kundenangebot mit Wasserzeichen und können ihre erste Zahlung innerhalb von 30 Tagen zurückverlangen.',
       },
       {
         title: 'Auf einen kostenpflichtigen Tarif upgraden',
