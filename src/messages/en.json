@@ -2311,10 +2311,10 @@
     "quickStart": {
       "title": "Quick Start",
       "content1": "Getting started takes a few minutes. Follow these steps and you'll have your first quote or event budget.",
-      "content2": "Choose \"We send quotes\" if clients ask you for a price, or \"We collect quotes\" if you plan events. Companies that send quotes also answer \"What do you supply?\": AV equipment and crew, Event video and streaming, Interpretation equipment, or Other event services, such as tents, furniture or catering.",
+      "content2": "Choose \"We send quotes to clients\" if clients ask you for a price, or \"We ask suppliers for quotes\" if you plan events. Companies that send quotes also answer \"What do you supply?\": AV equipment and crew, Event video and streaming, Interpretation equipment, or Other event services, such as tents, furniture or catering.",
       "content3": "AV companies start with a starter catalog and ready-made AV templates. Video and interpretation companies get starter items for their trade. Other event services start with their own price list, so the Catalog opens first. Outside AV, the standard inclusions and exclusions start empty, and the client's PDF and email say \"event proposal\". The switch at the top of the sidebar shows your trade (AV, Video, Interpreting or Services) next to Planner. You can change the trade in Settings, on the Company tab; the items in your catalog stay as they are.",
       "step1": "Sign up for a free account at app.cuequote.com",
-      "step2": "Choose \"We send quotes\" or \"We collect quotes\". Then enter your company name, country and currency and, if you send quotes, what you supply",
+      "step2": "Choose \"We send quotes to clients\" or \"We ask suppliers for quotes\". Then enter your company name, country and currency and, if you send quotes, what you supply",
       "step3": "On the start screen, tap your event type and enter the number of guests",
       "step4": "Press Build my quote (or Build my budget). It takes about a minute, and the result opens by itself",
       "step5": "Check the prices, save, and open the full editor. You are asked for your logo the first time you preview, download or send",

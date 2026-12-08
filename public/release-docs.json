@@ -52,7 +52,7 @@
       "quickStart": "shows your trade (AV, Video, Interpreting or Services) next to Planner"
     },
     "tutorials": [
-      "choose \"We send quotes\" or \"We collect quotes\""
+      "choose \"We send quotes to clients\" or \"We ask suppliers for quotes\""
     ]
   }
 }
