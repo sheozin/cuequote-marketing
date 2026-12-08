@@ -571,7 +571,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: "Émettre une pro forma quand il n'y a pas de devis",
         content: "Une pro forma demande un paiement sans être une facture fiscale, ce qu'il vous faut pour un acompte sur un travail convenu par téléphone. Cliquez sur Nouvelle pro forma dans la page Factures et remplissez-la exactement comme une facture. Elle prend son propre numéro PI-, votre série INV- reste sans trou, elle refuse les paiements et n'est jamais transmise à KSeF. Quand le client confirme, « Client a confirmé : émettre la facture » émet une vraie facture avec le numéro suivant de votre série et la date du jour, en gardant la pro forma liée. Si son devis a déjà des factures, CueQuote les liste avant d'émettre la facture, pour que le client ne soit pas facturé deux fois.",
-        tip: "Convertissez à la confirmation, pas à l'envoi. Convertir trop tôt attribue un numéro de votre série à un travail qui pourrait ne pas avoir lieu. Les règles fiscales de date varient selon les pays : demandez à votre comptable.",
+        tip: "Convertissez à la confirmation, pas à l'envoi. Convertir trop tôt attribue un numéro de votre série à un travail qui pourrait ne pas avoir lieu. Les règles fiscales sur la date de facturation varient selon les pays : demandez à votre comptable.",
       },
       {
         title: "Choisir la devise de la facture",
