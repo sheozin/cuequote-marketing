@@ -5,7 +5,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     slug: 'getting-started',
     title: 'Premiers pas',
     description: 'Créez votre compte CueQuote et envoyez votre premier devis généré par IA en moins de 10 minutes.',
-    duration: '5 min',
+    duration: '7 min',
     difficulty: 'beginner',
     category: 'Bases',
     mode: 'both',
@@ -131,7 +131,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     videoUrl: '/videos/pdf-templates.mp4',
     whatYouLearn: [
       'Les 8 styles de modèle PDF et quand utiliser chacun',
-      'Comment la couleur de marque influe sur l\'ensemble du PDF',
+      'Où la couleur de votre marque apparaît dans le PDF',
       'Prévisualiser les modèles avant envoi',
     ],
     steps: [
@@ -141,7 +141,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Définissez la couleur de votre marque',
-        content: 'Cliquez sur le sélecteur de couleur ou saisissez directement un code hexadécimal. La couleur de votre marque pilote l\'ensemble du design du PDF : la bande d\'accentuation en haut, les barres de titre de section, les badges de catégorie, la mise en évidence de l\'investissement total, les puces et la bordure du bloc d\'acceptation. Choisissez une couleur qui représente votre entreprise.',
+        content: 'Cliquez sur le sélecteur de couleur ou saisissez directement un code hexadécimal. La couleur de votre marque apparaît dans chaque modèle, par exemple dans la bande en haut et les barres de titre de section. Le reste dépend du modèle : Exécutif utilise le doré et Technique le noir pour les badges de catégorie et le total. Choisissez une couleur qui représente votre entreprise.',
         tip: 'Testez avec une couleur de saturation moyenne. Les couleurs très claires peuvent être peu visibles, et les couleurs très sombres peuvent paraître lourdes.',
       },
       {
@@ -154,11 +154,11 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Enregistrez et prévisualisez',
-        content: 'Cliquez sur « Enregistrer les modifications » en bas. Ensuite, ouvrez n\'importe quel devis et cliquez sur l\'icône de téléchargement pour générer un PDF. Ouvrez-le pour voir votre modèle avec la couleur de votre marque appliquée partout. Chaque nouveau devis utilisera automatiquement ce modèle.',
+        content: 'Cliquez sur « Enregistrer les modifications » en bas. Ensuite, ouvrez n\'importe quel devis et cliquez sur l\'icône de téléchargement pour générer un PDF. Ouvrez-le pour voir votre modèle avec la couleur de votre marque. Chaque nouveau devis utilisera automatiquement ce modèle.',
       },
       {
         title: 'Changez de modèle à tout moment',
-        content: 'Vous pouvez changer de modèle à tout moment dans les Paramètres. Le changement s\'applique immédiatement à tous les futurs téléchargements PDF. Les devis déjà partagés utiliseront le nouveau modèle la prochaine fois qu\'ils seront consultés. Cela vous permet d\'expérimenter jusqu\'à trouver l\'apparence parfaite.',
+        content: 'Vous pouvez changer de modèle à tout moment dans les Paramètres. Les nouveaux PDF que vous téléchargez utilisent le nouveau modèle. La page du devis en ligne ne change pas, et un client peut encore recevoir un PDF enregistré auparavant. Cela vous permet d\'expérimenter jusqu\'à trouver l\'apparence parfaite.',
         tip: 'Essayez quelques-uns des 8 modèles avec un vrai devis avant de choisir. Les mini-aperçus donnent une indication, mais voir un PDF complet reste la meilleure façon de décider.',
       },
     ],
@@ -196,7 +196,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Comprenez les catégories',
-        content: 'CueQuote propose 10 catégories de matériel : Audio, Vidéo, Éclairage, Interprétation, Streaming, Signalétique, Scénographie, Personnel technique, Transport et Autre. Les catégories déterminent la façon dont les articles sont regroupés dans les devis et les PDF. L\'IA utilise des règles de dimensionnement spécifiques à chaque catégorie ; par exemple, elle ajoute automatiquement une console de mixage lorsque des micros figurent dans la catégorie Audio.',
+        content: 'Le matériel est classé par catégories, par exemple : Audio, Vidéo, Éclairage, Interprétation, Streaming, Signalétique, Scénographie, Personnel technique, Transport et Autre. Les catégories déterminent la façon dont les articles sont regroupés dans les devis et les PDF. L\'IA utilise des règles de dimensionnement spécifiques à chaque catégorie ; par exemple, elle ajoute automatiquement une console de mixage lorsque des micros figurent dans la catégorie Audio.',
       },
       {
         title: 'Définissez des prix par défaut précis',
@@ -405,7 +405,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Comparez les forfaits',
-        content: 'Quatre forfaits sont disponibles : Free (3 brouillons et un devis client pour les nouvelles entreprises de l\'événementiel), Starter à 29 € par mois (10 générations IA/mois, devis illimités, image de marque complète, gestion des clients), Pro à 79 € par mois (40 générations IA/mois, devis illimités, modèles personnalisés, analyses) et Business à 179 € par mois (120 générations IA/mois, devis illimités, accès API, support dédié). Basculez entre facturation mensuelle et annuelle : l\'annuel vous fait économiser 20 %.',
+        content: 'Quatre forfaits sont disponibles : Free (3 brouillons et un devis client pour les nouvelles entreprises de l\'événementiel), Starter à 29 € par mois (10 générations IA/mois, devis illimités, image de marque complète, gestion des clients), Pro à 79 € par mois (40 générations IA/mois, devis illimités, portail client, analyses) et Business à 179 € par mois (120 générations IA/mois, devis illimités, accès API, support dédié). Basculez entre facturation mensuelle et annuelle : l\'annuel vous fait économiser 20 %.',
         tip: 'À partir de Starter, vous envoyez devis et factures à vos clients sans limite et sans le filigrane CueQuote. Les nouvelles entreprises de l\'événementiel ont un devis client gratuit, avec le filigrane, et peuvent demander le remboursement de leur premier paiement dans les 30 jours.',
       },
       {
@@ -419,7 +419,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Gérez votre abonnement',
-        content: 'Une fois abonné, cliquez sur « Gérer la facturation » pour accéder au portail client Stripe. Vous pouvez y mettre à jour votre moyen de paiement, consulter et télécharger les factures passées, changer de forfait ou annuler votre abonnement. Toutes les modifications prennent effet à la fin de votre cycle de facturation en cours.',
+        content: 'Une fois abonné, cliquez sur « Gérer la facturation » pour accéder au portail client Stripe. Vous pouvez y mettre à jour votre moyen de paiement, consulter et télécharger les factures passées, changer de forfait ou annuler votre abonnement. Stripe affiche le montant et la date du changement avant votre confirmation.',
       },
       {
         title: 'Téléchargez les factures',
@@ -457,7 +457,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Gérer l\'accès des clients',
-        content: 'Allez dans Clients. Les clients qui ont un compte portail portent le badge « Portal ». Ouvrez un client pour voir sa date d\'inscription. Pour lui retirer l\'accès au portail, cliquez sur « Revoke Access ». L\'effet est immédiat, mais les liens de devis déjà envoyés continuent de fonctionner. Pour retirer l\'accès définitivement, supprimez ou modifiez d\'abord l\'adresse e-mail de sa fiche client.',
+        content: 'Allez dans Clients. Les clients qui ont un compte portail portent le badge « Portal ». Ouvrez un client pour voir sa date d\'inscription. Pour lui retirer l\'accès au portail, cliquez sur « Révoquer l\'accès ». L\'effet est immédiat, mais les liens de devis déjà envoyés continuent de fonctionner. Le client ne peut pas revenir tant que vous ne cliquez pas sur « Autoriser à nouveau l\'accès ».',
       },
     ],
   },
@@ -571,7 +571,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: "Émettre une pro forma quand il n'y a pas de devis",
         content: "Une pro forma demande un paiement sans être une facture fiscale, ce qu'il vous faut pour un acompte sur un travail convenu par téléphone. Cliquez sur Nouvelle pro forma dans la page Factures et remplissez-la exactement comme une facture. Elle prend son propre numéro PI-, votre série INV- reste sans trou, elle refuse les paiements et n'est jamais transmise à KSeF. Quand le client confirme, « Client a confirmé : émettre la facture » émet une vraie facture avec le numéro suivant de votre série et la date du jour, en gardant la pro forma liée. Si son devis a déjà des factures, CueQuote les liste avant d'émettre la facture, pour que le client ne soit pas facturé deux fois.",
-        tip: "Convertissez à la confirmation, pas à l'envoi. Le fait générateur est l'accord du client, et convertir trop tôt attribue un numéro de votre série à un travail qui pourrait ne pas avoir lieu.",
+        tip: "Convertissez à la confirmation, pas à l'envoi. Convertir trop tôt attribue un numéro de votre série à un travail qui pourrait ne pas avoir lieu. Les règles fiscales de date varient selon les pays : demandez à votre comptable.",
       },
       {
         title: "Choisir la devise de la facture",
@@ -1561,7 +1561,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Un nouveau devis attend l\'approbation',
-        content: 'Avec la validation activée, un nouveau devis affiche un bouton jaune « En attente d\'approbation » à la place de « Envoyer », et un bandeau jaune « En attente de l\'approbation d\'un responsable ». Après une demande de modifications ou un rejet, le bouton indique de nouveau « Soumettre pour approbation » : corrigez le devis et cliquez dessus pour le renvoyer aux responsables.',
+        content: 'Avec la validation activée, un nouveau devis affiche « Soumettre pour approbation » à la place de « Envoyer ». Cliquez dessus quand le devis est prêt : le bouton devient « En attente d’approbation », un bandeau jaune indique « En attente de l’approbation d’un responsable », et les propriétaires et administrateurs reçoivent une notification dans CueQuote. Après une demande de modifications ou un rejet, le bouton indique de nouveau « Soumettre pour approbation » : corrigez le devis et cliquez dessus pour le renvoyer aux responsables.',
       },
       {
         title: 'Le responsable examine le devis',

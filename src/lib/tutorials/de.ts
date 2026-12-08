@@ -5,7 +5,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     slug: 'getting-started',
     title: 'Erste Schritte',
     description: 'Erstellen Sie Ihr CueQuote-Konto und versenden Sie Ihr erstes KI-gestütztes Angebot in unter 10 Minuten.',
-    duration: '5 Min.',
+    duration: '7 Min.',
     difficulty: 'beginner',
     category: 'Grundlagen',
     mode: 'both',
@@ -131,7 +131,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     videoUrl: '/videos/pdf-templates.mp4',
     whatYouLearn: [
       'Die 8 PDF-Vorlagenstile und wann man welchen verwendet',
-      'Wie die Markenfarbe das gesamte PDF beeinflusst',
+      'Wo Ihre Markenfarbe im PDF erscheint',
       'Vorlagen vor dem Versand in der Vorschau ansehen',
     ],
     steps: [
@@ -141,7 +141,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Markenfarbe festlegen',
-        content: 'Klicken Sie auf die Farbauswahl oder geben Sie direkt einen Hex-Code ein. Ihre Markenfarbe prägt das gesamte PDF-Design: den Akzentstreifen oben, die Abschnittstitelbalken, Kategorie-Badges, die Hervorhebung des Gesamtbetrags, die Farben der Aufzählungspunkte und den Rand des Annahmekästchens. Wählen Sie eine Farbe, die Ihr Unternehmen repräsentiert.',
+        content: 'Klicken Sie auf die Farbauswahl oder geben Sie direkt einen Hex-Code ein. Ihre Markenfarbe erscheint in jeder Vorlage, zum Beispiel im Streifen oben und in den Abschnittstitelbalken. Wie viel Sie sonst davon sehen, hängt von der Vorlage ab: Executive verwendet Gold und Technisch Schwarz für Kategorie-Badges und Gesamtbetrag. Wählen Sie eine Farbe, die Ihr Unternehmen repräsentiert.',
         tip: 'Testen Sie mit einer mittelgesättigten Farbe. Sehr helle Farben sind möglicherweise nicht sichtbar, und sehr dunkle Farben können zu schwer wirken.',
       },
       {
@@ -154,11 +154,11 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Speichern und in Vorschau ansehen',
-        content: 'Klicken Sie unten auf "Änderungen speichern". Öffnen Sie dann ein beliebiges Angebot und klicken Sie auf das Download-Symbol, um ein PDF zu erstellen. Öffnen Sie es, um Ihre Vorlage mit Ihrer Markenfarbe durchgängig angewendet zu sehen. Jedes neue Angebot verwendet diese Vorlage automatisch.',
+        content: 'Klicken Sie unten auf "Änderungen speichern". Öffnen Sie dann ein beliebiges Angebot und klicken Sie auf das Download-Symbol, um ein PDF zu erstellen. Öffnen Sie es, um Ihre Vorlage mit Ihrer Markenfarbe zu sehen. Jedes neue Angebot verwendet diese Vorlage automatisch.',
       },
       {
         title: 'Vorlagen jederzeit wechseln',
-        content: 'Sie können Vorlagen jederzeit in den Einstellungen ändern. Die Änderung wird sofort auf alle zukünftigen PDF-Downloads angewendet. Bereits geteilte Angebote verwenden die neue Vorlage beim nächsten Aufruf. So können Sie experimentieren, bis Sie das perfekte Erscheinungsbild gefunden haben.',
+        content: 'Sie können Vorlagen jederzeit in den Einstellungen ändern. Neue PDFs, die Sie herunterladen, verwenden die neue Vorlage. Die Online-Angebotsseite ändert sich nicht, und Kunden erhalten eventuell noch ein früher gespeichertes PDF. So können Sie experimentieren, bis Sie das perfekte Erscheinungsbild gefunden haben.',
         tip: 'Testen Sie einige der 8 Vorlagen mit einem echten Angebot, bevor Sie sich entscheiden. Die Mini-Vorschauen geben einen Hinweis, aber ein vollständiges PDF zu sehen, ist die beste Grundlage für die Wahl.',
       },
     ],
@@ -196,7 +196,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Kategorien verstehen',
-        content: 'CueQuote hat 10 Equipment-Kategorien: Audio, Video, Beleuchtung, Simultandolmetschen, Streaming, Beschilderung, Bühnenbau, Technisches Personal, Transport und Sonstiges. Die Kategorien bestimmen, wie Artikel in Angeboten und PDFs gruppiert werden. Die KI verwendet kategoriespezifische Scoping-Regeln: so ergänzt sie zum Beispiel automatisch ein Mischpult, wenn in der Kategorie Audio Mikrofone enthalten sind.',
+        content: 'Equipment ist in Kategorien gegliedert, zum Beispiel: Audio, Video, Beleuchtung, Simultandolmetschen, Streaming, Beschilderung, Bühnenbau, Technisches Personal, Transport und Sonstiges. Die Kategorien bestimmen, wie Artikel in Angeboten und PDFs gruppiert werden. Die KI verwendet kategoriespezifische Scoping-Regeln: so ergänzt sie zum Beispiel automatisch ein Mischpult, wenn in der Kategorie Audio Mikrofone enthalten sind.',
       },
       {
         title: 'Genaue Standardpreise festlegen',
@@ -405,7 +405,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Tarife vergleichen',
-        content: 'Vier Tarife stehen zur Auswahl: Free (3 Entwürfe und ein Kundenangebot für neue Eventfirmen), Starter für €29 pro Monat (10 KI-Generierungen/Monat, unbegrenzt Angebote, vollständiges Branding, Kundenverwaltung), Pro für €79 pro Monat (40 KI-Generierungen/Monat, unbegrenzt Angebote, individuelle Vorlagen, Analytics) und Business für €179 pro Monat (120 KI-Generierungen/Monat, unbegrenzt Angebote, API-Zugriff, dedizierter Support). Wechseln Sie zwischen monatlicher und jährlicher Abrechnung; die jährliche spart 20 %.',
+        content: 'Vier Tarife stehen zur Auswahl: Free (3 Entwürfe und ein Kundenangebot für neue Eventfirmen), Starter für €29 pro Monat (10 KI-Generierungen/Monat, unbegrenzt Angebote, vollständiges Branding, Kundenverwaltung), Pro für €79 pro Monat (40 KI-Generierungen/Monat, unbegrenzt Angebote, Kundenportal, Analytics) und Business für €179 pro Monat (120 KI-Generierungen/Monat, unbegrenzt Angebote, API-Zugriff, dedizierter Support). Wechseln Sie zwischen monatlicher und jährlicher Abrechnung; die jährliche spart 20 %.',
         tip: 'Ab Starter senden Sie Angebote und Rechnungen unbegrenzt und ohne CueQuote-Wasserzeichen an Kunden. Neue Eventfirmen haben ein kostenloses Kundenangebot mit Wasserzeichen und können ihre erste Zahlung innerhalb von 30 Tagen zurückverlangen.',
       },
       {
@@ -419,7 +419,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Abonnement verwalten',
-        content: 'Nach Abschluss des Abos klicken Sie auf "Abrechnung verwalten", um das Stripe Customer Portal zu öffnen. Hier können Sie Ihre Zahlungsmethode aktualisieren, frühere Rechnungen einsehen und herunterladen, zwischen Tarifen wechseln oder Ihr Abonnement kündigen. Alle Änderungen werden zum Ende des aktuellen Abrechnungszeitraums wirksam.',
+        content: 'Nach Abschluss des Abos klicken Sie auf "Abrechnung verwalten", um das Stripe Customer Portal zu öffnen. Hier können Sie Ihre Zahlungsmethode aktualisieren, frühere Rechnungen einsehen und herunterladen, zwischen Tarifen wechseln oder Ihr Abonnement kündigen. Stripe zeigt Betrag und Datum einer Änderung, bevor Sie sie bestätigen.',
       },
       {
         title: 'Rechnungen herunterladen',
@@ -457,7 +457,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Kundenzugang verwalten',
-        content: 'Gehen Sie zu Kunden. Kunden mit Portal-Konto tragen das Badge "Portal". Öffnen Sie einen Kunden, um sein Registrierungsdatum zu sehen. Um ihm den Portalzugang zu entziehen, klicken Sie auf "Revoke Access". Das wirkt sofort, bereits gesendete Angebotslinks funktionieren aber weiter. Um den Zugang dauerhaft zu entziehen, entfernen oder ändern Sie zuerst die E-Mail-Adresse im Kundeneintrag.',
+        content: 'Gehen Sie zu Kunden. Kunden mit Portal-Konto tragen das Badge "Portal". Öffnen Sie einen Kunden, um sein Registrierungsdatum zu sehen. Um ihm den Portalzugang zu entziehen, klicken Sie auf "Zugang widerrufen". Das wirkt sofort, bereits gesendete Angebotslinks funktionieren aber weiter. Der Kunde kommt erst wieder hinein, wenn Sie auf "Zugang wieder erlauben" klicken.',
       },
     ],
   },
@@ -571,7 +571,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Eine Proforma erstellen, wenn es kein Angebot gibt',
         content: "Eine Proforma fordert eine Zahlung an, ohne eine Steuerrechnung zu sein, genau das Richtige für eine Anzahlung auf telefonisch vereinbarte Arbeit. Klicken Sie auf der Rechnungsseite auf Neue Proforma und füllen Sie sie aus wie eine Rechnung. Sie erhält eine eigene PI-Nummer, damit Ihre INV-Serie lückenlos bleibt, auf sie lassen sich keine Zahlungen erfassen, und sie wird nie an KSeF übermittelt. Bestätigt der Kunde, erstellt die Schaltfläche „Kunde hat bestätigt: Rechnung erstellen“ eine echte Rechnung mit der nächsten Nummer Ihrer Serie und dem heutigen Datum und hält die Proforma damit verknüpft. Hat ihr Angebot bereits Rechnungen, listet CueQuote diese vor dem Ausstellen auf, damit der Kunde nicht doppelt belastet wird.",
-        tip: 'Wandeln Sie bei der Bestätigung um, nicht beim Versand. Der Steuerzeitpunkt ist die Zusage des Kunden, und ein zu frühes Umwandeln vergibt eine Nummer für Arbeit, die vielleicht nicht stattfindet.',
+        tip: 'Wandeln Sie bei der Bestätigung um, nicht beim Versand. Ein zu frühes Umwandeln vergibt eine Nummer für Arbeit, die vielleicht nicht stattfindet. Die steuerlichen Fristen unterscheiden sich je nach Land, fragen Sie Ihre Steuerberatung.',
       },
       {
         title: "Rechnungswährung wählen",
@@ -1561,7 +1561,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Ein neues Angebot wartet auf Freigabe',
-        content: 'Bei aktiver Freigabe zeigt ein neues Angebot dort, wo „Senden“ stünde, eine gelbe Schaltfläche „Warten auf Freigabe“ und ein gelbes Banner „Warten auf Freigabe durch einen Manager“. Wurden Änderungen angefordert oder das Angebot abgelehnt, lautet die Schaltfläche wieder „Zur Freigabe einreichen“: Korrigieren Sie das Angebot und klicken Sie darauf, um es erneut an die Manager zu schicken.',
+        content: 'Bei aktiver Freigabe zeigt ein neues Angebot dort, wo „Senden“ stünde, „Zur Freigabe einreichen“. Klicken Sie darauf, wenn das Angebot fertig ist: Die Schaltfläche wechselt zu „Warten auf Freigabe“, ein gelbes Banner zeigt „Warten auf Freigabe durch einen Manager“, und Inhaber und Admins erhalten eine Benachrichtigung in CueQuote. Wurden Änderungen angefordert oder das Angebot abgelehnt, lautet die Schaltfläche wieder „Zur Freigabe einreichen“: Korrigieren Sie das Angebot und klicken Sie darauf, um es erneut an die Manager zu schicken.',
       },
       {
         title: 'Manager prüft das Angebot',

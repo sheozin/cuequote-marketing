@@ -470,7 +470,7 @@ export default async function ForEventPlannersPage() {
       {/* ── Pricing Teaser ─────────────────────────────────────────────────── */}
       <section style={{ padding: "64px 24px", background: "#ecfdf5", textAlign: "center" }}>
         <div style={{ maxWidth: 600, margin: "0 auto" }}>
-          <Sparkles size={24} style={{ color: "#10b981", marginBottom: 16 }} />
+          <Sparkles size={24} style={{ color: "#10b981", display: "block", margin: "0 auto 16px" }} />
           <h2 style={{
             fontFamily: "var(--font-dm-sans)", fontWeight: 800, fontSize: 28, color: "#08172E",
             marginBottom: 8,

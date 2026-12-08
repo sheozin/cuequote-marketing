@@ -194,7 +194,7 @@ export default async function TutorialsPage() {
                 {t("completeWalkthrough", { defaultValue: "Complete Product Walkthrough" })}
               </h2>
               <p style={{ color: "#6b7280", fontSize: 14, margin: "6px 0 0", maxWidth: 500 }}>
-                {t("walkthroughDesc", { defaultValue: "See every feature end-to-end, from signup to a fully priced, professional event proposal in under 5 minutes." })}
+                {t("walkthroughDesc", { defaultValue: "See every feature end-to-end, from signup to a fully priced, professional event proposal." })}
               </p>
             </div>
             <a

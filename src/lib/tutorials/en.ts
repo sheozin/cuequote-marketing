@@ -5,7 +5,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     slug: 'getting-started',
     title: 'Getting Started',
     description: 'Create your CueQuote account and send your first AI-powered proposal in under 10 minutes.',
-    duration: '5 min',
+    duration: '7 min',
     difficulty: 'beginner',
     category: 'Basics',
     mode: 'both',
@@ -131,7 +131,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     videoUrl: '/videos/pdf-templates.mp4',
     whatYouLearn: [
       'The 8 PDF template styles and when to use each',
-      'How brand color affects the entire PDF',
+      'Where your brand color appears in the PDF',
       'Previewing templates before sending',
     ],
     steps: [
@@ -141,7 +141,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Set your brand color',
-        content: 'Click the color picker or type a hex code directly. Your brand color drives the entire PDF design: the accent stripe at the top, section title bars, category badges, total investment highlight, bullet point colors, and the acceptance box border. Choose a color that represents your company.',
+        content: 'Click the color picker or type a hex code directly. Your brand color appears in every template, for example in the stripe at the top and the section title bars. How much more of it you see depends on the template: Executive uses gold and Technical uses black for the category badges and the total. Choose a color that represents your company.',
         tip: 'Test with a medium-saturation color. Very light colors may not be visible, and very dark colors can look heavy.',
       },
       {
@@ -154,11 +154,11 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Save and preview',
-        content: 'Click "Save Changes" at the bottom. Then go to any proposal, click the download icon to generate a PDF. Open it to see your template with your brand color applied throughout. Every new proposal will use this template automatically.',
+        content: 'Click "Save Changes" at the bottom. Then go to any proposal, click the download icon to generate a PDF. Open it to see your template with your brand color. Every new proposal will use this template automatically.',
       },
       {
         title: 'Switch templates anytime',
-        content: 'You can change templates at any time in Settings. The change applies to all future PDF downloads immediately. Existing shared proposals will use the new template the next time someone views them. This lets you experiment until you find the perfect look.',
+        content: 'You can change templates at any time in Settings. New PDFs you download use the new template. The online proposal page does not change, and a client may still get a PDF that was saved earlier. This lets you experiment until you find the perfect look.',
         tip: 'Try a few of the 8 templates with a real proposal before deciding. The mini previews give a hint, but seeing a full PDF is the best way to choose.',
       },
     ],
@@ -196,7 +196,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Understand categories',
-        content: 'CueQuote has 10 equipment categories: Audio, Video, Lighting, Simultaneous Interpretation, Streaming, Digital Signage, Staging, Labor, Transport, and Other. Categories determine how items are grouped in proposals and PDFs. The AI uses category-specific scoping rules; for example, it automatically adds a mixing console when microphones are in the Audio category.',
+        content: 'Equipment is grouped into categories such as Audio, Video, Lighting, Interpretation, Streaming, Signage, Staging, Labor, Transport, and more. Categories determine how items are grouped in proposals and PDFs. The AI uses category-specific scoping rules; for example, it automatically adds a mixing console when microphones are in the Audio category.',
       },
       {
         title: 'Set accurate default prices',
@@ -406,7 +406,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Compare plans',
-        content: 'Four plans are available: Free (3 drafts and one client quote for new event companies), Starter at 29 per month (10 AI generations/month, unlimited proposals, full branding, client management), Pro at 79 per month (40 AI generations/month, unlimited proposals, custom templates, analytics), and Business at 179 per month (120 AI generations/month, unlimited proposals, API access, dedicated support). Toggle between monthly and annual billing; annual saves 20%.',
+        content: 'Four plans are available: Free (3 drafts and one client quote for new event companies), Starter at €29 per month (10 AI generations/month, unlimited proposals, full branding, client management), Pro at €79 per month (40 AI generations/month, unlimited proposals, client portal, analytics), and Business at €179 per month (120 AI generations/month, unlimited proposals, API access, dedicated support). Toggle between monthly and annual billing; annual saves 20%.',
         tip: 'Starter and up send proposals and invoices to clients without limits and without the CueQuote watermark. New event companies have one free client quote, with the watermark, and can ask for their first payment back within 30 days.',
       },
       {
@@ -420,7 +420,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Manage your subscription',
-        content: 'Once subscribed, click "Manage Billing" to access the Stripe Customer Portal. Here you can update your payment method, view and download past invoices, switch between plans, or cancel your subscription. All changes take effect at the end of your current billing cycle.',
+        content: 'Once subscribed, click "Manage Billing" to access the Stripe Customer Portal. Here you can update your payment method, view and download past invoices, switch between plans, or cancel your subscription. Stripe shows the amount and the date of a change before you confirm it.',
       },
       {
         title: 'Download invoices',
@@ -458,7 +458,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Managing client access',
-        content: 'Go to Clients. Clients with a portal account have a "Portal" badge. Open a client to see when they registered. To end their portal access, click "Revoke Access". It takes effect immediately, but proposal links you already sent keep working. To end access for good, first remove or change the email address on their client record.',
+        content: 'Go to Clients. Clients with a portal account have a "Portal" badge. Open a client to see when they registered. To end their portal access, click "Revoke Access". It takes effect immediately, but proposal links you already sent keep working. The client cannot come back until you click "Allow access again".',
       },
     ],
   },
@@ -572,7 +572,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Raise a proforma when there is no proposal',
         content: "A proforma requests payment without being a tax invoice, which is what you want for a deposit on work agreed by phone. Click New Proforma on the Invoices page and fill it in exactly like an invoice. It takes its own PI- number so your INV- series stays gapless, it refuses payments, and it is never filed to KSeF. When the client confirms, \"Client confirmed: issue invoice\" issues a real invoice with the next number in your series and today's date, and keeps the proforma linked to it. If its proposal already has invoices, CueQuote lists them before it issues the invoice, so the client is not billed twice.",
-        tip: 'Convert on confirmation, not when you send it. The tax point is the client agreeing, and converting early puts a number into your series for work that may not happen.',
+        tip: 'Convert on confirmation, not when you send it. Converting early puts a number into your series for work that may not happen. Tax rules on timing differ by country, so check with your accountant.',
       },
       {
         title: "Choose the invoice currency",
@@ -1562,7 +1562,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'A new proposal waits for approval',
-        content: 'With approval on, a new proposal shows a yellow "Awaiting Approval" button where "Send" would be, and a yellow banner "Awaiting approval from a manager". After changes were requested or the proposal was rejected, the button reads "Submit for Approval" again: fix the proposal and click it to send it back to the managers.',
+        content: 'With approval on, a new proposal shows "Submit for Approval" where "Send" would be. Click it when the proposal is ready: the button changes to "Awaiting Approval", a yellow banner says "Awaiting approval from a manager", and Owners and Admins get a notification in CueQuote. After changes were requested or the proposal was rejected, the button reads "Submit for Approval" again: fix the proposal and click it to send it back to the managers.',
       },
       {
         title: 'Manager reviews the proposal',

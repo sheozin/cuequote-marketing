@@ -5,7 +5,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     slug: 'getting-started',
     title: 'Pierwsze kroki',
     description: 'Załóż konto CueQuote i wyślij pierwszą ofertę opartą na AI w mniej niż 10 minut.',
-    duration: '5 min',
+    duration: '7 min',
     difficulty: 'beginner',
     category: 'Podstawy',
     mode: 'both',
@@ -131,7 +131,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     videoUrl: '/videos/pdf-templates.mp4',
     whatYouLearn: [
       '8 stylów szablonów PDF i kiedy używać każdego z nich',
-      'Jak kolor marki wpływa na cały PDF',
+      'Gdzie w PDF-ie pojawia się kolor marki',
       'Podgląd szablonów przed wysłaniem',
     ],
     steps: [
@@ -141,7 +141,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Ustaw kolor marki',
-        content: 'Kliknij próbnik kolorów lub wpisz kod hex bezpośrednio. Twój kolor marki nadaje ton całemu projektowi PDF: pasek akcentujący na górze, paski tytułów sekcji, etykiety kategorii, wyróżnienie sumy, kolory punktorów oraz obramowanie pola akceptacji. Wybierz kolor reprezentujący Twoją firmę.',
+        content: 'Kliknij próbnik kolorów lub wpisz kod hex bezpośrednio. Kolor marki pojawia się w każdym szablonie, na przykład w pasku na górze i paskach tytułów sekcji. Reszta zależy od szablonu: Ekskluzywny używa złota, a Techniczny czerni w etykietach kategorii i sumie. Wybierz kolor reprezentujący Twoją firmę.',
         tip: 'Wypróbuj kolor o średnim nasyceniu. Bardzo jasne kolory mogą być niewidoczne, a bardzo ciemne mogą wyglądać ciężko.',
       },
       {
@@ -154,11 +154,11 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zapisz i sprawdź podgląd',
-        content: 'Kliknij „Zapisz zmiany” na dole. Następnie przejdź do dowolnej oferty i kliknij ikonę pobierania, aby wygenerować PDF. Otwórz go, aby zobaczyć swój szablon z kolorem marki zastosowanym w całym dokumencie. Każda nowa oferta będzie automatycznie używać tego szablonu.',
+        content: 'Kliknij „Zapisz zmiany” na dole. Następnie przejdź do dowolnej oferty i kliknij ikonę pobierania, aby wygenerować PDF. Otwórz go, aby zobaczyć swój szablon z kolorem marki. Każda nowa oferta będzie automatycznie używać tego szablonu.',
       },
       {
         title: 'Zmień szablon w dowolnym momencie',
-        content: 'Szablony możesz zmienić w każdej chwili w Ustawieniach. Zmiana obowiązuje natychmiast dla wszystkich przyszłych pobrań PDF. Istniejące udostępnione oferty użyją nowego szablonu przy kolejnym wyświetleniu. Dzięki temu możesz eksperymentować, aż znajdziesz idealny wygląd.',
+        content: 'Szablony możesz zmienić w każdej chwili w Ustawieniach. Nowo pobierane przez Ciebie pliki PDF używają nowego szablonu. Strona oferty online się nie zmienia, a klient może nadal otrzymać wcześniej zapisany PDF. Dzięki temu możesz eksperymentować, aż znajdziesz idealny wygląd.',
         tip: 'Wypróbuj kilka z 8 szablonów na prawdziwej ofercie przed wyborem. Minipodglądy dają wskazówkę, ale pełny PDF to najlepszy sposób na decyzję.',
       },
     ],
@@ -196,7 +196,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Poznaj kategorie',
-        content: 'CueQuote ma 10 kategorii sprzętu: Audio, Wideo, Oświetlenie, Tłumaczenie symultaniczne, Streaming, Oznakowanie, Scena, Obsługa techniczna, Transport i Inne. Kategorie decydują o sposobie grupowania pozycji w ofertach i PDF-ach. AI stosuje reguły specyficzne dla kategorii, na przykład automatycznie dodaje stół mikserski, gdy w kategorii Audio są mikrofony.',
+        content: 'Sprzęt jest podzielony na kategorie, na przykład: Audio, Wideo, Oświetlenie, Tłumaczenie symultaniczne, Streaming, Oznakowanie, Scena, Obsługa techniczna, Transport i Inne. Kategorie decydują o sposobie grupowania pozycji w ofertach i PDF-ach. AI stosuje reguły specyficzne dla kategorii, na przykład automatycznie dodaje stół mikserski, gdy w kategorii Audio są mikrofony.',
       },
       {
         title: 'Ustaw dokładne domyślne ceny',
@@ -405,7 +405,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Porównaj plany',
-        content: 'Dostępne są cztery plany: Free (3 szkice i jedna oferta dla klienta dla nowych firm eventowych), Starter za 29 € miesięcznie (10 generacji AI/miesiąc, oferty bez limitu, pełny branding, zarządzanie klientami), Pro za 79 € miesięcznie (40 generacji AI/miesiąc, oferty bez limitu, niestandardowe szablony, analityka) oraz Business za 179 € miesięcznie (120 generacji AI/miesiąc, oferty bez limitu, dostęp do API, dedykowane wsparcie). Przełączaj między rozliczeniem miesięcznym i rocznym. Rocznie oszczędzasz 20%.',
+        content: 'Dostępne są cztery plany: Free (3 szkice i jedna oferta dla klienta dla nowych firm eventowych), Starter za 29 € miesięcznie (10 generacji AI/miesiąc, oferty bez limitu, pełny branding, zarządzanie klientami), Pro za 79 € miesięcznie (40 generacji AI/miesiąc, oferty bez limitu, portal klienta, analityka) oraz Business za 179 € miesięcznie (120 generacji AI/miesiąc, oferty bez limitu, dostęp do API, dedykowane wsparcie). Przełączaj między rozliczeniem miesięcznym i rocznym. Rocznie oszczędzasz 20%.',
         tip: 'Od planu Starter wysyłasz klientom oferty i faktury bez limitu i bez znaku wodnego CueQuote. Nowe firmy eventowe mają jedną darmową ofertę dla klienta, ze znakiem wodnym, i mogą poprosić o zwrot pierwszej płatności w ciągu 30 dni.',
       },
       {
@@ -419,7 +419,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zarządzaj subskrypcją',
-        content: 'Po wykupieniu subskrypcji kliknij „Zarządzaj płatnościami”, aby przejść do Portalu Klienta Stripe. Tutaj możesz zaktualizować metodę płatności, zobaczyć i pobrać dotychczasowe faktury, zmienić plan lub anulować subskrypcję. Wszystkie zmiany obowiązują od końca bieżącego cyklu rozliczeniowego.',
+        content: 'Po wykupieniu subskrypcji kliknij „Zarządzaj płatnościami”, aby przejść do Portalu Klienta Stripe. Tutaj możesz zaktualizować metodę płatności, zobaczyć i pobrać dotychczasowe faktury, zmienić plan lub anulować subskrypcję. Przed potwierdzeniem zmiany Stripe pokazuje jej kwotę i datę.',
       },
       {
         title: 'Pobieraj faktury',
@@ -457,7 +457,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zarządzanie dostępem klientów',
-        content: 'Przejdź do Klientów. Klienci z kontem w portalu mają znacznik „Portal”. Otwórz klienta, aby zobaczyć datę jego rejestracji. Aby odebrać mu dostęp do portalu, kliknij „Revoke Access”. Zmiana działa natychmiast, ale wysłane wcześniej linki do ofert nadal działają. Aby odebrać dostęp na stałe, najpierw usuń lub zmień adres e-mail zapisany w danych klienta.',
+        content: 'Przejdź do Klientów. Klienci z kontem w portalu mają znacznik „Portal”. Otwórz klienta, aby zobaczyć datę jego rejestracji. Aby odebrać mu dostęp do portalu, kliknij „Cofnij dostęp”. Zmiana działa natychmiast, ale wysłane wcześniej linki do ofert nadal działają. Klient nie wróci, dopóki nie klikniesz „Przywróć dostęp”.',
       },
     ],
   },
@@ -543,7 +543,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Wystaw pro formę, gdy nie ma oferty',
         content: "Pro forma prosi o zapłatę, nie będąc fakturą podatkową, i właśnie tego potrzebujesz przy zaliczce za pracę uzgodnioną przez telefon. Kliknij Nowa pro forma na stronie Faktury i wypełnij ją dokładnie jak fakturę. Dostaje własny numer PI-, więc seria INV- pozostaje bez luk, nie przyjmuje płatności i nigdy nie trafia do KSeF. Gdy klient potwierdzi, przycisk „Klient potwierdził: wystaw fakturę” wystawia prawdziwą fakturę z kolejnym numerem serii i dzisiejszą datą, zachowując powiązanie z pro formą. Jeśli oferta tej pro formy ma już faktury, CueQuote pokazuje je przed wystawieniem faktury, aby klient nie został obciążony dwa razy.",
-        tip: 'Wystaw fakturę po potwierdzeniu, nie przy wysyłce pro formy. Obowiązek podatkowy powstaje, gdy klient się zgodzi, a zbyt wczesne wystawienie wprowadza do serii numer za pracę, która może się nie odbyć.',
+        tip: 'Wystaw fakturę po potwierdzeniu, nie przy wysyłce pro formy. Zbyt wczesne wystawienie wprowadza do serii numer za pracę, która może się nie odbyć. O terminie wystawienia decydują przepisy podatkowe, więc zapytaj księgowego.',
       },
       {
         title: "Wybierz walutę faktury",
@@ -1519,7 +1519,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Nowa oferta czeka na zatwierdzenie',
-        content: 'Przy włączonym zatwierdzaniu nowa oferta pokazuje żółty przycisk „Oczekuje na zatwierdzenie” w miejscu przycisku „Wyślij” oraz żółty baner „Oczekuje na zatwierdzenie przez menedżera”. Po poproszeniu o zmiany lub odrzuceniu oferty przycisk znów brzmi „Wyślij do zatwierdzenia”: popraw ofertę i kliknij go, aby odesłać ją do menedżerów.',
+        content: 'Przy włączonym zatwierdzaniu nowa oferta pokazuje „Wyślij do zatwierdzenia” w miejscu przycisku „Wyślij”. Kliknij go, gdy oferta jest gotowa: przycisk zmieni się na „Oczekuje na zatwierdzenie”, pojawi się żółty baner „Oczekuje na zatwierdzenie przez menedżera”, a właściciele i administratorzy dostaną powiadomienie w CueQuote. Po poproszeniu o zmiany lub odrzuceniu oferty przycisk znów brzmi „Wyślij do zatwierdzenia”: popraw ofertę i kliknij go, aby odesłać ją do menedżerów.',
       },
       {
         title: 'Menedżer przegląda ofertę',
