@@ -90,7 +90,7 @@ export default async function TutorialPage({
         text: step.content,
         ...(step.tip ? { tip: { '@type': 'HowToTip', text: step.tip } } : {}),
       })),
-      ...(tutorial.videoUrl ? { video: { '@type': 'VideoObject', name: tutorial.title, description: tutorial.description, contentUrl: tutorial.videoUrl, thumbnailUrl: `https://cuequote.com${tutorial.videoUrl.replace(/\.mp4$/, '.jpg')}` } } : {}),
+      ...(tutorial.videoUrl ? { video: { '@type': 'VideoObject', name: tutorial.title, description: tutorial.description, contentUrl: `https://cuequote.com${tutorial.videoUrl}`, thumbnailUrl: `https://cuequote.com${tutorial.videoUrl.replace(/\.mp4$/, '.jpg')}` } } : {}),
     },
     {
       '@context': 'https://schema.org',

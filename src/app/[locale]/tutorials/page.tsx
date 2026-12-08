@@ -279,7 +279,7 @@ export default async function TutorialsPage() {
                   }}
                 >
                   {/* Cover: a frame of the video, saved next to it as .jpg */}
-                  {tut.videoUrl && (
+                  {tut.videoUrl?.startsWith("/videos/") && (
                     <Image
                       src={tut.videoUrl.replace(/\.mp4$/, ".jpg")}
                       alt={tut.title}
