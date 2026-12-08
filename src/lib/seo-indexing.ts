@@ -1,3 +1,5 @@
+import { locales } from '../i18n/config'
+
 /**
  * Which locale copies of long-tail content we ask Google to index.
  *
@@ -104,4 +106,32 @@ export function longTailRobots(
   if (INDEXABLE_LOCALES.has(locale)) return undefined
   if (slug && MARKET_POSTS[slug]?.includes(locale)) return undefined
   return { index: false, follow: true }
+}
+
+/**
+ * True when a locale's copy of a post is still the English text. The blog team
+ * writes in English and the publisher copies that text into all five message
+ * files, so /pl and /ar served the same article as /blog, each claiming to be
+ * the original. Judged by language, not by comparing with en.json: a refresh
+ * rewrites only the English file. Measured 8 Dec 2026: untranslated posts score
+ * 0.10 or more, translated ones 0.004 or less.
+ */
+export function isEnglishText(content: string[]): boolean {
+  const words = content.filter((p) => !p.startsWith('[IMAGE:')).join(' ').split(/\s+/)
+  const english = words.filter((w) => /^(the|and|with|your|that)$/i.test(w)).length
+  return english / words.length > 0.04
+}
+
+/**
+ * hreflang for long-tail pages: only the copies Google may index. Listing a
+ * noindex copy, or an untranslated one, contradicts that page's own tags.
+ */
+export function longTailLanguages(path: string, slug?: string, englishOnly = false): Record<string, string> {
+  const url = (locale: string) => `https://cuequote.com${locale === 'en' ? '' : `/${locale}`}${path}`
+  const languages: Record<string, string> = {}
+  for (const locale of locales) {
+    if (locale === 'en' || (!englishOnly && !longTailRobots(locale, slug))) languages[locale] = url(locale)
+  }
+  languages['x-default'] = url('en')
+  return languages
 }

@@ -17,12 +17,8 @@ export async function generateMetadata(): Promise<Metadata> {
     title,
     description,
     alternates: {
-      canonical: `https://cuequote.com${localePath}/docs/webhooks`,
-      languages: {
-        en: "https://cuequote.com/docs/webhooks",
-        pl: "https://cuequote.com/pl/docs/webhooks",
-        "x-default": "https://cuequote.com/docs/webhooks",
-      },
+      // English only, so every locale's copy points to the English page.
+      canonical: "https://cuequote.com/docs/webhooks",
     },
     openGraph: {
       title,

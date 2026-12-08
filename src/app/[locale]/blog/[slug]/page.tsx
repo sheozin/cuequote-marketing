@@ -7,7 +7,7 @@ import { ArrowLeft, ArrowRight, Clock, Calendar, Zap } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { publishedPosts } from "../../../../lib/blog-posts";
 import ShareButtons from "../../../../components/ShareButtons";
-import { longTailRobots } from "../../../../lib/seo-indexing";
+import { isEnglishText, longTailLanguages, longTailRobots } from "../../../../lib/seo-indexing";
 import { jsonLd } from "@/lib/json-ld";
 import { sanitizeHtml } from "@/lib/sanitize-html";
 
@@ -45,22 +45,19 @@ export async function generateMetadata({
   const ogImageUrl = `https://cuequote.com/blog/${slug}/opengraph-image`;
   const localePath = locale === 'en' ? '' : `/${locale}`;
   const pagePath = `/blog/${slug}`;
+  // Read from Polish: the publisher writes the same English text into every locale.
+  const tPl = await getTranslations({ locale: 'pl', namespace: 'posts' });
+  const englishOnly = isEnglishText(tPl.raw(`${slug}.content`) as string[]);
   return {
     // The layout adds " | CueQuote"; leave it off when Google would cut the title.
     title: title.length + 11 > 60 ? { absolute: title } : title,
     description,
     // Undefined for locales we still index, so no robots tag is emitted at all.
-    robots: longTailRobots(locale, slug),
+    // An untranslated copy points to the English page instead (canonical below).
+    robots: englishOnly ? undefined : longTailRobots(locale, slug),
     alternates: {
-      canonical: `https://cuequote.com${localePath}${pagePath}`,
-      languages: {
-        'en': `https://cuequote.com${pagePath}`,
-        'pl': `https://cuequote.com/pl${pagePath}`,
-        'ar': `https://cuequote.com/ar${pagePath}`,
-        'de': `https://cuequote.com/de${pagePath}`,
-        'fr': `https://cuequote.com/fr${pagePath}`,
-        'x-default': `https://cuequote.com${pagePath}`,
-      },
+      canonical: `https://cuequote.com${englishOnly ? '' : localePath}${pagePath}`,
+      languages: longTailLanguages(pagePath, slug, englishOnly),
     },
     openGraph: {
       title,
@@ -159,8 +156,12 @@ export default async function BlogPostPage({
   // comparison is pinned first in its category: it earns the most impressions
   // on the site (Search Console, Oct-Nov 2026) but "newest 3" never showed it.
   const CORNERSTONE = "best-av-proposal-software-2026";
-  const relatedPosts = publishedPosts()
-    .filter(p => p.category === post.category && p.slug !== slug)
+  // The others are the next posts in the category, wrapping round, so every post
+  // is linked from its neighbours. "Newest 3" left most posts with one link, from
+  // the blog index, and Google declined to index many of them (8 Dec 2026).
+  const inCategory = publishedPosts().filter(p => p.category === post.category);
+  const at = inCategory.findIndex(p => p.slug === slug);
+  const relatedPosts = [...inCategory.slice(at + 1), ...inCategory.slice(0, at)]
     .sort((a, b) => Number(b.slug === CORNERSTONE) - Number(a.slug === CORNERSTONE))
     .slice(0, 3);
 

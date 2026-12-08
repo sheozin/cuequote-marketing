@@ -8,7 +8,7 @@ import {
   getTutorialNeighbors,
 } from '@/lib/tutorials'
 import type { Metadata } from 'next'
-import { longTailRobots } from '@/lib/seo-indexing'
+import { longTailLanguages, longTailRobots } from '@/lib/seo-indexing'
 import { getLocale, getTranslations } from 'next-intl/server'
 import { jsonLd } from "@/lib/json-ld";
 
@@ -39,14 +39,7 @@ export async function generateMetadata({
     robots: longTailRobots(locale),
     alternates: {
       canonical: `https://cuequote.com${localePath}${pagePath}`,
-      languages: {
-        'en': `https://cuequote.com${pagePath}`,
-        'pl': `https://cuequote.com/pl${pagePath}`,
-        'ar': `https://cuequote.com/ar${pagePath}`,
-        'de': `https://cuequote.com/de${pagePath}`,
-        'fr': `https://cuequote.com/fr${pagePath}`,
-        'x-default': `https://cuequote.com${pagePath}`,
-      },
+      languages: longTailLanguages(pagePath),
     },
     openGraph: { title, description, url: `https://cuequote.com${localePath}${pagePath}`, type: 'article', siteName: 'CueQuote' },
     twitter: { card: 'summary_large_image', title, description },

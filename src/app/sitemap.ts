@@ -6,6 +6,9 @@ import { publishedPosts } from '../lib/blog-posts'
 export const revalidate = 3600
 import { getAllSlugs } from '../lib/tutorials'
 import { locales, defaultLocale } from '../i18n/config'
+import { isEnglishText, longTailLanguages } from '../lib/seo-indexing'
+import pageDates from '../lib/page-dates.json'
+import pl from '../messages/pl.json'
 
 // ── SITEMAP LOCALE STRATEGY ──
 // Phase 1 (current): Only EN + PL in sitemap to build indexing trust with Google.
@@ -18,6 +21,10 @@ import { locales, defaultLocale } from '../i18n/config'
 // lib/seo-indexing.ts), and an indexable page that is never submitted is a page
 // Google finds late or not at all. These two lists must move together.
 const sitemapLocales = ['en', 'pl', 'ar'] as const
+
+// When each page's text last changed: scripts/update-page-dates.mjs. No date is
+// sent for a page it does not know, rather than an invented one.
+const changedOn = (path: string) => (pageDates as Record<string, string>)[path]
 
 function localizedUrl(base: string, path: string, locale: string): string {
   if (locale === defaultLocale) return `${base}${path}`
@@ -49,10 +56,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/privacy', changeFrequency: 'yearly' as const, priority: 0.3 },
     { path: '/terms', changeFrequency: 'yearly' as const, priority: 0.3 },
     { path: '/docs', changeFrequency: 'monthly' as const, priority: 0.7 },
-    { path: '/docs/api', changeFrequency: 'monthly' as const, priority: 0.6 },
-    { path: '/docs/widget', changeFrequency: 'monthly' as const, priority: 0.6 },
-    { path: '/docs/mcp', changeFrequency: 'monthly' as const, priority: 0.6 },
-    { path: '/docs/webhooks', changeFrequency: 'monthly' as const, priority: 0.6 },
     { path: '/tutorials', changeFrequency: 'monthly' as const, priority: 0.6 },
     { path: '/changelog', changeFrequency: 'weekly' as const, priority: 0.5 },
   ]
@@ -60,15 +63,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const entries: MetadataRoute.Sitemap = []
 
   // Static pages — one entry per sitemap locale
-  const siteLastUpdated = new Date('2026-07-24')
   for (const page of staticPages) {
     for (const locale of sitemapLocales) {
       entries.push({
-        url: localizedUrl(base, page.path || '/', locale),
-        lastModified: siteLastUpdated,
+        url: localizedUrl(base, page.path, locale),
+        lastModified: changedOn(page.path),
         changeFrequency: page.changeFrequency,
         priority: page.priority,
-        alternates: alternatesForPath(base, page.path || '/'),
+        alternates: alternatesForPath(base, page.path),
       })
     }
   }
@@ -79,12 +81,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // produced one click in six months. They carry no alternates and appear once,
   // so the sitemap says the same thing the page's canonical and robots do.
   const englishOnlyPages = [
+    { path: '/docs/api', changeFrequency: 'monthly' as const, priority: 0.6 },
+    { path: '/docs/widget', changeFrequency: 'monthly' as const, priority: 0.6 },
+    { path: '/docs/mcp', changeFrequency: 'monthly' as const, priority: 0.6 },
+    { path: '/docs/webhooks', changeFrequency: 'monthly' as const, priority: 0.6 },
     { path: '/compare/rentman-alternative', changeFrequency: 'monthly' as const, priority: 0.7 },
   ]
   for (const page of englishOnlyPages) {
     entries.push({
       url: localizedUrl(base, page.path, 'en'),
-      lastModified: siteLastUpdated,
+      lastModified: changedOn(page.path),
       changeFrequency: page.changeFrequency,
       priority: page.priority,
     })
@@ -95,23 +101,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const locale of sitemapLocales) {
       entries.push({
         url: localizedUrl(base, `/tutorials/${slug}`, locale),
-        lastModified: siteLastUpdated,
+        lastModified: changedOn(`/tutorials/${slug}`),
         changeFrequency: 'monthly',
         priority: 0.5,
-        alternates: alternatesForPath(base, `/tutorials/${slug}`),
+        alternates: { languages: longTailLanguages(`/tutorials/${slug}`) },
       })
     }
   }
 
   // Blog posts
+  const plPosts = pl.posts as unknown as Record<string, { content: string[] }>
   for (const p of publishedPosts()) {
-    for (const locale of sitemapLocales) {
+    const path = `/blog/${p.slug}`
+    const englishOnly = isEnglishText(plPosts[p.slug].content)
+    const changed = changedOn(path)
+    for (const locale of englishOnly ? (['en'] as const) : sitemapLocales) {
       entries.push({
-        url: localizedUrl(base, `/blog/${p.slug}`, locale),
-        lastModified: new Date(p.date),
+        url: localizedUrl(base, path, locale),
+        lastModified: changed > p.date ? changed : p.date,
         changeFrequency: 'monthly',
         priority: 0.6,
-        alternates: alternatesForPath(base, `/blog/${p.slug}`),
+        alternates: { languages: longTailLanguages(path, p.slug, englishOnly) },
       })
     }
   }
