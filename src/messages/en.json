@@ -169,7 +169,7 @@
     "faqQ5": "What happens when I hit my monthly limit?",
     "faqA5": "On paid plans the limit counts AI generations only (generating, regenerating or a risk plan), so you can keep building proposals from your catalog or a template. For more AI generations, upgrade your plan. On the Free plan every draft counts toward the 3.",
     "faqQ6": "Is there a free plan?",
-    "faqA6": "Yes. A new AV company gets 3 drafts and one client quote free, with no card and no time limit. You can send the quote by email or online link, or download it, with the CueQuote watermark, then change it and send it again. For the next client quote you choose a plan, from €29 a month. Event planners get 3 plans a month and can send 3 to clients.",
+    "faqA6": "Yes. A new event company gets 3 drafts and one client quote free, with no card and no time limit. You can send the quote by email or online link, or download it, with the CueQuote watermark, then change it and send it again. For the next client quote you choose a plan, from €29 a month. Event planners get 3 plans a month and can send 3 to clients.",
     "compareTitle": "Compare all features",
     "compareSubtitle": "See exactly what's included in each plan",
     "compProposals": "Proposals",
@@ -245,10 +245,10 @@
     "businessPlannerF4": "API access",
     "businessPlannerF5": "Dedicated account manager",
     "businessPlannerF6": "Custom integrations",
-    "compFreeSends": "AV: 1\nPlanners: 3",
-    "compFreeAi": "AV: 3 in total\nPlanners: 3",
+    "compFreeSends": "Companies: 1\nPlanners: 3",
+    "compFreeAi": "Companies: 3 in total\nPlanners: 3",
     "faqQ7": "Can I get my money back?",
-    "faqA7": "Yes. New AV and event production companies can ask within 30 days of their first payment, and we refund it in full."
+    "faqA7": "Yes. New event companies can ask within 30 days of their first payment, and we refund it in full."
   },
   "homePricing": {
     "freeF1": "3 drafts to try it",
@@ -283,13 +283,13 @@
     "q5": "Can I use my own branding?",
     "a5": "Yes. Upload your logo, set your brand colors, and all PDFs and share pages will use your branding. Your clients see your company, not CueQuote.",
     "q6": "Do you offer a free plan?",
-    "a6": "Yes. A new AV company gets 3 drafts and one client quote free, with no card and no time limit. You can send the quote by email or online link, or download it, with the CueQuote watermark, then change it and send it again. For the next client quote you choose a plan, from €29 a month. Event planners get 3 plans a month and can send 3 to clients.",
+    "a6": "Yes. A new event company gets 3 drafts and one client quote free, with no card and no time limit. You can send the quote by email or online link, or download it, with the CueQuote watermark, then change it and send it again. For the next client quote you choose a plan, from €29 a month. Event planners get 3 plans a month and can send 3 to clients.",
     "q7": "Is there a free plan?",
-    "a7": "Yes. New AV companies get 3 drafts and one client quote free, with no card and no time limit. For the next client quote you choose a plan, from €29 a month, with your money back if you ask within 30 days.",
+    "a7": "Yes. New event companies get 3 drafts and one client quote free, with no card and no time limit. For the next client quote you choose a plan, from €29 a month, with your money back if you ask within 30 days.",
     "q8": "What happens when I hit my proposal limit?",
     "a8": "You can upgrade your plan at any time. On paid plans the limit counts AI generations only, so you can keep building proposals from your catalog.",
     "q9": "What equipment categories does CueQuote cover?",
-    "a9": "Audio, video, lighting, simultaneous interpretation, streaming, digital signage, staging, labor, and transport. We seed your catalog with 30 common AV items, and you can add your own.",
+    "a9": "Audio, video, lighting, simultaneous interpretation, streaming, digital signage, staging, labor, and transport. AV companies start with a starter catalog of common items, video and interpretation companies with a shorter one for their trade. Other event services, such as tents or catering, start with their own price list. You can always add your own items.",
     "q10": "Do I need technical AV knowledge to use CueQuote?",
     "a10": "Not at all. For event planners, CueQuote explains every equipment recommendation in plain language: what it does, why you need it, and what it should cost. No jargon, no guessing."
   },
@@ -2311,12 +2311,14 @@
     "quickStart": {
       "title": "Quick Start",
       "content1": "Getting started takes a few minutes. Follow these steps and you'll have your first quote or event budget.",
+      "content2": "Choose \"We send quotes\" if clients ask you for a price, or \"We collect quotes\" if you plan events. Companies that send quotes also answer \"What do you supply?\": AV equipment and crew, Event video and streaming, Interpretation equipment, or Other event services, such as tents, furniture or catering.",
+      "content3": "AV companies start with a starter catalog and ready-made AV templates. Video and interpretation companies get starter items for their trade. Other event services start with their own price list, so the Catalog opens first. Outside AV, the standard inclusions and exclusions start empty, and the client's PDF and email say \"event proposal\". The switch at the top of the sidebar shows your trade (AV, Video, Interpreting or Services) next to Planner. You can change the trade in Settings, on the Company tab; the items in your catalog stay as they are.",
       "step1": "Sign up for a free account at app.cuequote.com",
-      "step2": "Choose AV company or event planner, then enter your company name, country and currency",
+      "step2": "Choose \"We send quotes\" or \"We collect quotes\". Then enter your company name, country and currency and, if you send quotes, what you supply",
       "step3": "On the start screen, tap your event type and enter the number of guests",
       "step4": "Press Build my quote (or Build my budget). It takes about a minute, and the result opens by itself",
       "step5": "Check the prices, save, and open the full editor. You are asked for your logo the first time you preview, download or send",
-      "tip": "A new AV company gets 3 drafts and one client quote free. No credit card required."
+      "tip": "A new event company gets 3 drafts and one client quote free. No credit card required."
     },
     "creatingProposals": {
       "title": "Creating Proposals",
@@ -2326,7 +2328,7 @@
       "step2": "Enter the event description; be as specific as possible about the venue and requirements",
       "step3": "CueQuote's AI generates a complete equipment list with quantities and pricing. Or click \"Build from catalog\" to skip the AI and add items from your catalog yourself. On the Free plan, \"Build from catalog\" still works once your 3 AI generations are used, until you have created the 3 proposals included. A generated proposal that does not save is kept in your browser for 24 hours",
       "step4": "Review and edit: add, remove, or adjust any line items; start typing an item name to pick it from your catalog with its price",
-      "step5": "Download as a PDF, or email it to your client or share it via a unique link (one client quote is free for new AV companies, unlimited on paid plans)",
+      "step5": "Download as a PDF, or email it to your client or share it via a unique link (one client quote is free for new event companies, unlimited on paid plans)",
       "tip": "Use the share link feature to let clients view proposals online; they can approve directly from the link.",
       "content3": "Every line has a Days column. A line's total is quantity × unit price × days, so the unit price stays your catalogue daily rate and changing how long an item is hired means changing one number. Setup or strike days charged at a reduced rate show as a decimal, for example 2.5 for two show days plus one setup day at half rate. On the PDF, the share link and invoices, the Days column only appears when at least one item runs longer than a day. Each line also has a Disc. % field for a discount on that item alone. The unit price stays your catalogue price, the client sees the percentage off, and a discount on the whole proposal still applies on top. The Discount column only appears on the PDF, the share link and Excel when a line has one."
     },
@@ -2339,7 +2341,7 @@
       "step3": "Set default rental prices per item; these will be used when AI generates proposals",
       "step4": "Organize items into categories for easy browsing",
       "tip": "When you import from CSV, use columns: Name, Category, Price, Description. CueQuote will map them automatically.",
-      "content3": "New AV companies start with a starter catalog at CueQuote reference prices for their market (equipment and crew are adjusted separately, because crew rates vary far more between countries than equipment does). Each one is labelled \"Reference price\" in the catalog and in the proposal editor until you change it, and the client never sees the label. Edit a price to make it yours.",
+      "content3": "New AV companies start with a starter catalog at CueQuote reference prices for their market (equipment and crew are adjusted separately, because crew rates vary far more between countries than equipment does). Each one is labelled \"Reference price\" in the catalog and in the proposal editor until you change it, and the client never sees the label. Edit a price to make it yours. Video and interpretation companies get a shorter starter catalog for their trade. Other event services start empty: upload your price list or add items manually.",
       "content4": "Already have a price list? Click Upload price list in the Catalog (or tick \"I have a price list to upload\" when you sign up) and add a spreadsheet, PDF, Word file or photo. CueQuote picks out each item with its category, unit and price, usually within a minute and always within 24 hours, and shows you a draft. Correct anything, untick what you don't want, and confirm: only then does it reach your catalog. Items with the same name as an existing one update its price."
     },
     "clients": {
@@ -2377,7 +2379,7 @@
     "billingPlans": {
       "title": "Billing & Plans",
       "content1": "CueQuote offers flexible plans to match your business size. Start free and upgrade as you grow.",
-      "step1": "Free, for new AV companies: 3 drafts in total and one client quote, sent by email or online link or downloaded, with the CueQuote watermark. You can change that quote and send it again. For the next one you choose a plan. Event planners, and accounts opened before this rule, have 3 proposals a month and 3 client sends. 1 user",
+      "step1": "Free, for new event companies: 3 drafts in total and one client quote, sent by email or online link or downloaded, with the CueQuote watermark. You can change that quote and send it again. For the next one you choose a plan. Event planners, and accounts opened before this rule, have 3 proposals a month and 3 client sends. 1 user",
       "step2": "Starter (€29/mo): 10 AI generations/month, unlimited proposals, 1 user, full branding, client management, email proposals and invoices to clients, online client links (view, accept and sign)",
       "step3": "Pro (€79/mo): 40 AI generations/month, unlimited proposals, 5 users, custom templates, priority support",
       "step4": "Business (€179/mo): 120 AI generations/month, unlimited proposals, 20 users, API access, dedicated support",
@@ -2387,7 +2389,7 @@
     "settings": {
       "title": "Settings",
       "content1": "The Settings page is where you configure everything about your CueQuote workspace. Keeping your settings up-to-date ensures every proposal reflects your brand accurately.",
-      "step1": "Company Profile: Business name, address, phone, email, and website",
+      "step1": "Company Profile: Business name, what you supply (your trade), address, phone, email, and website",
       "step2": "Logo: Upload your company logo (PNG or SVG recommended, max 2MB)",
       "step3": "Brand Color: Choose a hex color that matches your brand; applied to all PDF templates",
       "step4": "Currency: Set your default currency (USD, EUR, GBP, PLN, and more)",
@@ -2459,7 +2461,7 @@
       "tip": "Use the \"Send Proposal\" button to email the share link directly from CueQuote with a personal message. The email includes a summary of the proposal with a branded CTA button.",
       "content3": "Quotes expire on their own. Every new proposal carries a valid-until date, 30 days ahead by default, which you can change or clear in the Terms & Details tab. Three days before that date CueQuote emails your client a reminder with the share link, sent in your company name with replies coming back to you, and notifies you in the app at the same time. If the date passes with no response, the proposal moves to Expired and the client is told that too.",
       "step6": "Set or clear the valid-until date in Terms & Details: the expiry reminder three days out, and the expiry notice itself, both run from it",
-      "content4": "On the Free plan a new AV company can send or download one client quote. Event planners, and accounts opened before this rule, can send 3 proposals by email or online link. They carry the CueQuote watermark, you see when the client opens them, and the client can accept online. Sending the same proposal again is free. Paid plans, from Starter up, remove the limit and the watermark."
+      "content4": "On the Free plan a new event company can send or download one client quote. Event planners, and accounts opened before this rule, can send 3 proposals by email or online link. They carry the CueQuote watermark, you see when the client opens them, and the client can accept online. Sending the same proposal again is free. Paid plans, from Starter up, remove the limit and the watermark."
     },
     "teamManagement": {
       "title": "Team Management",
@@ -2509,7 +2511,7 @@
       "title": "AI Generation Quota",
       "content1": "Each CueQuote plan includes a monthly AI proposal generation quota. Every time you generate a proposal using AI (including retries), it counts against your monthly limit.",
       "content2": "Before generating, CueQuote shows a confirmation dialog telling you how many generations you have remaining this month. This helps you avoid wasting a slot on an incomplete description. The dialog is skipped for admin and enterprise users.",
-      "step1": "Free plan: 3 AI generations per month. New AV companies can make 3 drafts in total",
+      "step1": "Free plan: 3 AI generations per month. New event companies can make 3 drafts in total",
       "step2": "Starter plan: 10 AI generations per month",
       "step3": "Pro plan: 40 AI generations per month",
       "step4": "Business plan: 120 AI generations per month",
@@ -2683,7 +2685,7 @@
     "plannerBudget": {
       "title": "Understanding Your Event Budget",
       "content1": "When you generate a budget plan in Planner mode, CueQuote's AI creates a comprehensive event production budget with market-rate pricing, crew recommendations, and a suggested timeline.",
-      "content2": "Unlike AV Company mode which uses your catalog prices, Planner mode uses real market rate ranges so you know what to expect when requesting quotes from AV vendors.",
+      "content2": "Your trade's mode (AV, Video, Interpreting or Services) uses your catalog prices. Planner mode uses real market rate ranges, so you know what to expect when requesting quotes from AV vendors.",
       "step1": "Switch to Planner mode and describe your event: include venue, attendee count, and what you need (presentations, live music, branding, etc.)",
       "step2": "Review the Budget Overview showing your total estimated range (e.g. €12,500 - €18,200) with a breakdown of equipment vs crew costs",
       "step3": "Check the Equipment & Services section: each item shows why it's needed and a budget range, not just a single price",
@@ -2791,7 +2793,7 @@
       "title": "Subbing Work Out to Suppliers",
       "content1": "When part of a job goes to a dry-hire house, a dealer or a specialist trade, the Suppliers tab issues them a work order: their scope, their price, the venue and the load-in window, on one link with no login. What it never contains is your client. The end client's name, contact details and the proposal's scope summary stay behind, along with what you are charging: a non-solicitation clause is worth very little if the document it sits on names the client it protects.",
       "content2": "The scope text is generated from the lines you selected, so it describes what the supplier is supplying rather than what the event is about. If the wording, or an item description copied from the proposal, happens to name your client, CueQuote refuses to issue the order and tells you which line to fix. Words that are ordinary vocabulary for you rather than a client's identity can be marked as such once per client and are never flagged again.",
-      "step1": "Open a job and go to the Suppliers tab, then click \"Sub work out\". In AV mode you tick the line items; in Planner mode you award a whole section, such as Catering",
+      "step1": "Open a job and go to the Suppliers tab, then click \"Sub work out\". In your trade's mode (AV, Video, Interpreting or Services) you tick the line items; in Planner mode you award a whole section, such as Catering",
       "step2": "Pick a supplier or create one on the spot: you only need a name. Add their public liability expiry while you are there, because sending is blocked without it",
       "step3": "Review the generated scope, add the site address, access notes and payment terms, then issue and send",
       "step4": "Copy the link to the supplier. They see their scope and price, and accept by typing their name; the date, time and their answer are recorded on the order",
@@ -3424,7 +3426,7 @@
       },
       "templates": {
         "title": "Quote templates",
-        "desc": "Start a new proposal from a ready-made template instead of a blank page."
+        "desc": "Start a new proposal from your own template, or from a ready-made one if you are an AV company."
       },
       "proposal-terms": {
         "title": "Terms and payment schedule",

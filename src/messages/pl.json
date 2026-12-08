@@ -169,7 +169,7 @@
     "faqQ5": "Co się stanie, gdy wyczerpię miesięczny limit?",
     "faqA5": "Na planach płatnych limit liczy tylko generacje AI (generowanie, ponowne generowanie lub plan ryzyka), więc nadal możesz budować oferty z katalogu lub szablonu. Po więcej generacji AI przejdź na wyższy plan. Na planie Free do limitu 3 liczy się każdy szkic.",
     "faqQ6": "Czy jest darmowy plan?",
-    "faqA6": "Tak. Nowa firma AV dostaje za darmo 3 szkice i jedną ofertę dla klienta, bez karty i bez limitu czasu. Ofertę możesz wysłać e-mailem lub linkiem online albo pobrać, ze znakiem wodnym CueQuote, a potem zmienić i wysłać ponownie. Do następnej oferty dla klienta wybierasz plan od 29 € miesięcznie. Organizatorzy wydarzeń mają 3 plany miesięcznie i mogą wysłać klientom 3.",
+    "faqA6": "Tak. Nowa firma eventowa dostaje za darmo 3 szkice i jedną ofertę dla klienta, bez karty i bez limitu czasu. Ofertę możesz wysłać e-mailem lub linkiem online albo pobrać, ze znakiem wodnym CueQuote, a potem zmienić i wysłać ponownie. Do następnej oferty dla klienta wybierasz plan od 29 € miesięcznie. Organizatorzy wydarzeń mają 3 plany miesięcznie i mogą wysłać klientom 3.",
     "compareTitle": "Porównaj wszystkie funkcje",
     "compareSubtitle": "Zobacz dokładnie, co zawiera każdy plan",
     "compProposals": "Oferty",
@@ -245,10 +245,10 @@
     "businessPlannerF4": "Dostęp do API",
     "businessPlannerF5": "Dedykowany opiekun konta",
     "businessPlannerF6": "Własne integracje",
-    "compFreeSends": "AV: 1\nOrganizatorzy: 3",
-    "compFreeAi": "AV: łącznie 3\nOrganizatorzy: 3",
+    "compFreeSends": "Firmy: 1\nOrganizatorzy: 3",
+    "compFreeAi": "Firmy: łącznie 3\nOrganizatorzy: 3",
     "faqQ7": "Czy mogę dostać zwrot pieniędzy?",
-    "faqA7": "Tak. Nowe firmy AV i firmy produkcji eventowej mogą o to poprosić w ciągu 30 dni od pierwszej płatności, a my zwrócimy ją w całości."
+    "faqA7": "Tak. Nowe firmy eventowe mogą o to poprosić w ciągu 30 dni od pierwszej płatności, a my zwrócimy ją w całości."
   },
   "homePricing": {
     "freeF1": "3 szkice na próbę",
@@ -283,13 +283,13 @@
     "q5": "Czy mogę używać własnego brandingu?",
     "a5": "Tak. Prześlij logo, ustaw kolory marki, a wszystkie PDF-y i strony udostępniania będą używać Twojego brandingu. Klienci widzą Twoją firmę, nie CueQuote.",
     "q6": "Czy oferujecie darmowy plan?",
-    "a6": "Tak. Nowa firma AV dostaje za darmo 3 szkice i jedną ofertę dla klienta, bez karty i bez limitu czasu. Ofertę możesz wysłać e-mailem lub linkiem online albo pobrać, ze znakiem wodnym CueQuote, a potem zmienić i wysłać ponownie. Do następnej oferty dla klienta wybierasz plan od 29 € miesięcznie. Organizatorzy wydarzeń mają 3 plany miesięcznie i mogą wysłać klientom 3.",
+    "a6": "Tak. Nowa firma eventowa dostaje za darmo 3 szkice i jedną ofertę dla klienta, bez karty i bez limitu czasu. Ofertę możesz wysłać e-mailem lub linkiem online albo pobrać, ze znakiem wodnym CueQuote, a potem zmienić i wysłać ponownie. Do następnej oferty dla klienta wybierasz plan od 29 € miesięcznie. Organizatorzy wydarzeń mają 3 plany miesięcznie i mogą wysłać klientom 3.",
     "q7": "Czy jest darmowy plan?",
-    "a7": "Tak. Nowe firmy AV dostają za darmo 3 szkice i jedną ofertę dla klienta, bez karty i bez limitu czasu. Do następnej oferty wybierasz plan od 29 € miesięcznie, ze zwrotem pieniędzy, jeśli poprosisz w ciągu 30 dni.",
+    "a7": "Tak. Nowe firmy eventowe dostają za darmo 3 szkice i jedną ofertę dla klienta, bez karty i bez limitu czasu. Do następnej oferty wybierasz plan od 29 € miesięcznie, ze zwrotem pieniędzy, jeśli poprosisz w ciągu 30 dni.",
     "q8": "Co się stanie, gdy wyczerpię limit ofert?",
     "a8": "Możesz w każdej chwili przejść na wyższy plan. Na planach płatnych limit liczy tylko generacje AI, więc nadal możesz budować oferty z katalogu.",
     "q9": "Jakie kategorie sprzętu obejmuje CueQuote?",
-    "a9": "Audio, wideo, oświetlenie, tłumaczenie symultaniczne, streaming, digital signage, scenografia, praca i transport. Wypełniamy katalog 30 popularnymi pozycjami AV, a Ty możesz dodać własne.",
+    "a9": "Audio, wideo, oświetlenie, tłumaczenie symultaniczne, streaming, digital signage, scenografia, praca i transport. Firmy AV zaczynają z katalogiem popularnych pozycji, a firmy wideo i firmy od tłumaczeń symultanicznych z krótszym katalogiem dla swojej branży. Inne usługi eventowe, na przykład namioty czy catering, zaczynają od własnego cennika. Zawsze możesz dodać własne pozycje.",
     "q10": "Czy potrzebuję technicznej wiedzy o AV, żeby korzystać z CueQuote?",
     "a10": "Wcale nie. Dla organizatorów wydarzeń CueQuote wyjaśnia każdą rekomendację sprzętową prostym językiem: co to jest, dlaczego tego potrzebujesz i ile powinno kosztować. Bez żargonu, bez zgadywania."
   },
@@ -2255,12 +2255,14 @@
     "quickStart": {
       "title": "Szybki start",
       "content1": "Start zajmuje kilka minut. Wykonaj te kroki, a przygotujesz pierwszą wycenę lub budżet wydarzenia.",
+      "content2": "Wybierz „Wysyłamy oferty”, jeśli klienci proszą Cię o wycenę, albo „Zbieramy oferty”, jeśli planujesz wydarzenia. Firmy, które wysyłają oferty, odpowiadają też na pytanie „Co oferujesz?”: Sprzęt AV i obsługa techniczna, Wideo i streaming wydarzeń, Sprzęt do tłumaczeń symultanicznych lub Inne usługi eventowe, na przykład namioty, meble czy catering.",
+      "content3": "Firmy AV zaczynają z katalogiem startowym i gotowymi szablonami AV. Firmy wideo i firmy od tłumaczeń symultanicznych dostają pozycje startowe dla swojej branży. Inne usługi eventowe zaczynają od własnego cennika, więc najpierw otwiera się Katalog. Poza branżą AV standardowe uwzględnienia i wykluczenia są na początku puste, a PDF i e-mail do klienta mówią o ofercie eventowej, nie o ofercie AV. Przełącznik u góry paska bocznego pokazuje Twoją branżę (AV, Wideo, Tłumaczenia lub Usługi) obok trybu Planer. Branżę zmienisz w Ustawieniach, w zakładce Firma; pozycje w katalogu pozostaną bez zmian.",
       "step1": "Załóż darmowe konto na app.cuequote.com",
-      "step2": "Wybierz firmę AV lub organizatora wydarzeń, a potem podaj nazwę firmy, kraj i walutę",
+      "step2": "Wybierz „Wysyłamy oferty” lub „Zbieramy oferty”. Potem podaj nazwę firmy, kraj i walutę, a jeśli wysyłasz oferty, także to, co oferujesz",
       "step3": "Na ekranie startowym wybierz rodzaj wydarzenia i wpisz liczbę gości",
       "step4": "Kliknij „Przygotuj moją wycenę” (lub „Przygotuj mój budżet”). Trwa to około minuty, a wynik otworzy się sam",
       "step5": "Sprawdź ceny, zapisz i otwórz pełny edytor. O logo zapytamy przy pierwszym podglądzie, pobraniu lub wysłaniu",
-      "tip": "Nowa firma AV dostaje za darmo 3 szkice i jedną ofertę dla klienta. Karta kredytowa nie jest wymagana."
+      "tip": "Nowa firma eventowa dostaje za darmo 3 szkice i jedną ofertę dla klienta. Karta kredytowa nie jest wymagana."
     },
     "creatingProposals": {
       "title": "Tworzenie ofert",
@@ -2270,7 +2272,7 @@
       "step2": "Wpisz opis wydarzenia: podaj jak najwięcej szczegółów o miejscu i wymaganiach",
       "step3": "AI CueQuote generuje kompletną listę sprzętu z ilościami i cenami. Albo kliknij „Zbuduj z katalogu”, aby pominąć AI i samodzielnie dodać pozycje z katalogu. Na planie Free „Zbuduj z katalogu” działa także po wykorzystaniu 3 generowań AI, dopóki nie utworzysz 3 ofert zawartych w planie. Wygenerowana oferta, której nie udało się zapisać, jest przechowywana w przeglądarce przez 24 godziny",
       "step4": "Przejrzyj i edytuj: dodaj, usuń lub zmień dowolne pozycje; zacznij wpisywać nazwę pozycji, aby wybrać ją z katalogu razem z ceną",
-      "step5": "Pobierz jako PDF albo wyślij klientowi e-mailem lub udostępnij unikalnym linkiem (jedna oferta dla klienta jest darmowa dla nowych firm AV, bez limitu w planach płatnych)",
+      "step5": "Pobierz jako PDF albo wyślij klientowi e-mailem lub udostępnij unikalnym linkiem (jedna oferta dla klienta jest darmowa dla nowych firm eventowych, bez limitu w planach płatnych)",
       "tip": "Użyj funkcji linku udostępniania, aby klienci mogli przeglądać oferty online. Mogą zatwierdzić je bezpośrednio z linku.",
       "content3": "Każda pozycja ma kolumnę Dni. Wartość pozycji to ilość × cena jednostkowa × dni, więc cena jednostkowa pozostaje Twoją dzienną stawką z katalogu, a zmiana czasu wynajmu to zmiana jednej liczby. Dni montażu lub demontażu liczone po obniżonej stawce widać jako ułamek, na przykład 2,5 dla dwóch dni wydarzenia i jednego dnia montażu za połowę stawki. W PDF, w linku udostępniania i na fakturach kolumna Dni pojawia się tylko wtedy, gdy co najmniej jedna pozycja trwa dłużej niż jeden dzień. Każda pozycja ma też pole Rabat % na rabat tylko dla tej pozycji. Cena jednostkowa zostaje ceną z katalogu, klient widzi procent rabatu, a rabat na całą ofertę nadal działa dodatkowo. Kolumna Rabat pojawia się w PDF, linku udostępniania i Excelu tylko wtedy, gdy któraś pozycja ma rabat."
     },
@@ -2283,7 +2285,7 @@
       "step3": "Ustaw domyślne ceny wynajmu dla każdego elementu. Będą one używane przy generowaniu ofert przez AI",
       "step4": "Uporządkuj elementy w kategorie dla łatwego przeglądania",
       "tip": "Podczas importu z CSV użyj kolumn: Nazwa, Kategoria, Cena, Opis. CueQuote zmapuje je automatycznie.",
-      "content3": "Nowe firmy AV zaczynają z katalogiem startowym w cenach referencyjnych CueQuote dla swojego rynku (sprzęt i ekipa są dostosowywane osobno, bo stawki ekip różnią się między krajami znacznie bardziej niż ceny sprzętu). Każda taka cena jest oznaczona jako „Cena referencyjna” w katalogu i w edytorze oferty, dopóki jej nie zmienisz, a klient nigdy nie widzi tego oznaczenia. Zmień cenę, aby stała się Twoja.",
+      "content3": "Nowe firmy AV zaczynają z katalogiem startowym w cenach referencyjnych CueQuote dla swojego rynku (sprzęt i ekipa są dostosowywane osobno, bo stawki ekip różnią się między krajami znacznie bardziej niż ceny sprzętu). Każda taka cena jest oznaczona jako „Cena referencyjna” w katalogu i w edytorze oferty, dopóki jej nie zmienisz, a klient nigdy nie widzi tego oznaczenia. Zmień cenę, aby stała się Twoja. Firmy wideo i firmy od tłumaczeń symultanicznych dostają krótszy katalog startowy dla swojej branży. Inne usługi eventowe zaczynają z pustym katalogiem: wgraj swój cennik lub dodaj pozycje ręcznie.",
       "content4": "Masz już cennik? Kliknij „Wgraj cennik” w Katalogu (lub zaznacz „Mam cennik do wgrania” przy rejestracji) i dodaj arkusz, PDF, plik Word lub zdjęcie. CueQuote wyodrębni każdą pozycję z kategorią, jednostką i ceną, zwykle w minutę, zawsze w ciągu 24 godzin, i pokaże wersję roboczą. Popraw, co trzeba, odznacz zbędne pozycje i zatwierdź: dopiero wtedy trafią do katalogu. Pozycje o tej samej nazwie co istniejące aktualizują ich cenę."
     },
     "clients": {
@@ -2321,7 +2323,7 @@
     "billingPlans": {
       "title": "Rozliczenia i plany",
       "content1": "CueQuote oferuje elastyczne plany dopasowane do wielkości Twojej firmy. Zacznij za darmo i rozwijaj się.",
-      "step1": "Free, dla nowych firm AV: łącznie 3 szkice i jedna oferta dla klienta, wysłana e-mailem lub linkiem online albo pobrana, ze znakiem wodnym CueQuote. Możesz ją zmienić i wysłać ponownie. Do następnej wybierasz plan. Organizatorzy wydarzeń i konta założone przed wprowadzeniem tej zasady mają 3 oferty miesięcznie i 3 wysyłki do klientów. 1 użytkownik",
+      "step1": "Free, dla nowych firm eventowych: łącznie 3 szkice i jedna oferta dla klienta, wysłana e-mailem lub linkiem online albo pobrana, ze znakiem wodnym CueQuote. Możesz ją zmienić i wysłać ponownie. Do następnej wybierasz plan. Organizatorzy wydarzeń i konta założone przed wprowadzeniem tej zasady mają 3 oferty miesięcznie i 3 wysyłki do klientów. 1 użytkownik",
       "step2": "Starter (29 €/mies.): 10 generacji AI/miesiąc, oferty bez limitu, 1 użytkownik, pełny branding, zarządzanie klientami, wysyłka ofert i faktur do klientów e-mailem, linki online dla klientów (podgląd, akceptacja i podpis)",
       "step3": "Pro (79 €/mies.): 40 generacji AI/miesiąc, oferty bez limitu, 5 użytkowników, niestandardowe szablony, priorytetowe wsparcie",
       "step4": "Business (179 €/mies.): 120 generacji AI/miesiąc, oferty bez limitu, 20 użytkowników, dostęp do API, dedykowane wsparcie",
@@ -2331,7 +2333,7 @@
     "settings": {
       "title": "Ustawienia",
       "content1": "Strona Ustawień to miejsce, gdzie konfigurujesz wszystko w swoim workspace CueQuote. Aktualne ustawienia zapewniają, że każda oferta dokładnie odzwierciedla Twoją markę.",
-      "step1": "Profil firmy: Nazwa firmy, adres, telefon, e-mail i strona internetowa",
+      "step1": "Profil firmy: Nazwa firmy, co oferujesz (Twoja branża), adres, telefon, e-mail i strona internetowa",
       "step2": "Logo: Prześlij logo firmy (zalecane PNG lub SVG, maks. 2 MB)",
       "step3": "Kolor marki: Wybierz kolor hex pasujący do Twojej marki; stosowany do wszystkich szablonów PDF",
       "step4": "Waluta: Ustaw domyślną walutę (USD, EUR, GBP, PLN i więcej)",
@@ -2403,7 +2405,7 @@
       "tip": "Użyj przycisku \"Wyślij ofertę\", aby wysłać link udostępniania bezpośrednio z CueQuote wraz z osobistą wiadomością. E-mail zawiera podsumowanie oferty z markowym przyciskiem CTA.",
       "content3": "Oferty wygasają same. Każda nowa oferta ma datę ważności, domyślnie 30 dni do przodu, którą możesz zmienić lub wyczyścić w zakładce Warunki i szczegóły. Trzy dni przed tą datą CueQuote wysyła klientowi przypomnienie z linkiem, w imieniu Twojej firmy, a odpowiedzi wracają do Ciebie; w tym samym momencie dostajesz powiadomienie w aplikacji. Jeśli termin minie bez odpowiedzi, oferta zmienia status na Wygasła i klient również zostaje o tym poinformowany.",
       "step6": "Ustaw lub wyczyść datę ważności w zakładce Warunki i szczegóły: to z niej wynika przypomnienie na trzy dni przed oraz samo powiadomienie o wygaśnięciu",
-      "content4": "W planie Free nowa firma AV może wysłać lub pobrać jedną ofertę dla klienta. Organizatorzy wydarzeń i konta założone przed wprowadzeniem tej zasady mogą wysłać 3 oferty e-mailem lub linkiem online. Mają znak wodny CueQuote, widzisz, kiedy klient je otworzy, a klient może je zaakceptować online. Ponowne wysłanie tej samej oferty jest bezpłatne. Plany płatne, od Starter, znoszą limit i znak wodny."
+      "content4": "W planie Free nowa firma eventowa może wysłać lub pobrać jedną ofertę dla klienta. Organizatorzy wydarzeń i konta założone przed wprowadzeniem tej zasady mogą wysłać 3 oferty e-mailem lub linkiem online. Mają znak wodny CueQuote, widzisz, kiedy klient je otworzy, a klient może je zaakceptować online. Ponowne wysłanie tej samej oferty jest bezpłatne. Plany płatne, od Starter, znoszą limit i znak wodny."
     },
     "teamManagement": {
       "title": "Zarządzanie zespołem",
@@ -2453,7 +2455,7 @@
       "title": "Limit generowania AI",
       "content1": "Każdy plan CueQuote zawiera miesięczny limit generowania ofert przez AI. Każde wygenerowanie oferty przy użyciu AI (w tym powtórzenia) jest odliczane od Twojego miesięcznego limitu.",
       "content2": "Przed generowaniem CueQuote wyświetla okno potwierdzenia informujące, ile generowań pozostało w tym miesiącu. Pomaga to uniknąć marnowania limitu na niekompletny opis. Okno jest pomijane dla użytkowników z rolą administratora i planu enterprise.",
-      "step1": "Plan Free: 3 generowania AI miesięcznie. Nowe firmy AV mogą utworzyć łącznie 3 szkice",
+      "step1": "Plan Free: 3 generowania AI miesięcznie. Nowe firmy eventowe mogą utworzyć łącznie 3 szkice",
       "step2": "Plan Starter: 10 generowań AI miesięcznie",
       "step3": "Plan Pro: 40 generowań AI miesięcznie",
       "step4": "Plan Business: 120 generowań AI miesięcznie",
@@ -2627,7 +2629,7 @@
     "plannerBudget": {
       "title": "Rozumienie budżetu wydarzenia",
       "content1": "Gdy generujesz plan budżetowy w trybie Planner, AI CueQuote tworzy kompleksowy budżet produkcji z cenami rynkowymi, rekomendacjami ekipy i sugerowanym harmonogramem.",
-      "content2": "W odróżnieniu od trybu Firma AV, który używa Twoich cen katalogowych, tryb Planner używa rzeczywistych zakresów cen rynkowych, abyś wiedział czego się spodziewać przy zapytaniu o wyceny.",
+      "content2": "Tryb Twojej branży (AV, Wideo, Tłumaczenia lub Usługi) używa Twoich cen katalogowych. Tryb Planer używa rzeczywistych zakresów cen rynkowych, abyś wiedział, czego się spodziewać przy zapytaniu o wyceny.",
       "step1": "Przełącz się na tryb Planner i opisz swoje wydarzenie: podaj miejsce, liczbę uczestników i czego potrzebujesz",
       "step2": "Sprawdź Przegląd budżetu pokazujący całkowity szacowany zakres (np. 12 500 € - 18 200 €) z podziałem na sprzęt i ekipę",
       "step3": "Sprawdź sekcję Sprzęt i usługi; każdy element pokazuje dlaczego jest potrzebny i zakres budżetu",
@@ -2735,7 +2737,7 @@
       "title": "Zlecanie prac podwykonawcom",
       "content1": "Kiedy część realizacji trafia do wypożyczalni, dealera albo wyspecjalizowanej firmy, zakładka Podwykonawcy wystawia im zlecenie: ich zakres, ich cenę, obiekt i okno montażu - jeden link, bez logowania. Nie ma w nim natomiast Twojego klienta. Nazwa klienta końcowego, dane kontaktowe i podsumowanie zakresu z propozycji zostają u Ciebie, podobnie jak Twoje ceny sprzedaży. Klauzula o zakazie pozyskiwania klientów niewiele znaczy, jeśli dokument, na którym stoi, wskazuje chronionego klienta.",
       "content2": "Tekst zakresu powstaje z wybranych pozycji, więc opisuje to, co dostarcza podwykonawca, a nie czym jest wydarzenie. Jeśli treść, albo opis pozycji skopiowany z propozycji, wskazuje Twojego klienta, CueQuote odmówi wystawienia zlecenia i wskaże pozycję do poprawy. Słowa, które u Ciebie są zwykłym słownictwem, a nie tożsamością klienta, oznaczasz raz przy kliencie i nie są już zgłaszane.",
-      "step1": "Otwórz realizację, przejdź na zakładkę Podwykonawcy i kliknij „Zleć podwykonawcy”. W trybie AV zaznaczasz pozycje, w trybie planisty przyznajesz całą sekcję, na przykład Catering",
+      "step1": "Otwórz realizację, przejdź na zakładkę Podwykonawcy i kliknij „Zleć podwykonawcy”. W trybie swojej branży (AV, Wideo, Tłumaczenia lub Usługi) zaznaczasz pozycje, w trybie Planer przyznajesz całą sekcję, na przykład Catering",
       "step2": "Wybierz podwykonawcę albo utwórz go od razu: wystarczy nazwa. Od razu podaj datę wygaśnięcia OC, bo bez niej wysyłka jest zablokowana",
       "step3": "Sprawdź wygenerowany zakres, dodaj adres obiektu, uwagi o wjeździe i warunki płatności, a potem wystaw i wyślij",
       "step4": "Skopiuj link do podwykonawcy. Zobaczy swój zakres i cenę, a akceptuje wpisując imię i nazwisko; data, godzina i odpowiedź zapisują się przy zleceniu",
@@ -3368,7 +3370,7 @@
       },
       "templates": {
         "title": "Szablony ofert",
-        "desc": "Zaczynaj nową ofertę od gotowego szablonu zamiast od pustej strony."
+        "desc": "Zaczynaj nową ofertę od własnego szablonu albo, jako firma AV, od gotowego."
       },
       "proposal-terms": {
         "title": "Warunki i harmonogram płatności",

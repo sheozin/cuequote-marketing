@@ -29,7 +29,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Complétez l\'onboarding de votre entreprise',
-        content: 'Après avoir vérifié votre e-mail, vous serez guidé à travers un onboarding en 3 étapes : Informations sur l\'entreprise (nom, pays, adresse, numéro de TVA), Image de marque (choisissez la couleur de votre marque ; elle colorera l\'ensemble de votre PDF) et Devise (votre devise par défaut pour les devis). Remplissez le plus d\'informations possible : tout cela apparaît sur vos devis.',
+        content: 'Après avoir vérifié votre e-mail, choisissez « Nous envoyons des devis » ou « Nous demandons des devis » (pour les organisateurs d\'événements). Indiquez ensuite le nom de l\'entreprise, le pays et la devise. Si vous envoyez des devis, répondez aussi à la question « Que proposez-vous ? » : Matériel AV et techniciens, Vidéo et streaming d\'événements, Matériel d\'interprétation ou Autres services événementiels. Si vous choisissez Autres services événementiels ou cochez « J\'ai une liste de prix à importer », le Catalogue s\'ouvre en premier pour que vous ajoutiez vos prix. Le sélecteur en haut de la barre latérale affiche ensuite votre métier (AV, Vidéo, Interprétation ou Services) à côté de Planificateur. Vous pouvez changer de métier dans Paramètres, onglet Entreprise.',
       },
       {
         title: 'Téléchargez le logo de votre entreprise',
@@ -182,7 +182,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Accédez au Catalogue',
-        content: 'Cliquez sur « Catalogue » dans la barre latérale. Vous verrez votre liste d\'équipements classée par catégorie. Une nouvelle société AV démarre avec un catalogue de départ au prix de référence CueQuote pour son marché, chacun marqué « Prix de référence », pour générer et envoyer une première proposition tout de suite. Remplacez un prix par votre tarif et la mention disparaît ; dès lors, l\'IA utilise votre prix.',
+        content: 'Cliquez sur « Catalogue » dans la barre latérale. Vous verrez votre liste d\'équipements classée par catégorie. Une nouvelle société AV démarre avec un catalogue de départ au prix de référence CueQuote pour son marché, chacun marqué « Prix de référence », pour générer et envoyer une première proposition tout de suite. Remplacez un prix par votre tarif et la mention disparaît ; dès lors, l\'IA utilise votre prix. Les sociétés de vidéo et d\'interprétation reçoivent un catalogue de départ plus court pour leur métier. Les autres services événementiels démarrent avec un catalogue vide : importez votre liste de prix ou ajoutez des articles manuellement.',
       },
       {
         title: 'Laissez-nous charger votre liste de prix',
@@ -338,7 +338,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Ouvrez la boîte de dialogue Envoyer',
         content: 'Depuis l\'éditeur de devis, cliquez sur le bouton vert « Envoyer » dans le coin supérieur droit. Une fenêtre s\'ouvre dans laquelle vous pouvez composer l\'e-mail qui accompagnera votre devis. Si un client est associé, son e-mail est pré-rempli.',
-        tip: 'Avec l\'offre Free, une nouvelle société AV peut envoyer un devis client, par e-mail ou par lien, avec le filigrane CueQuote. Le renvoyer est gratuit.',
+        tip: 'Avec l\'offre Free, une nouvelle entreprise de l\'événementiel peut envoyer un devis client, par e-mail ou par lien, avec le filigrane CueQuote. Le renvoyer est gratuit.',
       },
       {
         title: 'Message d\'accueil personnalisé : pré-rempli',
@@ -405,12 +405,12 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Allez dans Facturation',
-        content: 'Cliquez sur « Facturation » dans la barre latérale. La page de facturation affiche votre plan actuel, les devis utilisés ce mois-ci et tous les plans disponibles. Avec le plan Free, une nouvelle société AV peut créer 3 brouillons et envoyer ou télécharger un devis client.',
+        content: 'Cliquez sur « Facturation » dans la barre latérale. La page de facturation affiche votre plan actuel, les devis utilisés ce mois-ci et tous les plans disponibles. Avec le plan Free, une nouvelle entreprise de l\'événementiel peut créer 3 brouillons et envoyer ou télécharger un devis client.',
       },
       {
         title: 'Comparez les plans',
-        content: 'Quatre plans sont disponibles : Free (3 brouillons et un devis client pour les nouvelles sociétés AV), Starter à €29 par mois (10 générations IA/mois, devis illimités, image de marque complète, gestion des clients), Pro à €79 par mois (40 générations IA/mois, devis illimités, modèles personnalisés, analytics) et Business à €179 par mois (120 générations IA/mois, devis illimités, accès API, support dédié). Basculez entre facturation mensuelle et annuelle : l\'annuel vous fait économiser 20 %.',
-        tip: 'À partir de Starter, vous envoyez propositions et factures à vos clients sans limite et sans le filigrane CueQuote. Les nouvelles sociétés AV ont un devis client gratuit, avec le filigrane, et peuvent demander le remboursement de leur premier paiement dans les 30 jours.',
+        content: 'Quatre plans sont disponibles : Free (3 brouillons et un devis client pour les nouvelles entreprises de l\'événementiel), Starter à €29 par mois (10 générations IA/mois, devis illimités, image de marque complète, gestion des clients), Pro à €79 par mois (40 générations IA/mois, devis illimités, modèles personnalisés, analytics) et Business à €179 par mois (120 générations IA/mois, devis illimités, accès API, support dédié). Basculez entre facturation mensuelle et annuelle : l\'annuel vous fait économiser 20 %.',
+        tip: 'À partir de Starter, vous envoyez propositions et factures à vos clients sans limite et sans le filigrane CueQuote. Les nouvelles entreprises de l\'événementiel ont un devis client gratuit, avec le filigrane, et peuvent demander le remboursement de leur premier paiement dans les 30 jours.',
       },
       {
         title: 'Passez à un plan payant',
@@ -802,7 +802,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     mode: 'both',
     videoUrl: '',
     whatYouLearn: [
-      '\u00c9mettre un bon depuis un projet, en mode AV et organisateur',
+      'Émettre un bon depuis un projet, dans le mode de votre métier ou en mode Planificateur',
       'Ce que voit un prestataire \u2014 et les donn\u00e9es client qui ne sortent jamais',
       'Assurance v\u00e9rifi\u00e9e \u00e0 votre date de d\u00e9montage, pas \u00e0 aujourd\'hui',
       'Accepter, r\u00e9voquer, et ce qui est conserv\u00e9 sur le bon',
@@ -811,7 +811,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ouvrez l\'onglet Prestataires',
-        content: 'Ouvrez un projet comportant des lignes, allez dans l\'onglet Prestataires et cliquez \u00ab Sous-traiter \u00bb. En mode AV vous cochez des lignes. En mode organisateur vous attribuez une section enti\u00e8re \u2014 Traiteur, Production, Transport \u2014 d\'un coup.',
+        content: 'Ouvrez un projet comportant des lignes, allez dans l\'onglet Prestataires et cliquez « Sous-traiter ». Dans le mode de votre métier (AV, Vidéo, Interprétation ou Services) vous cochez des lignes. En mode Planificateur vous attribuez d\'un coup une section entière, par exemple Traiteur, Production ou Transport.',
         tip: 'Les prestataires se cr\u00e9ent dans un projet et nulle part ailleurs : vous ne partez jamais d\'un annuaire vide \u00e0 remplir.',
       },
       {
@@ -1638,7 +1638,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Basculer vers le mode Planificateur',
-        content: 'Depuis votre tableau de bord, cliquez sur le sélecteur de mode en haut à droite et sélectionnez "Planificateur". Cela bascule votre interface du mode devis des sociétés AV au mode planification d\'événement. Le mode Planificateur utilise les tarifs du marché au lieu de votre catalogue, ce qui le rend idéal pour les professionnels des événements qui ont besoin de conseils budgétaires indépendants.',
+        content: 'Dans le sélecteur en haut de la barre latérale, cliquez sur « Planificateur ». L\'autre côté du sélecteur affiche votre métier (AV, Vidéo, Interprétation ou Services) : c\'est là que vous créez des devis à partir de votre propre catalogue. Le mode Planificateur utilise les tarifs du marché au lieu de votre catalogue, ce qui le rend idéal pour les professionnels des événements qui ont besoin de conseils budgétaires indépendants.',
         tip: 'Vous pouvez changer de mode à tout moment ; les budgets et réglages de chaque mode restent séparés.',
       },
       {
@@ -1915,7 +1915,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Ouvrir l\'onglet Fournisseurs et cliquer sur Demander des devis',
         content: 'Ouvrez un chantier comportant des lignes, allez dans l\'onglet Fournisseurs et cliquez sur « Demander des devis ». Le bouton est à côté de « Sous-traiter », et avant lui, parce que demander un prix précède l\'engagement de le payer.',
-        tip: 'En mode AV vous cochez des lignes. En mode Planner vous choisissez une section entière, exactement comme pour les ordres de travail.',
+        tip: 'Dans le mode de votre métier (AV, Vidéo, Interprétation ou Services) vous cochez des lignes. En mode Planificateur vous choisissez une section entière, exactement comme pour les ordres de travail.',
       },
       {
         title: 'Choisir plusieurs fournisseurs',

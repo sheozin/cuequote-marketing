@@ -29,7 +29,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Unternehmens-Onboarding abschließen',
-        content: 'Nach der Verifizierung Ihrer E-Mail-Adresse werden Sie durch ein dreistufiges Onboarding geführt: Unternehmensdaten (Name, Land, Adresse, USt-IdNr.), Branding (Wahl Ihrer Markenfarbe, diese färbt Ihr gesamtes PDF) und Währung (Ihre Standardwährung für Angebote). Füllen Sie so viel wie möglich aus: all diese Informationen erscheinen auf Ihren Angeboten.',
+        content: 'Wählen Sie nach der Verifizierung Ihrer E-Mail-Adresse „Wir senden Angebote“ oder „Wir holen Angebote ein“ (für Eventplaner). Geben Sie dann Firmenname, Land und Währung ein. Wenn Sie Angebote senden, beantworten Sie auch die Frage „Was bieten Sie an?“: AV-Technik und Crew, Eventvideo und Streaming, Dolmetschtechnik oder Andere Eventleistungen. Wenn Sie Andere Eventleistungen wählen oder „Ich habe eine Preisliste zum Hochladen“ ankreuzen, öffnet sich zuerst der Katalog, damit Sie Ihre Preise hinzufügen können. Der Schalter oben in der Seitenleiste zeigt danach Ihr Gewerk (AV, Video, Dolmetschen oder Leistungen) neben Planer. Das Gewerk ändern Sie in den Einstellungen im Tab Firma.',
       },
       {
         title: 'Firmenlogo hochladen',
@@ -182,7 +182,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Zum Katalog navigieren',
-        content: 'Klicken Sie in der Seitenleiste auf „Katalog“. Sie sehen Ihre Geräteliste nach Kategorien geordnet. Ein neues AV-Unternehmen startet mit einem Starterkatalog zu CueQuote-Referenzpreisen für seinen Markt, jeder als „Referenzpreis“ markiert, damit Sie sofort ein erstes Angebot erstellen und senden können. Ändern Sie einen Preis auf Ihren eigenen Satz, und die Markierung verschwindet; ab dann kalkuliert die KI mit Ihrem Preis.',
+        content: 'Klicken Sie in der Seitenleiste auf „Katalog“. Sie sehen Ihre Geräteliste nach Kategorien geordnet. Ein neues AV-Unternehmen startet mit einem Starterkatalog zu CueQuote-Referenzpreisen für seinen Markt, jeder als „Referenzpreis“ markiert, damit Sie sofort ein erstes Angebot erstellen und senden können. Ändern Sie einen Preis auf Ihren eigenen Satz, und die Markierung verschwindet; ab dann kalkuliert die KI mit Ihrem Preis. Video- und Dolmetschtechnik-Firmen erhalten einen kürzeren Starterkatalog für ihr Gewerk. Andere Eventleistungen starten mit leerem Katalog: Laden Sie Ihre Preisliste hoch oder fügen Sie Artikel manuell hinzu.',
       },
       {
         title: 'Lassen Sie uns Ihre Preisliste laden',
@@ -338,7 +338,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Senden-Dialog öffnen',
         content: 'Klicken Sie im Angebots-Editor oben rechts auf die grüne Schaltfläche "Senden". Es öffnet sich ein Dialog, in dem Sie die E-Mail zu Ihrem Angebot verfassen können. Ist ein Kunde verknüpft, wird dessen E-Mail-Adresse vorausgefüllt.',
-        tip: 'Im Free-Tarif kann eine neue AV-Firma ein Kundenangebot per E-Mail oder Link senden, mit dem CueQuote-Wasserzeichen. Es erneut zu senden ist kostenlos.',
+        tip: 'Im Free-Tarif kann eine neue Eventfirma ein Kundenangebot per E-Mail oder Link senden, mit dem CueQuote-Wasserzeichen. Es erneut zu senden ist kostenlos.',
       },
       {
         title: 'Personalisierte Begrüßung: automatisch ausgefüllt',
@@ -405,12 +405,12 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Zu Abrechnung gehen',
-        content: 'Klicken Sie in der Seitenleiste auf "Abrechnung". Die Abrechnungsseite zeigt Ihren aktuellen Tarif, die in diesem Monat verbrauchten Angebote und alle verfügbaren Tarife. Im Free-Tarif kann eine neue AV-Firma 3 Entwürfe erstellen und ein Kundenangebot senden oder herunterladen.',
+        content: 'Klicken Sie in der Seitenleiste auf "Abrechnung". Die Abrechnungsseite zeigt Ihren aktuellen Tarif, die in diesem Monat verbrauchten Angebote und alle verfügbaren Tarife. Im Free-Tarif kann eine neue Eventfirma 3 Entwürfe erstellen und ein Kundenangebot senden oder herunterladen.',
       },
       {
         title: 'Tarife vergleichen',
-        content: 'Vier Tarife stehen zur Auswahl: Free (3 Entwürfe und ein Kundenangebot für neue AV-Firmen), Starter für €29 pro Monat (10 KI-Generierungen/Monat, unbegrenzt Angebote, vollständiges Branding, Kundenverwaltung), Pro für €79 pro Monat (40 KI-Generierungen/Monat, unbegrenzt Angebote, individuelle Vorlagen, Analytics) und Business für €179 pro Monat (120 KI-Generierungen/Monat, unbegrenzt Angebote, API-Zugriff, Premium-Support). Wechseln Sie zwischen monatlicher und jährlicher Abrechnung; die jährliche spart 20 %.',
-        tip: 'Ab Starter senden Sie Angebote und Rechnungen unbegrenzt und ohne CueQuote-Wasserzeichen an Kunden. Neue AV-Firmen haben ein kostenloses Kundenangebot mit Wasserzeichen und können ihre erste Zahlung innerhalb von 30 Tagen zurückverlangen.',
+        content: 'Vier Tarife stehen zur Auswahl: Free (3 Entwürfe und ein Kundenangebot für neue Eventfirmen), Starter für €29 pro Monat (10 KI-Generierungen/Monat, unbegrenzt Angebote, vollständiges Branding, Kundenverwaltung), Pro für €79 pro Monat (40 KI-Generierungen/Monat, unbegrenzt Angebote, individuelle Vorlagen, Analytics) und Business für €179 pro Monat (120 KI-Generierungen/Monat, unbegrenzt Angebote, API-Zugriff, Premium-Support). Wechseln Sie zwischen monatlicher und jährlicher Abrechnung; die jährliche spart 20 %.',
+        tip: 'Ab Starter senden Sie Angebote und Rechnungen unbegrenzt und ohne CueQuote-Wasserzeichen an Kunden. Neue Eventfirmen haben ein kostenloses Kundenangebot mit Wasserzeichen und können ihre erste Zahlung innerhalb von 30 Tagen zurückverlangen.',
       },
       {
         title: 'Auf einen kostenpflichtigen Tarif upgraden',
@@ -802,7 +802,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     mode: 'both',
     videoUrl: '',
     whatYouLearn: [
-      'Auftr\u00e4ge aus einem Job heraus ausstellen, im AV- und im Planer-Modus',
+      'Aufträge aus einem Job heraus ausstellen, im Modus Ihres Gewerks und im Planer-Modus',
       'Was ein Dienstleister sieht \u2014 und welche Kundendaten nie herausgehen',
       'Versicherung gegen Ihren Abbautag gepr\u00fcft, nicht gegen heute',
       'Annehmen, widerrufen und was am Auftrag festgehalten wird',
@@ -811,7 +811,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: '\u00d6ffnen Sie den Tab Dienstleister',
-        content: '\u00d6ffnen Sie einen Job mit Positionen, gehen Sie auf den Tab Dienstleister und klicken Sie \u201eArbeit vergeben\u201c. Im AV-Modus haken Sie einzelne Positionen an. Im Planer-Modus vergeben Sie einen ganzen Abschnitt \u2014 Catering, Produktion, Transport \u2014 auf einmal.',
+        content: 'Öffnen Sie einen Job mit Positionen, gehen Sie auf den Tab Dienstleister und klicken Sie „Arbeit vergeben“. Im Modus Ihres Gewerks (AV, Video, Dolmetschen oder Leistungen) haken Sie einzelne Positionen an. Im Planer-Modus vergeben Sie einen ganzen Abschnitt auf einmal, etwa Catering, Produktion oder Transport.',
         tip: 'Dienstleister entstehen innerhalb eines Jobs und sonst nirgends, Sie starten also nie vor einem leeren Verzeichnis.',
       },
       {
@@ -1638,7 +1638,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Wechsel in den Planer-Modus',
-        content: 'Klicken Sie im Dashboard auf den Modusschalter oben rechts und wählen Sie "Planer". Dies wechselt Ihre Oberfläche vom AV-Unternehmens-Angebotsmodus zum Veranstaltungsplanungsmodus. Der Planer-Modus verwendet Marktpreise statt Ihres Katalogs und ist ideal für Veranstaltungsprofis, die unabhängige Budgetanleitungen benötigen.',
+        content: 'Klicken Sie im Schalter oben in der Seitenleiste auf „Planer“. Die andere Seite des Schalters zeigt Ihr Gewerk (AV, Video, Dolmetschen oder Leistungen): Dort erstellen Sie Angebote aus Ihrem eigenen Katalog. Der Planer-Modus verwendet Marktpreise statt Ihres Katalogs und ist ideal für Veranstaltungsprofis, die unabhängige Budgetanleitungen benötigen.',
         tip: 'Sie können jederzeit zwischen den Modi wechseln; Budgets und Einstellungen jedes Modus bleiben getrennt.',
       },
       {
@@ -1915,7 +1915,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Reiter Lieferanten öffnen, „Angebote einholen“ klicken',
         content: 'Öffnen Sie einen Auftrag mit Positionen, gehen Sie auf den Reiter Lieferanten und klicken Sie „Angebote einholen“. Der Knopf steht neben „Fremdvergabe“ und davor, weil die Frage nach dem Preis der Zusage vorausgeht.',
-        tip: 'Im AV-Modus haken Sie einzelne Positionen an. Im Planner-Modus wählen Sie einen ganzen Bereich, genau wie bei Aufträgen.',
+        tip: 'Im Modus Ihres Gewerks (AV, Video, Dolmetschen oder Leistungen) haken Sie einzelne Positionen an. Im Planer-Modus wählen Sie einen ganzen Bereich, genau wie bei Aufträgen.',
       },
       {
         title: 'Mehr als einen Lieferanten wählen',

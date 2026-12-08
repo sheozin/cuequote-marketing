@@ -29,7 +29,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Complete company onboarding',
-        content: 'After verifying your email, you\'ll be guided through a 3-step onboarding: Company Details (name, country, address, VAT number), Branding (pick your brand color; this colors your entire PDF), and Currency (your default currency for proposals). Fill in as much as you can. All of this appears on your proposals.',
+        content: 'After verifying your email, choose "We send quotes" or "We collect quotes" (for event planners). Then enter your company name, country and currency. If you send quotes, also answer "What do you supply?": AV equipment and crew, Event video and streaming, Interpretation equipment, or Other event services. If you choose Other event services, or tick "I have a price list to upload", the Catalog opens first so you can add your prices. The switch at the top of the sidebar then shows your trade (AV, Video, Interpreting or Services) next to Planner. You can change the trade in Settings, on the Company tab.',
       },
       {
         title: 'Upload your company logo',
@@ -182,7 +182,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Navigate to the Catalog',
-        content: 'Click "Catalog" in the sidebar. You\'ll see your equipment list organized by category. A new AV company starts with a starter catalog priced at CueQuote reference prices for its market, each marked "Reference price", so you can generate and send a first proposal straight away. Change any price to your own rate and its label disappears; from then on the AI quotes your price.',
+        content: 'Click "Catalog" in the sidebar. You\'ll see your equipment list organized by category. A new AV company starts with a starter catalog priced at CueQuote reference prices for its market, each marked "Reference price", so you can generate and send a first proposal straight away. Change any price to your own rate and its label disappears; from then on the AI quotes your price. Video and interpretation companies get a shorter starter catalog for their trade. Other event services start empty: upload your price list or add items manually.',
       },
       {
         title: 'Let us load your price list',
@@ -338,7 +338,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Open the Send dialog',
         content: 'From the proposal editor, click the green "Send" button in the top-right corner. A modal opens where you can compose the email that accompanies your proposal. If a client is linked, their email is pre-filled.',
-        tip: 'On the Free plan a new AV company can send one client quote, by email or link, with the CueQuote watermark. Sending it again is free.',
+        tip: 'On the Free plan a new event company can send one client quote, by email or link, with the CueQuote watermark. Sending it again is free.',
       },
       {
         title: 'Personalized greeting, auto-filled',
@@ -406,12 +406,12 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Go to Billing',
-        content: 'Click "Billing" in the sidebar. The billing page shows your current plan, proposals used this month, and all available plans. On the Free plan a new AV company can make 3 drafts and send or download one client quote.',
+        content: 'Click "Billing" in the sidebar. The billing page shows your current plan, proposals used this month, and all available plans. On the Free plan a new event company can make 3 drafts and send or download one client quote.',
       },
       {
         title: 'Compare plans',
-        content: 'Four plans are available: Free (3 drafts and one client quote for new AV companies), Starter at 29 per month (10 AI generations/month, unlimited proposals, full branding, client management), Pro at 79 per month (40 AI generations/month, unlimited proposals, custom templates, analytics), and Business at 179 per month (120 AI generations/month, unlimited proposals, API access, dedicated support). Toggle between monthly and annual billing; annual saves 20%.',
-        tip: 'Starter and up send proposals and invoices to clients without limits and without the CueQuote watermark. New AV companies have one free client quote, with the watermark, and can ask for their first payment back within 30 days.',
+        content: 'Four plans are available: Free (3 drafts and one client quote for new event companies), Starter at 29 per month (10 AI generations/month, unlimited proposals, full branding, client management), Pro at 79 per month (40 AI generations/month, unlimited proposals, custom templates, analytics), and Business at 179 per month (120 AI generations/month, unlimited proposals, API access, dedicated support). Toggle between monthly and annual billing; annual saves 20%.',
+        tip: 'Starter and up send proposals and invoices to clients without limits and without the CueQuote watermark. New event companies have one free client quote, with the watermark, and can ask for their first payment back within 30 days.',
       },
       {
         title: 'Upgrade to a paid plan',
@@ -804,7 +804,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     mode: 'both',
     videoUrl: '',
     whatYouLearn: [
-      'Issuing a work order from inside a job, in AV or Planner mode',
+      'Issuing a work order from inside a job, in your trade\'s mode or Planner mode',
       'What a supplier sees \u2014 and the client details that never leave',
       'Insurance checked against your load-out date, not against today',
       'Accepting, revoking, and what is recorded on the order',
@@ -813,7 +813,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Open the Suppliers tab',
-        content: 'Open any job with line items and go to the Suppliers tab, then click \u201cSub work out\u201d. In AV mode you tick the individual line items you are subbing out. In Planner mode you award a whole section \u2014 Catering, Production, Transport \u2014 in one go.',
+        content: 'Open any job with line items and go to the Suppliers tab, then click “Sub work out”. In your trade\'s mode (AV, Video, Interpreting or Services) you tick the individual line items you are subbing out. In Planner mode you award a whole section, such as Catering, Production or Transport, in one go.',
         tip: 'Suppliers are created inside a job and nowhere else, so you never face an empty directory to fill in before you can start.',
       },
       {
@@ -1648,7 +1648,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Switch to Planner mode',
-        content: 'From your dashboard, click the mode toggle in the top right and select "Planner". This switches your interface from AV Company proposal mode to event production planning mode. Planner mode uses market-rate pricing instead of your catalog, making it ideal for event professionals who need independent budget guidance.',
+        content: 'In the switch at the top of the sidebar, click "Planner". The other side of the switch shows your trade (AV, Video, Interpreting or Services) and is where you make quotes from your own catalog. Planner mode uses market-rate pricing instead of your catalog, making it ideal for event professionals who need independent budget guidance.',
         tip: 'You can switch between modes at any time; your budgets and settings for each mode are kept separate.',
       },
       {
@@ -1925,7 +1925,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Open the Suppliers tab and click Get quotes',
         content: 'Open a job with line items, go to the Suppliers tab and click “Get quotes”. It sits next to “Sub work out”, and reads before it, because asking what something costs comes before committing to pay it.',
-        tip: 'In AV mode you tick individual line items. In Planner mode you choose a whole section, exactly as work orders do.',
+        tip: 'In your trade\'s mode (AV, Video, Interpreting or Services) you tick individual line items. In Planner mode you choose a whole section, exactly as work orders do.',
       },
       {
         title: 'Pick more than one supplier',

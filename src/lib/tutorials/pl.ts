@@ -29,7 +29,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dokończ wdrożenie firmy',
-        content: 'Po weryfikacji e-maila przejdziesz przez 3-etapowe wdrożenie: Dane firmy (nazwa, kraj, adres, NIP), Branding (wybierz kolor marki; nadaje on barwę całemu PDF-owi) oraz Waluta (domyślna waluta dla ofert). Wypełnij jak najwięcej pól. Wszystkie te dane pojawią się w Twoich ofertach.',
+        content: 'Po weryfikacji e-maila wybierz „Wysyłamy oferty” lub „Zbieramy oferty” (dla organizatorów wydarzeń). Potem podaj nazwę firmy, kraj i walutę. Jeśli wysyłasz oferty, odpowiedz też na pytanie „Co oferujesz?”: Sprzęt AV i obsługa techniczna, Wideo i streaming wydarzeń, Sprzęt do tłumaczeń symultanicznych lub Inne usługi eventowe. Jeśli wybierzesz Inne usługi eventowe albo zaznaczysz „Mam cennik do wgrania”, najpierw otworzy się Katalog, aby można było dodać ceny. Przełącznik u góry paska bocznego pokazuje potem Twoją branżę (AV, Wideo, Tłumaczenia lub Usługi) obok trybu Planer. Branżę zmienisz w Ustawieniach, w zakładce Firma.',
       },
       {
         title: 'Prześlij logo firmy',
@@ -182,7 +182,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Przejdź do Katalogu',
-        content: 'Kliknij „Katalog” na pasku bocznym. Zobaczysz listę sprzętu pogrupowaną według kategorii. Nowa firma AV zaczyna z katalogiem startowym wycenionym według cen referencyjnych CueQuote dla swojego rynku, każda oznaczona jako „Cena referencyjna”, więc możesz od razu wygenerować i wysłać pierwszą ofertę. Zmień dowolną cenę na swoją stawkę, a oznaczenie zniknie; od tej pory AI używa Twojej ceny.',
+        content: 'Kliknij „Katalog” na pasku bocznym. Zobaczysz listę sprzętu pogrupowaną według kategorii. Nowa firma AV zaczyna z katalogiem startowym wycenionym według cen referencyjnych CueQuote dla swojego rynku, każda oznaczona jako „Cena referencyjna”, więc możesz od razu wygenerować i wysłać pierwszą ofertę. Zmień dowolną cenę na swoją stawkę, a oznaczenie zniknie; od tej pory AI używa Twojej ceny. Firmy wideo i firmy od tłumaczeń symultanicznych dostają krótszy katalog startowy dla swojej branży. Inne usługi eventowe zaczynają z pustym katalogiem: wgraj swój cennik lub dodaj pozycje ręcznie.',
       },
       {
         title: 'Pozwól nam wczytać Twój cennik',
@@ -338,7 +338,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Otwórz okno Wyślij',
         content: 'W edytorze oferty kliknij zielony przycisk „Wyślij” w prawym górnym rogu. Otworzy się okno, w którym możesz napisać e-mail towarzyszący ofercie. Jeśli klient jest powiązany, jego adres e-mail zostanie wstępnie wpisany.',
-        tip: 'W planie Free nowa firma AV może wysłać jedną ofertę dla klienta, e-mailem lub linkiem, ze znakiem wodnym CueQuote. Ponowne wysłanie jej jest bezpłatne.',
+        tip: 'W planie Free nowa firma eventowa może wysłać jedną ofertę dla klienta, e-mailem lub linkiem, ze znakiem wodnym CueQuote. Ponowne wysłanie jej jest bezpłatne.',
       },
       {
         title: 'Spersonalizowane powitanie: wypełniane automatycznie',
@@ -405,12 +405,12 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Przejdź do Rozliczeń',
-        content: 'Kliknij „Rozliczenia” na pasku bocznym. Strona rozliczeń pokazuje Twój bieżący plan, ofert wykorzystanych w tym miesiącu oraz wszystkie dostępne plany. Na planie Free nowa firma AV może utworzyć 3 szkice i wysłać lub pobrać jedną ofertę dla klienta.',
+        content: 'Kliknij „Rozliczenia” na pasku bocznym. Strona rozliczeń pokazuje Twój bieżący plan, ofert wykorzystanych w tym miesiącu oraz wszystkie dostępne plany. Na planie Free nowa firma eventowa może utworzyć 3 szkice i wysłać lub pobrać jedną ofertę dla klienta.',
       },
       {
         title: 'Porównaj plany',
-        content: 'Dostępne są cztery plany: Free (3 szkice i jedna oferta dla klienta dla nowych firm AV), Starter za €29 miesięcznie (10 generacji AI/miesiąc, oferty bez limitu, pełny branding, zarządzanie klientami), Pro za €79 miesięcznie (40 generacji AI/miesiąc, oferty bez limitu, niestandardowe szablony, analityka) oraz Business za €179 miesięcznie (120 generacji AI/miesiąc, oferty bez limitu, dostęp do API, dedykowane wsparcie). Przełączaj między rozliczeniem miesięcznym i rocznym. Rocznie oszczędzasz 20%.',
-        tip: 'Od planu Starter wysyłasz klientom oferty i faktury bez limitu i bez znaku wodnego CueQuote. Nowe firmy AV mają jedną darmową ofertę dla klienta, ze znakiem wodnym, i mogą poprosić o zwrot pierwszej płatności w ciągu 30 dni.',
+        content: 'Dostępne są cztery plany: Free (3 szkice i jedna oferta dla klienta dla nowych firm eventowych), Starter za €29 miesięcznie (10 generacji AI/miesiąc, oferty bez limitu, pełny branding, zarządzanie klientami), Pro za €79 miesięcznie (40 generacji AI/miesiąc, oferty bez limitu, niestandardowe szablony, analityka) oraz Business za €179 miesięcznie (120 generacji AI/miesiąc, oferty bez limitu, dostęp do API, dedykowane wsparcie). Przełączaj między rozliczeniem miesięcznym i rocznym. Rocznie oszczędzasz 20%.',
+        tip: 'Od planu Starter wysyłasz klientom oferty i faktury bez limitu i bez znaku wodnego CueQuote. Nowe firmy eventowe mają jedną darmową ofertę dla klienta, ze znakiem wodnym, i mogą poprosić o zwrot pierwszej płatności w ciągu 30 dni.',
       },
       {
         title: 'Ulepsz do planu płatnego',
@@ -760,7 +760,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     mode: 'both',
     videoUrl: '',
     whatYouLearn: [
-      'Wystawianie zlecenia z wn\u0119trza realizacji, w trybie AV i planisty',
+      'Wystawianie zlecenia z wnętrza realizacji, w trybie swojej branży i w trybie Planer',
       'Co widzi podwykonawca \u2014 i jakie dane klienta nigdy nie wychodz\u0105',
       'OC sprawdzane wzgl\u0119dem daty demonta\u017cu, nie wzgl\u0119dem dzisiaj',
       'Akceptacja, uniewa\u017cnianie i co zapisuje si\u0119 przy zleceniu',
@@ -769,7 +769,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Otw\u00f3rz zak\u0142adk\u0119 Podwykonawcy',
-        content: 'Otw\u00f3rz realizacj\u0119 z pozycjami, przejd\u017a na zak\u0142adk\u0119 Podwykonawcy i kliknij \u201eZle\u0107 podwykonawcy\u201d. W trybie AV zaznaczasz pojedyncze pozycje. W trybie planisty przyznajesz ca\u0142\u0105 sekcj\u0119 \u2014 Catering, Produkcja, Transport \u2014 za jednym razem.',
+        content: 'Otwórz realizację z pozycjami, przejdź na zakładkę Podwykonawcy i kliknij „Zleć podwykonawcy”. W trybie swojej branży (AV, Wideo, Tłumaczenia lub Usługi) zaznaczasz pojedyncze pozycje. W trybie Planer przyznajesz za jednym razem całą sekcję, na przykład Catering, Produkcja lub Transport.',
         tip: 'Podwykonawc\u00f3w tworzysz wewn\u0105trz realizacji i nigdzie indziej, wi\u0119c nie zaczynasz od pustej kartoteki do wype\u0142nienia.',
       },
       {
@@ -1595,7 +1595,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Przełącz się do trybu Planista',
-        content: 'Z pulpitu kliknij przycisk przełączania trybu w prawym górnym rogu i wybierz „Planista". To przełącza interfejs z trybu ofert AV Company na tryb planowania produkcji imprezy. Tryb Planista używa cen rynkowych zamiast Twojego katalogu, co idealnie nadaje się dla profesjonalistów ds. imprez, którzy potrzebują niezależnych wskazówek budżetowych.',
+        content: 'W przełączniku u góry paska bocznego kliknij „Planer”. Druga strona przełącznika pokazuje Twoją branżę (AV, Wideo, Tłumaczenia lub Usługi): tam tworzysz oferty z własnego katalogu. Tryb Planer używa cen rynkowych zamiast Twojego katalogu, co idealnie nadaje się dla profesjonalistów ds. imprez, którzy potrzebują niezależnych wskazówek budżetowych.',
         tip: 'Możesz przełączać tryby w dowolnym momencie; budżety i ustawienia każdego trybu są przechowywane osobno.',
       },
       {
@@ -1872,7 +1872,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Otwórz zakładkę Dostawcy i kliknij Zbierz oferty',
         content: 'Otwórz zlecenie z pozycjami, przejdź do zakładki Dostawcy i kliknij „Zbierz oferty”. Przycisk stoi obok „Zleć na zewnątrz” i przed nim, bo pytanie o cenę poprzedza zobowiązanie do jej zapłacenia.',
-        tip: 'W trybie AV zaznaczasz pojedyncze pozycje. W trybie Planner wybierasz całą sekcję, dokładnie jak przy zleceniach.',
+        tip: 'W trybie swojej branży (AV, Wideo, Tłumaczenia lub Usługi) zaznaczasz pojedyncze pozycje. W trybie Planer wybierasz całą sekcję, dokładnie jak przy zleceniach.',
       },
       {
         title: 'Wybierz więcej niż jednego dostawcę',

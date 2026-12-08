@@ -169,7 +169,7 @@
     "faqQ5": "Que se passe-t-il quand j'atteins ma limite mensuelle ?",
     "faqA5": "Dans les forfaits payants, la limite ne compte que les générations IA (génération, régénération ou plan de risques) : vous pouvez donc continuer à créer des devis depuis votre catalogue ou un modèle. Pour plus de générations IA, passez à un forfait supérieur. Avec le forfait Free, chaque brouillon compte dans les 3.",
     "faqQ6": "Y a-t-il un plan gratuit ?",
-    "faqA6": "Oui. Une nouvelle société AV reçoit gratuitement 3 brouillons et un devis client, sans carte et sans limite de durée. Vous pouvez envoyer le devis par e-mail ou lien en ligne, ou le télécharger, avec le filigrane CueQuote, puis le modifier et le renvoyer. Pour le devis client suivant, vous choisissez une offre à partir de 29 € par mois. Les organisateurs d'événements ont 3 plans par mois et peuvent en envoyer 3 à leurs clients.",
+    "faqA6": "Oui. Une nouvelle entreprise de l'événementiel reçoit gratuitement 3 brouillons et un devis client, sans carte et sans limite de durée. Vous pouvez envoyer le devis par e-mail ou lien en ligne, ou le télécharger, avec le filigrane CueQuote, puis le modifier et le renvoyer. Pour le devis client suivant, vous choisissez une offre à partir de 29 € par mois. Les organisateurs d'événements ont 3 plans par mois et peuvent en envoyer 3 à leurs clients.",
     "compareTitle": "Comparer toutes les fonctionnalités",
     "compareSubtitle": "Découvrez exactement ce qui est inclus dans chaque forfait",
     "compProposals": "Devis",
@@ -245,10 +245,10 @@
     "businessPlannerF4": "Accès API",
     "businessPlannerF5": "Chargé de compte dédié",
     "businessPlannerF6": "Intégrations personnalisées",
-    "compFreeSends": "AV : 1\nOrganisateurs : 3",
-    "compFreeAi": "AV : 3 au total\nOrganisateurs : 3",
+    "compFreeSends": "Entreprises : 1\nOrganisateurs : 3",
+    "compFreeAi": "Entreprises : 3 au total\nOrganisateurs : 3",
     "faqQ7": "Puis-je être remboursé ?",
-    "faqA7": "Oui. Les nouvelles sociétés AV et de production événementielle peuvent le demander dans les 30 jours suivant leur premier paiement, et nous le remboursons en totalité."
+    "faqA7": "Oui. Les nouvelles entreprises de l'événementiel peuvent le demander dans les 30 jours suivant leur premier paiement, et nous le remboursons en totalité."
   },
   "homePricing": {
     "freeF1": "3 brouillons pour essayer",
@@ -283,13 +283,13 @@
     "q5": "Puis-je utiliser ma propre image de marque ?",
     "a5": "Oui. Téléchargez votre logo, définissez vos couleurs de marque, et tous les PDF et pages de partage utiliseront votre image de marque. Vos clients voient votre entreprise, pas CueQuote.",
     "q6": "Proposez-vous un forfait gratuit ?",
-    "a6": "Oui. Une nouvelle société AV reçoit gratuitement 3 brouillons et un devis client, sans carte et sans limite de durée. Vous pouvez envoyer le devis par e-mail ou lien en ligne, ou le télécharger, avec le filigrane CueQuote, puis le modifier et le renvoyer. Pour le devis client suivant, vous choisissez une offre à partir de 29 € par mois. Les organisateurs d'événements ont 3 plans par mois et peuvent en envoyer 3 à leurs clients.",
+    "a6": "Oui. Une nouvelle entreprise de l'événementiel reçoit gratuitement 3 brouillons et un devis client, sans carte et sans limite de durée. Vous pouvez envoyer le devis par e-mail ou lien en ligne, ou le télécharger, avec le filigrane CueQuote, puis le modifier et le renvoyer. Pour le devis client suivant, vous choisissez une offre à partir de 29 € par mois. Les organisateurs d'événements ont 3 plans par mois et peuvent en envoyer 3 à leurs clients.",
     "q7": "Y a-t-il un plan gratuit ?",
-    "a7": "Oui. Les nouvelles sociétés AV reçoivent gratuitement 3 brouillons et un devis client, sans carte et sans limite de durée. Pour le devis suivant, vous choisissez une offre à partir de 29 € par mois, remboursée si vous le demandez dans les 30 jours.",
+    "a7": "Oui. Les nouvelles entreprises de l'événementiel reçoivent gratuitement 3 brouillons et un devis client, sans carte et sans limite de durée. Pour le devis suivant, vous choisissez une offre à partir de 29 € par mois, remboursée si vous le demandez dans les 30 jours.",
     "q8": "Que se passe-t-il quand j'atteins ma limite de devis ?",
     "a8": "Vous pouvez passer à un forfait supérieur à tout moment. Dans les forfaits payants, la limite ne compte que les générations IA : vous pouvez donc continuer à créer des devis depuis votre catalogue.",
     "q9": "Quelles catégories d'équipement CueQuote couvre-t-il ?",
-    "a9": "Audio, vidéo, éclairage, interprétation simultanée, streaming, affichage numérique, scénographie, main-d'œuvre et transport. Nous pré-remplissons votre catalogue avec 30 articles AV courants, et vous pouvez ajouter les vôtres.",
+    "a9": "Audio, vidéo, éclairage, interprétation simultanée, streaming, affichage numérique, scénographie, main-d'œuvre et transport. Les sociétés AV démarrent avec un catalogue d'articles courants, les sociétés de vidéo et d'interprétation avec un catalogue plus court pour leur métier. Les autres services événementiels, comme les tentes ou le traiteur, démarrent avec leur propre liste de prix. Vous pouvez toujours ajouter vos articles.",
     "q10": "Ai-je besoin de connaissances techniques en AV pour utiliser CueQuote ?",
     "a10": "Pas du tout. Pour les planificateurs d'événements, CueQuote explique chaque recommandation d'équipement en langage clair : ce que c'est, pourquoi vous en avez besoin et ce que ça devrait coûter. Pas de jargon, pas de devinettes."
   },
@@ -2280,12 +2280,14 @@
     "quickStart": {
       "title": "Démarrage rapide",
       "content1": "La prise en main ne demande que quelques minutes. Suivez ces étapes pour créer votre premier devis ou budget d'événement.",
+      "content2": "Choisissez « Nous envoyons des devis » si des clients vous demandent un prix, ou « Nous demandons des devis » si vous organisez des événements. Les entreprises qui envoient des devis répondent aussi à la question « Que proposez-vous ? » : Matériel AV et techniciens, Vidéo et streaming d'événements, Matériel d'interprétation ou Autres services événementiels, par exemple tentes, mobilier ou traiteur.",
+      "content3": "Les sociétés AV démarrent avec un catalogue de départ et des modèles AV prêts à l'emploi. Les sociétés de vidéo et d'interprétation reçoivent des articles de départ pour leur métier. Les autres services événementiels démarrent avec leur propre liste de prix : le Catalogue s'ouvre donc en premier. Hors AV, les inclusions et exclusions standard sont vides au départ, et le PDF et l'e-mail envoyés au client parlent d'un devis événementiel, et non d'un devis AV. Le sélecteur en haut de la barre latérale affiche votre métier (AV, Vidéo, Interprétation ou Services) à côté de Planificateur. Vous pouvez changer de métier dans Paramètres, onglet Entreprise ; les articles de votre catalogue ne changent pas.",
       "step1": "Créez un compte gratuit sur app.cuequote.com",
-      "step2": "Choisissez prestataire AV ou organisateur, puis indiquez le nom de l'entreprise, le pays et la devise",
+      "step2": "Choisissez « Nous envoyons des devis » ou « Nous demandons des devis ». Indiquez ensuite le nom de l'entreprise, le pays, la devise et, si vous envoyez des devis, ce que vous proposez",
       "step3": "Sur l'écran de départ, choisissez le type d'événement et indiquez le nombre d'invités",
       "step4": "Cliquez sur « Créer mon devis » (ou « Créer mon budget »). Cela prend environ une minute et le résultat s'ouvre tout seul",
       "step5": "Vérifiez les prix, enregistrez et ouvrez l'éditeur complet. Votre logo vous est demandé au premier aperçu, téléchargement ou envoi",
-      "tip": "Une nouvelle société AV reçoit gratuitement 3 brouillons et un devis client. Aucune carte bancaire requise."
+      "tip": "Une nouvelle entreprise de l'événementiel reçoit gratuitement 3 brouillons et un devis client. Aucune carte bancaire requise."
     },
     "creatingProposals": {
       "title": "Créer des devis",
@@ -2295,7 +2297,7 @@
       "step2": "Saisissez la description de l'événement : soyez aussi précis que possible sur le lieu et les exigences",
       "step3": "L'IA de CueQuote génère une liste complète d'équipements avec quantités et prix. Ou cliquez sur « Créer depuis le catalogue » pour passer l'IA et ajouter vous-même les éléments de votre catalogue. Avec le forfait Free, « Créer depuis le catalogue » fonctionne encore une fois vos 3 générations IA utilisées, jusqu'à ce que vous ayez créé les 3 devis inclus. Un devis généré qui ne s'enregistre pas est conservé dans votre navigateur pendant 24 heures",
       "step4": "Vérifiez et modifiez : ajoutez, supprimez ou ajustez les lignes ; commencez à saisir le nom d'un élément pour le choisir dans votre catalogue avec son prix",
-      "step5": "Téléchargez-la en PDF, ou envoyez-la à votre client par e-mail ou partagez-la via un lien unique (un devis client est gratuit pour les nouvelles sociétés AV, sans limite avec les offres payantes)",
+      "step5": "Téléchargez-la en PDF, ou envoyez-la à votre client par e-mail ou partagez-la via un lien unique (un devis client est gratuit pour les nouvelles entreprises de l'événementiel, sans limite avec les offres payantes)",
       "tip": "Utilisez la fonction de lien de partage pour permettre aux clients de consulter les devis en ligne : ils peuvent approuver directement depuis le lien.",
       "content3": "Chaque ligne a une colonne Jours. Le total d'une ligne est quantité × prix unitaire × jours : le prix unitaire reste votre tarif journalier du catalogue, et changer la durée de location revient à modifier un seul chiffre. Les jours de montage ou de démontage facturés à un tarif réduit s'affichent en décimal, par exemple 2,5 pour deux jours d'événement et un jour de montage à demi-tarif. Dans le PDF, le lien de partage et les factures, la colonne Jours n'apparaît que si au moins une ligne dure plus d'une journée. Chaque ligne a aussi un champ Remise % pour une remise sur cet article seul. Le prix unitaire reste celui du catalogue, le client voit le pourcentage, et une remise sur tout le devis s'applique toujours en plus. La colonne Remise n'apparaît dans le PDF, le lien de partage et Excel que lorsqu'une ligne en a une."
     },
@@ -2308,7 +2310,7 @@
       "step3": "Définissez les prix de location par défaut par élément : ils seront utilisés lors de la génération de devis par l'IA",
       "step4": "Organisez les éléments en catégories pour faciliter la navigation",
       "tip": "Lors de l'import CSV, utilisez les colonnes : Nom, Catégorie, Prix, Description. CueQuote les associera automatiquement.",
-      "content3": "Les nouvelles sociétés AV démarrent avec un catalogue de départ aux prix de référence CueQuote pour leur marché (l'équipement et le personnel sont ajustés séparément, car les tarifs du personnel varient bien plus d'un pays à l'autre que ceux du matériel). Chacun porte la mention « Prix de référence » dans le catalogue et dans l'éditeur de proposition jusqu'à ce que vous le modifiiez, et le client ne voit jamais cette mention. Modifiez un prix pour qu'il devienne le vôtre.",
+      "content3": "Les nouvelles sociétés AV démarrent avec un catalogue de départ aux prix de référence CueQuote pour leur marché (l'équipement et le personnel sont ajustés séparément, car les tarifs du personnel varient bien plus d'un pays à l'autre que ceux du matériel). Chacun porte la mention « Prix de référence » dans le catalogue et dans l'éditeur de proposition jusqu'à ce que vous le modifiiez, et le client ne voit jamais cette mention. Modifiez un prix pour qu'il devienne le vôtre. Les sociétés de vidéo et d'interprétation reçoivent un catalogue de départ plus court pour leur métier. Les autres services événementiels démarrent avec un catalogue vide : importez votre liste de prix ou ajoutez des articles manuellement.",
       "content4": "Vous avez déjà une liste de prix ? Cliquez sur « Importer une liste de prix » dans le Catalogue (ou cochez « J'ai une liste de prix à importer » à l'inscription) et ajoutez un tableur, un PDF, un fichier Word ou une photo. CueQuote relève chaque article avec sa catégorie, son unité et son prix, généralement en une minute et toujours sous 24 heures, puis vous montre un brouillon. Corrigez, décochez ce que vous ne voulez pas et confirmez : ce n'est qu'alors qu'il entre dans votre catalogue. Un article portant le nom d'un article existant met à jour son prix."
     },
     "clients": {
@@ -2346,7 +2348,7 @@
     "billingPlans": {
       "title": "Facturation et forfaits",
       "content1": "CueQuote propose des forfaits flexibles adaptés à la taille de votre entreprise. Commencez gratuitement et évoluez selon vos besoins.",
-      "step1": "Free, pour les nouvelles sociétés AV : 3 brouillons au total et un devis client, envoyé par e-mail ou lien en ligne ou téléchargé, avec le filigrane CueQuote. Vous pouvez le modifier et le renvoyer. Pour le suivant, vous choisissez une offre. Les organisateurs d'événements et les comptes ouverts avant cette règle ont 3 propositions par mois et 3 envois aux clients. 1 utilisateur",
+      "step1": "Free, pour les nouvelles entreprises de l'événementiel : 3 brouillons au total et un devis client, envoyé par e-mail ou lien en ligne ou téléchargé, avec le filigrane CueQuote. Vous pouvez le modifier et le renvoyer. Pour le suivant, vous choisissez une offre. Les organisateurs d'événements et les comptes ouverts avant cette règle ont 3 propositions par mois et 3 envois aux clients. 1 utilisateur",
       "step2": "Starter (29 €/mois) : 10 générations IA/mois, devis illimités, 1 utilisateur, branding complet, gestion des clients, envoi des devis et des factures aux clients par e-mail, liens client en ligne (consulter, accepter et signer)",
       "step3": "Pro (79 €/mois) : 40 générations IA/mois, devis illimités, 5 utilisateurs, modèles personnalisés, support prioritaire",
       "step4": "Business (179 €/mois) : 120 générations IA/mois, devis illimités, 20 utilisateurs, accès API, support dédié",
@@ -2356,7 +2358,7 @@
     "settings": {
       "title": "Paramètres",
       "content1": "La page Paramètres est l'endroit où vous configurez tout dans votre espace CueQuote. Des paramètres à jour garantissent que chaque devis reflète fidèlement votre marque.",
-      "step1": "Profil de l'entreprise : Nom, adresse, téléphone, e-mail et site web",
+      "step1": "Profil de l'entreprise : Nom, ce que vous proposez (votre métier), adresse, téléphone, e-mail et site web",
       "step2": "Logo : Téléchargez votre logo d'entreprise (PNG ou SVG recommandé, max 2 Mo)",
       "step3": "Couleur de marque : Choisissez un code couleur hex correspondant à votre marque ; appliqué à tous les modèles PDF",
       "step4": "Devise : Définissez votre devise par défaut (USD, EUR, GBP, PLN et plus)",
@@ -2428,7 +2430,7 @@
       "tip": "Utilisez le bouton \"Envoyer le devis\" pour envoyer le lien de partage directement depuis CueQuote avec un message personnalisé. L'e-mail contient un résumé du devis avec un bouton CTA à votre image.",
       "content3": "Les devis expirent d'eux-mêmes. Chaque nouveau devis porte une date de validité, fixée à 30 jours par défaut, que vous pouvez modifier ou effacer dans l'onglet Conditions & Détails. Trois jours avant cette date, CueQuote envoie à votre client un rappel avec le lien de partage, au nom de votre société et avec les réponses qui vous reviennent, et vous prévient dans l'application au même moment. Si la date passe sans réponse, le devis bascule en Expiré et le client en est informé également.",
       "step6": "Définissez ou effacez la date de validité dans Conditions & Détails : le rappel trois jours avant et l'avis d'expiration en découlent tous les deux",
-      "content4": "Avec l'offre Free, une nouvelle société AV peut envoyer ou télécharger un devis client. Les organisateurs d'événements et les comptes ouverts avant cette règle peuvent envoyer 3 propositions par e-mail ou lien en ligne. Elles portent le filigrane CueQuote, vous voyez quand le client les ouvre, et le client peut accepter en ligne. Renvoyer la même proposition est gratuit. Les offres payantes, à partir de Starter, suppriment la limite et le filigrane."
+      "content4": "Avec l'offre Free, une nouvelle entreprise de l'événementiel peut envoyer ou télécharger un devis client. Les organisateurs d'événements et les comptes ouverts avant cette règle peuvent envoyer 3 propositions par e-mail ou lien en ligne. Elles portent le filigrane CueQuote, vous voyez quand le client les ouvre, et le client peut accepter en ligne. Renvoyer la même proposition est gratuit. Les offres payantes, à partir de Starter, suppriment la limite et le filigrane."
     },
     "teamManagement": {
       "title": "Gestion d'équipe",
@@ -2478,7 +2480,7 @@
       "title": "Quota de génération IA",
       "content1": "Chaque plan CueQuote inclut un quota mensuel de génération de devis par IA. Chaque fois que vous générez un devis avec l'IA (y compris les nouvelles tentatives), cela est décompté de votre limite mensuelle.",
       "content2": "Avant de générer, CueQuote affiche une boîte de dialogue de confirmation indiquant combien de générations il vous reste ce mois-ci. Cela vous aide à éviter de gaspiller un créneau sur une description incomplète. Cette boîte de dialogue est masquée pour les utilisateurs administrateur et entreprise.",
-      "step1": "Plan Free : 3 générations IA par mois. Les nouvelles sociétés AV peuvent créer 3 brouillons au total",
+      "step1": "Plan Free : 3 générations IA par mois. Les nouvelles entreprises de l'événementiel peuvent créer 3 brouillons au total",
       "step2": "Plan Starter : 10 générations IA par mois",
       "step3": "Plan Pro : 40 générations IA par mois",
       "step4": "Plan Business : 120 générations IA par mois",
@@ -2652,7 +2654,7 @@
     "plannerBudget": {
       "title": "Comprendre votre budget événementiel",
       "content1": "Lorsque vous générez un plan budgétaire en mode Planificateur, l'IA de CueQuote crée un budget de production événementiel complet avec des prix aux tarifs du marché, des recommandations d'équipe et un calendrier suggéré.",
-      "content2": "Contrairement au mode Société AV qui utilise vos prix catalogue, le mode Planificateur utilise de vraies fourchettes de tarifs du marché pour que vous sachiez à quoi vous attendre.",
+      "content2": "Le mode de votre métier (AV, Vidéo, Interprétation ou Services) utilise vos prix catalogue. Le mode Planificateur utilise de vraies fourchettes de tarifs du marché pour que vous sachiez à quoi vous attendre.",
       "step1": "Passez en mode Planificateur et décrivez votre événement : lieu, nombre de participants et ce dont vous avez besoin",
       "step2": "Consultez la Vue d'ensemble du budget avec la fourchette totale estimée (ex. 12 500 € - 18 200 €) et la répartition équipements/équipe",
       "step3": "Consultez la section Équipements & Services ; chaque article indique pourquoi il est nécessaire et une fourchette budgétaire",
@@ -2760,7 +2762,7 @@
       "title": "Sous-traiter une partie du projet",
       "content1": "Quand une partie d'un projet part chez un loueur, un revendeur ou un corps de métier spécialisé, l'onglet Prestataires lui émet un bon de commande : son périmètre, son prix, le lieu et le créneau de montage, sur un lien sans connexion. Ce qu'il ne contient jamais, c'est votre client. Le nom du client final, ses coordonnées et le résumé de périmètre de la proposition restent chez vous, tout comme vos prix de vente : une clause de non-sollicitation ne vaut pas grand-chose si le document qui la porte nomme le client qu'elle protège.",
       "content2": "Le texte de périmètre est rédigé à partir des lignes choisies : il décrit ce que le prestataire fournit, pas ce qu'est l'événement. Si la formulation, ou une description de ligne reprise de la proposition, nomme votre client, CueQuote refuse d'émettre le bon et vous indique la ligne à corriger. Les mots qui relèvent de votre vocabulaire courant plutôt que de l'identité d'un client se marquent une fois par client et ne sont plus jamais signalés.",
-      "step1": "Ouvrez un projet, allez dans l'onglet Prestataires et cliquez « Sous-traiter ». En mode AV vous cochez des lignes ; en mode organisateur vous attribuez une section entière, par exemple Traiteur",
+      "step1": "Ouvrez un projet, allez dans l'onglet Prestataires et cliquez « Sous-traiter ». Dans le mode de votre métier (AV, Vidéo, Interprétation ou Services) vous cochez des lignes ; en mode Planificateur vous attribuez une section entière, par exemple Traiteur",
       "step2": "Choisissez un prestataire ou créez-le sur place : un nom suffit. Renseignez dans la foulée l'expiration de sa RC pro, sans laquelle l'envoi est bloqué",
       "step3": "Relisez le périmètre généré, ajoutez l'adresse du site, les notes d'accès et les conditions de paiement, puis émettez et envoyez",
       "step4": "Copiez le lien vers le prestataire. Il voit son périmètre et son prix, et accepte en saisissant son nom. La date, l'heure et sa réponse sont conservées sur le bon",
@@ -3393,7 +3395,7 @@
       },
       "templates": {
         "title": "Modèles de devis",
-        "desc": "Démarrez un devis à partir d'un modèle prêt à l'emploi plutôt que d'une page blanche."
+        "desc": "Démarrez un devis à partir de votre propre modèle ou, si vous êtes une société AV, d'un modèle prêt à l'emploi."
       },
       "proposal-terms": {
         "title": "Conditions et échéancier",

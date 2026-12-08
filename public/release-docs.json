@@ -46,5 +46,13 @@
     "tutorials": [
       "can make 3 drafts and send or download one client quote"
     ]
+  },
+  "1.88.0": {
+    "docs": {
+      "quickStart": "shows your trade (AV, Video, Interpreting or Services) next to Planner"
+    },
+    "tutorials": [
+      "choose \"We send quotes\" or \"We collect quotes\""
+    ]
   }
 }

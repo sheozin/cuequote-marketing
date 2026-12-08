@@ -169,7 +169,7 @@
     "faqQ5": "Was passiert, wenn ich mein Monatslimit erreiche?",
     "faqA5": "In bezahlten Tarifen zählt das Limit nur KI-Generierungen (Generieren, Neugenerieren oder ein Risikoplan), Angebote aus Ihrem Katalog oder einer Vorlage können Sie also weiter erstellen. Für mehr KI-Generierungen upgraden Sie Ihren Tarif. Im Free-Tarif zählt jeder Entwurf zu den 3.",
     "faqQ6": "Gibt es einen kostenlosen Plan?",
-    "faqA6": "Ja. Eine neue AV-Firma erhält 3 Entwürfe und ein Kundenangebot kostenlos, ohne Karte und ohne Zeitlimit. Sie können das Angebot per E-Mail oder Online-Link senden oder herunterladen, mit dem CueQuote-Wasserzeichen, und es danach ändern und erneut senden. Für das nächste Kundenangebot wählen Sie einen Tarif ab 29 € im Monat. Eventplaner erhalten 3 Pläne im Monat und können 3 an Kunden senden.",
+    "faqA6": "Ja. Eine neue Eventfirma erhält 3 Entwürfe und ein Kundenangebot kostenlos, ohne Karte und ohne Zeitlimit. Sie können das Angebot per E-Mail oder Online-Link senden oder herunterladen, mit dem CueQuote-Wasserzeichen, und es danach ändern und erneut senden. Für das nächste Kundenangebot wählen Sie einen Tarif ab 29 € im Monat. Eventplaner erhalten 3 Pläne im Monat und können 3 an Kunden senden.",
     "compareTitle": "Alle Funktionen vergleichen",
     "compareSubtitle": "Sehen Sie genau, was in jedem Tarif enthalten ist",
     "compProposals": "Angebote",
@@ -245,10 +245,10 @@
     "businessPlannerF4": "API-Zugang",
     "businessPlannerF5": "Persönlicher Account-Manager",
     "businessPlannerF6": "Individuelle Integrationen",
-    "compFreeSends": "AV: 1\nPlaner: 3",
-    "compFreeAi": "AV: 3 gesamt\nPlaner: 3",
+    "compFreeSends": "Firmen: 1\nPlaner: 3",
+    "compFreeAi": "Firmen: 3 gesamt\nPlaner: 3",
     "faqQ7": "Bekomme ich mein Geld zurück?",
-    "faqA7": "Ja. Neue AV- und Eventproduktionsfirmen können sich innerhalb von 30 Tagen nach der ersten Zahlung melden, und wir erstatten sie vollständig."
+    "faqA7": "Ja. Neue Eventfirmen können sich innerhalb von 30 Tagen nach der ersten Zahlung melden, und wir erstatten sie vollständig."
   },
   "homePricing": {
     "freeF1": "3 Entwürfe zum Ausprobieren",
@@ -283,13 +283,13 @@
     "q5": "Kann ich mein eigenes Branding verwenden?",
     "a5": "Ja. Laden Sie Ihr Logo hoch, setzen Sie Ihre Markenfarben, und alle PDFs und Freigabeseiten verwenden Ihr Branding. Ihre Kunden sehen Ihr Unternehmen, nicht CueQuote.",
     "q6": "Bieten Sie einen kostenlosen Tarif an?",
-    "a6": "Ja. Eine neue AV-Firma erhält 3 Entwürfe und ein Kundenangebot kostenlos, ohne Karte und ohne Zeitlimit. Sie können das Angebot per E-Mail oder Online-Link senden oder herunterladen, mit dem CueQuote-Wasserzeichen, und es danach ändern und erneut senden. Für das nächste Kundenangebot wählen Sie einen Tarif ab 29 € im Monat. Eventplaner erhalten 3 Pläne im Monat und können 3 an Kunden senden.",
+    "a6": "Ja. Eine neue Eventfirma erhält 3 Entwürfe und ein Kundenangebot kostenlos, ohne Karte und ohne Zeitlimit. Sie können das Angebot per E-Mail oder Online-Link senden oder herunterladen, mit dem CueQuote-Wasserzeichen, und es danach ändern und erneut senden. Für das nächste Kundenangebot wählen Sie einen Tarif ab 29 € im Monat. Eventplaner erhalten 3 Pläne im Monat und können 3 an Kunden senden.",
     "q7": "Gibt es einen kostenlosen Plan?",
-    "a7": "Ja. Neue AV-Firmen erhalten 3 Entwürfe und ein Kundenangebot kostenlos, ohne Karte und ohne Zeitlimit. Für das nächste Kundenangebot wählen Sie einen Tarif ab 29 € im Monat, mit Geld zurück, wenn Sie sich innerhalb von 30 Tagen melden.",
+    "a7": "Ja. Neue Eventfirmen erhalten 3 Entwürfe und ein Kundenangebot kostenlos, ohne Karte und ohne Zeitlimit. Für das nächste Kundenangebot wählen Sie einen Tarif ab 29 € im Monat, mit Geld zurück, wenn Sie sich innerhalb von 30 Tagen melden.",
     "q8": "Was passiert, wenn ich mein Angebotslimit erreiche?",
     "a8": "Sie können Ihren Tarif jederzeit upgraden. In bezahlten Tarifen zählt das Limit nur KI-Generierungen, Angebote aus Ihrem Katalog können Sie also weiter erstellen.",
     "q9": "Welche Ausrüstungskategorien deckt CueQuote ab?",
-    "a9": "Audio, Video, Beleuchtung, Simultanübersetzung, Streaming, Digital Signage, Bühnenbau, Personal und Transport. Wir befüllen Ihren Katalog mit 30 gängigen AV-Artikeln, und Sie können eigene hinzufügen.",
+    "a9": "Audio, Video, Beleuchtung, Simultanübersetzung, Streaming, Digital Signage, Bühnenbau, Personal und Transport. AV-Firmen starten mit einem Katalog gängiger Artikel, Video- und Dolmetschtechnik-Firmen mit einem kürzeren für ihr Gewerk. Andere Eventleistungen, zum Beispiel Zelte oder Catering, starten mit der eigenen Preisliste. Eigene Artikel können Sie jederzeit hinzufügen.",
     "q10": "Benötige ich technisches AV-Wissen zur Nutzung von CueQuote?",
     "a10": "Überhaupt nicht. Für Veranstaltungsplaner erklärt CueQuote jede Ausrüstungsempfehlung in einfacher Sprache: was es ist, warum Sie es brauchen und was es kosten sollte. Kein Fachjargon, kein Rätselraten."
   },
@@ -2278,12 +2278,14 @@
     "quickStart": {
       "title": "Schnellstart",
       "content1": "Der Einstieg dauert nur wenige Minuten. Mit diesen Schritten erstellen Sie Ihr erstes Angebot oder Eventbudget.",
+      "content2": "Wählen Sie „Wir senden Angebote“, wenn Kunden bei Ihnen Preise anfragen, oder „Wir holen Angebote ein“, wenn Sie Events planen. Firmen, die Angebote senden, beantworten auch die Frage „Was bieten Sie an?“: AV-Technik und Crew, Eventvideo und Streaming, Dolmetschtechnik oder Andere Eventleistungen, zum Beispiel Zelte, Möbel oder Catering.",
+      "content3": "AV-Firmen starten mit einem Starterkatalog und fertigen AV-Vorlagen. Video- und Dolmetschtechnik-Firmen erhalten Startartikel für ihr Gewerk. Andere Eventleistungen starten mit der eigenen Preisliste, deshalb öffnet sich zuerst der Katalog. Außerhalb von AV sind die Standard-Einschlüsse und -Ausschlüsse anfangs leer, und PDF und E-Mail an den Kunden sprechen von einem Event-Angebot statt von einem AV-Angebot. Der Schalter oben in der Seitenleiste zeigt Ihr Gewerk (AV, Video, Dolmetschen oder Leistungen) neben Planer. Das Gewerk ändern Sie in den Einstellungen im Tab Firma; die Artikel in Ihrem Katalog bleiben unverändert.",
       "step1": "Registrieren Sie sich kostenlos auf app.cuequote.com",
-      "step2": "Wählen Sie AV-Firma oder Eventplaner und geben Sie Firmenname, Land und Währung ein",
+      "step2": "Wählen Sie „Wir senden Angebote“ oder „Wir holen Angebote ein“. Geben Sie dann Firmenname, Land und Währung ein und, wenn Sie Angebote senden, was Sie anbieten",
       "step3": "Tippen Sie auf dem Startbildschirm auf die Art der Veranstaltung und geben Sie die Gästezahl ein",
       "step4": "Klicken Sie auf „Mein Angebot erstellen“ (oder „Mein Budget erstellen“). Es dauert etwa eine Minute, das Ergebnis öffnet sich von selbst",
       "step5": "Prüfen Sie die Preise, speichern Sie und öffnen Sie den vollständigen Editor. Nach Ihrem Logo fragen wir bei der ersten Vorschau, beim ersten Download oder Versand",
-      "tip": "Eine neue AV-Firma erhält 3 Entwürfe und ein Kundenangebot kostenlos. Keine Kreditkarte erforderlich."
+      "tip": "Eine neue Eventfirma erhält 3 Entwürfe und ein Kundenangebot kostenlos. Keine Kreditkarte erforderlich."
     },
     "creatingProposals": {
       "title": "Angebote erstellen",
@@ -2293,7 +2295,7 @@
       "step2": "Geben Sie die Veranstaltungsbeschreibung ein; seien Sie so spezifisch wie möglich über den Veranstaltungsort und die Anforderungen",
       "step3": "CueQuotes KI generiert eine vollständige Ausrüstungsliste mit Mengen und Preisen. Oder klicken Sie auf „Aus dem Katalog erstellen“, um die KI zu überspringen und Positionen selbst aus Ihrem Katalog hinzuzufügen. Im Free-Tarif funktioniert „Aus dem Katalog erstellen“ auch nach den 3 KI-Generierungen, bis Sie die 3 enthaltenen Angebote erstellt haben. Ein generiertes Angebot, das sich nicht speichern ließ, bleibt 24 Stunden in Ihrem Browser erhalten",
       "step4": "Überprüfen und bearbeiten: Positionen hinzufügen, entfernen oder anpassen; beginnen Sie, einen Positionsnamen einzugeben, um ihn mit Preis aus Ihrem Katalog zu wählen",
-      "step5": "Als PDF herunterladen, oder per E-Mail an den Kunden senden bzw. über einen eindeutigen Link teilen (ein Kundenangebot ist für neue AV-Firmen kostenlos, unbegrenzt in den kostenpflichtigen Tarifen)",
+      "step5": "Als PDF herunterladen, oder per E-Mail an den Kunden senden bzw. über einen eindeutigen Link teilen (ein Kundenangebot ist für neue Eventfirmen kostenlos, unbegrenzt in den kostenpflichtigen Tarifen)",
       "tip": "Nutzen Sie die Teilen-Link-Funktion, damit Kunden Angebote online einsehen können; sie können direkt über den Link genehmigen.",
       "content3": "Jede Position hat eine Spalte Tage. Der Positionsbetrag ist Menge × Einzelpreis × Tage, sodass der Einzelpreis Ihr Tagessatz aus dem Katalog bleibt und eine längere Miete nur eine Zahl ändert. Auf- oder Abbautage zu einem reduzierten Satz erscheinen als Dezimalzahl, zum Beispiel 2,5 für zwei Veranstaltungstage plus einen Aufbautag zum halben Satz. Im PDF, im Freigabelink und auf Rechnungen erscheint die Spalte Tage nur, wenn mindestens eine Position länger als einen Tag läuft. Jede Position hat außerdem ein Feld Rabatt % für einen Rabatt nur auf diese Position. Der Einzelpreis bleibt Ihr Katalogpreis, der Kunde sieht den Prozentsatz, und ein Rabatt auf das ganze Angebot gilt weiterhin zusätzlich. Die Rabattspalte erscheint im PDF, im Freigabelink und in Excel nur, wenn eine Position einen Rabatt hat."
     },
@@ -2306,7 +2308,7 @@
       "step3": "Legen Sie Standard-Mietpreise pro Artikel fest; diese werden bei der KI-Angebotserstellung verwendet",
       "step4": "Organisieren Sie Elemente in Kategorien für einfaches Durchsuchen",
       "tip": "Beim CSV-Import verwenden Sie die Spalten: Name, Kategorie, Preis, Beschreibung. CueQuote ordnet sie automatisch zu.",
-      "content3": "Neue AV-Unternehmen starten mit einem Starterkatalog zu CueQuote-Referenzpreisen für ihren Markt (Geräte und Personal werden getrennt angepasst, weil Personalsätze zwischen Ländern weit stärker schwanken als Gerätepreise). Jeder ist im Katalog und im Angebotseditor als „Referenzpreis“ markiert, bis Sie ihn ändern, und der Kunde sieht diese Markierung nie. Ändern Sie einen Preis, damit er Ihrer wird.",
+      "content3": "Neue AV-Unternehmen starten mit einem Starterkatalog zu CueQuote-Referenzpreisen für ihren Markt (Geräte und Personal werden getrennt angepasst, weil Personalsätze zwischen Ländern weit stärker schwanken als Gerätepreise). Jeder ist im Katalog und im Angebotseditor als „Referenzpreis“ markiert, bis Sie ihn ändern, und der Kunde sieht diese Markierung nie. Ändern Sie einen Preis, damit er Ihrer wird. Video- und Dolmetschtechnik-Firmen erhalten einen kürzeren Starterkatalog für ihr Gewerk. Andere Eventleistungen starten mit leerem Katalog: Laden Sie Ihre Preisliste hoch oder fügen Sie Artikel manuell hinzu.",
       "content4": "Sie haben schon eine Preisliste? Klicken Sie im Katalog auf „Preisliste hochladen“ (oder setzen Sie bei der Registrierung den Haken bei „Ich habe eine Preisliste zum Hochladen“) und fügen Sie eine Tabelle, ein PDF, eine Word-Datei oder ein Foto hinzu. CueQuote liest jeden Artikel mit Kategorie, Einheit und Preis aus, meist in einer Minute, immer innerhalb von 24 Stunden, und zeigt Ihnen einen Entwurf. Korrigieren Sie, entfernen Sie Unerwünschtes und bestätigen Sie: Erst dann landet alles in Ihrem Katalog. Artikel mit dem Namen eines bestehenden aktualisieren dessen Preis."
     },
     "clients": {
@@ -2344,7 +2346,7 @@
     "billingPlans": {
       "title": "Abrechnung & Pläne",
       "content1": "CueQuote bietet flexible Pläne passend zu Ihrer Unternehmensgröße. Starten Sie kostenlos und wachsen Sie.",
-      "step1": "Free, für neue AV-Firmen: insgesamt 3 Entwürfe und ein Kundenangebot, per E-Mail oder Online-Link gesendet oder heruntergeladen, mit CueQuote-Wasserzeichen. Sie können es ändern und erneut senden. Für das nächste wählen Sie einen Tarif. Eventplaner und vor dieser Regel eröffnete Konten haben 3 Angebote im Monat und 3 Sendungen an Kunden. 1 Nutzer",
+      "step1": "Free, für neue Eventfirmen: insgesamt 3 Entwürfe und ein Kundenangebot, per E-Mail oder Online-Link gesendet oder heruntergeladen, mit CueQuote-Wasserzeichen. Sie können es ändern und erneut senden. Für das nächste wählen Sie einen Tarif. Eventplaner und vor dieser Regel eröffnete Konten haben 3 Angebote im Monat und 3 Sendungen an Kunden. 1 Nutzer",
       "step2": "Starter (29 €/Monat): 10 KI-Generierungen/Monat, unbegrenzt Angebote, 1 Benutzer, vollständiges Branding, Kundenverwaltung, Angebote und Rechnungen per E-Mail an Kunden senden, Online-Kundenlinks (ansehen, annehmen und unterschreiben)",
       "step3": "Pro (79 €/Monat): 40 KI-Generierungen/Monat, unbegrenzt Angebote, 5 Benutzer, individuelle Vorlagen, Prioritäts-Support",
       "step4": "Business (179 €/Monat): 120 KI-Generierungen/Monat, unbegrenzt Angebote, 20 Benutzer, API-Zugang, dedizierter Support",
@@ -2354,7 +2356,7 @@
     "settings": {
       "title": "Einstellungen",
       "content1": "Auf der Einstellungsseite konfigurieren Sie alles in Ihrem CueQuote-Workspace. Aktuelle Einstellungen stellen sicher, dass jedes Angebot Ihre Marke genau widerspiegelt.",
-      "step1": "Firmenprofil: Firmenname, Adresse, Telefon, E-Mail und Website",
+      "step1": "Firmenprofil: Firmenname, was Sie anbieten (Ihr Gewerk), Adresse, Telefon, E-Mail und Website",
       "step2": "Logo: Laden Sie Ihr Firmenlogo hoch (PNG oder SVG empfohlen, max. 2 MB)",
       "step3": "Markenfarbe: Wählen Sie einen Hex-Farbcode passend zu Ihrer Marke; wird auf alle PDF-Vorlagen angewendet",
       "step4": "Währung: Legen Sie Ihre Standardwährung fest (USD, EUR, GBP, PLN und mehr)",
@@ -2426,7 +2428,7 @@
       "tip": "Verwenden Sie die Schaltfläche \"Angebot senden\", um den Teilen-Link direkt aus CueQuote mit einer persönlichen Nachricht zu versenden. Die E-Mail enthält eine Zusammenfassung des Angebots mit einer gebrandeten CTA-Schaltfläche.",
       "content3": "Angebote laufen von selbst ab. Jedes neue Angebot hat ein Gültigkeitsdatum, standardmäßig 30 Tage im Voraus, das Sie im Reiter Bedingungen & Details ändern oder löschen können. Drei Tage vor diesem Datum schickt CueQuote Ihrem Kunden eine Erinnerung mit dem Freigabelink, im Namen Ihres Unternehmens und mit Antworten zurück an Sie, und benachrichtigt Sie gleichzeitig in der App. Verstreicht das Datum ohne Antwort, wechselt das Angebot auf Abgelaufen und der Kunde erfährt auch das.",
       "step6": "Setzen oder löschen Sie das Gültigkeitsdatum unter Bedingungen & Details: daraus ergeben sich die Erinnerung drei Tage vorher und der Ablaufhinweis selbst",
-      "content4": "Im Free-Tarif kann eine neue AV-Firma ein Kundenangebot senden oder herunterladen. Eventplaner und vor dieser Regel eröffnete Konten können 3 Angebote per E-Mail oder Online-Link senden. Sie tragen das CueQuote-Wasserzeichen, Sie sehen, wann der Kunde sie öffnet, und der Kunde kann online annehmen. Dasselbe Angebot erneut zu senden ist kostenlos. Die kostenpflichtigen Tarife ab Starter heben Limit und Wasserzeichen auf."
+      "content4": "Im Free-Tarif kann eine neue Eventfirma ein Kundenangebot senden oder herunterladen. Eventplaner und vor dieser Regel eröffnete Konten können 3 Angebote per E-Mail oder Online-Link senden. Sie tragen das CueQuote-Wasserzeichen, Sie sehen, wann der Kunde sie öffnet, und der Kunde kann online annehmen. Dasselbe Angebot erneut zu senden ist kostenlos. Die kostenpflichtigen Tarife ab Starter heben Limit und Wasserzeichen auf."
     },
     "teamManagement": {
       "title": "Teamverwaltung",
@@ -2476,7 +2478,7 @@
       "title": "KI-Generierungskontingent",
       "content1": "Jeder CueQuote-Plan enthält ein monatliches Kontingent für KI-Angebotsgenerierungen. Jedes Mal, wenn Sie ein Angebot mit KI generieren (einschließlich Wiederholungen), wird es von Ihrem monatlichen Limit abgezogen.",
       "content2": "Vor der Generierung zeigt CueQuote einen Bestätigungsdialog an, der Ihnen mitteilt, wie viele Generierungen Sie in diesem Monat noch haben. Dies hilft Ihnen, einen Platz nicht mit einer unvollständigen Beschreibung zu verschwenden. Der Dialog wird für Administrator- und Enterprise-Benutzer übersprungen.",
-      "step1": "Free-Plan: 3 KI-Generierungen pro Monat. Neue AV-Firmen können insgesamt 3 Entwürfe erstellen",
+      "step1": "Free-Plan: 3 KI-Generierungen pro Monat. Neue Eventfirmen können insgesamt 3 Entwürfe erstellen",
       "step2": "Starter-Plan: 10 KI-Generierungen pro Monat",
       "step3": "Pro-Plan: 40 KI-Generierungen pro Monat",
       "step4": "Business-Plan: 120 KI-Generierungen pro Monat",
@@ -2650,7 +2652,7 @@
     "plannerBudget": {
       "title": "Ihr Veranstaltungsbudget verstehen",
       "content1": "Wenn Sie im Planer-Modus einen Budgetplan generieren, erstellt die KI von CueQuote ein umfassendes Veranstaltungsproduktionsbudget mit Marktpreisen, Crew-Empfehlungen und einem vorgeschlagenen Zeitplan.",
-      "content2": "Im Gegensatz zum AV-Firmenmodus, der Ihre Katalogpreise verwendet, nutzt der Planermodus echte Marktpreiskorridore, damit Sie wissen, was Sie erwarten können.",
+      "content2": "Der Modus Ihres Gewerks (AV, Video, Dolmetschen oder Leistungen) verwendet Ihre Katalogpreise. Der Planer-Modus nutzt echte Marktpreiskorridore, damit Sie wissen, was Sie erwarten können.",
       "step1": "Wechseln Sie in den Planer-Modus und beschreiben Sie Ihre Veranstaltung: Venue, Teilnehmerzahl und Ihre Anforderungen",
       "step2": "Prüfen Sie die Budget-Übersicht mit dem geschätzten Gesamtkorridors (z. B. 12.500 € - 18.200 €) und der Aufschlüsselung nach Ausrüstung und Crew",
       "step3": "Prüfen Sie den Abschnitt Ausrüstung & Services. Jedes Element zeigt warum es benötigt wird und einen Budgetkorridor",
@@ -2758,7 +2760,7 @@
       "title": "Arbeit an Dienstleister vergeben",
       "content1": "Wenn ein Teil eines Jobs an einen Dry-Hire-Verleih, einen Händler oder ein Spezialgewerk geht, stellt der Tab Dienstleister ihm einen Auftrag aus: sein Umfang, sein Preis, die Location und das Load-in-Fenster, ein Link, ohne Login. Was nie darin steht, ist Ihr Kunde. Name und Kontaktdaten des Endkunden und die Umfangszusammenfassung des Angebots bleiben bei Ihnen, ebenso Ihre Verkaufspreise. Eine Abwerbeklausel ist wenig wert, wenn das Dokument, auf dem sie steht, den geschützten Kunden benennt.",
       "content2": "Der Umfangstext entsteht aus den gewählten Positionen und beschreibt daher, was der Dienstleister liefert, nicht worum es bei der Veranstaltung geht. Nennt die Formulierung, oder eine aus dem Angebot übernommene Positionsbeschreibung, Ihren Kunden, verweigert CueQuote die Ausstellung und nennt die betroffene Zeile. Wörter, die bei Ihnen normales Vokabular und nicht die Identität eines Kunden sind, markieren Sie einmal pro Kunde und werden nie wieder gemeldet.",
-      "step1": "Öffnen Sie einen Job, gehen Sie auf den Tab Dienstleister und klicken Sie „Arbeit vergeben“. Im AV-Modus haken Sie Positionen an, im Planer-Modus vergeben Sie einen ganzen Abschnitt, etwa Catering",
+      "step1": "Öffnen Sie einen Job, gehen Sie auf den Tab Dienstleister und klicken Sie „Arbeit vergeben“. Im Modus Ihres Gewerks (AV, Video, Dolmetschen oder Leistungen) haken Sie Positionen an, im Planer-Modus vergeben Sie einen ganzen Abschnitt, etwa Catering",
       "step2": "Wählen Sie einen Dienstleister oder legen Sie ihn sofort an. Ein Name genügt. Tragen Sie gleich das Ablaufdatum der Haftpflicht ein, denn ohne sie ist der Versand blockiert",
       "step3": "Prüfen Sie den erzeugten Umfang, ergänzen Sie Adresse, Zufahrtshinweise und Zahlungsbedingungen, dann erstellen und senden",
       "step4": "Kopieren Sie den Link zum Dienstleister. Er sieht Umfang und Preis und nimmt per Namenseingabe an. Datum, Uhrzeit und Antwort werden am Auftrag festgehalten",
@@ -3391,7 +3393,7 @@
       },
       "templates": {
         "title": "Angebotsvorlagen",
-        "desc": "Ein neues Angebot mit einer fertigen Vorlage beginnen statt mit einer leeren Seite."
+        "desc": "Ein neues Angebot mit einer eigenen Vorlage beginnen oder, als AV-Firma, mit einer fertigen."
       },
       "proposal-terms": {
         "title": "Bedingungen und Zahlungsplan",

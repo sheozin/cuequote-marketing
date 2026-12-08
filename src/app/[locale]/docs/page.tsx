@@ -50,7 +50,7 @@ const ARTICLE_KEYS = [
   {
     id: "quick-start",
     key: "quickStart",
-    contentKeys: ["content1"],
+    contentKeys: ["content1", "content2", "content3"],
     stepKeys: ["step1", "step2", "step3", "step4", "step5"],
   },
   {
