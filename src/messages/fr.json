@@ -26,9 +26,9 @@
   "hero": {
     "metaTitle": "CueQuote : de la demande client au devis AV en minutes",
     "metaDescription": "Collez une demande client et envoyez un devis AV professionnel en quelques minutes. Pour petites sociétés AV et techniciens indépendants.",
-    "badge": "Automatisation des devis par IA",
-    "title": "De la demande client au",
-    "titleHighlight": "devis professionnel",
+    "badge": "Pour les entreprises et organisateurs d'événements",
+    "title": "Du brief événementiel",
+    "titleHighlight": "au prix",
     "titleEnd": "en quelques minutes",
     "subtitle": "Collez l'e-mail ou le message WhatsApp de votre client. CueQuote établit la liste du matériel, l'équipe et les prix, prêts à envoyer en PDF à vos couleurs ou par un lien qui vous indique quand il est ouvert.",
     "cta": "Commencer gratuitement",
@@ -39,7 +39,7 @@
     "heroAvEvent": "Conférence Corporate 2026",
     "heroAvFooter": "Établi à partir de la demande ci-dessus. Chaque ligne reste modifiable avant l'envoi.",
     "testimonialsTitle": "Approuvé par les professionnels de l'événementiel",
-    "testimonialsSubtitle": "Découvrez ce que les entreprises AV et les organisateurs disent de CueQuote",
+    "testimonialsSubtitle": "Découvrez ce que les entreprises de l'événementiel et les organisateurs disent de CueQuote",
     "inquiryLabel": "Demande client sur WhatsApp",
     "inquiryText": "Bonjour ! Conférence pour 250 personnes le 12 juin. Il nous faut une sonorisation avec 4 micros main, un mur LED, une retransmission caméra sur l'écran et un éclairage de scène. Pouvez-vous nous faire un devis ?",
     "plannerLink": "Vous organisez un événement ? Découvrez CueQuote pour les organisateurs"

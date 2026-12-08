@@ -26,10 +26,10 @@
   "hero": {
     "metaTitle": "CueQuote: AV Proposals from Client Inquiries in Minutes",
     "metaDescription": "Paste a client inquiry and send a professional AV proposal in minutes. Built for small AV companies and freelance technicians. Free to start.",
-    "badge": "AI-Powered Proposal Automation",
-    "title": "From client inquiry to",
-    "titleHighlight": "professional proposal",
-    "titleEnd": "in minutes",
+    "badge": "For event companies and planners",
+    "title": "From event brief",
+    "titleHighlight": "to price",
+    "titleEnd": "in minutes",
     "subtitle": "Paste the client's email or WhatsApp message. CueQuote builds the equipment list, crew and prices, ready to send as a branded PDF or a link that tells you when it's opened.",
     "cta": "Start Free",
     "ctaSecondary": "See How It Works",
@@ -39,7 +39,7 @@
     "heroAvEvent": "Corporate Conference 2026",
     "heroAvFooter": "Built from the inquiry above. Every line is editable before you send.",
     "testimonialsTitle": "Trusted by Event Professionals",
-    "testimonialsSubtitle": "See what AV companies and event planners say about CueQuote",
+    "testimonialsSubtitle": "See what event companies and planners say about CueQuote",
     "inquiryLabel": "Client inquiry on WhatsApp",
     "inquiryText": "Hi! Conference for 250 people on 12 June. We need sound with 4 handheld mics, an LED wall, a live camera feed to the screen and stage lighting. Can you quote?",
     "plannerLink": "Planning an event instead? See CueQuote for event planners"
