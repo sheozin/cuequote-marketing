@@ -1583,7 +1583,7 @@ export const TUTORIALS_PL: Tutorial[] = [
   },
   {
     slug: 'production-budget-planning',
-    title: 'Planowanie budżetu produkcji dla organizatorów wydarzeń',
+    title: 'Budżet produkcji dla organizatorów wydarzeń',
     description: 'Wygeneruj kompleksowe budżety produkcji wydarzeń z wyceną sekcja po sekcji oraz rekomendacjami ekipy i harmonogramu dostosowanymi do Twojego wydarzenia.',
     duration: '5 min',
     difficulty: 'beginner',
