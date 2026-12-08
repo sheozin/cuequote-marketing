@@ -64,7 +64,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'Devis',
     mode: 'both',
-    videoUrl: '/videos/getting-started.mp4',
+    videoUrl: '/videos/ai-proposal-generation.mp4',
     whatYouLearn: [
       'Comment rédiger des descriptions d\'événement efficaces pour l\'IA',
       'Comment l\'IA sélectionne le matériel en fonction de votre catalogue',
@@ -171,7 +171,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'Configuration',
     mode: 'av',
-    videoUrl: '/videos/getting-started.mp4',
+    videoUrl: '/videos/equipment-catalog.mp4',
     whatYouLearn: [
       'Comment ajouter et organiser des articles de matériel',
       'Comprendre les catégories de matériel',
@@ -267,7 +267,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'Devis',
     mode: 'both',
-    videoUrl: '/videos/sharing-and-tracking.mp4',
+    videoUrl: '/videos/terms-details-editor.mp4',
     whatYouLearn: [
       'Modifier les inclusions et exclusions par devis',
       'Définir des conditions de paiement personnalisées',
