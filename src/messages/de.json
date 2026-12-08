@@ -2729,7 +2729,7 @@
       "step2": "Ein QR-Code erscheint auf dem Bildschirm. Öffnen Sie Ihre Authentifizierungs-App (Google Authenticator oder Authy), tippen Sie auf das +-Symbol und wählen Sie QR-Code scannen",
       "step3": "Richten Sie Ihre Kamera auf den QR-Code; Ihre App fügt einen CueQuote-Eintrag hinzu und zeigt einen rotierenden 6-stelligen Code an",
       "step4": "Geben Sie den aktuellen 6-stelligen Code aus Ihrer App ein und klicken Sie auf Verifizieren und aktivieren. CueQuote zeigt dann einmalig acht Backup-Codes. Speichern Sie sie an einem sicheren Ort und klicken Sie auf Codes gespeichert.",
-      "tip": "Handy weg? Klicken Sie nach dem Passwort auf Handy verloren? Backup-Code verwenden und geben Sie einen Code ein. Dadurch wird 2FA ausgeschaltet. Richten Sie sie auf dem neuen Handy wieder ein. Keine Backup-Codes? Schreiben Sie an support@cuequote.com."
+      "tip": "Handy weg? Klicken Sie nach dem Passwort auf „Handy verloren? Backup-Code verwenden“ und geben Sie einen Code ein. Dadurch wird 2FA ausgeschaltet. Richten Sie sie auf dem neuen Handy wieder ein. Keine Backup-Codes? Schreiben Sie an support@cuequote.com."
     },
     "costCalculator": {
       "title": "Mit dem Kostenrechner beginnen",

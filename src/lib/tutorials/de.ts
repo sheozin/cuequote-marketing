@@ -1739,7 +1739,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Mit dem Code anmelden',
-        content: 'Ab jetzt fragt CueQuote bei jeder Anmeldung nach dem Passwort auch den 6-stelligen Code ab. Handy weg? Klicken Sie auf „Handy verloren? Backup-Code verwenden“ und geben Sie einen Code ein. Dadurch wird 2FA ausgeschaltet. Richten Sie sie auf dem neuen Handy wieder ein.',
+        content: 'Ab jetzt verlangt CueQuote bei jeder Anmeldung zusätzlich zum Passwort den 6-stelligen Code. Handy weg? Klicken Sie auf „Handy verloren? Backup-Code verwenden“ und geben Sie einen Code ein. Dadurch wird 2FA ausgeschaltet. Richten Sie sie auf dem neuen Handy wieder ein.',
       },
     ],
   },

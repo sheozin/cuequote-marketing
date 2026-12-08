@@ -2731,7 +2731,7 @@
       "step2": "Un code QR apparaît à l'écran. Ouvrez votre application d'authentification (Google Authenticator ou Authy), appuyez sur l'icône + et choisissez Scanner le code QR",
       "step3": "Pointez votre caméra sur le code QR ; votre application ajoutera une entrée CueQuote et affichera un code à 6 chiffres qui se renouvelle automatiquement",
       "step4": "Saisissez le code à 6 chiffres affiché dans votre application et cliquez sur Vérifier et activer. CueQuote affiche alors, une seule fois, huit codes de secours. Conservez-les en lieu sûr et cliquez sur Codes enregistrés.",
-      "tip": "Vous n’avez plus votre téléphone ? Après votre mot de passe, cliquez sur Téléphone perdu ? Utiliser un code de secours et saisissez un code. Cela désactive la 2FA : réactivez-la sur votre nouveau téléphone. Pas de code de secours ? Écrivez à support@cuequote.com."
+      "tip": "Vous n’avez plus votre téléphone ? Après votre mot de passe, cliquez sur « Téléphone perdu ? Utiliser un code de secours » et saisissez un code. Cela désactive la 2FA : réactivez-la sur votre nouveau téléphone. Pas de code de secours ? Écrivez à support@cuequote.com."
     },
     "costCalculator": {
       "title": "Démarrer depuis le calculateur de coûts",

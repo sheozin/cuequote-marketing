@@ -2706,7 +2706,7 @@
       "step2": "Na ekranie pojawi się kod QR; otwórz aplikację uwierzytelniającą (Google Authenticator lub Authy), dotknij ikony + i wybierz Skanuj kod QR",
       "step3": "Skieruj aparat na kod QR; aplikacja doda wpis CueQuote i wyświetli obracający się 6-cyfrowy kod",
       "step4": "Wpisz aktualny 6-cyfrowy kod z aplikacji i kliknij Zweryfikuj i włącz. CueQuote pokaże wtedy, tylko raz, osiem kodów zapasowych. Zapisz je w bezpiecznym miejscu i kliknij Kody zapisane.",
-      "tip": "Nie masz już telefonu? Po wpisaniu hasła kliknij Zgubiony telefon? Użyj kodu zapasowego i wpisz jeden z kodów. To wyłącza 2FA, więc włącz je ponownie na nowym telefonie. Nie masz kodów zapasowych? Napisz na support@cuequote.com."
+      "tip": "Nie masz już telefonu? Po wpisaniu hasła kliknij „Zgubiony telefon? Użyj kodu zapasowego” i wpisz jeden z kodów. To wyłącza 2FA, więc włącz je ponownie na nowym telefonie. Nie masz kodów zapasowych? Napisz na support@cuequote.com."
     },
     "costCalculator": {
       "title": "Zacznij od kalkulatora kosztów",
