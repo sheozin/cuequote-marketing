@@ -2678,7 +2678,7 @@
       "content2": "Seuls les propriétaires et administrateurs de l'espace de travail peuvent approuver ou rejeter des propositions. Les approbateurs peuvent laisser des commentaires internes visibles uniquement par l'équipe, ce qui facilite les demandes de modifications spécifiques sans échanges d'e-mails.",
       "step1": "Allez dans Paramètres → Propositions et activez Exiger une validation avant l'envoi pour activer le workflow dans votre espace de travail",
       "step2": "Créez une proposition comme d'habitude, puis cliquez sur Soumettre à validation au lieu d'Envoyer. Le statut de la proposition passe à En attente de validation",
-      "step3": "L'approbateur reçoit une notification par e-mail et peut ouvrir la proposition pour examiner tous les détails, prix et conditions",
+      "step3": "L'approbateur reçoit une notification dans CueQuote et peut ouvrir la proposition pour examiner tous les détails, prix et conditions",
       "step4": "L'approbateur clique sur Approuver pour autoriser l'envoi, Rejeter pour le bloquer, ou Demander des modifications pour le renvoyer avec des commentaires",
       "step5": "Si des modifications sont demandées, le créateur initial modifie la proposition et la resoumet. Le cycle se répète jusqu'à l'approbation ou le rejet",
       "tip": "Utilisez le champ commentaires internes pour laisser des retours précis comme 'ajuster le tarif jour de montage' afin que le créateur sache exactement quoi corriger"

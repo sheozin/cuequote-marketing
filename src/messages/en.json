@@ -2709,7 +2709,7 @@
       "content2": "Only workspace Owners and Admins can approve or reject proposals. Approvers can leave internal comments visible only to the team, making it easy to request specific changes without back-and-forth emails.",
       "step1": "Go to Settings → Proposals and toggle on Require approval before sending to enable the workflow for your workspace",
       "step2": "Create a proposal as usual, then click Submit for Approval instead of Send; the proposal status changes to Pending Approval",
-      "step3": "The approver receives an email notification and can open the proposal to review all details, pricing, and terms",
+      "step3": "The approver receives a notification in CueQuote and can open the proposal to review all details, pricing, and terms",
       "step4": "The approver clicks Approve to allow sending, Reject to block it, or Request Changes to send it back with comments",
       "step5": "If changes are requested, the original creator edits the proposal and resubmits; the cycle repeats until the proposal is approved or rejected",
       "tip": "Use the internal comments field to leave specific feedback like 'adjust the setup day rate' so the creator knows exactly what to fix"
