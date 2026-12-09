@@ -1497,7 +1497,7 @@ export const TUTORIALS_PL: Tutorial[] = [
   {
     slug: 'proposal-approval-workflow',
     title: 'Obieg zatwierdzania ofert',
-    description: 'Włącz wewnętrzne zatwierdzanie, aby oferty były przeglądane i zatwierdzane przez menedżera przed wysłaniem do klientów.',
+    description: 'Włącz wewnętrzne zatwierdzanie, aby oferty były przeglądane i zatwierdzane przez właściciela lub administratora przed wysłaniem do klientów.',
     duration: '5 min',
     difficulty: 'intermediate',
     category: 'Oferty',
@@ -1507,7 +1507,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     whatYouLearn: [
       'Włączanie obiegu zatwierdzania w Ustawieniach',
       'Jak nowa oferta czeka na zatwierdzenie',
-      'Jak menedżer sprawdza, zatwierdza, prosi o zmiany lub odrzuca',
+      'Jak właściciel lub administrator sprawdza, zatwierdza, prosi o zmiany lub odrzuca',
       'Odczytywanie banerów zatwierdzania i co dzieje się po zatwierdzeniu lub odrzuceniu',
       'Korzystanie z notatek wewnętrznych dla zespołu',
     ],
@@ -1515,28 +1515,28 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Włącz zatwierdzanie w Ustawieniach',
         content: 'Przejdź do Ustawień z paska bocznego i otwórz kartę „Oferty”. Sekcja „Obieg zatwierdzania ofert” (widzą ją tylko właściciele i administratorzy) ma przełącznik; włącz go i kliknij „Zapisz zmiany”. Od tej chwili każda nowa oferta, którą utworzysz, czeka na zatwierdzenie, a jej przycisk „Wyślij” pojawia się dopiero po zatwierdzeniu przez właściciela lub administratora. Oferty utworzone przed włączeniem nie są objęte zmianą.',
-        tip: 'Włącz zatwierdzanie, gdy masz zespół sprzedaży tworzący oferty; daje to menedżerom kontrolę jakości, zanim cokolwiek trafi do klientów.',
+        tip: 'Włącz zatwierdzanie, gdy masz zespół sprzedaży tworzący oferty; daje to właścicielom i administratorom kontrolę jakości, zanim cokolwiek trafi do klientów.',
       },
       {
         title: 'Nowa oferta czeka na zatwierdzenie',
-        content: 'Przy włączonym zatwierdzaniu nowa oferta pokazuje „Wyślij do zatwierdzenia” w miejscu przycisku „Wyślij”. Kliknij go, gdy oferta jest gotowa: przycisk zmieni się na „Oczekuje na zatwierdzenie”, pojawi się żółty baner „Oczekuje na zatwierdzenie przez menedżera”, a właściciele i administratorzy dostaną powiadomienie w CueQuote. Po poproszeniu o zmiany lub odrzuceniu oferty przycisk znów brzmi „Wyślij do zatwierdzenia”: popraw ofertę i kliknij go, aby odesłać ją do menedżerów.',
+        content: 'Przy włączonym zatwierdzaniu nowa oferta pokazuje „Wyślij do zatwierdzenia” w miejscu przycisku „Wyślij”. Kliknij go, gdy oferta jest gotowa: przycisk zmieni się na „Oczekuje na zatwierdzenie”, pojawi się żółty baner „Oczekuje na zatwierdzenie przez właściciela lub administratora”, a właściciele i administratorzy dostaną powiadomienie w CueQuote. Po poproszeniu o zmiany lub odrzuceniu oferty przycisk znów brzmi „Wyślij do zatwierdzenia”: popraw ofertę i kliknij go, aby odesłać ją do zatwierdzających.',
       },
       {
-        title: 'Menedżer przegląda ofertę',
-        content: 'Właściciele i administratorzy otwierają ofertę w zwykłym edytorze i mogą sprawdzić wszystkie pozycje, ceny, warunki, pozycje w cenie, wykluczenia i sumy. Ikona oka na pasku narzędzi otwiera podgląd, a ikona pobierania daje plik PDF, aby zobaczyć dokładnie to, co otrzyma klient. Gdy oferta czeka, menedżerowie widzą na pasku narzędzi przyciski „Zatwierdź”, „Poproś o zmiany” i „Odrzuć”.',
+        title: 'Właściciel lub administrator przegląda ofertę',
+        content: 'Właściciele i administratorzy otwierają ofertę w zwykłym edytorze i mogą sprawdzić wszystkie pozycje, ceny, warunki, pozycje w cenie, wykluczenia i sumy. Ikona oka na pasku narzędzi otwiera podgląd, a ikona pobierania daje plik PDF, aby zobaczyć dokładnie to, co otrzyma klient. Gdy oferta czeka, właściciele i administratorzy widzą na pasku narzędzi przyciski „Zatwierdź”, „Poproś o zmiany” i „Odrzuć”.',
         tip: 'Dokładnie sprawdź sumę oferty, warunki płatności i regulamin: to trzy obszary, które najczęściej wymagają korekty, zanim oferta trafi do klienta.',
       },
       {
         title: 'Zostaw notatki wewnętrzne',
-        content: 'Na karcie „Komentarze” oferty pole „Notatki wewnętrzne” (z opisem „Widoczne tylko dla zespołu, nie są udostępniane klientowi”) pozwala każdemu w zespole zostawić notatkę, na przykład „Obniż rabat maksymalnie do 10%” albo „Dodaj do warunków wyłączenie dotyczące agregatu na zewnątrz”. Każda notatka pokazuje autora. Gdy menedżer prosi o zmiany lub odrzuca ofertę, pisze też wymaganą notatkę, która pojawia się w banerze na ofercie.',
+        content: 'Na karcie „Komentarze” oferty pole „Notatki wewnętrzne” (z opisem „Widoczne tylko dla zespołu, nie są udostępniane klientowi”) pozwala każdemu w zespole zostawić notatkę, na przykład „Obniż rabat maksymalnie do 10%” albo „Dodaj do warunków wyłączenie dotyczące agregatu na zewnątrz”. Każda notatka pokazuje autora. Gdy zatwierdzający prosi o zmiany lub odrzuca ofertę, pisze też wymaganą notatkę, która pojawia się w banerze na ofercie.',
       },
       {
         title: 'Zatwierdź, poproś o zmiany lub odrzuć',
-        content: 'Po przeglądzie menedżer klika „Zatwierdź”, „Poproś o zmiany” albo „Odrzuć”. Po zatwierdzeniu pojawia się zielony baner „Zatwierdzona” z datą oraz przycisk „Wyślij”. „Poproś o zmiany” i „Odrzuć” otwierają okno, w którym menedżer musi napisać notatkę; oferta pokazuje wtedy baner „Poproszono o zmiany” lub „Odrzucona” z tą notatką, a przycisk znów brzmi „Wyślij do zatwierdzenia”. Odrzucona oferta pozostaje szkicem z widoczną notatką menedżera, więc autor wie, co poprawić przed ponownym przesłaniem.',
+        content: 'Po przeglądzie zatwierdzający klika „Zatwierdź”, „Poproś o zmiany” albo „Odrzuć”. Po zatwierdzeniu pojawia się zielony baner „Zatwierdzona” z datą oraz przycisk „Wyślij”. „Poproś o zmiany” i „Odrzuć” otwierają okno, w którym zatwierdzający musi napisać notatkę; oferta pokazuje wtedy baner „Poproszono o zmiany” lub „Odrzucona” z tą notatką, a przycisk znów brzmi „Wyślij do zatwierdzenia”. Odrzucona oferta pozostaje szkicem z widoczną notatką zatwierdzającego, więc autor wie, co poprawić przed ponownym przesłaniem.',
       },
       {
         title: 'Banery zatwierdzania w skrócie',
-        content: 'Stan zatwierdzenia widać w banerze na górze oferty: „Oczekuje na zatwierdzenie przez menedżera” (żółty), „Zatwierdzona” (zielony), „Poproszono o zmiany” (bursztynowy) albo „Odrzucona” (czerwony). Zatwierdzone oferty, które zostały wysłane, przechodzą potem normalny przebieg Wysłano → Wyświetlono → Wygrana/Przegrana.',
+        content: 'Stan zatwierdzenia widać w banerze na górze oferty: „Oczekuje na zatwierdzenie przez właściciela lub administratora” (żółty), „Zatwierdzona” (zielony), „Poproszono o zmiany” (bursztynowy) albo „Odrzucona” (czerwony). Zatwierdzone oferty, które zostały wysłane, przechodzą potem normalny przebieg Wysłano → Wyświetlono → Wygrana/Przegrana.',
       },
     ],
   },

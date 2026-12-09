@@ -1539,7 +1539,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'proposal-approval-workflow',
     title: 'Angebots-Freigabeprozess',
-    description: 'Aktivieren Sie die interne Freigabe, damit Angebote vor dem Versand an Kunden von einem Manager geprüft und genehmigt werden.',
+    description: 'Aktivieren Sie die interne Freigabe, damit Angebote vor dem Versand an Kunden von einem Inhaber oder Admin geprüft und genehmigt werden.',
     duration: '5 Min.',
     difficulty: 'intermediate',
     category: 'Angebote',
@@ -1549,7 +1549,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     whatYouLearn: [
       'Den Freigabe-Workflow in den Einstellungen aktivieren',
       'Wie ein neues Angebot auf Freigabe wartet',
-      'Wie ein Manager prüft, freigibt, Änderungen anfordert oder ablehnt',
+      'Wie ein Inhaber oder Admin prüft, freigibt, Änderungen anfordert oder ablehnt',
       'Die Freigabe-Banner lesen und was nach Freigabe oder Ablehnung passiert',
       'Interne Notizen für das Team nutzen',
     ],
@@ -1557,28 +1557,28 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Freigabe in den Einstellungen aktivieren',
         content: 'Gehen Sie in der Seitenleiste zu Einstellungen und öffnen Sie den Tab „Angebote“. Die Karte „Freigabe-Workflow für Angebote“ (nur Inhaber und Admins sehen sie) hat einen Schalter; schalten Sie ihn ein und klicken Sie auf „Änderungen speichern“. Ab dann wartet jedes neue Angebot, das Sie erstellen, auf Freigabe, und seine Schaltfläche „Senden“ erscheint erst, wenn ein Inhaber oder Admin es freigegeben hat. Angebote, die vor dem Einschalten erstellt wurden, sind nicht betroffen.',
-        tip: 'Aktivieren Sie die Freigabe, wenn ein Vertriebsteam Angebote erstellt; sie gibt Managern eine Qualitätskontrolle, bevor etwas zu Kunden gelangt.',
+        tip: 'Aktivieren Sie die Freigabe, wenn ein Vertriebsteam Angebote erstellt; sie gibt Inhabern und Admins eine Qualitätskontrolle, bevor etwas zu Kunden gelangt.',
       },
       {
         title: 'Ein neues Angebot wartet auf Freigabe',
-        content: 'Bei aktiver Freigabe zeigt ein neues Angebot dort, wo „Senden“ stünde, „Zur Freigabe einreichen“. Klicken Sie darauf, wenn das Angebot fertig ist: Die Schaltfläche wechselt zu „Warten auf Freigabe“, ein gelbes Banner zeigt „Warten auf Freigabe durch einen Manager“, und Inhaber und Admins erhalten eine Benachrichtigung in CueQuote. Wurden Änderungen angefordert oder das Angebot abgelehnt, lautet die Schaltfläche wieder „Zur Freigabe einreichen“: Korrigieren Sie das Angebot und klicken Sie darauf, um es erneut an die Manager zu schicken.',
+        content: 'Bei aktiver Freigabe zeigt ein neues Angebot dort, wo „Senden“ stünde, „Zur Freigabe einreichen“. Klicken Sie darauf, wenn das Angebot fertig ist: Die Schaltfläche wechselt zu „Warten auf Freigabe“, ein gelbes Banner zeigt „Warten auf Freigabe durch einen Inhaber oder Admin“, und Inhaber und Admins erhalten eine Benachrichtigung in CueQuote. Wurden Änderungen angefordert oder das Angebot abgelehnt, lautet die Schaltfläche wieder „Zur Freigabe einreichen“: Korrigieren Sie das Angebot und klicken Sie darauf, um es erneut an die Freigebenden zu schicken.',
       },
       {
-        title: 'Manager prüft das Angebot',
-        content: 'Inhaber und Admins öffnen das Angebot im normalen Editor und können alle Positionen, Preise, Konditionen, Inklusivleistungen, Ausschlüsse und Summen prüfen. Das Augensymbol in der Werkzeugleiste öffnet die Vorschau, das Download-Symbol liefert das PDF, um genau zu sehen, was der Kunde erhalten würde. Solange ein Angebot wartet, sehen Manager in der Werkzeugleiste die Schaltflächen „Freigeben“, „Änderungen anfordern“ und „Ablehnen“.',
+        title: 'Inhaber oder Admin prüft das Angebot',
+        content: 'Inhaber und Admins öffnen das Angebot im normalen Editor und können alle Positionen, Preise, Konditionen, Inklusivleistungen, Ausschlüsse und Summen prüfen. Das Augensymbol in der Werkzeugleiste öffnet die Vorschau, das Download-Symbol liefert das PDF, um genau zu sehen, was der Kunde erhalten würde. Solange ein Angebot wartet, sehen Inhaber und Admins in der Werkzeugleiste die Schaltflächen „Freigeben“, „Änderungen anfordern“ und „Ablehnen“.',
         tip: 'Prüfen Sie Angebotssumme, Zahlungsbedingungen und AGB sorgfältig: Das sind die drei Bereiche, die am häufigsten angepasst werden müssen, bevor ein Angebot zum Kunden geht.',
       },
       {
         title: 'Interne Notizen hinterlassen',
-        content: 'Im Tab „Kommentare“ des Angebots lässt das Feld „Interne Notizen“ (gekennzeichnet mit „Nur für das Team sichtbar, wird nicht mit dem Kunden geteilt“) jeden im Team Notizen hinterlassen, zum Beispiel „Rabatt auf max. 10 % senken“ oder „Den Ausschluss für den Außengenerator in die Bedingungen aufnehmen“. Jede Notiz zeigt ihren Autor. Fordert ein Manager Änderungen an oder lehnt ab, schreibt er außerdem eine Pflichtnotiz, die im Banner am Angebot erscheint.',
+        content: 'Im Tab „Kommentare“ des Angebots lässt das Feld „Interne Notizen“ (gekennzeichnet mit „Nur für das Team sichtbar, wird nicht mit dem Kunden geteilt“) jeden im Team Notizen hinterlassen, zum Beispiel „Rabatt auf max. 10 % senken“ oder „Den Ausschluss für den Außengenerator in die Bedingungen aufnehmen“. Jede Notiz zeigt ihren Autor. Fordert ein Freigebender Änderungen an oder lehnt ab, schreibt er außerdem eine Pflichtnotiz, die im Banner am Angebot erscheint.',
       },
       {
         title: 'Freigeben, Änderungen anfordern oder ablehnen',
-        content: 'Nach der Prüfung klickt der Manager auf „Freigeben“, „Änderungen anfordern“ oder „Ablehnen“. Die Freigabe zeigt ein grünes Banner „Freigegeben“ mit dem Datum, und die Schaltfläche „Senden“ erscheint. „Änderungen anfordern“ und „Ablehnen“ öffnen ein Fenster, in dem der Manager eine Notiz schreiben muss; das Angebot zeigt dann ein Banner „Änderungen angefordert“ oder „Abgelehnt“ mit dieser Notiz, und die Schaltfläche lautet wieder „Zur Freigabe einreichen“. Ein abgelehntes Angebot bleibt ein Entwurf, mit der Notiz des Managers sichtbar, damit der Autor weiß, was vor dem erneuten Einreichen zu korrigieren ist.',
+        content: 'Nach der Prüfung klickt der Freigebende auf „Freigeben“, „Änderungen anfordern“ oder „Ablehnen“. Die Freigabe zeigt ein grünes Banner „Freigegeben“ mit dem Datum, und die Schaltfläche „Senden“ erscheint. „Änderungen anfordern“ und „Ablehnen“ öffnen ein Fenster, in dem der Freigebende eine Notiz schreiben muss; das Angebot zeigt dann ein Banner „Änderungen angefordert“ oder „Abgelehnt“ mit dieser Notiz, und die Schaltfläche lautet wieder „Zur Freigabe einreichen“. Ein abgelehntes Angebot bleibt ein Entwurf, mit der Notiz des Freigebenden sichtbar, damit der Autor weiß, was vor dem erneuten Einreichen zu korrigieren ist.',
       },
       {
         title: 'Freigabe-Banner auf einen Blick',
-        content: 'Der Freigabestatus erscheint in einem Banner oben am Angebot: „Warten auf Freigabe durch einen Manager“ (gelb), „Freigegeben“ (grün), „Änderungen angefordert“ (bernsteinfarben) oder „Abgelehnt“ (rot). Freigegebene Angebote, die versendet wurden, folgen danach dem normalen Ablauf Gesendet → Angesehen → Gewonnen/Verloren.',
+        content: 'Der Freigabestatus erscheint in einem Banner oben am Angebot: „Warten auf Freigabe durch einen Inhaber oder Admin“ (gelb), „Freigegeben“ (grün), „Änderungen angefordert“ (bernsteinfarben) oder „Abgelehnt“ (rot). Freigegebene Angebote, die versendet wurden, folgen danach dem normalen Ablauf Gesendet → Angesehen → Gewonnen/Verloren.',
       },
     ],
   },

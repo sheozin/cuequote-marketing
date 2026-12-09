@@ -1540,7 +1540,7 @@ export const TUTORIALS_EN: Tutorial[] = [
   {
     slug: 'proposal-approval-workflow',
     title: 'Proposal Approval Workflow',
-    description: 'Enable internal approval so proposals are reviewed and signed off by a manager before they reach clients.',
+    description: 'Enable internal approval so proposals are reviewed and signed off by an Owner or Admin before they reach clients.',
     duration: '5 min',
     difficulty: 'intermediate',
     category: 'Proposals',
@@ -1550,7 +1550,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     whatYouLearn: [
       'Enabling the approval workflow in Settings',
       'How a new proposal waits for approval',
-      'How a manager reviews, approves, requests changes or rejects',
+      'How an Owner or Admin reviews, approves, requests changes or rejects',
       'Reading the approval banners and what happens after approval or rejection',
       'Using internal notes for the team',
     ],
@@ -1558,28 +1558,28 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Enable approval in Settings',
         content: 'Go to Settings from the sidebar and open the "Proposals" tab. The "Proposal Approval Workflow" card (only Owners and Admins see it) has a switch; turn it on and click "Save Changes". From then on, every new proposal you create waits for approval, and its "Send" button only appears once an Owner or Admin has approved it. Proposals created before you turned it on are not affected.',
-        tip: 'Enable approval when you have a sales team creating proposals; it gives managers a quality gate before anything reaches clients.',
+        tip: 'Enable approval when you have a sales team creating proposals; it gives Owners and Admins a quality gate before anything reaches clients.',
       },
       {
         title: 'A new proposal waits for approval',
-        content: 'With approval on, a new proposal shows "Submit for Approval" where "Send" would be. Click it when the proposal is ready: the button changes to "Awaiting Approval", a yellow banner says "Awaiting approval from a manager", and Owners and Admins get a notification in CueQuote. After changes were requested or the proposal was rejected, the button reads "Submit for Approval" again: fix the proposal and click it to send it back to the managers.',
+        content: 'With approval on, a new proposal shows "Submit for Approval" where "Send" would be. Click it when the proposal is ready: the button changes to "Awaiting Approval", a yellow banner says "Awaiting approval from an owner or admin", and Owners and Admins get a notification in CueQuote. After changes were requested or the proposal was rejected, the button reads "Submit for Approval" again: fix the proposal and click it to send it back to the approvers.',
       },
       {
-        title: 'Manager reviews the proposal',
-        content: 'Owners and Admins open the proposal in the normal editor and can check all line items, pricing, terms, inclusions, exclusions and totals. The eye icon in the toolbar opens the preview and the download icon gives the PDF, to see exactly what the client would receive. While a proposal is waiting, managers see the buttons "Approve", "Request Changes" and "Reject" in the toolbar.',
+        title: 'An Owner or Admin reviews the proposal',
+        content: 'Owners and Admins open the proposal in the normal editor and can check all line items, pricing, terms, inclusions, exclusions and totals. The eye icon in the toolbar opens the preview and the download icon gives the PDF, to see exactly what the client would receive. While a proposal is waiting, Owners and Admins see the buttons "Approve", "Request Changes" and "Reject" in the toolbar.',
         tip: 'Review the proposal total, payment terms, and T&C carefully: these are the three areas that most often need adjustment before a proposal should go to a client.',
       },
       {
         title: 'Leave internal notes',
-        content: 'In the "Comments" tab of the proposal, the "Internal Notes" box (marked "Visible to team only, not shared with client") lets anyone on the team leave notes, for example "Reduce the discount to 10% max" or "Add the outdoor generator exclusion to the terms". Each note shows its author. When a manager requests changes or rejects, they also write a required note, which appears in the banner on the proposal.',
+        content: 'In the "Comments" tab of the proposal, the "Internal Notes" box (marked "Visible to team only, not shared with client") lets anyone on the team leave notes, for example "Reduce the discount to 10% max" or "Add the outdoor generator exclusion to the terms". Each note shows its author. When an approver requests changes or rejects, they also write a required note, which appears in the banner on the proposal.',
       },
       {
         title: 'Approve, request changes or reject',
-        content: 'After reviewing, the manager clicks "Approve", "Request Changes" or "Reject". Approving shows a green "Approved" banner with the date, and the "Send" button appears. "Request Changes" and "Reject" open a window where the manager must write a note; the proposal then shows a "Changes requested" or "Rejected" banner with that note, and the button reads "Submit for Approval" again. A rejected proposal stays a Draft, with the manager\'s note visible, so the author knows what to fix before resubmitting.',
+        content: 'After reviewing, the approver clicks "Approve", "Request Changes" or "Reject". Approving shows a green "Approved" banner with the date, and the "Send" button appears. "Request Changes" and "Reject" open a window where the approver must write a note; the proposal then shows a "Changes requested" or "Rejected" banner with that note, and the button reads "Submit for Approval" again. A rejected proposal stays a Draft, with the approver\'s note visible, so the author knows what to fix before resubmitting.',
       },
       {
         title: 'Approval banners at a glance',
-        content: 'The approval state shows in a banner at the top of the proposal: "Awaiting approval from a manager" (yellow), "Approved" (green), "Changes requested" (amber) or "Rejected" (red). Approved proposals that have been sent then follow the normal Sent → Viewed → Won/Lost flow.',
+        content: 'The approval state shows in a banner at the top of the proposal: "Awaiting approval from an owner or admin" (yellow), "Approved" (green), "Changes requested" (amber) or "Rejected" (red). Approved proposals that have been sent then follow the normal Sent → Viewed → Won/Lost flow.',
       },
     ],
   },

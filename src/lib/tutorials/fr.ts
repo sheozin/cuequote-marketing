@@ -1539,7 +1539,7 @@ export const TUTORIALS_FR: Tutorial[] = [
   {
     slug: 'proposal-approval-workflow',
     title: 'Circuit de validation des devis',
-    description: 'Activez la validation interne pour que les devis soient examinés et approuvés par un responsable avant d\'atteindre les clients.',
+    description: 'Activez la validation interne pour que les devis soient examinés et approuvés par un propriétaire ou un administrateur avant d\'atteindre les clients.',
     duration: '5 min',
     difficulty: 'intermediate',
     category: 'Devis',
@@ -1549,7 +1549,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     whatYouLearn: [
       'Activer le circuit de validation dans les Paramètres',
       'Comment un nouveau devis attend l\'approbation',
-      'Comment un responsable examine, approuve, demande des modifications ou rejette',
+      'Comment un propriétaire ou un administrateur examine, approuve, demande des modifications ou rejette',
       'Lire les bandeaux de validation et ce qui se passe après approbation ou rejet',
       'Utiliser les notes internes pour l\'équipe',
     ],
@@ -1557,28 +1557,28 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Activer la validation dans les Paramètres',
         content: 'Allez dans Paramètres depuis la barre latérale et ouvrez l\'onglet « Devis ». La carte « Circuit de validation des devis » (seuls les propriétaires et administrateurs la voient) comporte un interrupteur ; activez-le et cliquez sur « Enregistrer les modifications ». Dès lors, chaque nouveau devis que vous créez attend l\'approbation, et son bouton « Envoyer » n\'apparaît qu\'une fois approuvé par un propriétaire ou un administrateur. Les devis créés avant l\'activation ne sont pas concernés.',
-        tip: 'Activez la validation quand une équipe commerciale crée des devis ; elle donne aux responsables un contrôle qualité avant tout envoi aux clients.',
+        tip: 'Activez la validation quand une équipe commerciale crée des devis ; elle donne aux propriétaires et administrateurs un contrôle qualité avant tout envoi aux clients.',
       },
       {
         title: 'Un nouveau devis attend l\'approbation',
-        content: 'Avec la validation activée, un nouveau devis affiche « Soumettre pour approbation » à la place de « Envoyer ». Cliquez dessus quand le devis est prêt : le bouton devient « En attente d’approbation », un bandeau jaune indique « En attente de l’approbation d’un responsable », et les propriétaires et administrateurs reçoivent une notification dans CueQuote. Après une demande de modifications ou un rejet, le bouton indique de nouveau « Soumettre pour approbation » : corrigez le devis et cliquez dessus pour le renvoyer aux responsables.',
+        content: 'Avec la validation activée, un nouveau devis affiche « Soumettre pour approbation » à la place de « Envoyer ». Cliquez dessus quand le devis est prêt : le bouton devient « En attente d’approbation », un bandeau jaune indique « En attente de l’approbation d’un propriétaire ou d’un admin », et les propriétaires et administrateurs reçoivent une notification dans CueQuote. Après une demande de modifications ou un rejet, le bouton indique de nouveau « Soumettre pour approbation » : corrigez le devis et cliquez dessus pour le renvoyer aux approbateurs.',
       },
       {
-        title: 'Le responsable examine le devis',
-        content: 'Les propriétaires et administrateurs ouvrent le devis dans l\'éditeur habituel et peuvent vérifier tous les postes, les prix, les conditions, les inclusions, les exclusions et les totaux. L\'icône en forme d\'œil de la barre d\'outils ouvre l\'aperçu et l\'icône de téléchargement donne le PDF, pour voir exactement ce que le client recevrait. Tant qu\'un devis est en attente, les responsables voient dans la barre d\'outils les boutons « Approuver », « Demander des modifications » et « Rejeter ».',
+        title: 'Un propriétaire ou un administrateur examine le devis',
+        content: 'Les propriétaires et administrateurs ouvrent le devis dans l\'éditeur habituel et peuvent vérifier tous les postes, les prix, les conditions, les inclusions, les exclusions et les totaux. L\'icône en forme d\'œil de la barre d\'outils ouvre l\'aperçu et l\'icône de téléchargement donne le PDF, pour voir exactement ce que le client recevrait. Tant qu\'un devis est en attente, les propriétaires et administrateurs voient dans la barre d\'outils les boutons « Approuver », « Demander des modifications » et « Rejeter ».',
         tip: 'Examinez avec soin le total du devis, les conditions de paiement et les CGV : ce sont les trois points qui nécessitent le plus souvent un ajustement avant l\'envoi au client.',
       },
       {
         title: 'Laisser des notes internes',
-        content: 'Dans l\'onglet « Commentaires » du devis, la zone « Notes internes » (marquée « Visible uniquement par l\'équipe, non partagé avec le client ») permet à toute l\'équipe de laisser des notes, par exemple « Limiter la remise à 10 % maximum » ou « Ajouter l\'exclusion du groupe électrogène extérieur aux conditions ». Chaque note indique son auteur. Quand un responsable demande des modifications ou rejette, il rédige aussi une note obligatoire, qui apparaît dans le bandeau du devis.',
+        content: 'Dans l\'onglet « Commentaires » du devis, la zone « Notes internes » (marquée « Visible uniquement par l\'équipe, non partagé avec le client ») permet à toute l\'équipe de laisser des notes, par exemple « Limiter la remise à 10 % maximum » ou « Ajouter l\'exclusion du groupe électrogène extérieur aux conditions ». Chaque note indique son auteur. Quand un approbateur demande des modifications ou rejette, il rédige aussi une note obligatoire, qui apparaît dans le bandeau du devis.',
       },
       {
         title: 'Approuver, demander des modifications ou rejeter',
-        content: 'Après examen, le responsable clique sur « Approuver », « Demander des modifications » ou « Rejeter ». L\'approbation affiche un bandeau vert « Approuvé » avec la date, et le bouton « Envoyer » apparaît. « Demander des modifications » et « Rejeter » ouvrent une fenêtre où le responsable doit rédiger une note ; le devis affiche alors un bandeau « Modifications demandées » ou « Rejeté » avec cette note, et le bouton indique de nouveau « Soumettre pour approbation ». Un devis rejeté reste un brouillon, avec la note du responsable visible, afin que l\'auteur sache quoi corriger avant de le soumettre à nouveau.',
+        content: 'Après examen, l\'approbateur clique sur « Approuver », « Demander des modifications » ou « Rejeter ». L\'approbation affiche un bandeau vert « Approuvé » avec la date, et le bouton « Envoyer » apparaît. « Demander des modifications » et « Rejeter » ouvrent une fenêtre où l\'approbateur doit rédiger une note ; le devis affiche alors un bandeau « Modifications demandées » ou « Rejeté » avec cette note, et le bouton indique de nouveau « Soumettre pour approbation ». Un devis rejeté reste un brouillon, avec la note de l\'approbateur visible, afin que l\'auteur sache quoi corriger avant de le soumettre à nouveau.',
       },
       {
         title: 'Les bandeaux de validation en un coup d\'œil',
-        content: 'L\'état de la validation s\'affiche dans un bandeau en haut du devis : « En attente de l\'approbation d\'un responsable » (jaune), « Approuvé » (vert), « Modifications demandées » (ambre) ou « Rejeté » (rouge). Les devis approuvés qui ont été envoyés suivent ensuite le circuit habituel Envoyé → Consulté → Gagné/Perdu.',
+        content: 'L\'état de la validation s\'affiche dans un bandeau en haut du devis : « En attente de l’approbation d’un propriétaire ou d’un admin » (jaune), « Approuvé » (vert), « Modifications demandées » (ambre) ou « Rejeté » (rouge). Les devis approuvés qui ont été envoyés suivent ensuite le circuit habituel Envoyé → Consulté → Gagné/Perdu.',
       },
     ],
   },
