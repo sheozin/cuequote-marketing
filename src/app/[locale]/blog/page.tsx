@@ -361,9 +361,14 @@ export default async function BlogPage() {
         .blog-newsletter-cta .email-form {
           max-width: 440px !important;
         }
+        /* An email field is about 200px wide at its narrowest, which made the
+           newsletter box wider than a phone and pushed every card off the edge. */
+        .blog-newsletter-cta input[type="email"] {
+          min-width: 0;
+        }
         @media (max-width: 1024px) {
           .blog-grid, .blog-latest-grid {
-            grid-template-columns: repeat(2, 1fr) !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
           }
         }
         @media (max-width: 768px) {
@@ -375,10 +380,15 @@ export default async function BlogPage() {
             display: none !important;
           }
           .blog-grid, .blog-latest-grid {
-            grid-template-columns: 1fr !important;
+            grid-template-columns: minmax(0, 1fr) !important;
           }
           .blog-newsletter-cta {
             padding: 36px 24px !important;
+          }
+          /* One column on a phone has room for the whole title and excerpt. */
+          .blog-card h2, .blog-card h3, .blog-card p {
+            display: block !important;
+            -webkit-line-clamp: unset !important;
           }
         }
       `}</style>

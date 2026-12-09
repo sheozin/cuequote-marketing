@@ -11,6 +11,7 @@ import type { Metadata } from 'next'
 import { longTailLanguages, longTailRobots } from '@/lib/seo-indexing'
 import { getLocale, getTranslations } from 'next-intl/server'
 import { jsonLd } from "@/lib/json-ld";
+import { Lightbulb } from 'lucide-react'
 
 export async function generateStaticParams() {
   const locales = ['en', 'pl', 'ar', 'de', 'fr'];
@@ -219,7 +220,7 @@ export default async function TutorialPage({
                       background: '#ecfdf5', borderRadius: 12,
                       borderLeft: '3px solid #10b981',
                     }}>
-                      <span style={{ fontSize: 16, flexShrink: 0 }}>&#128161;</span>
+                      <Lightbulb size={18} color="#10b981" aria-hidden="true" style={{ flexShrink: 0, marginTop: 2 }} />
                       <p style={{ fontSize: 14, color: '#065f46', lineHeight: 1.6, margin: 0 }}>
                         <strong>{t('proTip')}</strong> {step.tip}
                       </p>

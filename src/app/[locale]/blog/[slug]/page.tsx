@@ -10,6 +10,7 @@ import ShareButtons from "../../../../components/ShareButtons";
 import { isEnglishText, longTailLanguages, longTailRobots } from "../../../../lib/seo-indexing";
 import { jsonLd } from "@/lib/json-ld";
 import { sanitizeHtml } from "@/lib/sanitize-html";
+import pageDates from "@/lib/page-dates.json";
 
 /* ─── Category gradients for hero ─────────────────────────────────────────── */
 
@@ -185,7 +186,8 @@ export default async function BlogPostPage({
       headline: title,
       description: excerpt,
       datePublished: post.date,
-      dateModified: post.date,
+      // The day the English text last changed (scripts/update-page-dates.mjs), as the sitemap says.
+      dateModified: [post.date, (pageDates as Record<string, string>)[`/blog/${slug}`] ?? ''].sort().at(-1),
       author: isTeam
         ? { '@type': 'Organization', name: 'CueQuote', url: 'https://cuequote.com' }
         : { '@type': 'Person', name: 'Sherif Abdalazeem', url: 'https://cuequote.com/about' },

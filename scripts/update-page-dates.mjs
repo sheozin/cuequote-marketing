@@ -6,6 +6,9 @@
  * static page and tutorial, so Google was told nothing had changed since.
  *
  *   node scripts/update-page-dates.mjs     (needs the full git history)
+ *
+ * .githooks/pre-push runs it and refuses a push while the file is stale. Robot
+ * commits (blog, site fixes) are picked up by the next push from a person.
  */
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
