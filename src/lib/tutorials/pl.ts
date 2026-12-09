@@ -29,7 +29,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dokończ konfigurację firmy',
-        content: 'Jeśli CueQuote zapyta, jak będziesz go używać, wybierz „Wysyłamy oferty klientom” lub „Prosimy dostawców o oferty” (dla organizatorów wydarzeń). Następnie wypełnij jeden krótki formularz: nazwa firmy, kraj i domyślna waluta. CueQuote podpowiada walutę na podstawie kraju. Jeśli wysyłasz oferty, odpowiedz też na pytanie „Co oferujesz?”: Sprzęt AV i obsługa techniczna, Wideo i streaming wydarzeń, Sprzęt do tłumaczeń symultanicznych lub Inne usługi eventowe. Jeśli wybierzesz Inne usługi eventowe, CueQuote zapyta o rodzaj: Oświetlenie i scena, DJ i rozrywka, Fotografia i wideo, Wynajem mebli i namiotów lub Coś innego, gdzie wpiszesz, co oferujesz. Żadna odpowiedź nie jest z góry zaznaczona, a szablony i teksty dopasują się do Twojego wyboru. Możesz też zaznaczyć „Mam cennik do wgrania”. Kliknij „Zacznij”. Jeśli zaznaczysz tę opcję albo wybierzesz Wynajem mebli i namiotów lub Coś innego, najpierw otworzy się Katalog, aby można było dodać ceny. Przełącznik u góry paska bocznego pokazuje potem Twoją branżę (AV, Wideo, Tłumaczenia lub Usługi) obok trybu Planer. Branżę zmienisz w Ustawieniach, w zakładce Firma. Kolor marki, adres i NIP możesz dodać później w Ustawieniach.',
+        content: 'Jeśli CueQuote zapyta, jak będziesz go używać, wybierz „Wysyłamy oferty klientom” lub „Prosimy dostawców o oferty” (dla organizatorów wydarzeń). Następnie wypełnij jeden krótki formularz: nazwa firmy, kraj i domyślna waluta. CueQuote podpowiada walutę na podstawie kraju. Jeśli wysyłasz oferty, odpowiedz też na pytanie „Co oferujesz?”: Sprzęt AV i obsługa techniczna, Wideo i streaming wydarzeń, Sprzęt do tłumaczeń symultanicznych lub Inne usługi eventowe. Jeśli wybierzesz Inne usługi eventowe, CueQuote zapyta o rodzaj: Oświetlenie i scena, DJ i rozrywka, Fotografia i wideo, Wynajem mebli i namiotów lub Coś innego, gdzie wpiszesz, co oferujesz. Żadna odpowiedź nie jest z góry zaznaczona, a szablony i teksty dopasują się do Twojego wyboru. Możesz też zaznaczyć „Mam cennik do wgrania”. Kliknij „Zacznij”. Jeśli zaznaczysz tę opcję albo wybierzesz Wynajem mebli i namiotów lub Coś innego, najpierw otworzy się Katalog, aby można było dodać ceny. Przełącznik u góry paska bocznego pokazuje potem Twoją branżę (AV, Wideo, Tłumaczenia, Oświetlenie, DJ, Foto, Wynajem lub Usługi) obok trybu Planer. Branżę zmienisz w Ustawieniach, w zakładce Firma. Kolor marki, adres i NIP możesz dodać później w Ustawieniach.',
       },
       {
         title: 'Prześlij logo firmy',
@@ -766,7 +766,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Otwórz zakładkę Podwykonawcy',
-        content: 'Otwórz realizację z pozycjami, przejdź do zakładki Podwykonawcy i kliknij „Zleć podwykonawcy”. W trybie swojej branży (AV, Wideo, Tłumaczenia lub Usługi) zaznaczasz pojedyncze pozycje. W trybie Planer przyznajesz całą sekcję, na przykład Catering, Produkcja lub Transport, za jednym razem.',
+        content: 'Otwórz realizację z pozycjami, przejdź do zakładki Podwykonawcy i kliknij „Zleć podwykonawcy”. W trybie swojej branży (AV, Wideo, Tłumaczenia, Oświetlenie, DJ, Foto, Wynajem lub Usługi) zaznaczasz pojedyncze pozycje. W trybie Planer przyznajesz całą sekcję, na przykład Catering, Produkcja lub Transport, za jednym razem.',
         tip: 'Podwykonawcę możesz dodać tutaj przy zlecaniu pracy albo na stronie Podwykonawcy w pasku bocznym (w trybie Planer nazywa się Dostawcy), więc nie zaczynasz od pustej kartoteki do wypełnienia.',
       },
       {
@@ -1596,7 +1596,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Przełącz się do trybu Planer',
-        content: 'W przełączniku u góry paska bocznego kliknij „Planer”. To przełącza interfejs na tryb planowania produkcji wydarzenia. Druga strona przełącznika pokazuje Twoją branżę (AV, Wideo, Tłumaczenia lub Usługi): tam tworzysz oferty z własnego katalogu. Tryb Planer używa cen rynkowych zamiast Twojego katalogu, dlatego jest idealny dla profesjonalistów z branży eventowej, którzy potrzebują niezależnych wskazówek budżetowych.',
+        content: 'W przełączniku u góry paska bocznego kliknij „Planer”. To przełącza interfejs na tryb planowania produkcji wydarzenia. Druga strona przełącznika pokazuje Twoją branżę (AV, Wideo, Tłumaczenia, Oświetlenie, DJ, Foto, Wynajem lub Usługi): tam tworzysz oferty z własnego katalogu. Tryb Planer używa cen rynkowych zamiast Twojego katalogu, dlatego jest idealny dla profesjonalistów z branży eventowej, którzy potrzebują niezależnych wskazówek budżetowych.',
         tip: 'Możesz przełączać tryby w dowolnym momencie. Lista Budżetów pokazuje budżety bieżącego trybu; zaznacz Pokaż wszystkie tryby, aby zobaczyć pozostałe.',
       },
       {
@@ -1879,7 +1879,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       {
         title: 'Otwórz zakładkę Podwykonawcy i kliknij Zbierz oferty',
         content: 'Otwórz zlecenie z pozycjami, przejdź do zakładki Podwykonawcy i kliknij „Zbierz oferty”. Przycisk znajduje się tuż przed „Zleć podwykonawcy”, bo pytanie o cenę poprzedza zobowiązanie do jej zapłacenia.',
-        tip: 'W trybie swojej branży (AV, Wideo, Tłumaczenia lub Usługi) zaznaczasz pojedyncze pozycje. W trybie Planer wybierasz całą sekcję, dokładnie jak przy zleceniach.',
+        tip: 'W trybie swojej branży (AV, Wideo, Tłumaczenia, Oświetlenie, DJ, Foto, Wynajem lub Usługi) zaznaczasz pojedyncze pozycje. W trybie Planer wybierasz całą sekcję, dokładnie jak przy zleceniach.',
       },
       {
         title: 'Wybierz więcej niż jednego dostawcę',

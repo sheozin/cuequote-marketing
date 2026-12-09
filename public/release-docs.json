@@ -49,7 +49,7 @@
   },
   "1.88.0": {
     "docs": {
-      "quickStart": "shows your trade (AV, Video, Interpreting or Services) next to Planner"
+      "quickStart": "shows your trade (AV, Video, Interpreting, Lighting, DJ, Photo, Hire or Services) next to Planner"
     },
     "tutorials": [
       "choose \"We send quotes to clients\" or \"We ask suppliers for quotes\""

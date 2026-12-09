@@ -29,7 +29,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Unternehmens-Onboarding abschließen',
-        content: 'Wenn CueQuote fragt, wie Sie es nutzen werden, wählen Sie „Wir senden Angebote an Kunden“ oder „Wir holen Angebote von Lieferanten ein“ (für Eventplaner). Füllen Sie dann ein kurzes Formular aus: Firmenname, Land und Standardwährung. CueQuote schlägt die Währung anhand Ihres Landes vor. Wenn Sie Angebote senden, beantworten Sie auch die Frage „Was bieten Sie an?“: AV-Technik und Crew, Eventvideo und Streaming, Dolmetschtechnik oder Andere Eventleistungen. Wenn Sie Andere Eventleistungen wählen, fragt CueQuote nach der Art: Licht und Bühne, DJ und Unterhaltung, Fotografie und Video, Möbel- und Zeltverleih oder Etwas anderes, wo Sie eintragen, was Sie anbieten. Es ist nichts vorausgewählt, und Vorlagen und Texte richten sich nach Ihrer Antwort. Sie können außerdem „Ich habe eine Preisliste zum Hochladen“ ankreuzen. Klicken Sie auf „Loslegen“. Wenn Sie das angekreuzt oder Möbel- und Zeltverleih bzw. Etwas anderes gewählt haben, öffnet sich zuerst der Katalog, damit Sie Ihre Preise hinzufügen können. Der Schalter oben in der Seitenleiste zeigt danach Ihr Gewerk (AV, Video, Dolmetschen oder Leistungen) neben Planer. Das Gewerk ändern Sie in den Einstellungen im Tab Firma. Markenfarbe, Adresse und USt-IdNr. können Sie später in den Einstellungen ergänzen.',
+        content: 'Wenn CueQuote fragt, wie Sie es nutzen werden, wählen Sie „Wir senden Angebote an Kunden“ oder „Wir holen Angebote von Lieferanten ein“ (für Eventplaner). Füllen Sie dann ein kurzes Formular aus: Firmenname, Land und Standardwährung. CueQuote schlägt die Währung anhand Ihres Landes vor. Wenn Sie Angebote senden, beantworten Sie auch die Frage „Was bieten Sie an?“: AV-Technik und Crew, Eventvideo und Streaming, Dolmetschtechnik oder Andere Eventleistungen. Wenn Sie Andere Eventleistungen wählen, fragt CueQuote nach der Art: Licht und Bühne, DJ und Unterhaltung, Fotografie und Video, Möbel- und Zeltverleih oder Etwas anderes, bei dem Sie eintragen, was Sie anbieten. Es ist nichts vorausgewählt, und Vorlagen und Texte richten sich nach Ihrer Antwort. Sie können außerdem „Ich habe eine Preisliste zum Hochladen“ ankreuzen. Klicken Sie auf „Loslegen“. Wenn Sie das angekreuzt oder Möbel- und Zeltverleih bzw. Etwas anderes gewählt haben, öffnet sich zuerst der Katalog, damit Sie Ihre Preise hinzufügen können. Der Schalter oben in der Seitenleiste zeigt danach Ihr Gewerk (AV, Video, Dolmetschen, Licht, DJ, Foto, Verleih oder Leistungen) neben Planer. Das Gewerk ändern Sie in den Einstellungen im Tab Firma. Markenfarbe, Adresse und USt-IdNr. können Sie später in den Einstellungen ergänzen.',
       },
       {
         title: 'Firmenlogo hochladen',
@@ -808,7 +808,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Öffnen Sie den Tab Dienstleister',
-        content: 'Öffnen Sie einen Job mit Positionen, gehen Sie auf den Tab Dienstleister und klicken Sie auf „Arbeit vergeben“. Im Modus Ihres Gewerks (AV, Video, Dolmetschen oder Leistungen) haken Sie einzelne Positionen an. Im Planer-Modus vergeben Sie einen ganzen Abschnitt, etwa Catering, Produktion oder Transport, auf einmal.',
+        content: 'Öffnen Sie einen Job mit Positionen, gehen Sie auf den Tab Dienstleister und klicken Sie auf „Arbeit vergeben“. Im Modus Ihres Gewerks (AV, Video, Dolmetschen, Licht, DJ, Foto, Verleih oder Leistungen) haken Sie einzelne Positionen an. Im Planer-Modus vergeben Sie einen ganzen Abschnitt, etwa Catering, Produktion oder Transport, auf einmal.',
         tip: 'Einen Dienstleister können Sie gleich hier beim Vergeben anlegen oder auf der Seite Dienstleister in der Seitenleiste (im Planer-Modus heißt sie Lieferanten), Sie starten also nie vor einem leeren Verzeichnis.',
       },
       {
@@ -1638,7 +1638,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Wechsel in den Planer-Modus',
-        content: 'Klicken Sie im Schalter oben in der Seitenleiste auf „Planer“. Damit wechselt Ihre Oberfläche in den Planungsmodus für Veranstaltungsproduktion. Die andere Seite des Schalters zeigt Ihr Gewerk (AV, Video, Dolmetschen oder Leistungen): Dort erstellen Sie Angebote aus Ihrem eigenen Katalog. Der Planer-Modus nutzt Marktpreise statt Ihres Katalogs und eignet sich damit ideal für Veranstaltungsprofis, die unabhängige Budgetorientierung brauchen.',
+        content: 'Klicken Sie im Schalter oben in der Seitenleiste auf „Planer“. Damit wechselt Ihre Oberfläche in den Planungsmodus für Veranstaltungsproduktion. Die andere Seite des Schalters zeigt Ihr Gewerk (AV, Video, Dolmetschen, Licht, DJ, Foto, Verleih oder Leistungen): Dort erstellen Sie Angebote aus Ihrem eigenen Katalog. Der Planer-Modus nutzt Marktpreise statt Ihres Katalogs und eignet sich damit ideal für Veranstaltungsprofis, die unabhängige Budgetorientierung brauchen.',
         tip: 'Sie können jederzeit zwischen den Modi wechseln. Die Budgetliste zeigt die Budgets des aktuellen Modus; aktivieren Sie Alle Modi anzeigen, um die anderen zu sehen.',
       },
       {
@@ -1921,7 +1921,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       {
         title: 'Tab Dienstleister öffnen und auf „Angebote einholen“ klicken',
         content: 'Öffnen Sie einen Job mit Positionen, gehen Sie auf den Tab Dienstleister und klicken Sie auf „Angebote einholen“. Der Knopf steht neben „Arbeit vergeben“ und davor, weil die Frage nach dem Preis der Zusage vorausgeht.',
-        tip: 'Im Modus Ihres Gewerks (AV, Video, Dolmetschen oder Leistungen) haken Sie einzelne Positionen an. Im Planer-Modus wählen Sie einen ganzen Bereich, genau wie bei Aufträgen.',
+        tip: 'Im Modus Ihres Gewerks (AV, Video, Dolmetschen, Licht, DJ, Foto, Verleih oder Leistungen) haken Sie einzelne Positionen an. Im Planer-Modus wählen Sie einen ganzen Bereich, genau wie bei Aufträgen.',
       },
       {
         title: 'Mehr als einen Lieferanten wählen',

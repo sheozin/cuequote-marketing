@@ -29,7 +29,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Complete company onboarding',
-        content: 'If CueQuote asks how you will use it, choose "We send quotes to clients" or "We ask suppliers for quotes" (for event planners). Then fill in one short form: company name, country and default currency. CueQuote suggests the currency from your country. If you send quotes, also answer "What do you supply?": AV equipment and crew, Event video and streaming, Interpretation equipment, or Other event services. If you choose Other event services, CueQuote asks which kind: Lighting and staging, DJ and entertainment, Photography and video, Furniture and tent hire, or Something else, where you type what you supply. Nothing is selected in advance, and the templates and wording follow your answer. You can also tick "I have a price list to upload". Click "Get started". If you ticked it, or chose Furniture and tent hire or Something else, the Catalog opens first so you can add your prices. The switch at the top of the sidebar then shows your trade (AV, Video, Interpreting or Services) next to Planner. You can change the trade in Settings, on the Company tab. You can add your brand color, address and VAT number later in Settings.',
+        content: 'If CueQuote asks how you will use it, choose "We send quotes to clients" or "We ask suppliers for quotes" (for event planners). Then fill in one short form: company name, country and default currency. CueQuote suggests the currency from your country. If you send quotes, also answer "What do you supply?": AV equipment and crew, Event video and streaming, Interpretation equipment, or Other event services. If you choose Other event services, CueQuote asks which kind: Lighting and staging, DJ and entertainment, Photography and video, Furniture and tent hire, or Something else, where you type what you supply. Nothing is selected in advance, and the templates and wording follow your answer. You can also tick "I have a price list to upload". Click "Get started". If you ticked it, or chose Furniture and tent hire or Something else, the Catalog opens first so you can add your prices. The switch at the top of the sidebar then shows your trade (AV, Video, Interpreting, Lighting, DJ, Photo, Hire or Services) next to Planner. You can change the trade in Settings, on the Company tab. You can add your brand color, address and VAT number later in Settings.',
       },
       {
         title: 'Upload your company logo',
@@ -809,7 +809,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Open the Suppliers tab',
-        content: 'Open any job with line items and go to the Suppliers tab, then click “Sub work out”. In your trade\'s mode (AV, Video, Interpreting or Services) you tick the individual line items you are subbing out. In Planner mode you award a whole section, such as Catering, Production or Transport, in one go.',
+        content: 'Open any job with line items and go to the Suppliers tab, then click “Sub work out”. In your trade\'s mode (AV, Video, Interpreting, Lighting, DJ, Photo, Hire or Services) you tick the individual line items you are subbing out. In Planner mode you award a whole section, such as Catering, Production or Transport, in one go.',
         tip: 'You can add a supplier right here while subbing work out, or on the Suppliers page in the sidebar (called Vendors in Planner mode), so you never face an empty directory before you can start.',
       },
       {
@@ -1639,7 +1639,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Switch to Planner mode',
-        content: 'In the switch at the top of the sidebar, click "Planner". This switches your interface to event production planning mode. The other side of the switch shows your trade (AV, Video, Interpreting or Services) and is where you make quotes from your own catalog. Planner mode uses market-rate pricing instead of your catalog, making it ideal for event professionals who need independent budget guidance.',
+        content: 'In the switch at the top of the sidebar, click "Planner". This switches your interface to event production planning mode. The other side of the switch shows your trade (AV, Video, Interpreting, Lighting, DJ, Photo, Hire or Services) and is where you make quotes from your own catalog. Planner mode uses market-rate pricing instead of your catalog, making it ideal for event professionals who need independent budget guidance.',
         tip: 'You can switch between modes at any time. The Budgets list shows the budgets of the mode you are in; tick Show all modes to see the others.',
       },
       {
@@ -1922,7 +1922,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Open the Suppliers tab and click Get quotes',
         content: 'Open a job with line items, go to the Suppliers tab and click “Get quotes”. It sits next to “Sub work out”, and reads before it, because asking what something costs comes before committing to pay it.',
-        tip: 'In your trade\'s mode (AV, Video, Interpreting or Services) you tick individual line items. In Planner mode you choose a whole section, exactly as work orders do.',
+        tip: 'In your trade\'s mode (AV, Video, Interpreting, Lighting, DJ, Photo, Hire or Services) you tick individual line items. In Planner mode you choose a whole section, exactly as work orders do.',
       },
       {
         title: 'Pick more than one supplier',

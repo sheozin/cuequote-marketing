@@ -29,7 +29,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Complétez l\'onboarding de votre entreprise',
-        content: 'Si CueQuote vous demande comment vous allez l\'utiliser, choisissez « Nous envoyons des devis aux clients » ou « Nous demandons des devis aux fournisseurs » (pour les organisateurs d\'événements). Remplissez ensuite un court formulaire : nom de l\'entreprise, pays et devise par défaut. CueQuote propose la devise de votre pays. Si vous envoyez des devis, répondez aussi à la question « Que proposez-vous ? » : Matériel AV et techniciens, Vidéo et streaming d\'événements, Matériel d\'interprétation ou Autres services événementiels. Si vous choisissez Autres services événementiels, CueQuote demande le type : Éclairage et scène, DJ et animation, Photo et vidéo, Location de mobilier et de tentes, ou Autre chose, où vous indiquez ce que vous proposez. Rien n\'est présélectionné, et les modèles et les textes s\'adaptent à votre réponse. Vous pouvez aussi cocher « J\'ai une liste de prix à importer ». Cliquez sur « Commencer ». Si vous avez coché cette case ou choisi Location de mobilier et de tentes ou Autre chose, le Catalogue s\'ouvre en premier pour que vous ajoutiez vos prix. Le sélecteur en haut de la barre latérale affiche ensuite votre métier (AV, Vidéo, Interprétation ou Services) à côté de Planificateur. Vous pouvez changer de métier dans Paramètres, onglet Entreprise. Vous pourrez ajouter la couleur de votre marque, votre adresse et votre numéro de TVA plus tard dans les Paramètres.',
+        content: 'Si CueQuote vous demande comment vous allez l\'utiliser, choisissez « Nous envoyons des devis aux clients » ou « Nous demandons des devis aux fournisseurs » (pour les organisateurs d\'événements). Remplissez ensuite un court formulaire : nom de l\'entreprise, pays et devise par défaut. CueQuote propose la devise de votre pays. Si vous envoyez des devis, répondez aussi à la question « Que proposez-vous ? » : Matériel AV et techniciens, Vidéo et streaming d\'événements, Matériel d\'interprétation ou Autres services événementiels. Si vous choisissez Autres services événementiels, CueQuote demande le type : Éclairage et scène, DJ et animation, Photo et vidéo, Location de mobilier et de tentes, ou Autre chose, où vous indiquez ce que vous proposez. Rien n\'est présélectionné, et les modèles et les textes s\'adaptent à votre réponse. Vous pouvez aussi cocher « J\'ai une liste de prix à importer ». Cliquez sur « Commencer ». Si vous avez coché cette case ou choisi Location de mobilier et de tentes ou Autre chose, le Catalogue s\'ouvre en premier pour que vous ajoutiez vos prix. Le sélecteur en haut de la barre latérale affiche ensuite votre métier (AV, Vidéo, Interprétation, Éclairage, DJ, Photo, Location ou Services) à côté de Planificateur. Vous pouvez changer de métier dans Paramètres, onglet Entreprise. Vous pourrez ajouter la couleur de votre marque, votre adresse et votre numéro de TVA plus tard dans les Paramètres.',
       },
       {
         title: 'Téléchargez le logo de votre entreprise',
@@ -808,7 +808,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ouvrez l\'onglet Prestataires',
-        content: 'Ouvrez un projet comportant des lignes, allez dans l\'onglet Prestataires et cliquez sur « Sous-traiter ». Dans le mode de votre métier (AV, Vidéo, Interprétation ou Services), vous cochez des lignes. En mode Planificateur vous attribuez une section entière, comme Traiteur, Production ou Transport, d\'un coup.',
+        content: 'Ouvrez un projet comportant des lignes, allez dans l\'onglet Prestataires et cliquez sur « Sous-traiter ». Dans le mode de votre métier (AV, Vidéo, Interprétation, Éclairage, DJ, Photo, Location ou Services), vous cochez des lignes. En mode Planificateur vous attribuez une section entière, comme Traiteur, Production ou Transport, d\'un coup.',
         tip: 'Vous pouvez ajouter un prestataire ici en sous-traitant, ou sur la page Prestataires de la barre latérale (nommée Fournisseurs en mode Planificateur) : vous ne partez jamais d\'un annuaire vide à remplir.',
       },
       {
@@ -1638,7 +1638,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Basculer vers le mode Planificateur',
-        content: 'Dans le sélecteur en haut de la barre latérale, cliquez sur « Planificateur ». L\'interface passe en mode planification de production événementielle. L\'autre côté du sélecteur affiche votre métier (AV, Vidéo, Interprétation ou Services) : c\'est là que vous créez des devis à partir de votre propre catalogue. Le mode Planificateur utilise des tarifs du marché au lieu de votre catalogue, ce qui convient aux professionnels de l\'événementiel qui veulent un avis budgétaire indépendant.',
+        content: 'Dans le sélecteur en haut de la barre latérale, cliquez sur « Planificateur ». L\'interface passe en mode planification de production événementielle. L\'autre côté du sélecteur affiche votre métier (AV, Vidéo, Interprétation, Éclairage, DJ, Photo, Location ou Services) : c\'est là que vous créez des devis à partir de votre propre catalogue. Le mode Planificateur utilise des tarifs du marché au lieu de votre catalogue, ce qui convient aux professionnels de l\'événementiel qui veulent un avis budgétaire indépendant.',
         tip: 'Vous pouvez changer de mode à tout moment. La liste des Budgets affiche ceux du mode en cours ; cochez Afficher tous les modes pour voir les autres.',
       },
       {
@@ -1921,7 +1921,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Ouvrir l\'onglet Prestataires et cliquer sur Demander des devis',
         content: 'Ouvrez un chantier comportant des lignes, allez dans l\'onglet Prestataires et cliquez sur « Demander des devis ». Le bouton est à côté de « Sous-traiter », et avant lui, parce que demander un prix précède l\'engagement de le payer.',
-        tip: 'Dans le mode de votre métier (AV, Vidéo, Interprétation ou Services), vous cochez des lignes. En mode Planificateur vous choisissez une section entière, exactement comme pour les ordres de travail.',
+        tip: 'Dans le mode de votre métier (AV, Vidéo, Interprétation, Éclairage, DJ, Photo, Location ou Services), vous cochez des lignes. En mode Planificateur vous choisissez une section entière, exactement comme pour les ordres de travail.',
       },
       {
         title: 'Choisir plusieurs fournisseurs',
