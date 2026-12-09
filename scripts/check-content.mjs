@@ -12,9 +12,13 @@
  *    and a docs article must exist in all 5 languages.
  * 3. Images in public/: 600 KB or less, and a lowercase descriptive name with
  *    hyphens, never a camera or screenshot id. OLD_BIG may only get shorter.
+ * 4. The narrated walkthrough stays the owner's original 7:38 cut (owner, 9 Dec
+ *    2026: "bring back the original one and leave it"). It was shortened twice
+ *    by other sessions, once by a merge. Changing it needs the owner's yes first.
  */
 import path from 'node:path'
 import fs from 'node:fs'
+import crypto from 'node:crypto'
 
 const problems = []
 for (const f of ['en', 'pl', 'de', 'fr', 'ar'].flatMap((l) => [`src/messages/${l}.json`, `src/lib/tutorials/${l}.ts`])) {
@@ -52,8 +56,12 @@ for (const f of images) {
   if (!/^[a-z0-9]+([-._][a-z0-9]+)*$/.test(name) || /^(img|dsc|pxl|image|photo|untitled|screen-?shot)[-_.]?\d*[-_.]/.test(name) || /^\d+\.\w+$/.test(name)) problems.push(`public/${f}: give it a descriptive lowercase name with hyphens`)
 }
 
+const WALKTHROUGH = 'public/videos/cuequote-walkthrough-master.mp4'
+if (crypto.createHash('sha256').update(fs.readFileSync(WALKTHROUGH)).digest('hex') !== '7ca9dfcce39c1db1513eb75bac1be0605b86a1959aada11fb679244bc8d616c9')
+  problems.push(`${WALKTHROUGH} is not the owner's original 7:38 walkthrough: restore it with git show 4f11142 > ${WALKTHROUGH}`)
+
 if (problems.length) {
   console.error(`Content check FAILED, the site will not deploy:\n  - ${problems.join('\n  - ')}`)
   process.exit(1)
 }
-console.log('Content check: em-dashes, release docs and images pass')
+console.log('Content check: em-dashes, release docs, images and the walkthrough pass')
