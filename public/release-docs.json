@@ -62,5 +62,13 @@
     "tutorials": [
       "CueQuote asks for the 6-digit code after your password"
     ]
+  },
+  "1.90.0": {
+    "docs": {
+      "quickStart": "Lighting and staging, DJ and entertainment, or photography and video also get starter items"
+    },
+    "tutorials": [
+      "If you choose Other event services, CueQuote asks which kind"
+    ]
   }
 }
