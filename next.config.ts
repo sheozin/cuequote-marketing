@@ -58,6 +58,9 @@ const nextConfig: NextConfig = {
       // at position 15.1 with 18 impressions and no clicks because the signal was
       // split across both. Its scope-summary, common-mistakes and maintenance
       // sections now live in the guide.
+      // 10 Dec 2026: two worked AV proposal examples split one search; the older one ranks.
+      { source: "/blog/av-proposal-example", destination: "/blog/audio-visual-proposal-example-what-to-include", permanent: true },
+      { source: "/:locale/blog/av-proposal-example", destination: "/:locale/blog/audio-visual-proposal-example-what-to-include", permanent: true },
       { source: "/blog/free-av-proposal-template-download", destination: "/blog/av-proposal-template-guide", permanent: true },
       { source: "/:locale/blog/free-av-proposal-template-download", destination: "/:locale/blog/av-proposal-template-guide", permanent: true },
       { source: "/blog/cout-evenement-entreprise-2026", destination: "/blog/corporate-event-cost-2026", permanent: true },

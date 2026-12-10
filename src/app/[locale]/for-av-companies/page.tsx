@@ -157,7 +157,7 @@ export default async function ForAvCompaniesPage() {
             }}>
               <Sparkles size={18} /> {t("ctaStart")}
             </Link>
-            <Link href="/blog/av-proposal-example" style={{
+            <Link href="/blog/audio-visual-proposal-example-what-to-include" style={{
               textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 8,
               border: "1px solid rgba(255,255,255,0.2)", color: "#fff", padding: "14px 28px", borderRadius: 10,
               fontWeight: 500, fontSize: 16,

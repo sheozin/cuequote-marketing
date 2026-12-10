@@ -35,12 +35,6 @@ export const POSTS: BlogPostSummary[] = [
     author: "team",
   },
   {
-    slug: "av-proposal-example",
-    category: "Guides",
-    date: "2026-12-05",
-    author: "team",
-  },
-  {
     slug: "read-compare-event-production-company-quote",
     category: "Guides",
     date: "2026-12-03",
