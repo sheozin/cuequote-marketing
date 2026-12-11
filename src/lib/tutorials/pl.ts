@@ -1644,7 +1644,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Zaprojektuj scenę',
-        content: 'W zakładce Setup ustaw salę, scenę, ścianę LED, nagłośnienie, boczne tła, monitory odsłuchowe i miejsca. W Branding dodaj nazwę wydarzenia, logo i grafiki. Przełączaj widoki 3D view, Front i Top, a przyciskiem Move ustawiaj elementy.',
+        content: 'W zakładce Setup ustaw salę, scenę, ścianę LED, nagłośnienie, boczne tła, monitory podglądowe i miejsca. W Branding dodaj nazwę wydarzenia, logo i grafiki. Przełączaj widoki 3D view, Front i Top, a przyciskiem Move ustawiaj elementy.',
         tip: 'Liczby pod widokiem (powierzchnia sceny, powierzchnia LED, kabinety LED i rozdzielczość) zmieniają się razem z projektem.',
       },
       {

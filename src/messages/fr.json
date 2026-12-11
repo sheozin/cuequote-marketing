@@ -2645,7 +2645,7 @@
     },
     "eventLayoutDesigner": {
       "title": "Concepteur de scène",
-      "content1": "Le concepteur de scène vous permet de concevoir en 3D la scène d'un événement directement dans CueQuote : scène, murs LED, son, lumière, retours et places. Ouvrez un devis et cliquez sur l'onglet Plan de salle. Le design est enregistré avec le devis et se rouvre la fois suivante.",
+      "content1": "Le concepteur de scène vous permet de concevoir en 3D la scène d'un événement directement dans CueQuote : scène, murs LED, son, lumière, écrans de retour et places assises. Ouvrez un devis et cliquez sur l'onglet Plan de salle. Le design est enregistré avec le devis et se rouvre la fois suivante.",
       "content2": "Quand le design est prêt, Review in CueQuote le transforme en lignes de devis. Vous associez chaque ligne à votre propre catalogue, donc les prix viennent toujours de votre catalogue, et l'aperçu est ajouté au PDF du devis. Les lignes saisies à la main ne sont jamais modifiées. Le concepteur de scène est inclus dans les offres Pro et Business.",
       "step1": "Ouvrez un devis dans l'éditeur et cliquez sur l'onglet Plan de salle",
       "step2": "Dans l'onglet Setup, réglez la salle, la scène, le mur LED, le son, la lumière et les places, et ajoutez le nom de l'événement et les visuels dans Branding",

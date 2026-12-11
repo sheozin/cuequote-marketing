@@ -1686,7 +1686,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Concevoir la scène',
-        content: 'Dans l\'onglet Setup, réglez la salle, la scène, le mur LED, le son, les fonds latéraux, les retours et les places. Dans Branding, ajoutez le nom de l\'événement, le logo et les visuels. Passez de 3D view à Front ou Top, et placez les éléments avec Move.',
+        content: 'Dans l\'onglet Setup, réglez la salle, la scène, le mur LED, le son, les fonds latéraux, les écrans de retour et les places assises. Dans Branding, ajoutez le nom de l\'événement, le logo et les visuels. Passez de 3D view à Front ou Top, et placez les éléments avec Move.',
         tip: 'Les chiffres sous la vue (surface de scène, surface LED, caissons LED et résolution) se mettent à jour quand vous modifiez le design.',
       },
       {
@@ -1695,7 +1695,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Associer chaque ligne au catalogue',
-        content: 'Pour chaque ligne, CueQuote propose un article de votre catalogue. Changez-le si besoin, ou choisissez « Aucune correspondance, sans prix ». Les prix viennent toujours de votre catalogue, jamais du design. Si les unités diffèrent, par exemple m² dans le design et pièce dans le catalogue, cochez que vous l\'avez vérifié. L\'impression est facturée une fois, et vous pouvez régler les jours de chaque ligne.',
+        content: 'Pour chaque ligne, CueQuote propose un article de votre catalogue. Changez-le si besoin, ou choisissez « Aucune correspondance, sans prix ». Les prix viennent toujours de votre catalogue, jamais du design. Si les unités diffèrent, par exemple m² dans le design et pièce dans le catalogue, cochez la case pour confirmer que vous l\'avez vérifié. L\'impression est facturée une fois, et vous pouvez régler les jours de chaque ligne.',
         tip: 'Décochez Garder pour tout ce que le lieu fournit, comme le mobilier.',
       },
       {

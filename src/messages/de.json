@@ -2643,14 +2643,14 @@
     },
     "eventLayoutDesigner": {
       "title": "Bühnendesigner",
-      "content1": "Mit dem Bühnendesigner gestaltest du die Bühne für ein Event in 3D direkt in CueQuote: Bühne, LED-Wände, Ton, Licht, Monitore und Bestuhlung. Öffne ein Angebot und klicke auf den Tab Layout. Das Design wird mit dem Angebot gespeichert und beim nächsten Mal wieder geöffnet.",
-      "content2": "Ist das Design fertig, macht Review in CueQuote daraus Angebotspositionen. Du ordnest jede Position deinem eigenen Katalog zu, also kommen Preise immer aus deinem Katalog, und das Vorschaubild kommt ins Angebots-PDF. Von dir eingegebene Positionen werden nie geändert. Der Bühnendesigner ist in den Plänen Pro und Business enthalten.",
-      "step1": "Öffne ein Angebot im Editor und klicke auf den Tab Layout",
-      "step2": "Lege im Tab Setup Raum, Bühne, LED-Wand, Ton, Licht und Bestuhlung fest und füge unter Branding Eventnamen und Grafiken hinzu",
-      "step3": "Lege im Tab Projects die Miettage fest, klicke auf Review quote lines und dann auf Review in CueQuote",
-      "step4": "Ordne jede Position einem Katalogartikel zu oder wähle „Keine Zuordnung, ohne Preis“, und entferne das Häkchen bei allem, was der Veranstaltungsort stellt",
-      "step5": "Klicke auf „Als Entwurf zum Angebot hinzufügen“; nach einer Änderung sendest du das Design erneut, und CueQuote zeigt, was neu, geändert oder entfernt ist",
-      "tip": "Preise kommen nie aus der Designdatei. Weicht eine Einheit im Design von deinem Katalogartikel ab, zum Beispiel m² und Stück, fragt CueQuote vor dem Speichern nach einer Bestätigung."
+      "content1": "Mit dem Bühnendesigner gestalten Sie die Bühne für ein Event in 3D direkt in CueQuote: Bühne, LED-Wände, Ton, Licht, Vorschaumonitore und Bestuhlung. Öffnen Sie ein Angebot und klicken Sie auf den Tab Layout. Das Design wird mit dem Angebot gespeichert und beim nächsten Mal wieder geöffnet.",
+      "content2": "Ist das Design fertig, macht Review in CueQuote daraus Angebotspositionen. Sie ordnen jede Position Ihrem eigenen Katalog zu, also kommen Preise immer aus Ihrem Katalog, und das Vorschaubild kommt ins Angebots-PDF. Von Ihnen eingegebene Positionen werden nie geändert. Der Bühnendesigner ist in den Plänen Pro und Business enthalten.",
+      "step1": "Öffnen Sie ein Angebot im Editor und klicken Sie auf den Tab Layout",
+      "step2": "Legen Sie im Tab Setup Raum, Bühne, LED-Wand, Ton, Licht und Bestuhlung fest und fügen Sie unter Branding Eventnamen und Grafiken hinzu",
+      "step3": "Legen Sie im Tab Projects die Miettage fest, klicken Sie auf Review quote lines und dann auf Review in CueQuote",
+      "step4": "Ordnen Sie jede Position einem Katalogartikel zu oder wählen Sie „Keine Zuordnung, ohne Preis“, und entfernen Sie das Häkchen bei allem, was der Veranstaltungsort stellt",
+      "step5": "Klicken Sie auf „Als Entwurf zum Angebot hinzufügen“; nach einer Änderung senden Sie das Design erneut, und CueQuote zeigt, was neu, geändert oder entfernt ist",
+      "tip": "Preise kommen nie aus der Designdatei. Weicht eine Einheit im Design von Ihrem Katalogartikel ab, zum Beispiel m² und Stück, fragt CueQuote vor dem Speichern nach einer Bestätigung."
     },
     "twoFactorAuthentication": {
       "title": "Zwei-Faktor-Authentifizierung",

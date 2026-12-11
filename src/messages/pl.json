@@ -2620,7 +2620,7 @@
     },
     "eventLayoutDesigner": {
       "title": "Projektant sceny",
-      "content1": "Projektant sceny pozwala zaprojektować w 3D scenę wydarzenia bezpośrednio w CueQuote: scenę, ściany LED, nagłośnienie, oświetlenie, monitory i miejsca. Otwórz ofertę i kliknij zakładkę Plan sali. Projekt zapisuje się w ofercie i otwiera się ponownie następnym razem.",
+      "content1": "Projektant sceny pozwala zaprojektować w 3D scenę wydarzenia bezpośrednio w CueQuote: scenę, ściany LED, nagłośnienie, oświetlenie, monitory podglądowe i miejsca. Otwórz ofertę i kliknij zakładkę Plan sali. Projekt zapisuje się w ofercie i otwiera się ponownie następnym razem.",
       "content2": "Gdy projekt jest gotowy, Review in CueQuote zamienia go w pozycje oferty. Każdą pozycję dopasowujesz do własnego katalogu, więc ceny zawsze pochodzą z Twojego katalogu, a podgląd trafia do PDF oferty. Pozycje wpisane ręcznie nigdy nie są zmieniane. Projektant sceny jest dostępny w planach Pro i Business.",
       "step1": "Otwórz ofertę w edytorze i kliknij zakładkę Plan sali",
       "step2": "W zakładce Setup ustaw salę, scenę, ścianę LED, nagłośnienie, oświetlenie i miejsca, a w Branding dodaj nazwę wydarzenia i grafiki",

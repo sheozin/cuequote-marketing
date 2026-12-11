@@ -1666,7 +1666,7 @@ export const TUTORIALS_DE: Tutorial[] = [
   {
     slug: 'event-layout-designer',
     title: 'Bühnendesigner',
-    description: 'Gestalte Bühne, LED-Wände, Ton, Licht und Bestuhlung in 3D und mache daraus Angebotspositionen mit Preisen aus deinem eigenen Katalog.',
+    description: 'Gestalten Sie Bühne, LED-Wände, Ton, Licht und Bestuhlung in 3D und machen Sie daraus Angebotspositionen mit Preisen aus Ihrem eigenen Katalog.',
     duration: '5 Min.',
     difficulty: 'intermediate',
     category: 'Angebote',
@@ -1676,31 +1676,31 @@ export const TUTORIALS_DE: Tutorial[] = [
       'Den Bühnendesigner im Tab Layout öffnen',
       'Bühne, LED-Wand, Ton, Licht und Bestuhlung gestalten',
       'Das Design zur Prüfung an CueQuote senden',
-      'Jede Position deinem Katalog zuordnen',
+      'Jede Position Ihrem Katalog zuordnen',
       'Das Angebot nach einer Designänderung aktualisieren',
     ],
     steps: [
       {
         title: 'Tab Layout öffnen',
-        content: 'Öffne ein Angebot im Editor und klicke in der Tab-Leiste auf Layout. Der Bühnendesigner öffnet sich auf der Seite. Hat das Angebot schon ein gespeichertes Design, öffnet er sich mit diesem Design.',
+        content: 'Öffnen Sie ein Angebot im Editor und klicken Sie in der Tab-Leiste auf Layout. Der Bühnendesigner öffnet sich auf der Seite. Hat das Angebot schon ein gespeichertes Design, öffnet er sich mit diesem Design.',
       },
       {
         title: 'Bühne gestalten',
-        content: 'Lege im Tab Setup Raum, Bühne, LED-Wand, Ton, seitliche Rückwände, Monitore und Bestuhlung fest. Füge unter Branding Eventnamen, Logo und Grafiken hinzu. Wechsle zwischen 3D view, Front und Top und platziere Elemente mit Move.',
-        tip: 'Die Zahlen unter der Ansicht (Bühnenfläche, LED-Fläche, LED-Cabinets und Auflösung) passen sich an, wenn du das Design änderst.',
+        content: 'Legen Sie im Tab Setup Raum, Bühne, LED-Wand, Ton, seitliche Rückwände, Vorschaumonitore und Bestuhlung fest. Fügen Sie unter Branding Eventnamen, Logo und Grafiken hinzu. Wechseln Sie zwischen 3D view, Front und Top und platzieren Sie Elemente mit Move.',
+        tip: 'Die Zahlen unter der Ansicht (Bühnenfläche, LED-Fläche, LED-Cabinets und Auflösung) passen sich an, wenn Sie das Design ändern.',
       },
       {
         title: 'An CueQuote senden',
-        content: 'Öffne den Tab Projects, lege die Miettage fest, klicke auf Review quote lines und dann auf Review in CueQuote. CueQuote prüft das Design und zeigt jede vorgeschlagene Position, die Hinweise zum Veranstaltungsort und ein Vorschaubild.',
+        content: 'Öffnen Sie den Tab Projects, legen Sie die Miettage fest, klicken Sie auf Review quote lines und dann auf Review in CueQuote. CueQuote prüft das Design und zeigt jede vorgeschlagene Position, die Hinweise zum Veranstaltungsort und ein Vorschaubild.',
       },
       {
         title: 'Positionen dem Katalog zuordnen',
-        content: 'Für jede Position schlägt CueQuote einen Artikel aus deinem Katalog vor. Ändere ihn bei Bedarf oder wähle „Keine Zuordnung, ohne Preis“. Preise kommen immer aus deinem Katalog, nie aus dem Design. Unterscheiden sich die Einheiten, zum Beispiel m² im Design und Stück im Katalog, bestätige, dass du das geprüft hast. Druck wird einmal berechnet, und für jede Position kannst du die Tage festlegen.',
-        tip: 'Entferne das Häkchen bei Behalten für alles, was der Veranstaltungsort stellt, zum Beispiel Möbel.',
+        content: 'Für jede Position schlägt CueQuote einen Artikel aus Ihrem Katalog vor. Ändern Sie ihn bei Bedarf oder wählen Sie „Keine Zuordnung, ohne Preis“. Preise kommen immer aus Ihrem Katalog, nie aus dem Design. Unterscheiden sich die Einheiten, zum Beispiel m² im Design und Stück im Katalog, bestätigen Sie, dass Sie das geprüft haben. Druck wird einmal berechnet, und für jede Position können Sie die Tage festlegen.',
+        tip: 'Entfernen Sie das Häkchen bei Behalten für alles, was der Veranstaltungsort stellt, zum Beispiel Möbel.',
       },
       {
         title: 'Zum Angebot hinzufügen',
-        content: 'Klicke auf „Als Entwurf zum Angebot hinzufügen“. Die Positionen erscheinen unter Ausrüstung, und das Vorschaubild steht im Angebots-PDF. Nichts wird gesendet, freigegeben oder reserviert. Wenn du das Design änderst und erneut sendest, zeigt CueQuote, was neu ist, was sich geändert hat und was nicht mehr im Design ist. Von dir eingegebene Positionen werden nie geändert.',
+        content: 'Klicken Sie auf „Als Entwurf zum Angebot hinzufügen“. Die Positionen erscheinen unter Ausrüstung, und das Vorschaubild steht im Angebots-PDF. Nichts wird gesendet, freigegeben oder reserviert. Wenn Sie das Design ändern und erneut senden, zeigt CueQuote, was neu ist, was sich geändert hat und was nicht mehr im Design ist. Von Ihnen eingegebene Positionen werden nie geändert.',
       },
     ],
   },
