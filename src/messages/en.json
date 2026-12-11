@@ -127,7 +127,7 @@
     "proF4": "Recurring proposals",
     "proF5": "Remove “Powered by CueQuote”",
     "proF6": "Client portal",
-    "proF7": "Event layout designer",
+    "proF7": "Stage designer",
     "proF8": "5 users",
     "proF9": "Priority support",
     "businessName": "Business",
@@ -207,7 +207,7 @@
     "compDedicated": "Dedicated",
     "compCsvImport": "CSV catalog import",
     "compCrewPrepSheet": "Crew prep sheet PDF",
-    "compLayoutDesigner": "Event layout designer",
+    "compLayoutDesigner": "Stage designer",
     "compCostMargin": "Category margin targets & cost visibility",
     "compOcrAttachments": "OCR file attachments",
     "compInventory": "Inventory management",
@@ -2675,15 +2675,15 @@
       "tip": "The market-rate budget ranges help you manage client expectations before going to vendors. If a range seems high or low, adjust your event description and regenerate; more detail typically produces more accurate estimates."
     },
     "eventLayoutDesigner": {
-      "title": "Event Layout Designer",
-      "content1": "The Event Layout Designer lets you create a visual floor plan for your event directly inside CueQuote. Open any proposal, click the Layout tab at the top of the editor, and you'll find a canvas where you can design your room setup with AV shapes, staging areas, tables, and more.",
-      "content2": "Finished layouts can be exported as a landscape-oriented PDF page, ideal for attaching to your proposal, or downloaded as a standalone PNG image for use in presentations and site surveys. The Layout Designer is available on Pro and Business plans.",
-      "step1": "Open a proposal in the editor and click the Layout tab at the top; the canvas loads with a blank room template by default",
-      "step2": "Choose a room template from the Templates dropdown (classroom, theatre, banquet, boardroom, open stage) to pre-fill the canvas with a common configuration",
-      "step3": "Click the AV Shapes dropdown and select items to add (speakers, projectors, screens, stage risers, lighting rigs, and more) then drag them into position on the canvas",
-      "step4": "Double-click any shape to rename it or adjust its size; use the snap-to-grid option for precise alignment",
-      "step5": "Click Export to PDF to append the layout as a landscape page to your proposal PDF, or click Download PNG to save a standalone image of the floor plan",
-      "tip": "Label each AV shape with the specific model or item name from your catalog; it reinforces professionalism and helps the venue crew understand your setup at a glance."
+      "title": "Stage Designer",
+      "content1": "The Stage Designer lets you design the stage for an event in 3D inside CueQuote: stage, LED walls, sound, lighting, monitors and seating. Open a proposal and click the Layout tab. The design is saved with the proposal and opens again next time.",
+      "content2": "When the design is ready, Review in CueQuote turns it into quote lines. You match each line to your own catalogue, so prices always come from your catalogue, and the preview picture is added to the proposal PDF. Lines you typed yourself are never changed. The Stage Designer is available on Pro and Business plans.",
+      "step1": "Open a proposal in the editor and click the Layout tab",
+      "step2": "In the Setup tab, set the venue, stage, LED wall, audio, lighting and seating, and add the event name and artwork in Branding",
+      "step3": "In the Projects tab, set the rental days, click Review quote lines, then Review in CueQuote",
+      "step4": "Match each line to a catalogue item, or choose \"No match, leave unpriced\", and untick anything the venue provides",
+      "step5": "Click \"Add to the quote as a draft\"; when the design changes, send it again and CueQuote shows what is new, changed or removed",
+      "tip": "Prices never come from the design file. If a unit in the design differs from your catalogue item, for example m² and each, CueQuote asks you to confirm it before saving."
     },
     "twoFactorAuthentication": {
       "title": "Two-Factor Authentication",

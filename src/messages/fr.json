@@ -127,7 +127,7 @@
     "proF4": "Devis récurrents",
     "proF5": "Suppression de la mention « Powered by CueQuote »",
     "proF6": "Portail client",
-    "proF7": "Concepteur de plan d'événement",
+    "proF7": "Concepteur de scène",
     "proF8": "5 utilisateurs",
     "proF9": "Support prioritaire",
     "businessName": "Business",
@@ -207,7 +207,7 @@
     "compDedicated": "Dédié",
     "compCsvImport": "Import de catalogue CSV",
     "compCrewPrepSheet": "PDF de préparation de l'équipe",
-    "compLayoutDesigner": "Concepteur de plan d'événement",
+    "compLayoutDesigner": "Concepteur de scène",
     "compCostMargin": "Objectifs de marge par catégorie et visibilité des coûts",
     "compOcrAttachments": "Pièces jointes OCR",
     "compInventory": "Gestion des stocks",
@@ -2644,15 +2644,15 @@
       "tip": "Les fourchettes budgétaires aux tarifs du marché vous aident à gérer les attentes des clients avant de contacter les fournisseurs. Si une fourchette semble élevée ou basse, ajustez la description de votre événement et régénérez : plus de détails produisent généralement des estimations plus précises."
     },
     "eventLayoutDesigner": {
-      "title": "Concepteur de plan d'événement",
-      "content1": "Le Concepteur de plan d'événement vous permet de créer un plan visuel de salle directement dans CueQuote. Ouvrez n'importe quel devis, cliquez sur l'onglet Plan en haut de l'éditeur et vous trouverez un canevas où vous pouvez concevoir la disposition de votre salle avec des formes AV, des zones de scène, des tables et bien plus.",
-      "content2": "Les plans terminés peuvent être exportés en tant que page PDF en mode paysage, idéal pour être joint à votre devis, ou téléchargés en tant qu'image PNG autonome pour les présentations et les visites de sites. Le Concepteur de plan est disponible avec les abonnements Pro et Business.",
-      "step1": "Ouvrez un devis dans l'éditeur et cliquez sur l'onglet Plan en haut. Le canevas se charge avec un modèle de salle vide par défaut",
-      "step2": "Choisissez un modèle de salle dans le menu déroulant Modèles (salle de classe, théâtre, banquet, salle de réunion, scène ouverte) pour pré-remplir le canevas avec une configuration courante",
-      "step3": "Cliquez sur le menu déroulant Formes AV et sélectionnez les éléments à ajouter (enceintes, projecteurs, écrans, praticables, systèmes d'éclairage et plus) puis faites-les glisser en position sur le canevas",
-      "step4": "Double-cliquez sur une forme pour la renommer ou ajuster sa taille ; utilisez l'option d'alignement sur la grille pour un positionnement précis",
-      "step5": "Cliquez sur Exporter en PDF pour ajouter le plan comme page paysage au PDF du devis, ou Télécharger PNG pour enregistrer une image autonome du plan de salle",
-      "tip": "Étiquetez chaque forme AV avec le nom de modèle ou d'article spécifique de votre catalogue : cela renforce le professionnalisme et aide l'équipe de la salle à comprendre votre configuration en un coup d'œil."
+      "title": "Concepteur de scène",
+      "content1": "Le concepteur de scène vous permet de concevoir en 3D la scène d'un événement directement dans CueQuote : scène, murs LED, son, lumière, retours et places. Ouvrez un devis et cliquez sur l'onglet Plan de salle. Le design est enregistré avec le devis et se rouvre la fois suivante.",
+      "content2": "Quand le design est prêt, Review in CueQuote le transforme en lignes de devis. Vous associez chaque ligne à votre propre catalogue, donc les prix viennent toujours de votre catalogue, et l'aperçu est ajouté au PDF du devis. Les lignes saisies à la main ne sont jamais modifiées. Le concepteur de scène est inclus dans les offres Pro et Business.",
+      "step1": "Ouvrez un devis dans l'éditeur et cliquez sur l'onglet Plan de salle",
+      "step2": "Dans l'onglet Setup, réglez la salle, la scène, le mur LED, le son, la lumière et les places, et ajoutez le nom de l'événement et les visuels dans Branding",
+      "step3": "Dans l'onglet Projects, réglez les jours de location, cliquez sur Review quote lines, puis sur Review in CueQuote",
+      "step4": "Associez chaque ligne à un article du catalogue, ou choisissez « Aucune correspondance, sans prix », et décochez ce que le lieu fournit",
+      "step5": "Cliquez sur « Ajouter au devis en brouillon » ; après une modification, renvoyez le design et CueQuote montre ce qui est nouveau, modifié ou retiré",
+      "tip": "Les prix ne viennent jamais du fichier de design. Si une unité du design diffère de celle de votre article, par exemple m² et pièce, CueQuote vous demande de confirmer avant d'enregistrer."
     },
     "twoFactorAuthentication": {
       "title": "Authentification à deux facteurs",

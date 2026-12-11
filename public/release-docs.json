@@ -70,5 +70,13 @@
     "tutorials": [
       "If you choose Other event services, CueQuote asks which kind"
     ]
+  },
+  "1.91.0": {
+    "docs": {
+      "eventLayoutDesigner": "Prices never come from the design file"
+    },
+    "tutorials": [
+      "Prices always come from your catalogue, never from the design"
+    ]
   }
 }

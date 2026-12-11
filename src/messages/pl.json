@@ -127,7 +127,7 @@
     "proF4": "Oferty cykliczne",
     "proF5": "Usunięcie oznaczenia „Powered by CueQuote”",
     "proF6": "Portal klienta",
-    "proF7": "Projektant layoutu wydarzenia",
+    "proF7": "Projektant sceny",
     "proF8": "5 użytkowników",
     "proF9": "Priorytetowe wsparcie",
     "businessName": "Business",
@@ -207,7 +207,7 @@
     "compDedicated": "Dedykowane",
     "compCsvImport": "Import katalogu CSV",
     "compCrewPrepSheet": "PDF z przygotowaniem ekipy",
-    "compLayoutDesigner": "Projektant układu wydarzenia",
+    "compLayoutDesigner": "Projektant sceny",
     "compCostMargin": "Docelowe marże dla kategorii i widoczność kosztów",
     "compOcrAttachments": "Załączniki OCR",
     "compInventory": "Zarządzanie inwentarzem",
@@ -2619,15 +2619,15 @@
       "tip": "Zakresy budżetu rynkowego pomagają zarządzać oczekiwaniami klienta przed zwróceniem się do dostawców. Jeśli zakres wydaje się wysoki lub niski, dostosuj opis imprezy i regeneruj; więcej szczegółów zwykle daje dokładniejsze szacunki."
     },
     "eventLayoutDesigner": {
-      "title": "Projektant układu imprez",
-      "content1": "Projektant układu imprez pozwala tworzyć wizualny plan sali bezpośrednio w CueQuote. Otwórz dowolną ofertę, kliknij zakładkę Układ u góry edytora i znajdziesz płótno, na którym możesz zaprojektować ustawienie pomieszczenia z kształtami AV, scenografią, stołami i innymi elementami.",
-      "content2": "Gotowe układy można wyeksportować jako poziomą stronę PDF, idealną do dołączenia do oferty, lub pobrać jako samodzielny obraz PNG do prezentacji i inspekcji miejsc. Projektant układu jest dostępny w planach Pro i Business.",
-      "step1": "Otwórz ofertę w edytorze i kliknij zakładkę Układ u góry; płótno ładuje się z domyślnym pustym szablonem pomieszczenia",
-      "step2": "Wybierz szablon pomieszczenia z listy Szablony (sala lekcyjna, teatr, bankiet, sala konferencyjna, otwarta scena), aby wstępnie wypełnić płótno typową konfiguracją",
-      "step3": "Kliknij listę Kształty AV i wybierz elementy do dodania (głośniki, projektory, ekrany, podwyższenia sceniczne, systemy oświetleniowe i inne) a następnie przeciągnij je na płótno",
-      "step4": "Kliknij dwukrotnie dowolny kształt, aby zmienić jego nazwę lub rozmiar; użyj opcji przyciągania do siatki dla precyzyjnego wyrównania",
-      "step5": "Kliknij Eksportuj do PDF, aby dołączyć układ jako poziomą stronę do PDF oferty, lub Pobierz PNG, aby zapisać samodzielny obraz planu sali",
-      "tip": "Oznacz każdy kształt AV konkretną nazwą modelu lub pozycji z katalogu; wzmacnia to profesjonalizm i pomaga ekipie sali zrozumieć Twój setup na pierwszy rzut oka."
+      "title": "Projektant sceny",
+      "content1": "Projektant sceny pozwala zaprojektować w 3D scenę wydarzenia bezpośrednio w CueQuote: scenę, ściany LED, nagłośnienie, oświetlenie, monitory i miejsca. Otwórz ofertę i kliknij zakładkę Plan sali. Projekt zapisuje się w ofercie i otwiera się ponownie następnym razem.",
+      "content2": "Gdy projekt jest gotowy, Review in CueQuote zamienia go w pozycje oferty. Każdą pozycję dopasowujesz do własnego katalogu, więc ceny zawsze pochodzą z Twojego katalogu, a podgląd trafia do PDF oferty. Pozycje wpisane ręcznie nigdy nie są zmieniane. Projektant sceny jest dostępny w planach Pro i Business.",
+      "step1": "Otwórz ofertę w edytorze i kliknij zakładkę Plan sali",
+      "step2": "W zakładce Setup ustaw salę, scenę, ścianę LED, nagłośnienie, oświetlenie i miejsca, a w Branding dodaj nazwę wydarzenia i grafiki",
+      "step3": "W zakładce Projects ustaw dni wynajmu, kliknij Review quote lines, a potem Review in CueQuote",
+      "step4": "Dopasuj każdą pozycję do produktu z katalogu albo wybierz „Brak dopasowania, bez ceny” i odznacz to, co zapewnia obiekt",
+      "step5": "Kliknij „Dodaj do oferty jako szkic”; po zmianie projektu wyślij go ponownie, a CueQuote pokaże, co jest nowe, zmienione lub usunięte",
+      "tip": "Ceny nigdy nie pochodzą z pliku projektu. Jeśli jednostka w projekcie różni się od jednostki produktu w katalogu, na przykład m² i sztuki, CueQuote poprosi o potwierdzenie przed zapisaniem."
     },
     "twoFactorAuthentication": {
       "title": "Uwierzytelnianie dwuskładnikowe",

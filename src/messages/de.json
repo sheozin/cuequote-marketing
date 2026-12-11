@@ -127,7 +127,7 @@
     "proF4": "Wiederkehrende Angebote",
     "proF5": "„Powered by CueQuote“ entfernen",
     "proF6": "Kundenportal",
-    "proF7": "Veranstaltungslayout-Designer",
+    "proF7": "Bühnendesigner",
     "proF8": "5 Benutzer",
     "proF9": "Prioritäts-Support",
     "businessName": "Business",
@@ -207,7 +207,7 @@
     "compDedicated": "Dediziert",
     "compCsvImport": "CSV-Katalogimport",
     "compCrewPrepSheet": "Crew-Vorbereitungs-PDF",
-    "compLayoutDesigner": "Event-Layout-Designer",
+    "compLayoutDesigner": "Bühnendesigner",
     "compCostMargin": "Margenziele je Kategorie & Kostensichtbarkeit",
     "compOcrAttachments": "OCR-Dateianhänge",
     "compInventory": "Bestandsverwaltung",
@@ -2642,15 +2642,15 @@
       "tip": "Die Marktpreis-Budgetspannen helfen Ihnen, Kundenerwartungen vor Lieferantenanfragen zu steuern. Wenn eine Spanne hoch oder niedrig erscheint, passen Sie die Veranstaltungsbeschreibung an und generieren Sie neu. Mehr Details führen normalerweise zu genaueren Schätzungen."
     },
     "eventLayoutDesigner": {
-      "title": "Veranstaltungslayout-Designer",
-      "content1": "Der Veranstaltungslayout-Designer ermöglicht es Ihnen, direkt in CueQuote einen visuellen Grundriss für Ihre Veranstaltung zu erstellen. Öffnen Sie ein beliebiges Angebot, klicken Sie auf die Registerkarte Layout oben im Editor und Sie finden eine Zeichenfläche, auf der Sie Ihr Raumlayout mit AV-Formen, Bühnen, Tischen und mehr gestalten können.",
-      "content2": "Fertige Layouts können als querformatige PDF-Seite exportiert werden (ideal zum Anhängen an Ihr Angebot) oder als eigenständiges PNG-Bild für Präsentationen und Ortsbegehungen heruntergeladen werden. Der Layout-Designer ist in den Plänen Pro und Business verfügbar.",
-      "step1": "Öffnen Sie ein Angebot im Editor und klicken Sie oben auf die Registerkarte Layout. Die Zeichenfläche wird mit einem leeren Raumvorlage standardmäßig geladen",
-      "step2": "Wählen Sie eine Raumvorlage aus dem Vorlagen-Dropdown (Schulraum, Theater, Bankett, Besprechungsraum, offene Bühne), um die Fläche mit einer gängigen Konfiguration vorzufüllen",
-      "step3": "Klicken Sie auf das AV-Formen-Dropdown und wählen Sie hinzuzufügende Elemente (Lautsprecher, Projektoren, Bildschirme, Bühnenpodeste, Beleuchtungsanlagen und mehr) und ziehen Sie sie in die gewünschte Position",
-      "step4": "Doppelklicken Sie auf eine Form, um sie umzubenennen oder deren Größe anzupassen; verwenden Sie die Einrastfunktion am Raster für präzise Ausrichtung",
-      "step5": "Klicken Sie auf Als PDF exportieren, um das Layout als Querformat-Seite an das Angebots-PDF anzuhängen, oder PNG herunterladen, um ein eigenständiges Bild des Grundrisses zu speichern",
-      "tip": "Beschriften Sie jede AV-Form mit dem spezifischen Modellnamen oder Katalogartikel. Das unterstreicht Professionalität und hilft dem Veranstaltungspersonal, Ihr Setup auf einen Blick zu verstehen."
+      "title": "Bühnendesigner",
+      "content1": "Mit dem Bühnendesigner gestaltest du die Bühne für ein Event in 3D direkt in CueQuote: Bühne, LED-Wände, Ton, Licht, Monitore und Bestuhlung. Öffne ein Angebot und klicke auf den Tab Layout. Das Design wird mit dem Angebot gespeichert und beim nächsten Mal wieder geöffnet.",
+      "content2": "Ist das Design fertig, macht Review in CueQuote daraus Angebotspositionen. Du ordnest jede Position deinem eigenen Katalog zu, also kommen Preise immer aus deinem Katalog, und das Vorschaubild kommt ins Angebots-PDF. Von dir eingegebene Positionen werden nie geändert. Der Bühnendesigner ist in den Plänen Pro und Business enthalten.",
+      "step1": "Öffne ein Angebot im Editor und klicke auf den Tab Layout",
+      "step2": "Lege im Tab Setup Raum, Bühne, LED-Wand, Ton, Licht und Bestuhlung fest und füge unter Branding Eventnamen und Grafiken hinzu",
+      "step3": "Lege im Tab Projects die Miettage fest, klicke auf Review quote lines und dann auf Review in CueQuote",
+      "step4": "Ordne jede Position einem Katalogartikel zu oder wähle „Keine Zuordnung, ohne Preis“, und entferne das Häkchen bei allem, was der Veranstaltungsort stellt",
+      "step5": "Klicke auf „Als Entwurf zum Angebot hinzufügen“; nach einer Änderung sendest du das Design erneut, und CueQuote zeigt, was neu, geändert oder entfernt ist",
+      "tip": "Preise kommen nie aus der Designdatei. Weicht eine Einheit im Design von deinem Katalogartikel ab, zum Beispiel m² und Stück, fragt CueQuote vor dem Speichern nach einer Bestätigung."
     },
     "twoFactorAuthentication": {
       "title": "Zwei-Faktor-Authentifizierung",
