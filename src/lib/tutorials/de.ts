@@ -1700,7 +1700,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Zum Angebot hinzufügen',
-        content: 'Klicken Sie auf „Als Entwurf zum Angebot hinzufügen“. Die Positionen erscheinen unter Ausrüstung (bei einem Eventbudget in den Abschnitten des Budgets), und das Vorschaubild steht im Angebots-PDF. Nichts wird gesendet, freigegeben oder reserviert. Wenn Sie das Design ändern und erneut senden, zeigt CueQuote, was neu ist, was sich geändert hat und was nicht mehr im Design ist. Von Ihnen eingegebene Positionen werden nie geändert.',
+        content: 'Klicken Sie auf „Als Entwurf zum Angebot hinzufügen“. Die Positionen erscheinen unter Ausrüstung (bei einem Eventbudget unter Plan, in dessen Abschnitten), und das Vorschaubild steht im Angebots-PDF. Nichts wird gesendet, freigegeben oder reserviert. Wenn Sie das Design ändern und erneut senden, zeigt CueQuote, was neu ist, was sich geändert hat und was nicht mehr im Design ist. Von Ihnen eingegebene Positionen werden nie geändert.',
       },
     ],
   },

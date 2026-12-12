@@ -1701,7 +1701,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Add it to the quote',
-        content: 'Click "Add to the quote as a draft". The lines appear under Equipment (on an event budget, in the sections of the budget) and the preview picture is shown in the proposal PDF. Nothing is sent, approved or reserved. When you change the design and send it again, CueQuote shows what is new, what changed and what is no longer in the design. Lines you typed yourself are never changed.',
+        content: 'Click "Add to the quote as a draft". The lines appear under Equipment (on an event budget, under Plan, in its sections) and the preview picture is shown in the proposal PDF. Nothing is sent, approved or reserved. When you change the design and send it again, CueQuote shows what is new, what changed and what is no longer in the design. Lines you typed yourself are never changed.',
       },
     ],
   },

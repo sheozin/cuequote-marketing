@@ -1658,7 +1658,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dodaj do oferty',
-        content: 'Kliknij „Dodaj do oferty jako szkic”. Pozycje pojawią się w zakładce Sprzęt (w budżecie wydarzenia: w sekcjach budżetu), a podgląd w PDF oferty. Nic nie zostaje wysłane, zatwierdzone ani zarezerwowane. Gdy zmienisz projekt i wyślesz go ponownie, CueQuote pokaże, co jest nowe, co się zmieniło i czego nie ma już w projekcie. Pozycje wpisane ręcznie nigdy nie są zmieniane.',
+        content: 'Kliknij „Dodaj do oferty jako szkic”. Pozycje pojawią się w zakładce Sprzęt (w budżecie wydarzenia: w zakładce Plan, w jej sekcjach), a podgląd w PDF oferty. Nic nie zostaje wysłane, zatwierdzone ani zarezerwowane. Gdy zmienisz projekt i wyślesz go ponownie, CueQuote pokaże, co jest nowe, co się zmieniło i czego nie ma już w projekcie. Pozycje wpisane ręcznie nigdy nie są zmieniane.',
       },
     ],
   },

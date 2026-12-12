@@ -1700,7 +1700,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Ajouter au devis',
-        content: 'Cliquez sur « Ajouter au devis en brouillon ». Les lignes apparaissent dans Équipement (dans un budget d\'événement, dans les sections du budget) et l\'aperçu figure dans le PDF du devis. Rien n\'est envoyé, approuvé ni réservé. Quand vous modifiez le design et le renvoyez, CueQuote montre ce qui est nouveau, ce qui a changé et ce qui n\'est plus dans le design. Les lignes saisies à la main ne sont jamais modifiées.',
+        content: 'Cliquez sur « Ajouter au devis en brouillon ». Les lignes apparaissent dans Équipement (pour un budget d\'événement, sous Plan, dans ses sections) et l\'aperçu figure dans le PDF du devis. Rien n\'est envoyé, approuvé ni réservé. Quand vous modifiez le design et le renvoyez, CueQuote montre ce qui est nouveau, ce qui a changé et ce qui n\'est plus dans le design. Les lignes saisies à la main ne sont jamais modifiées.',
       },
     ],
   },
