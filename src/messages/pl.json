@@ -2146,7 +2146,7 @@
         "[IMAGE:/blog/stage-designer-3d-stage-led-wall-seating.jpg|Stage Designer w zakładce Plan sali oferty CueQuote, ze sceną, ścianą LED, głośnikami i widownią w widoku 3D.]",
         "## Od projektu do pozycji oferty",
         "Otwórz zakładkę Projects, ustaw liczbę dni wynajmu i kliknij Review quote lines, a potem Review in CueQuote. CueQuote sprawdza projekt i pokazuje każdą proponowaną pozycję z ilością, ostrzeżenia dotyczące sali oraz podgląd sceny.",
-        "Do każdej pozycji CueQuote proponuje element z Twojego katalogu. Możesz go zmienić albo wybrać „Brak dopasowania, bez ceny” dla pozycji, których nie masz w ofercie. Odznacz to, co zapewnia obiekt. Na koniec kliknij „Dodaj do oferty jako szkic”. Nic nie zostaje wysłane, zatwierdzone ani zarezerwowane, a każdą pozycję możesz później edytować.",
+        "Do każdej pozycji CueQuote proponuje element z Twojego katalogu. Możesz go zmienić albo wybrać „Brak dopasowania, bez ceny” dla pozycji, których nie masz w ofercie. Odznacz „Zachowaj” przy tym, co zapewnia obiekt. Na koniec kliknij „Dodaj do oferty jako szkic”. Nic nie zostaje wysłane, zatwierdzone ani zarezerwowane, a każdą pozycję możesz później edytować.",
         "[IMAGE:/blog/stage-designer-review-lines-catalog-match.jpg|CueQuote sprawdza projekt sceny: każda pozycja ma dopasowany element katalogu, liczbę dni i podgląd sceny obok.]",
         "## Twoje ceny, nie ceny z projektu",
         "Projekt nigdy nie zawiera cen. Każda cena pochodzi z Twojego katalogu, więc oferta zbudowana z projektu jest wyceniona tak samo jak wpisana ręcznie. Jeśli jednostka w projekcie różni się od katalogowej, na przykład metry kwadratowe zamiast sztuk, CueQuote prosi o potwierdzenie. Elementy drukowane są liczone raz, a nie za każdy dzień.",
