@@ -329,7 +329,7 @@ export default async function BlogPostPage({
                       <thead>
                         <tr style={{ background: "#f8fafc" }}>
                           {head.map((cell, j) => (
-                            <th key={j} scope="col" style={{ textAlign: j === 1 || j === 2 ? "right" : "left", padding: "10px 12px", fontWeight: 700, color: "#08172E", borderBottom: "1px solid #e5e7eb", whiteSpace: j === 0 ? "normal" : "nowrap" }}>{cell}</th>
+                            <th key={j} scope="col" style={{ textAlign: j === 1 || j === 2 ? "end" : "start", padding: "10px 12px", fontWeight: 700, color: "#08172E", borderBottom: "1px solid #e5e7eb", whiteSpace: j === 0 ? "normal" : "nowrap" }}>{cell}</th>
                           ))}
                         </tr>
                       </thead>
@@ -337,7 +337,7 @@ export default async function BlogPostPage({
                         {rows.map((row, r) => (
                           <tr key={r} style={{ borderTop: r ? "1px solid #f1f5f9" : undefined }}>
                             {row.map((cell, j) => (
-                              <td key={j} style={{ textAlign: j === 1 || j === 2 ? "right" : "left", padding: "9px 12px", verticalAlign: "top", whiteSpace: j === 1 || j === 2 ? "nowrap" : "normal", color: j === 3 ? "#6b7280" : undefined }}>{cell}</td>
+                              <td key={j} style={{ textAlign: j === 1 || j === 2 ? "end" : "start", padding: "9px 12px", verticalAlign: "top", whiteSpace: j === 1 || j === 2 ? "nowrap" : "normal", color: j === 3 ? "#6b7280" : undefined }}>{cell}</td>
                             ))}
                           </tr>
                         ))}
