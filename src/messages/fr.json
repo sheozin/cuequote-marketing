@@ -2165,7 +2165,7 @@
         "Le designer s'ouvre dans le devis : rien à installer, aucun fichier à faire circuler. Si le devis a déjà un projet enregistré, il s'ouvre avec ce projet. Dans l'onglet Setup, vous parcourez les éléments du spectacle un par un :",
         "- Salle et scène : la pièce, la taille et la hauteur de la scène, l'escalier et la moquette.",
         "- Mur LED : largeur, hauteur et pas de pixel, avec la résolution et le nombre de dalles calculés pour vous.",
-        "- Sonorisation, fonds latéraux, retours vidéo pour les intervenants et sièges du public.",
+        "- Sonorisation, fonds latéraux, retours vidéo pour les intervenants et assises sur scène.",
         "- Habillage : le nom de l'événement, le logo et les visuels affichés sur les écrans.",
         "Passez de la vue 3D à Front et Top, et utilisez Move pour placer les éléments. Les chiffres sous la vue, surface de scène, surface LED, nombre de dalles et résolution, se mettent à jour à chaque modification. Apply conference setup vous donne un point de départ complet en un clic.",
         "[IMAGE:/blog/stage-designer-3d-stage-led-wall-seating.jpg|Le Stage Designer de CueQuote dans l'onglet Plan de salle d'un devis, avec une scène, un mur LED, des enceintes et le public en 3D.]",

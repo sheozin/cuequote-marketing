@@ -2140,7 +2140,7 @@
         "Projektant otwiera się wewnątrz oferty, więc nie trzeba niczego instalować ani przesyłać plików. Jeśli oferta ma już zapisany projekt, otwiera się z tym projektem. W zakładce Setup przechodzisz kolejno przez elementy wydarzenia:",
         "- Sala i scena: pomieszczenie, wymiary i wysokość sceny, schody i wykładzina.",
         "- Ściana LED: szerokość, wysokość i rozstaw pikseli, a rozdzielczość i liczba kabinetów liczą się same.",
-        "- Nagłośnienie, boczne tła, monitory podglądowe dla prelegentów i widownia.",
+        "- Nagłośnienie, boczne tła, monitory podglądowe dla prelegentów i siedziska na scenie.",
         "- Branding: nazwa wydarzenia, logo i grafika na ekranach.",
         "Przełączaj widok 3D, Front i Top, a przyciskiem Move ustawiaj elementy. Wartości pod widokiem, czyli powierzchnia sceny, powierzchnia LED, liczba kabinetów i rozdzielczość, zmieniają się razem z projektem. Apply conference setup daje kompletny punkt wyjścia jednym kliknięciem.",
         "[IMAGE:/blog/stage-designer-3d-stage-led-wall-seating.jpg|Stage Designer w zakładce Plan sali oferty CueQuote, ze sceną, ścianą LED, głośnikami i widownią w widoku 3D.]",
