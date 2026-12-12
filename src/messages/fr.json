@@ -2157,9 +2157,10 @@
     },
     "stage-designer-design-the-stage-then-quote-it": {
       "title": "Stage Designer : concevez la scène, puis chiffrez-la",
-      "excerpt": "L'onglet Layout ouvre désormais le Stage Designer : concevez scène, mur LED, son, lumière et public en 3D, puis chiffrez-les en lignes de devis.",
+      "excerpt": "L'onglet Plan de salle ouvre désormais le Stage Designer : concevez scène, mur LED, son, lumière et public en 3D, puis chiffrez-les en lignes de devis.",
+      "readTime": "4 min de lecture",
       "content": [
-        "L'onglet Layout de chaque proposition ouvre désormais le Stage Designer. Vous concevez la scène, les murs LED, le son, la lumière et le placement du public en 3D, puis vous transformez le projet en lignes de devis, au prix de votre propre catalogue. Il remplace le plan de salle et il est disponible avec les offres Pro et Business.",
+        "L'onglet Plan de salle de chaque proposition ouvre désormais le Stage Designer. Vous concevez la scène, les murs LED, le son, la lumière et le placement du public en 3D, puis vous transformez le projet en lignes de devis, au prix de votre propre catalogue. Il remplace le plan de salle et il est disponible avec les offres Pro et Business.",
         "## Ce que vous pouvez concevoir",
         "Le designer s'ouvre dans la proposition : rien à installer, aucun fichier à faire circuler. Si la proposition a déjà un projet enregistré, il s'ouvre avec ce projet. Dans l'onglet Setup, vous parcourez les éléments du spectacle un par un :",
         "- Salle et scène : la pièce, la taille et la hauteur de la scène, l'escalier et la moquette.",
@@ -2167,10 +2168,10 @@
         "- Sonorisation, fonds latéraux, retours vidéo pour les intervenants et sièges du public.",
         "- Habillage : le nom de l'événement, le logo et les visuels affichés sur les écrans.",
         "Passez de la vue 3D à Front et Top, et utilisez Move pour placer les éléments. Les chiffres sous la vue, surface de scène, surface LED, nombre de dalles et résolution, se mettent à jour à chaque modification. Apply conference setup vous donne un point de départ complet en un clic.",
-        "[IMAGE:/blog/stage-designer-3d-stage-led-wall-seating.jpg|Le Stage Designer de CueQuote dans l'onglet Layout d'une proposition, avec une scène, un mur LED, des enceintes et le public en 3D.]",
+        "[IMAGE:/blog/stage-designer-3d-stage-led-wall-seating.jpg|Le Stage Designer de CueQuote dans l'onglet Plan de salle d'une proposition, avec une scène, un mur LED, des enceintes et le public en 3D.]",
         "## Du projet aux lignes de devis",
         "Ouvrez l'onglet Projects, indiquez les jours de location, cliquez sur Review quote lines puis sur Review in CueQuote. CueQuote vérifie le projet et affiche chaque ligne proposée avec sa quantité, les alertes sur la salle et un aperçu de la scène.",
-        "Pour chaque ligne, CueQuote propose un article de votre catalogue. Changez-le si besoin, ou laissez la ligne sans prix pour ce que vous n'avez pas. Décochez ce que fournit le lieu. Ajoutez ensuite les lignes à la proposition sous forme de brouillon. Rien n'est envoyé, validé ni réservé, et chaque ligne reste modifiable.",
+        "Pour chaque ligne, CueQuote propose un article de votre catalogue. Changez-le si besoin, ou choisissez « Aucune correspondance, sans prix » pour ce que vous n'avez pas. Décochez ce que fournit le lieu. Cliquez ensuite sur « Ajouter au devis en brouillon ». Rien n'est envoyé, validé ni réservé, et chaque ligne reste modifiable.",
         "[IMAGE:/blog/stage-designer-review-lines-catalog-match.jpg|CueQuote vérifie un projet de scène : chaque ligne associée à un article du catalogue, les jours et un aperçu de la scène.]",
         "## Vos prix, jamais ceux du projet",
         "Le projet ne contient jamais de prix. Chaque prix vient de votre catalogue, donc un devis issu d'un projet est chiffré exactement comme un devis saisi à la main. Si une unité du projet diffère de votre catalogue, par exemple des mètres carrés au lieu de pièces, CueQuote vous demande de confirmer. L'impression est facturée une seule fois, pas par jour.",
@@ -2179,7 +2180,7 @@
         "## Aussi pour les organisateurs d'événements",
         "Le Stage Designer fonctionne aussi dans les budgets d'événement en mode Planner. Concevez la scène, les lignes rejoignent votre budget, et vous demandez des prix aux prestataires à partir d'une image claire de vos besoins.",
         "## Pour commencer",
-        "Avec Pro ou Business, ouvrez une proposition ou un budget et cliquez sur Layout. Le tutoriel Stage Designer, dans l'aide, présente chaque étape en cinq minutes."
+        "Avec Pro ou Business, ouvrez une proposition ou un budget et cliquez sur Plan de salle. Le tutoriel Stage Designer, dans l'aide, présente chaque étape en cinq minutes."
       ]
     }
   },

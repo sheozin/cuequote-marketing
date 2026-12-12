@@ -1670,7 +1670,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     duration: '5 Min.',
     difficulty: 'intermediate',
     category: 'Angebote',
-    mode: 'av',
+    mode: 'both',
     videoUrl: '',
     whatYouLearn: [
       'Den Bühnendesigner im Tab Layout öffnen',
@@ -1682,7 +1682,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Tab Layout öffnen',
-        content: 'Öffnen Sie ein Angebot im Editor und klicken Sie in der Tab-Leiste auf Layout. Der Bühnendesigner öffnet sich auf der Seite. Hat das Angebot schon ein gespeichertes Design, öffnet er sich mit diesem Design.',
+        content: 'Öffnen Sie ein Angebot oder Eventbudget im Editor und klicken Sie in der Tab-Leiste auf Layout. Der Bühnendesigner öffnet sich auf der Seite. Hat das Angebot schon ein gespeichertes Design, öffnet er sich mit diesem Design.',
       },
       {
         title: 'Bühne gestalten',
@@ -1700,7 +1700,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Zum Angebot hinzufügen',
-        content: 'Klicken Sie auf „Als Entwurf zum Angebot hinzufügen“. Die Positionen erscheinen unter Ausrüstung, und das Vorschaubild steht im Angebots-PDF. Nichts wird gesendet, freigegeben oder reserviert. Wenn Sie das Design ändern und erneut senden, zeigt CueQuote, was neu ist, was sich geändert hat und was nicht mehr im Design ist. Von Ihnen eingegebene Positionen werden nie geändert.',
+        content: 'Klicken Sie auf „Als Entwurf zum Angebot hinzufügen“. Die Positionen erscheinen unter Ausrüstung (bei einem Eventbudget in den Abschnitten des Budgets), und das Vorschaubild steht im Angebots-PDF. Nichts wird gesendet, freigegeben oder reserviert. Wenn Sie das Design ändern und erneut senden, zeigt CueQuote, was neu ist, was sich geändert hat und was nicht mehr im Design ist. Von Ihnen eingegebene Positionen werden nie geändert.',
       },
     ],
   },

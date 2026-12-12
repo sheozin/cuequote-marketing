@@ -1670,7 +1670,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     duration: '5 min',
     difficulty: 'intermediate',
     category: 'Devis',
-    mode: 'av',
+    mode: 'both',
     videoUrl: '',
     whatYouLearn: [
       'Ouvrir le concepteur de scène dans l\'onglet Plan de salle',
@@ -1682,7 +1682,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ouvrir l\'onglet Plan de salle',
-        content: 'Ouvrez un devis dans l\'éditeur et cliquez sur Plan de salle dans la barre d\'onglets. Le concepteur de scène s\'ouvre dans la page. Si le devis a déjà un design enregistré, il s\'ouvre avec ce design.',
+        content: 'Ouvrez un devis ou un budget d\'événement dans l\'éditeur et cliquez sur Plan de salle dans la barre d\'onglets. Le concepteur de scène s\'ouvre dans la page. Si le devis a déjà un design enregistré, il s\'ouvre avec ce design.',
       },
       {
         title: 'Concevoir la scène',
@@ -1700,7 +1700,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Ajouter au devis',
-        content: 'Cliquez sur « Ajouter au devis en brouillon ». Les lignes apparaissent dans Équipement et l\'aperçu figure dans le PDF du devis. Rien n\'est envoyé, approuvé ni réservé. Quand vous modifiez le design et le renvoyez, CueQuote montre ce qui est nouveau, ce qui a changé et ce qui n\'est plus dans le design. Les lignes saisies à la main ne sont jamais modifiées.',
+        content: 'Cliquez sur « Ajouter au devis en brouillon ». Les lignes apparaissent dans Équipement (dans un budget d\'événement, dans les sections du budget) et l\'aperçu figure dans le PDF du devis. Rien n\'est envoyé, approuvé ni réservé. Quand vous modifiez le design et le renvoyez, CueQuote montre ce qui est nouveau, ce qui a changé et ce qui n\'est plus dans le design. Les lignes saisies à la main ne sont jamais modifiées.',
       },
     ],
   },

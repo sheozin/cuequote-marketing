@@ -2156,6 +2156,7 @@
     "stage-designer-design-the-stage-then-quote-it": {
       "title": "Stage Designer: Bühne gestalten, dann kalkulieren",
       "excerpt": "Der Tab Layout öffnet jetzt den Stage Designer: Bühne, LED-Wand, Ton, Licht und Bestuhlung in 3D gestalten und daraus Angebotspositionen machen.",
+      "readTime": "4 Min. Lesezeit",
       "content": [
         "Der Tab Layout jedes Angebots öffnet jetzt den Stage Designer. Sie gestalten Bühne, LED-Wände, Ton, Licht und Bestuhlung in 3D, und wenn der Entwurf fertig ist, machen Sie daraus Angebotspositionen mit Preisen aus Ihrem eigenen Katalog. Er ersetzt den Grundriss und ist in Pro und Business enthalten.",
         "## Was Sie gestalten können",
@@ -2168,7 +2169,7 @@
         "[IMAGE:/blog/stage-designer-3d-stage-led-wall-seating.jpg|Der CueQuote Stage Designer im Tab Layout eines Angebots, mit Bühne, LED-Wand, Lautsprechern und Bestuhlung in 3D.]",
         "## Vom Entwurf zu Angebotspositionen",
         "Öffnen Sie den Tab Projects, tragen Sie die Miettage ein und klicken Sie auf Review quote lines und dann auf Review in CueQuote. CueQuote prüft den Entwurf und zeigt jede vorgeschlagene Position mit Menge, die Hinweise zum Veranstaltungsort und ein Vorschaubild der Bühne.",
-        "Für jede Position schlägt CueQuote einen Artikel aus Ihrem Katalog vor. Ändern Sie ihn bei Bedarf oder lassen Sie die Position ohne Preis, wenn Sie den Artikel nicht führen. Entfernen Sie den Haken bei allem, was der Veranstaltungsort stellt. Zum Schluss fügen Sie die Positionen als Entwurf zum Angebot hinzu. Nichts wird gesendet, freigegeben oder reserviert, und jede Position lässt sich danach bearbeiten.",
+        "Für jede Position schlägt CueQuote einen Artikel aus Ihrem Katalog vor. Ändern Sie ihn bei Bedarf oder wählen Sie „Keine Zuordnung, ohne Preis“, wenn Sie den Artikel nicht führen. Entfernen Sie den Haken bei allem, was der Veranstaltungsort stellt. Zum Schluss klicken Sie auf „Als Entwurf zum Angebot hinzufügen“. Nichts wird gesendet, freigegeben oder reserviert, und jede Position lässt sich danach bearbeiten.",
         "[IMAGE:/blog/stage-designer-review-lines-catalog-match.jpg|CueQuote prüft einen Bühnenentwurf: jede Position mit passendem Katalogartikel, den Miettagen und einem Vorschaubild der Bühne.]",
         "## Ihre Preise, nie die des Entwurfs",
         "Der Entwurf enthält nie einen Preis. Jeder Preis kommt aus Ihrem Katalog, ein Angebot aus einem Entwurf ist also genauso kalkuliert wie ein von Hand erstelltes. Weicht eine Einheit im Entwurf von Ihrem Katalog ab, etwa Quadratmeter statt Stück, bittet CueQuote Sie um eine Bestätigung. Druck wird einmal berechnet, nicht pro Tag.",

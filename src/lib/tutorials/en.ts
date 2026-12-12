@@ -1671,7 +1671,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     duration: '5 min',
     difficulty: 'intermediate',
     category: 'Proposals',
-    mode: 'av',
+    mode: 'both',
     videoUrl: '',
     whatYouLearn: [
       'Opening the Stage Designer in the Layout tab',
@@ -1683,7 +1683,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Open the Layout tab',
-        content: 'Open a proposal in the editor and click Layout in the tab bar. The Stage Designer opens inside the page. If the proposal already has a saved design, it opens with that design.',
+        content: 'Open a proposal or event budget in the editor and click Layout in the tab bar. The Stage Designer opens inside the page. If the proposal already has a saved design, it opens with that design.',
       },
       {
         title: 'Design the stage',
@@ -1701,7 +1701,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Add it to the quote',
-        content: 'Click "Add to the quote as a draft". The lines appear under Equipment and the preview picture is shown in the proposal PDF. Nothing is sent, approved or reserved. When you change the design and send it again, CueQuote shows what is new, what changed and what is no longer in the design. Lines you typed yourself are never changed.',
+        content: 'Click "Add to the quote as a draft". The lines appear under Equipment (on an event budget, in the sections of the budget) and the preview picture is shown in the proposal PDF. Nothing is sent, approved or reserved. When you change the design and send it again, CueQuote shows what is new, what changed and what is no longer in the design. Lines you typed yourself are never changed.',
       },
     ],
   },

@@ -1628,7 +1628,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     duration: '5 min',
     difficulty: 'intermediate',
     category: 'Oferty',
-    mode: 'av',
+    mode: 'both',
     videoUrl: '',
     whatYouLearn: [
       'Otwieranie projektanta sceny w zakładce Plan sali',
@@ -1640,7 +1640,7 @@ export const TUTORIALS_PL: Tutorial[] = [
     steps: [
       {
         title: 'Otwórz zakładkę Plan sali',
-        content: 'Otwórz ofertę w edytorze i kliknij Plan sali na pasku zakładek. Projektant sceny otwiera się na tej stronie. Jeśli oferta ma już zapisany projekt, otwiera się z tym projektem.',
+        content: 'Otwórz ofertę lub budżet wydarzenia w edytorze i kliknij Plan sali na pasku zakładek. Projektant sceny otwiera się na tej stronie. Jeśli oferta ma już zapisany projekt, otwiera się z tym projektem.',
       },
       {
         title: 'Zaprojektuj scenę',
@@ -1658,7 +1658,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dodaj do oferty',
-        content: 'Kliknij „Dodaj do oferty jako szkic”. Pozycje pojawią się w zakładce Sprzęt, a podgląd w PDF oferty. Nic nie zostaje wysłane, zatwierdzone ani zarezerwowane. Gdy zmienisz projekt i wyślesz go ponownie, CueQuote pokaże, co jest nowe, co się zmieniło i czego nie ma już w projekcie. Pozycje wpisane ręcznie nigdy nie są zmieniane.',
+        content: 'Kliknij „Dodaj do oferty jako szkic”. Pozycje pojawią się w zakładce Sprzęt (w budżecie wydarzenia: w sekcjach budżetu), a podgląd w PDF oferty. Nic nie zostaje wysłane, zatwierdzone ani zarezerwowane. Gdy zmienisz projekt i wyślesz go ponownie, CueQuote pokaże, co jest nowe, co się zmieniło i czego nie ma już w projekcie. Pozycje wpisane ręcznie nigdy nie są zmieniane.',
       },
     ],
   },
