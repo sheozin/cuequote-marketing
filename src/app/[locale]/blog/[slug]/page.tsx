@@ -129,7 +129,7 @@ export default async function BlogPostPage({
   // Sectioned posts: one takeaway per section, its first paragraph. Older posts keep alternating paragraphs.
   const nonGlossaryParagraphs = toc.length
     ? contentArray.filter((p, i) => isPlain(p) && i > 0 && isHeading(contentArray[i - 1]))
-    : contentArray.filter((p, i) => i % 2 === 0 && !isGlossaryParagraph(p) && !p.startsWith('[IMAGE:'));
+    : contentArray.filter((p, i) => i % 2 === 0 && !isGlossaryParagraph(p) && !isTable(p) && !p.startsWith('[IMAGE:'));
   const normalTakeaways = nonGlossaryParagraphs.slice(0, 5).map(p => {
     // A sentence ends at . ! ? followed by a space or the end, so a decimal
     // ("Version 1.57", "2.5 days") does not cut it off: the v1.57 post's first
