@@ -2164,7 +2164,7 @@
         "- Raum und Bühne: der Saal, Größe und Höhe der Bühne, Treppe und Teppich.",
         "- LED-Wand: Breite, Höhe und Pixelabstand, Auflösung und Anzahl der Kabinette werden berechnet.",
         "- Beschallung, seitliche Rückwände, Confidence-Monitore und Sitzmöbel auf der Bühne.",
-        "- Branding: Veranstaltungsname, Logo und Grafiken auf den Screens.",
+        "Im Tab Branding legen Sie Veranstaltungsname, Logo und Grafiken auf den Screens fest.",
         "Wechseln Sie zwischen 3D view, Front und Top und platzieren Sie Elemente mit Move. Die Werte unter der Ansicht, Bühnenfläche, LED-Fläche, LED-Kabinette und Auflösung, ändern sich mit dem Entwurf. Apply conference setup liefert mit einem Klick einen vollständigen Ausgangspunkt.",
         "[IMAGE:/blog/stage-designer-3d-stage-led-wall-seating.jpg|Der CueQuote Stage Designer im Tab Layout eines Angebots, mit Bühne, LED-Wand, Lautsprechern und Bestuhlung in 3D.]",
         "## Vom Entwurf zu Angebotspositionen",
