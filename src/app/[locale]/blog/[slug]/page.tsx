@@ -108,7 +108,13 @@ export default async function BlogPostPage({
   // 27 Nov both printed as plain paragraphs with the markers showing.
   const isHeading = (p: string) => p.startsWith('## ');
   const isListItem = (p: string) => p.startsWith('- ');
-  const isPlain = (p: string) => !isHeading(p) && !isListItem(p) && !p.startsWith('[IMAGE:') && !isGlossaryParagraph(p);
+  // "| " entries are tables, one row per line, the first line the header
+  // (12 Dec 2026: gear lists read as "item, 2, 1 day; ..." in one sentence).
+  const isTable = (p: string) => p.startsWith('| ');
+  const tableRows = (p: string) => p.split('\n')
+    .filter((line) => line.trim().startsWith('|') && !/^\|[\s:|-]+\|$/.test(line.trim()))
+    .map((line) => line.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map((cell) => cell.trim()));
+  const isPlain = (p: string) => !isHeading(p) && !isListItem(p) && !isTable(p) && !p.startsWith('[IMAGE:') && !isGlossaryParagraph(p);
   const usedIds = new Set<string>();
   const headingIds = contentArray.map((p) => {
     if (!isHeading(p)) return '';
@@ -284,7 +290,8 @@ export default async function BlogPostPage({
           maxWidth: 1100, margin: "0 auto", padding: "48px 24px 80px",
           display: "grid", gridTemplateColumns: "1fr 300px", gap: 60,
         }}>
-          <div>
+          {/* minWidth 0: a wide table scrolls inside its box instead of widening the column */}
+          <div style={{ minWidth: 0 }}>
             {toc.length >= 3 && (
               <nav aria-label={t("tocTitle", { defaultValue: "In this article" })} className="blog-toc" style={{
                 background: "#f9fafb", border: "1px solid #e5e7eb", borderRadius: 12,
@@ -311,6 +318,32 @@ export default async function BlogPostPage({
                   }}>
                     {paragraph.slice(3)}
                   </h2>
+                );
+              }
+
+              if (isTable(paragraph)) {
+                const [head, ...rows] = tableRows(paragraph);
+                return (
+                  <div key={i} className="blog-table" style={{ margin: "0 0 28px", overflowX: "auto", border: "1px solid #e5e7eb", borderRadius: 12 }}>
+                    <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 15, lineHeight: 1.5, color: "#374151" }}>
+                      <thead>
+                        <tr style={{ background: "#f8fafc" }}>
+                          {head.map((cell, j) => (
+                            <th key={j} scope="col" style={{ textAlign: j === 1 || j === 2 ? "right" : "left", padding: "10px 12px", fontWeight: 700, color: "#08172E", borderBottom: "1px solid #e5e7eb", whiteSpace: j === 0 ? "normal" : "nowrap" }}>{cell}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {rows.map((row, r) => (
+                          <tr key={r} style={{ borderTop: r ? "1px solid #f1f5f9" : undefined }}>
+                            {row.map((cell, j) => (
+                              <td key={j} style={{ textAlign: j === 1 || j === 2 ? "right" : "left", padding: "9px 12px", verticalAlign: "top", whiteSpace: j === 1 || j === 2 ? "nowrap" : "normal", color: j === 3 ? "#6b7280" : undefined }}>{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
                 );
               }
 
