@@ -2198,6 +2198,33 @@
         "Catalog suggestions work in the editor however the proposal began. Build from catalog opens an empty proposal with your company's default inclusions, exclusions, terms and deposit settings, and no AI runs. Generate with AI works from your event description and any brief you attach. The AI is instructed to use your catalog items at their exact catalog price and to mark anything from outside the catalog as estimated. You can also save any finished proposal as a template for the next similar job.",
         "If you want to spec your next conference room this way, you can start on CueQuote's Free plan at cuequote.com and build the proposal from your own catalog."
       ]
+    },
+    "stage-designer-design-the-stage-then-quote-it": {
+      "title": "Stage Designer: صمّم المسرح ثم سعّره",
+      "excerpt": "تبويب Layout يفتح الآن Stage Designer: صمّم المسرح وشاشة LED والصوت والإضاءة والجلوس بالأبعاد الثلاثية، ثم حوّل التصميم إلى بنود في عرض السعر.",
+      "content": [
+        "تبويب Layout في كل عرض سعر يفتح الآن Stage Designer. تصمّم المسرح وشاشات LED والصوت والإضاءة وأماكن الجلوس بالأبعاد الثلاثية، وعندما يكتمل التصميم تحوّله إلى بنود في عرض السعر بأسعار من الكتالوج الخاص بك. وهو يحل محل مخطط القاعة ومتاح في باقتي Pro وBusiness.",
+        "## ما الذي يمكنك تصميمه",
+        "يفتح المصمم داخل عرض السعر نفسه، فلا حاجة لتثبيت أي شيء أو إرسال ملفات. وإذا كان لعرض السعر تصميم محفوظ، يفتح به. في تبويب Setup تمر على أجزاء الحدث واحدا تلو الآخر:",
+        "- القاعة والمسرح: المكان ومقاس المسرح وارتفاعه والدرج والسجاد.",
+        "- شاشة LED: العرض والارتفاع ودقة البكسل، مع حساب الدقة الكاملة وعدد الوحدات تلقائيا.",
+        "- الصوت والسماعات، والخلفيات الجانبية، وشاشات المتحدثين، وجلوس الجمهور.",
+        "- الهوية: اسم الحدث والشعار والتصاميم المعروضة على الشاشات.",
+        "بدّل بين عرض 3D وFront وTop، واستخدم Move لوضع العناصر. الأرقام أسفل العرض، أي مساحة المسرح ومساحة LED وعدد الوحدات والدقة، تتحدث مع كل تغيير. وزر Apply conference setup يمنحك نقطة بداية كاملة بنقرة واحدة.",
+        "[IMAGE:/blog/stage-designer-3d-stage-led-wall-seating.jpg|Stage Designer من CueQuote في تبويب Layout لعرض سعر، ويظهر مسرحا مع شاشة LED وسماعات وأماكن جلوس بالأبعاد الثلاثية.]",
+        "## من التصميم إلى بنود عرض السعر",
+        "افتح تبويب Projects وحدد أيام الإيجار، ثم اضغط Review quote lines وبعدها Review in CueQuote. يراجع CueQuote التصميم ويعرض كل بند مقترح بكميته، مع تنبيهات القاعة وصورة معاينة للمسرح.",
+        "لكل بند يقترح CueQuote صنفا من الكتالوج الخاص بك. غيّره إن احتجت، أو اترك البند بلا سعر إذا لم يكن لديك. ألغِ تحديد ما توفره القاعة. ثم أضف البنود إلى عرض السعر كمسودة. لا يُرسل شيء ولا يُعتمد ولا يُحجز، ويمكنك تعديل كل بند بعد ذلك.",
+        "[IMAGE:/blog/stage-designer-review-lines-catalog-match.jpg|CueQuote يراجع تصميم مسرح: كل بند مطابق لصنف من الكتالوج مع عدد الأيام وصورة معاينة للمسرح بجانبه.]",
+        "## أسعارك أنت، لا أسعار التصميم",
+        "التصميم لا يحمل أي سعر. كل سعر يأتي من الكتالوج الخاص بك، فيكون عرض السعر المبني على التصميم مسعّرا تماما مثل العرض الذي تكتبه بنفسك. وإذا اختلفت وحدة في التصميم عن الكتالوج، مثل المتر المربع مقابل القطعة، يطلب منك CueQuote التأكيد. والطباعة تُحسب مرة واحدة لا عن كل يوم.",
+        "## عندما يتغير التصميم",
+        "العملاء يغيرون رأيهم. عدّل التصميم وأرسله مجددا، وسيعرض CueQuote قبل الحفظ ما هو جديد وما تغيّر وما لم يعد في التصميم. البنود التي كتبتها بنفسك لا تُمس أبدا. وصورة المعاينة تدخل في ملف PDF لعرض السعر، ليرى العميل المسرح الذي يدفع ثمنه.",
+        "## لمنظمي الفعاليات أيضا",
+        "يعمل Stage Designer أيضا في ميزانيات الفعاليات في وضع Planner. صمّم المسرح لفعاليتك، فتنضم البنود إلى ميزانيتك، وتطلب الأسعار من الموردين بناء على صورة واضحة لما تحتاجه.",
+        "## كيف تبدأ",
+        "في باقة Pro أو Business افتح أي عرض سعر أو ميزانية واضغط Layout. ودليل Stage Designer في قسم المساعدة يشرح كل خطوة في خمس دقائق."
+      ]
     }
   },
   "tutorials": {

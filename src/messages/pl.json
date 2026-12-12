@@ -2129,6 +2129,33 @@
         "Catalog suggestions work in the editor however the proposal began. Build from catalog opens an empty proposal with your company's default inclusions, exclusions, terms and deposit settings, and no AI runs. Generate with AI works from your event description and any brief you attach. The AI is instructed to use your catalog items at their exact catalog price and to mark anything from outside the catalog as estimated. You can also save any finished proposal as a template for the next similar job.",
         "If you want to spec your next conference room this way, you can start on CueQuote's Free plan at cuequote.com and build the proposal from your own catalog."
       ]
+    },
+    "stage-designer-design-the-stage-then-quote-it": {
+      "title": "Stage Designer: zaprojektuj scenę, a potem ją wyceń",
+      "excerpt": "Zakładka Layout otwiera teraz Stage Designer: projektujesz scenę, ekran LED, nagłośnienie, światło i widownię w 3D, a projekt zamieniasz w pozycje oferty.",
+      "content": [
+        "Zakładka Layout w każdej ofercie otwiera teraz Stage Designer. Projektujesz scenę, ściany LED, nagłośnienie, oświetlenie i widownię w 3D, a gdy projekt jest gotowy, zamieniasz go w pozycje oferty wycenione z Twojego własnego katalogu. Zastępuje on rzut sali i jest dostępny w planach Pro i Business.",
+        "## Co możesz zaprojektować",
+        "Projektant otwiera się wewnątrz oferty, więc nie trzeba niczego instalować ani przesyłać plików. Jeśli oferta ma już zapisany projekt, otwiera się z tym projektem. W zakładce Setup przechodzisz kolejno przez elementy wydarzenia:",
+        "- Sala i scena: pomieszczenie, wymiary i wysokość sceny, schody i wykładzina.",
+        "- Ściana LED: szerokość, wysokość i rozstaw pikseli, a rozdzielczość i liczba kabinetów liczą się same.",
+        "- Nagłośnienie, boczne tła, monitory odsłuchowe dla prelegentów i widownia.",
+        "- Branding: nazwa wydarzenia, logo i grafika na ekranach.",
+        "Przełączaj widok 3D, Front i Top, a przyciskiem Move ustawiaj elementy. Wartości pod widokiem, czyli powierzchnia sceny, powierzchnia LED, liczba kabinetów i rozdzielczość, zmieniają się razem z projektem. Apply conference setup daje kompletny punkt wyjścia jednym kliknięciem.",
+        "[IMAGE:/blog/stage-designer-3d-stage-led-wall-seating.jpg|Stage Designer w zakładce Layout oferty CueQuote, ze sceną, ścianą LED, głośnikami i widownią w widoku 3D.]",
+        "## Od projektu do pozycji oferty",
+        "Otwórz zakładkę Projects, ustaw liczbę dni wynajmu i kliknij Review quote lines, a potem Review in CueQuote. CueQuote sprawdza projekt i pokazuje każdą proponowaną pozycję z ilością, ostrzeżenia dotyczące sali oraz podgląd sceny.",
+        "Do każdej pozycji CueQuote proponuje element z Twojego katalogu. Możesz go zmienić albo wybrać brak dopasowania i zostawić pozycję bez ceny. Odznacz to, co zapewnia obiekt. Na koniec kliknij przycisk dodania do oferty jako szkic. Nic nie zostaje wysłane, zatwierdzone ani zarezerwowane, a każdą pozycję możesz później edytować.",
+        "[IMAGE:/blog/stage-designer-review-lines-catalog-match.jpg|CueQuote sprawdza projekt sceny: każda pozycja ma dopasowany element katalogu, liczbę dni i podgląd sceny obok.]",
+        "## Twoje ceny, nie ceny z projektu",
+        "Projekt nigdy nie zawiera cen. Każda cena pochodzi z Twojego katalogu, więc oferta zbudowana z projektu jest wyceniona tak samo jak wpisana ręcznie. Jeśli jednostka w projekcie różni się od katalogowej, na przykład metry kwadratowe zamiast sztuk, CueQuote prosi o potwierdzenie. Elementy drukowane są liczone raz, a nie za każdy dzień.",
+        "## Gdy projekt się zmienia",
+        "Klienci zmieniają zdanie. Zmień projekt i wyślij go ponownie, a CueQuote pokaże, co jest nowe, co się zmieniło i czego nie ma już w projekcie, zanim cokolwiek zapisze. Pozycje wpisane ręcznie nigdy nie są ruszane. Podgląd trafia do PDF oferty, więc klient widzi scenę, za którą płaci.",
+        "## Także dla organizatorów wydarzeń",
+        "Stage Designer działa również w budżetach wydarzeń w trybie Planner. Zaprojektuj scenę, a pozycje trafią do budżetu, dzięki czemu poprosisz dostawców o ceny na podstawie jasnego obrazu tego, czego potrzebujesz.",
+        "## Jak zacząć",
+        "W planie Pro lub Business otwórz dowolną ofertę lub budżet i kliknij Layout. Samouczek Stage Designer w sekcji Pomoc przeprowadzi Cię przez wszystkie kroki w pięć minut."
+      ]
     }
   },
   "tutorials": {

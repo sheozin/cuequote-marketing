@@ -2185,6 +2185,33 @@
         "Catalog suggestions work in the editor however the proposal began. Build from catalog opens an empty proposal with your company's default inclusions, exclusions, terms and deposit settings, and no AI runs. Generate with AI works from your event description and any brief you attach. The AI is instructed to use your catalog items at their exact catalog price and to mark anything from outside the catalog as estimated. You can also save any finished proposal as a template for the next similar job.",
         "If you want to spec your next conference room this way, you can start on CueQuote's Free plan at cuequote.com and build the proposal from your own catalog."
       ]
+    },
+    "stage-designer-design-the-stage-then-quote-it": {
+      "title": "Stage Designer: Design the Stage, Then Quote It",
+      "excerpt": "The Layout tab now opens the Stage Designer: design the stage, LED wall, sound, lighting and seating in 3D, then turn the design into quote lines.",
+      "content": [
+        "The Layout tab of every proposal now opens the Stage Designer. You design the stage, LED walls, sound, lighting and seating in 3D, and when the design is ready you turn it into quote lines, priced from your own catalog. It replaces the floor plan and is available on Pro and Business.",
+        "## What you can design",
+        "The designer opens inside the proposal, so there is nothing to install and no file to send around. If the proposal already has a saved design, it opens with that design. In the Setup tab you work through the parts of the show one by one:",
+        "- Venue and stage: the room, the stage size and height, stairs and carpet.",
+        "- LED wall: width, height and pixel pitch, with the resolution and number of cabinets worked out for you.",
+        "- Audio and speakers, side backdrops, comfort monitors and stage seating.",
+        "- Branding: the event name, logo and artwork shown on the screens.",
+        "Switch between 3D view, Front and Top, and use Move to place items. The figures under the view, stage area, LED area, LED cabinets and resolution, update as you change the design. Apply conference setup gives you a complete starting point in one click.",
+        "[IMAGE:/blog/stage-designer-3d-stage-led-wall-seating.jpg|The CueQuote Stage Designer in a proposal's Layout tab, showing a stage with an LED wall, speakers and seating in 3D.]",
+        "## From the design to quote lines",
+        "Open the Projects tab, set the rental days and click Review quote lines, then Review in CueQuote. CueQuote checks the design and shows every proposed line with its quantity, the venue warnings and a preview picture of the stage.",
+        "For each line CueQuote suggests an item from your catalog. Change it if you need to, or choose No match, leave unpriced for anything you do not stock. Untick Keep for anything the venue provides. When you are happy, click Add to the quote as a draft. Nothing is sent, approved or reserved, and you can edit every line afterwards.",
+        "[IMAGE:/blog/stage-designer-review-lines-catalog-match.jpg|CueQuote reviewing a stage design, with each line matched to a catalog item, the days, and a preview picture of the stage.]",
+        "## Your prices, never the design's",
+        "The design never carries a price. Every price comes from your catalog, so a quote built from a design is priced exactly like one you typed. If a unit in the design differs from your catalog, for example square metres against each, CueQuote asks you to confirm you checked it. Printed items are charged once rather than per day.",
+        "## When the design changes",
+        "Clients change their minds. Change the design and send it again, and CueQuote shows what is new, what changed and what is no longer in the design before anything is written. Lines you typed yourself are never touched. The preview picture goes into the proposal PDF, so the client sees the stage they are paying for.",
+        "## For event planners too",
+        "The Stage Designer also works on event budgets in Planner mode. Design the stage for your event, and the lines join your budget, so you can ask vendors for prices against a clear picture of what you need.",
+        "## How to start",
+        "On Pro or Business, open any proposal or budget and click Layout. The Stage Designer tutorial in the Help section walks through every step in five minutes."
+      ]
     }
   },
   "tutorials": {

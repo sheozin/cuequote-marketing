@@ -2152,6 +2152,33 @@
         "Catalog suggestions work in the editor however the proposal began. Build from catalog opens an empty proposal with your company's default inclusions, exclusions, terms and deposit settings, and no AI runs. Generate with AI works from your event description and any brief you attach. The AI is instructed to use your catalog items at their exact catalog price and to mark anything from outside the catalog as estimated. You can also save any finished proposal as a template for the next similar job.",
         "If you want to spec your next conference room this way, you can start on CueQuote's Free plan at cuequote.com and build the proposal from your own catalog."
       ]
+    },
+    "stage-designer-design-the-stage-then-quote-it": {
+      "title": "Stage Designer: Bühne gestalten, dann kalkulieren",
+      "excerpt": "Der Tab Layout öffnet jetzt den Stage Designer: Bühne, LED-Wand, Ton, Licht und Bestuhlung in 3D gestalten und daraus Angebotspositionen machen.",
+      "content": [
+        "Der Tab Layout jedes Angebots öffnet jetzt den Stage Designer. Sie gestalten Bühne, LED-Wände, Ton, Licht und Bestuhlung in 3D, und wenn der Entwurf fertig ist, machen Sie daraus Angebotspositionen mit Preisen aus Ihrem eigenen Katalog. Er ersetzt den Grundriss und ist in Pro und Business enthalten.",
+        "## Was Sie gestalten können",
+        "Der Designer öffnet sich direkt im Angebot, es gibt nichts zu installieren und keine Datei zu verschicken. Hat das Angebot bereits einen gespeicherten Entwurf, öffnet er sich mit diesem Entwurf. Im Tab Setup gehen Sie die Teile der Veranstaltung nacheinander durch:",
+        "- Raum und Bühne: der Saal, Größe und Höhe der Bühne, Treppe und Teppich.",
+        "- LED-Wand: Breite, Höhe und Pixelabstand, Auflösung und Anzahl der Kabinette werden berechnet.",
+        "- Beschallung, seitliche Rückwände, Confidence-Monitore und Bestuhlung.",
+        "- Branding: Veranstaltungsname, Logo und Grafiken auf den Screens.",
+        "Wechseln Sie zwischen 3D view, Front und Top und platzieren Sie Elemente mit Move. Die Werte unter der Ansicht, Bühnenfläche, LED-Fläche, LED-Kabinette und Auflösung, ändern sich mit dem Entwurf. Apply conference setup liefert mit einem Klick einen vollständigen Ausgangspunkt.",
+        "[IMAGE:/blog/stage-designer-3d-stage-led-wall-seating.jpg|Der CueQuote Stage Designer im Tab Layout eines Angebots, mit Bühne, LED-Wand, Lautsprechern und Bestuhlung in 3D.]",
+        "## Vom Entwurf zu Angebotspositionen",
+        "Öffnen Sie den Tab Projects, tragen Sie die Miettage ein und klicken Sie auf Review quote lines und dann auf Review in CueQuote. CueQuote prüft den Entwurf und zeigt jede vorgeschlagene Position mit Menge, die Hinweise zum Veranstaltungsort und ein Vorschaubild der Bühne.",
+        "Für jede Position schlägt CueQuote einen Artikel aus Ihrem Katalog vor. Ändern Sie ihn bei Bedarf oder lassen Sie die Position ohne Preis, wenn Sie den Artikel nicht führen. Entfernen Sie den Haken bei allem, was der Veranstaltungsort stellt. Zum Schluss fügen Sie die Positionen als Entwurf zum Angebot hinzu. Nichts wird gesendet, freigegeben oder reserviert, und jede Position lässt sich danach bearbeiten.",
+        "[IMAGE:/blog/stage-designer-review-lines-catalog-match.jpg|CueQuote prüft einen Bühnenentwurf: jede Position mit passendem Katalogartikel, den Miettagen und einem Vorschaubild der Bühne.]",
+        "## Ihre Preise, nie die des Entwurfs",
+        "Der Entwurf enthält nie einen Preis. Jeder Preis kommt aus Ihrem Katalog, ein Angebot aus einem Entwurf ist also genauso kalkuliert wie ein von Hand erstelltes. Weicht eine Einheit im Entwurf von Ihrem Katalog ab, etwa Quadratmeter statt Stück, bittet CueQuote Sie um eine Bestätigung. Druck wird einmal berechnet, nicht pro Tag.",
+        "## Wenn sich der Entwurf ändert",
+        "Kunden ändern ihre Meinung. Ändern Sie den Entwurf und senden Sie ihn erneut, dann zeigt CueQuote vor dem Speichern, was neu ist, was sich geändert hat und was nicht mehr im Entwurf steht. Von Hand eingegebene Positionen bleiben immer unverändert. Das Vorschaubild kommt ins Angebots-PDF, damit der Kunde die Bühne sieht, die er bezahlt.",
+        "## Auch für Eventplaner",
+        "Der Stage Designer funktioniert auch bei Eventbudgets im Planner-Modus. Gestalten Sie die Bühne, und die Positionen landen in Ihrem Budget, sodass Sie Dienstleister anhand eines klaren Bildes um Preise bitten können.",
+        "## So starten Sie",
+        "Öffnen Sie in Pro oder Business ein Angebot oder Budget und klicken Sie auf Layout. Das Tutorial Stage Designer im Hilfebereich führt Sie in fünf Minuten durch alle Schritte."
+      ]
     }
   },
   "tutorials": {
