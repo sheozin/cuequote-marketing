@@ -2226,6 +2226,48 @@
         "## كيف تبدأ",
         "في باقة Pro أو Business افتح أي عرض سعر أو ميزانية واضغط مخطط القاعة. ودليل «مصمم المسرح» في قسم المساعدة يشرح كل خطوة في خمس دقائق."
       ]
+    },
+    "av-estimating-software-what-to-check-before-buying": {
+      "title": "AV Estimating Software: What to Check Before You Buy",
+      "excerpt": "AV estimating software should price from your own rates, multiply by days, flag stock shortages and let you check every line before the client sees it.",
+      "readTime": "5 min read",
+      "content": [
+        "AV estimating software turns a client's brief into a priced list of equipment and crew. Good tools price from your own rates, handle hire days properly and warn you before you promise gear you do not have. This guide covers what to check, with CueQuote as the worked example, and ends with a test job you can run through any tool.",
+        "## Pricing from your own rates",
+        "Every line should carry your own sell price, so the tool needs a catalog of your equipment and labour, ideally with a cost price beside each sell price so you can see margin.",
+        "In CueQuote each catalog item has a name, category, unit, description, sell price and optional cost price, and people allowed to see costs see the margin. You can upload your price list as a spreadsheet, PDF, Word file or photo, then check what the AI picked out before anything reaches the catalog.",
+        "[IMAGE:/blog/av-estimating-software-what-to-check-before-buying-app-catalog.jpg|CueQuote equipment catalog listing audio, video, lighting, staging and crew items with the day prices that estimates draw on.]",
+        "## Reading the brief, not just the price list",
+        "Briefs arrive as a PDF agenda, a venue spec or a photo of a sketch. The tool should read them as they come, use your rates first and tell you what it missed, because a gap found before sending costs far less than one found at load-in.",
+        "CueQuote can draft a proposal from a brief you attach, including scans and photos, or you can skip the AI and fill an empty proposal from your own catalog with Build from catalog.",
+        "## Hire priced per day, with every line editable",
+        "Event hire is priced per day. Check that every line has a days column, that changing the days leaves the rate alone, that you decide how setup days are charged, and that you can change any line before the client sees it.",
+        "Every new CueQuote proposal opens in the same editor, where each line shows its quantity, days and unit price, and its total is quantity times unit price times days. Name, description, category, quantity, days, line discount and unit price can all be changed, and any line can be marked optional so the client sees it as an add-on outside the main total.",
+        "[IMAGE:/blog/av-estimating-software-what-to-check-before-buying-app-proposal-editor.jpg|Proposal editor for a two-day conference, with equipment grouped by department and a quantity, days and price on each line.]",
+        "Setup days follow a rule you set once: Settings holds default setup and strike days and whether equipment on setup days is charged in full, at half rate or included. A per-day labour line with no cost of its own can take its cost from the day rate of an active crew member whose role matches, so margin includes labour.",
+        "## Stock you can actually supply",
+        "Quoting twelve wireless microphones when eight are free ends in a subhire bill or an awkward call. In CueQuote, proposal lines linked to inventory warn you if stock would be short on the event days, though the warning never blocks sending.",
+        "## From estimate to accepted proposal",
+        "In CueQuote you email the proposal with a link where the client sees the event details, items grouped by category, totals and terms, and can comment or accept online. Each view is recorded and acceptance marks the proposal won. On paid plans you can then raise a deposit, balance or full invoice from it.",
+        "[IMAGE:/blog/av-estimating-software-what-to-check-before-buying-app-client-proposal.jpg|The online proposal a client opens from the emailed link, with event details, equipment grouped by department and an Accept button.]",
+        "## A test job to run through any AV estimating software",
+        "Demos always look smooth, so trial each tool on one realistic job. This invented brief is a two-day association conference for 250 delegates, theatre style in a hotel ballroom: keynotes at a lectern, an afternoon panel of four plus a moderator, audience questions and slides on two side screens. Setup is the day before and load-out the morning after. A sensible estimate looks like this.",
+        "| Audio | Quantity | Days | Note |\n|---|---|---|---|\n| Digital mixing console | 1 | 2 | Front of house |\n| Full-range speaker on stand | 4 | 2 | Two mains, two delays |\n| Wireless headset or lavalier microphone | 8 | 2 | Panel, moderator, spares |\n| Wireless handheld microphone | 4 | 2 | Audience questions, spares |\n| Lectern microphone | 1 | 2 | |\n| Foldback wedge | 2 | 2 | Panel hears questions |\n| Wireless intercom base station | 1 | 2 | Crew comms |\n| Intercom beltpack with headset | 6 | 2 | One per operator, one spare |",
+        "| Video | Quantity | Days | Note |\n|---|---|---|---|\n| Projector, high brightness | 2 | 2 | Sized to screen |\n| Fast-fold projection screen | 2 | 2 | Either side of stage |\n| Presentation switcher | 1 | 2 | |\n| Presentation laptop | 2 | 2 | Main and backup |\n| Confidence monitor | 2 | 2 | For speakers |\n| Wireless slide presenter | 2 | 2 | |",
+        "| Lighting | Quantity | Days | Note |\n|---|---|---|---|\n| LED profile spot | 8 | 2 | Light on faces |\n| LED wash | 8 | 2 | Stage and backdrop |\n| Lighting stand with T-bar | 4 | 2 | Front light |\n| Lighting control desk | 1 | 2 | |",
+        "| Staging and power | Quantity | Days | Note |\n|---|---|---|---|\n| Stage deck, 2 m by 1 m | 12 | 2 | 6 m by 4 m stage |\n| Stage steps with handrail | 2 | 2 | |\n| Stage skirting | 1 set | 2 | |\n| Lectern | 1 | 2 | |\n| Panel chair | 5 | 2 | Unless venue supplies |\n| Power distribution and cabling | 1 set | 2 | |",
+        "| Crew | Quantity | Days | Note |\n|---|---|---|---|\n| Project manager | 1 | 4 | |\n| Sound engineer | 1 | 4 | |\n| Stage audio technician | 1 | 2 | Fits microphones |\n| Video technician | 1 | 4 | Screens, playback |\n| Lighting technician | 1 | 4 | |\n| Stagehand | 4 | 2 | Setup and strike |",
+        "Equipment days are the two show days, with the setup day following your setup rule. Crew days cover setup, both show days and the strike morning, each up to 10 hours on site, with overtime set out in the terms.",
+        "## What to check in the result",
+        "- Prices: each line carries your own rate, and anything outside your catalog is marked.",
+        "- Days: hire is priced per day and the setup day follows your rule.",
+        "- Coverage: the panel microphones and audience handhelds are there, or the tool tells you they are missing.",
+        "- Stock: you are warned if the eight wireless headsets and lavaliers are not free.",
+        "- Judgement: delay speakers, spares and crew intercom come from experience rather than the brief, so check them yourself.",
+        "- Output: the client gets a proposal they can read, question and accept online.",
+        "## Try it on your own job",
+        "The fairest test is a job you have already priced by hand, because you know the right answer. Start on CueQuote's Free plan at cuequote.com, upload your price list and run this conference through it before you decide."
+      ]
     }
   },
   "tutorials": {
