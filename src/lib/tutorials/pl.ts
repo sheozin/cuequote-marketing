@@ -163,7 +163,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Wybierz cyfry w dokumentach arabskich',
-        content: 'Jeśli wysyłasz oferty lub faktury po arabsku, w Ustawieniach obok języka dokumentów jest opcja "Cyfry w dokumentach arabskich". Domyślnie są cyfry zachodnie (0-9). Wybierz cyfry arabskie (٠-٩), a kwoty, ilości, daty i procenty w arabskich plikach PDF będą ich używać. Numery telefonów, IBAN, NIP i numery dokumentów zostają 0-9, tak samo jak tekst wpisany przez Ciebie.',
+        content: 'Jeśli wysyłasz oferty lub faktury po arabsku, w Ustawieniach obok języka dokumentów jest opcja "Cyfry w dokumentach arabskich". Domyślnie są cyfry zachodnie (0-9). Wybierz cyfry arabskie (٠١٢٣٤٥٦٧٨٩), a kwoty, ilości, daty i procenty w arabskich plikach PDF będą ich używać. Numery telefonów, IBAN, NIP i numery dokumentów zostają 0-9, tak samo jak tekst wpisany przez Ciebie.',
         tip: 'W arabskich plikach PDF waluta stoi po kwocie, jako ر.س., ج.م., د.إ. lub ر.ق. dla walut arabskich.',
       },
     ],

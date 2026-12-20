@@ -163,7 +163,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Ziffern für arabische Dokumente wählen',
-        content: 'Wenn Sie Angebote oder Rechnungen auf Arabisch senden, finden Sie in den Einstellungen neben der Dokumentsprache "Ziffern in arabischen Dokumenten". Standard sind westliche Ziffern (0-9). Wählen Sie arabische Ziffern (٠-٩), dann verwenden Beträge, Mengen, Daten und Prozente in Ihren arabischen PDFs diese. Telefon, IBAN, USt-IdNr. und Belegnummern bleiben 0-9, ebenso Text, den Sie selbst geschrieben haben.',
+        content: 'Wenn Sie Angebote oder Rechnungen auf Arabisch senden, finden Sie in den Einstellungen neben der Dokumentsprache "Ziffern in arabischen Dokumenten". Standard sind westliche Ziffern (0-9). Wählen Sie arabische Ziffern (٠١٢٣٤٥٦٧٨٩), dann verwenden Beträge, Mengen, Daten und Prozente in Ihren arabischen PDFs diese. Telefon, IBAN, USt-IdNr. und Belegnummern bleiben 0-9, ebenso Text, den Sie selbst geschrieben haben.',
         tip: 'In arabischen PDFs steht die Währung nach dem Betrag, als ر.س., ج.م., د.إ. oder ر.ق. für arabische Währungen.',
       },
     ],

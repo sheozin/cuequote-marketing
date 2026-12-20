@@ -2474,7 +2474,7 @@
       "step4": "Das PDF rendert auch die Beschriftungen (Zwischensumme, Gesamt, Bedingungen, Zahlungsplan usw.) in der Sprache des Angebots",
       "step5": "Sie können den generierten Text nach der Generierung jederzeit im Angebotseditor bearbeiten",
       "tip": "Katalog-Markennamen (Sennheiser, Shure usw.) bleiben unabhängig von der Angebotssprache unübersetzt. Die KI übersetzt beschreibende Texte, während Produktkennungen erhalten bleiben.",
-      "content3": "Arabische Angebote und Rechnungen zeigen die Währung nach dem Betrag, mit der arabischen Abkürzung für arabische Währungen (ر.س., ج.م., د.إ., ر.ق.). In den Einstellungen können Sie mit \"Ziffern in arabischen Dokumenten\" in arabischen PDFs arabische Ziffern (٠-٩) statt westlicher Ziffern (0-9) drucken, die der Standard bleiben. Telefon, IBAN, USt-IdNr. und Belegnummern bleiben immer 0-9."
+      "content3": "Arabische Angebote und Rechnungen zeigen die Währung nach dem Betrag, mit der arabischen Abkürzung für arabische Währungen (ر.س., ج.م., د.إ., ر.ق.). In den Einstellungen können Sie mit \"Ziffern in arabischen Dokumenten\" in arabischen PDFs arabische Ziffern (٠١٢٣٤٥٦٧٨٩) statt westlicher Ziffern (0-9) drucken, die der Standard bleiben. Telefon, IBAN, USt-IdNr. und Belegnummern bleiben immer 0-9."
     },
     "aiQuota": {
       "title": "KI-Generierungskontingent",

@@ -2507,7 +2507,7 @@
       "step4": "The PDF also renders labels (Subtotal, Total, Terms, Payment Schedule, etc.) in the proposal's language",
       "step5": "You can always edit the generated text in the proposal editor after generation",
       "tip": "Catalog item brand names (Sennheiser, Shure, etc.) are kept untranslated regardless of the proposal language. The AI translates descriptive text while preserving product identifiers.",
-      "content3": "Arabic proposals and invoices show the currency after the amount, using the Arabic abbreviation for Arab currencies (ر.س., ج.م., د.إ., ر.ق.). In Settings, \"Digits in Arabic documents\" lets you print Arabic digits (٠-٩) in Arabic PDFs instead of English digits (0-9), which stay the default. Phone, IBAN, VAT and document numbers always stay 0-9."
+      "content3": "Arabic proposals and invoices show the currency after the amount, using the Arabic abbreviation for Arab currencies (ر.س., ج.م., د.إ., ر.ق.). In Settings, \"Digits in Arabic documents\" lets you print Arabic digits (٠١٢٣٤٥٦٧٨٩) in Arabic PDFs instead of English digits (0-9), which stay the default. Phone, IBAN, VAT and document numbers always stay 0-9."
     },
     "aiQuota": {
       "title": "AI Generation Quota",
