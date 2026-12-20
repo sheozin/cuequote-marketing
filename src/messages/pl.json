@@ -2451,7 +2451,7 @@
       "step4": "PDF również renderuje etykiety (Suma częściowa, Razem, Warunki, Harmonogram płatności itp.) w języku oferty",
       "step5": "Po wygenerowaniu zawsze możesz edytować tekst w edytorze oferty",
       "tip": "Nazwy marek z katalogu (Sennheiser, Shure itp.) pozostają nieprzetłumaczone niezależnie od języka oferty. AI tłumaczy tekst opisowy, zachowując identyfikatory produktów.",
-      "content3": "Oferty i faktury po arabsku pokazują walutę po kwocie, z arabskim skrótem dla walut arabskich takich jak rial saudyjski, funt egipski, dirham ZEA i rial katarski. W Ustawieniach opcja \"Cyfry w dokumentach arabskich\" pozwala drukować w arabskich plikach PDF cyfry arabskie (٠١٢٣٤٥٦٧٨٩) zamiast zachodnich (0-9), które pozostają domyślne. Numery telefonów, IBAN, NIP i numery dokumentów zawsze zostają 0-9."
+      "content3": "Oferty i faktury po arabsku pokazują walutę po kwocie, z arabskim skrótem dla riala saudyjskiego, funta egipskiego, dirhama ZEA i riala katarskiego. W Ustawieniach opcja \"Cyfry w dokumentach arabskich\" pozwala drukować w arabskich plikach PDF cyfry arabskie (٠١٢٣٤٥٦٧٨٩) zamiast zachodnich (0-9), które pozostają domyślne. Numery telefonów, IBAN, NIP i numery dokumentów zawsze zostają 0-9."
     },
     "aiQuota": {
       "title": "Limit generowania AI",
