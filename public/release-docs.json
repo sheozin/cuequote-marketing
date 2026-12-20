@@ -78,5 +78,13 @@
     "tutorials": [
       "Prices always come from your catalogue, never from the design"
     ]
+  },
+  "1.92.0": {
+    "docs": {
+      "proposalLanguage": "Digits in Arabic documents"
+    },
+    "tutorials": [
+      "Digits in Arabic documents"
+    ]
   }
 }

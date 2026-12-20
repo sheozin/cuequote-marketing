@@ -94,7 +94,7 @@ const ARTICLE_KEYS = [
   {
     id: "proposal-language",
     key: "proposalLanguage",
-    contentKeys: ["content1", "content2"],
+    contentKeys: ["content1", "content2", "content3"],
     stepKeys: ["step1", "step2", "step3", "step4", "step5"],
   },
   {
