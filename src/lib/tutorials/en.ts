@@ -161,6 +161,11 @@ export const TUTORIALS_EN: Tutorial[] = [
         content: 'You can change templates at any time in Settings. New PDFs you download use the new template. The online proposal page does not change, and a client may still get a PDF that was saved earlier. This lets you experiment until you find the perfect look.',
         tip: 'Try a few of the 8 templates with a real proposal before deciding. The mini previews give a hint, but seeing a full PDF is the best way to choose.',
       },
+      {
+        title: 'Choose the digits for Arabic documents',
+        content: 'If you send proposals or invoices in Arabic, Settings has "Digits in Arabic documents" next to the document language. English digits (0-9) are the default. Choose Arabic digits (٠-٩) and the amounts, quantities, dates and percentages in your Arabic PDFs use them. Phone, IBAN, VAT and document numbers stay 0-9, and so does any text you wrote yourself.',
+        tip: 'In Arabic PDFs the currency comes after the amount, as ر.س., ج.م., د.إ. or ر.ق. for Arab currencies.',
+      },
     ],
   },
   {

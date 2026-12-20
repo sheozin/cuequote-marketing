@@ -161,6 +161,11 @@ export const TUTORIALS_DE: Tutorial[] = [
         content: 'Sie können Vorlagen jederzeit in den Einstellungen ändern. Neue PDFs, die Sie herunterladen, verwenden die neue Vorlage. Die Online-Angebotsseite ändert sich nicht, und Kunden erhalten eventuell noch ein früher gespeichertes PDF. So können Sie experimentieren, bis Sie das perfekte Erscheinungsbild gefunden haben.',
         tip: 'Testen Sie einige der 8 Vorlagen mit einem echten Angebot, bevor Sie sich entscheiden. Die Mini-Vorschauen geben einen Hinweis, aber ein vollständiges PDF zu sehen, ist die beste Grundlage für die Wahl.',
       },
+      {
+        title: 'Ziffern für arabische Dokumente wählen',
+        content: 'Wenn Sie Angebote oder Rechnungen auf Arabisch senden, finden Sie in den Einstellungen neben der Dokumentsprache "Ziffern in arabischen Dokumenten". Standard sind westliche Ziffern (0-9). Wählen Sie arabische Ziffern (٠-٩), dann verwenden Beträge, Mengen, Daten und Prozente in Ihren arabischen PDFs diese. Telefon, IBAN, USt-IdNr. und Belegnummern bleiben 0-9, ebenso Text, den Sie selbst geschrieben haben.',
+        tip: 'In arabischen PDFs steht die Währung nach dem Betrag, als ر.س., ج.م., د.إ. oder ر.ق. für arabische Währungen.',
+      },
     ],
   },
   {

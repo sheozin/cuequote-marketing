@@ -161,6 +161,11 @@ export const TUTORIALS_PL: Tutorial[] = [
         content: 'Szablony możesz zmienić w każdej chwili w Ustawieniach. Nowo pobierane przez Ciebie pliki PDF używają nowego szablonu. Strona oferty online się nie zmienia, a klient może nadal otrzymać wcześniej zapisany PDF. Dzięki temu możesz eksperymentować, aż znajdziesz idealny wygląd.',
         tip: 'Wypróbuj kilka z 8 szablonów na prawdziwej ofercie przed wyborem. Minipodglądy dają wskazówkę, ale pełny PDF to najlepszy sposób na decyzję.',
       },
+      {
+        title: 'Wybierz cyfry w dokumentach arabskich',
+        content: 'Jeśli wysyłasz oferty lub faktury po arabsku, w Ustawieniach obok języka dokumentów jest opcja "Cyfry w dokumentach arabskich". Domyślnie są cyfry zachodnie (0-9). Wybierz cyfry arabskie (٠-٩), a kwoty, ilości, daty i procenty w arabskich plikach PDF będą ich używać. Numery telefonów, IBAN, NIP i numery dokumentów zostają 0-9, tak samo jak tekst wpisany przez Ciebie.',
+        tip: 'W arabskich plikach PDF waluta stoi po kwocie, jako ر.س., ج.م., د.إ. lub ر.ق. dla walut arabskich.',
+      },
     ],
   },
   {
