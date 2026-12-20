@@ -164,7 +164,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       {
         title: 'Choose the digits for Arabic documents',
         content: 'If you send proposals or invoices in Arabic, Settings has "Digits in Arabic documents" next to the document language. English digits (0-9) are the default. Choose Arabic digits (٠١٢٣٤٥٦٧٨٩) and the amounts, quantities, dates and percentages in your Arabic PDFs use them. Phone, IBAN, VAT and document numbers stay 0-9, and so does any text you wrote yourself.',
-        tip: 'In Arabic PDFs the currency comes after the amount, as ر.س., ج.م., د.إ. or ر.ق. for Arab currencies.',
+        tip: 'In Arabic PDFs the currency comes after the amount, written in Arabic for the Saudi riyal, Egyptian pound, UAE dirham and Qatari riyal.',
       },
     ],
   },

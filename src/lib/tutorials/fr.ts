@@ -164,7 +164,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       {
         title: 'Choisir les chiffres des documents arabes',
         content: 'Si vous envoyez des devis ou des factures en arabe, les Paramètres proposent "Chiffres dans les documents arabes" à côté de la langue des documents. Les chiffres occidentaux (0-9) sont le réglage par défaut. Choisissez les chiffres arabes (٠١٢٣٤٥٦٧٨٩) et les montants, quantités, dates et pourcentages de vos PDF en arabe les utilisent. Les numéros de téléphone, IBAN, de TVA et de document restent en 0-9, comme le texte que vous avez écrit vous-même.',
-        tip: 'Dans les PDF en arabe, la devise vient après le montant : ر.س., ج.م., د.إ. ou ر.ق. pour les devises arabes.',
+        tip: 'Dans les PDF en arabe, la devise vient après le montant, écrite en arabe pour le riyal saoudien, la livre égyptienne, le dirham des EAU et le riyal qatari.',
       },
     ],
   },
