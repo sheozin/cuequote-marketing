@@ -4,18 +4,11 @@ import Nav from "../../../components/Nav";
 import Footer from "../../../components/Footer";
 import { Sparkles, ArrowRight, ArrowLeft } from "lucide-react";
 import { getTranslations, getLocale } from "next-intl/server";
+import { appShot } from "@/lib/appShots";
 
 const APP_URL = "https://app.cuequote.com";
 
-// Screenshots come from the app's marketing demo workspace, retaken every
-// Monday by the Demo Capture workflow (av-proposal scripts/capture-demo.mjs)
-// at the same storage path, so this page always shows the current app.
-// Supabase's render endpoint serves them resized (about 35 KB at 960 px
-// instead of 230 KB at full size). resize=contain is required: with only a
-// width, Supabase keeps the full height and crops to a narrow middle strip.
-const SHOT = (id: string, width: number) =>
-  `https://rurazinghbfskuoeikwi.supabase.co/storage/v1/render/image/public/marketing-assets/social/app-${id}.jpg?width=${width}&resize=contain&quality=75`;
-
+// Screenshots: see appShot (src/lib/appShots.ts).
 const SECTIONS = [
   { key: "quote", ids: ["dashboard", "proposals", "proposal-editor", "catalog", "templates", "proposal-terms", "risk-plan", "client-proposal"] },
   { key: "invoice", ids: ["clients", "client-detail", "invoices", "invoice-editor", "proforma"] },
@@ -144,8 +137,8 @@ export default async function FeaturesPage() {
                       </div>
                       {/* eslint-disable-next-line @next/next/no-img-element -- remote, resized by Supabase, refreshed weekly */}
                       <img
-                        src={SHOT(id, 960)}
-                        srcSet={`${SHOT(id, 640)} 640w, ${SHOT(id, 960)} 960w, ${SHOT(id, 1440)} 1440w`}
+                        src={appShot(id, 960, locale)}
+                        srcSet={`${appShot(id, 640, locale)} 640w, ${appShot(id, 960, locale)} 960w, ${appShot(id, 1440, locale)} 1440w`}
                         sizes="(max-width: 760px) 100vw, 400px"
                         alt={t("screenshotAlt", { title })}
                         width={1440}

@@ -6,6 +6,7 @@ import Footer from "../../components/Footer";
 import SubscribeForm from "../../components/SubscribeForm";
 import { publishedPosts } from "../../lib/blog-posts";
 import { getTranslations, getLocale } from "next-intl/server";
+import { appShot } from "@/lib/appShots";
 import {
   Sparkles, FileText, Share2, Package, Globe, TrendingUp,
   MessageSquare, Mic, Zap, ArrowRight,
@@ -337,7 +338,7 @@ export default async function HomePage() {
             }} />
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/screenshots/12-proposal-editor.png"
+              src={locale === "ar" ? appShot("proposal-editor", 1440, locale) : "/screenshots/12-proposal-editor.png"}
               alt="CueQuote proposal editor with AI-generated line items, Smart Suggestions, and Price Sync"
               style={{
                 width: "100%", borderRadius: 16, position: "relative", zIndex: 1,
@@ -362,7 +363,7 @@ export default async function HomePage() {
             tShowcase("toolkitAvBullet2"),
             tShowcase("toolkitAvBullet3"),
           ],
-          screenshot: { src: '/screenshots/03-catalog.png', alt: 'Equipment catalog with categories, pricing, and cost tracking' },
+          screenshot: { src: locale === 'ar' ? appShot('catalog', 1440, locale) : '/screenshots/03-catalog.png', alt: 'Equipment catalog with categories, pricing, and cost tracking' },
         }}
       />
 

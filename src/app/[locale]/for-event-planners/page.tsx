@@ -9,6 +9,7 @@ import {
   Building2, Award, Heart, HelpCircle, ChevronDown,
 } from "lucide-react";
 import { getTranslations, getLocale } from "next-intl/server";
+import { appShot } from "@/lib/appShots";
 import { jsonLd } from "@/lib/json-ld";
 
 const APP_URL = "https://app.cuequote.com";
@@ -320,7 +321,7 @@ export default async function ForEventPlannersPage() {
               filter: "blur(40px)", pointerEvents: "none",
             }} />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/screenshots/planner-02-templates.png" alt="Event type templates: conference, wedding, product launch, gala" style={{
+            <img src={locale === "ar" ? appShot("planner-new-event", 1440, locale) : "/screenshots/planner-02-templates.png"} alt="Event type templates: conference, wedding, product launch, gala" style={{
               width: "100%", borderRadius: 16, position: "relative", zIndex: 1,
               boxShadow: "0 25px 60px rgba(0,0,0,0.12), 0 0 0 1px rgba(0,0,0,0.06)",
             }} />
@@ -344,7 +345,7 @@ export default async function ForEventPlannersPage() {
               filter: "blur(40px)", pointerEvents: "none",
             }} />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/screenshots/planner-05-budget-review.png" alt="AI-generated production budget with equipment and crew costs" style={{
+            <img src={locale === "ar" ? appShot("planner-budget-review", 1440, locale) : "/screenshots/planner-05-budget-review.png"} alt="AI-generated production budget with equipment and crew costs" style={{
               width: "100%", borderRadius: 16, position: "relative", zIndex: 1,
               boxShadow: "0 25px 60px rgba(0,0,0,0.12), 0 0 0 1px rgba(0,0,0,0.06)",
             }} />

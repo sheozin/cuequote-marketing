@@ -10,6 +10,7 @@ import {
   HelpCircle, ChevronDown, RefreshCw,
 } from "lucide-react";
 import { getTranslations, getLocale } from "next-intl/server";
+import { appShot } from "@/lib/appShots";
 import { jsonLd } from "@/lib/json-ld";
 
 const APP_URL = "https://app.cuequote.com";
@@ -320,7 +321,7 @@ export default async function ForAvCompaniesPage() {
               filter: "blur(40px)", pointerEvents: "none",
             }} />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/screenshots/12-proposal-editor.png" alt="CueQuote proposal editor with AI-generated line items" style={{
+            <img src={locale === "ar" ? appShot("proposal-editor", 1440, locale) : "/screenshots/12-proposal-editor.png"} alt="CueQuote proposal editor with AI-generated line items" style={{
               width: "100%", borderRadius: 16, position: "relative", zIndex: 1,
               boxShadow: "0 25px 60px rgba(0,0,0,0.12), 0 0 0 1px rgba(0,0,0,0.06)",
             }} />
@@ -344,7 +345,7 @@ export default async function ForAvCompaniesPage() {
               filter: "blur(40px)", pointerEvents: "none",
             }} />
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/screenshots/03-catalog.png" alt="Equipment catalog with categories and pricing" style={{
+            <img src={locale === "ar" ? appShot("catalog", 1440, locale) : "/screenshots/03-catalog.png"} alt="Equipment catalog with categories and pricing" style={{
               width: "100%", borderRadius: 16, position: "relative", zIndex: 1,
               boxShadow: "0 25px 60px rgba(0,0,0,0.12), 0 0 0 1px rgba(0,0,0,0.06)",
             }} />
