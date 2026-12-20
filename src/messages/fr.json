@@ -2476,7 +2476,7 @@
       "step4": "Le PDF affiche également les libellés (Sous-total, Total, Conditions, Échéancier de paiement, etc.) dans la langue du devis",
       "step5": "Vous pouvez toujours modifier le texte généré dans l'éditeur de devis après la génération",
       "tip": "Les noms de marques du catalogue (Sennheiser, Shure, etc.) restent non traduits quelle que soit la langue du devis. L'IA traduit le texte descriptif tout en préservant les identifiants de produits.",
-      "content3": "Les devis et factures en arabe affichent la devise après le montant, avec l’abréviation arabe pour le riyal saoudien, la livre égyptienne, le dirham des EAU et le riyal qatari. Dans les Paramètres, \"Chiffres dans les documents arabes\" permet d’imprimer des chiffres arabes (٠١٢٣٤٥٦٧٨٩) dans les PDF en arabe au lieu des chiffres occidentaux (0-9), qui restent le réglage par défaut. Les numéros de téléphone, IBAN, de TVA et de document restent toujours en 0-9."
+      "content3": "Les devis et factures en arabe affichent la devise après le montant, avec l’abréviation arabe pour le riyal saoudien, la livre égyptienne, le dirham des EAU et le riyal qatari. Dans les Paramètres, « Chiffres dans les documents arabes » permet d’imprimer des chiffres arabes (٠١٢٣٤٥٦٧٨٩) dans les PDF en arabe au lieu des chiffres occidentaux (0-9), qui restent le réglage par défaut. Les numéros de téléphone, IBAN, de TVA et de document restent toujours en 0-9."
     },
     "aiQuota": {
       "title": "Quota de génération IA",
