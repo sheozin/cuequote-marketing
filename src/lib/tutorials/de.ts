@@ -191,7 +191,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Lassen Sie uns Ihre Preisliste laden',
-        content: 'Klicken Sie auf „Preisliste hochladen“ und fügen Sie Ihre Preisliste als Tabelle, PDF, Word-Datei oder Foto hinzu. Wir lesen jeden Artikel mit Kategorie, Einheit und Preis aus und zeigen Ihnen einen Entwurf, meist in einer Minute, immer innerhalb von 24 Stunden. Sie können das Fenster solange schließen: Ein Hinweis auf der Katalogseite meldet, wenn er bereit ist. Prüfen Sie Namen, Einheiten und Preise, entfernen Sie Unerwünschtes und klicken Sie auf „Zum Katalog hinzufügen“. Nichts wird ohne Ihre Bestätigung hinzugefügt.',
+        content: 'Klicken Sie auf „Preisliste hochladen“ und fügen Sie Ihre Preisliste als Tabelle, PDF, Word-Datei oder Foto hinzu. Wir lesen jeden Artikel mit Kategorie, Einheit und Preis aus und zeigen Ihnen meist in einer Minute einen Entwurf. Klappt das nicht, prüfen wir Ihre Datei innerhalb von 24 Stunden nach dem Hochladen und teilen Ihnen das Ergebnis mit, auch wenn sich daraus keine Preise lesen lassen. Sie können das Fenster solange schließen: Ein Hinweis auf der Katalogseite meldet, wenn er bereit ist. Prüfen Sie Namen, Einheiten und Preise, entfernen Sie Unerwünschtes und klicken Sie auf „Zum Katalog hinzufügen“. Nichts wird ohne Ihre Bestätigung hinzugefügt.',
         tip: 'Enthält Ihr Katalog noch die CueQuote-Referenzartikel, setzen Sie den Haken bei „CueQuote-Referenzartikel entfernen, die diese Liste nicht ersetzt“, damit nur Ihre eigenen Preise bleiben.',
       },
       {

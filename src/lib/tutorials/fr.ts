@@ -191,7 +191,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Laissez-nous charger votre liste de prix',
-        content: 'Cliquez sur « Importer une liste de prix » et ajoutez votre liste sous forme de tableur, PDF, fichier Word ou photo. Nous relevons chaque article, sa catégorie, son unité et son prix, et vous montrons un brouillon, généralement en une minute et toujours sous 24 heures. Vous pouvez fermer la fenêtre entre-temps : un bandeau sur la page Catalogue vous prévient quand c\'est prêt. Vérifiez les noms, unités et prix, décochez ce que vous ne voulez pas et cliquez sur « Ajouter au catalogue ». Rien n\'est ajouté sans votre confirmation.',
+        content: 'Cliquez sur « Importer une liste de prix » et ajoutez votre liste sous forme de tableur, PDF, fichier Word ou photo. Nous relevons chaque article, sa catégorie, son unité et son prix, et vous montrons généralement un brouillon en une minute. Sinon, dans les 24 heures suivant l\'import, nous examinons votre fichier et vous communiquons le résultat, y compris lorsqu\'aucun prix ne peut en être extrait. Vous pouvez fermer la fenêtre entre-temps : un bandeau sur la page Catalogue vous prévient quand c\'est prêt. Vérifiez les noms, unités et prix, décochez ce que vous ne voulez pas et cliquez sur « Ajouter au catalogue ». Rien n\'est ajouté sans votre confirmation.',
         tip: 'Si votre catalogue contient encore les articles de référence CueQuote, cochez « Supprimer les articles de référence CueQuote que cette liste ne remplace pas » pour ne garder que vos propres prix.',
       },
       {

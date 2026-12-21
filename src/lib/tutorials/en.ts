@@ -191,7 +191,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Let us load your price list',
-        content: 'Click "Upload price list" and add your price list as a spreadsheet, PDF, Word file or photo. We pick out every item, its category, unit and price, and show you a draft, usually within a minute and always within 24 hours. You can close the window meanwhile: a banner on the Catalog page tells you when it\'s ready. Check the names, units and prices, untick anything you don\'t want, and click "Add to catalogue". Nothing is added until you confirm.',
+        content: 'Click "Upload price list" and add your price list as a spreadsheet, PDF, Word file or photo. We pick out every item, its category, unit and price, and usually show you a draft within a minute. If that does not work, we review your file within 24 hours of your upload and tell you the result, including when no prices can be read from it. You can close the window meanwhile: a banner on the Catalog page tells you when it\'s ready. Check the names, units and prices, untick anything you don\'t want, and click "Add to catalogue". Nothing is added until you confirm.',
         tip: 'If your catalog still holds the CueQuote reference items, tick "Remove the CueQuote reference items this list doesn\'t replace" so only your own prices remain.',
       },
       {

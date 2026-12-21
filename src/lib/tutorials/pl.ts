@@ -191,7 +191,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Pozwól nam wczytać Twój cennik',
-        content: 'Kliknij „Wgraj cennik” i dodaj cennik jako arkusz, PDF, plik Word lub zdjęcie. Wyodrębnimy każdą pozycję, jej kategorię, jednostkę i cenę i pokażemy wersję roboczą, zwykle w minutę, zawsze w ciągu 24 godzin. W tym czasie możesz zamknąć okno: baner na stronie Katalog poinformuje, gdy będzie gotowe. Sprawdź nazwy, jednostki i ceny, odznacz zbędne pozycje i kliknij „Dodaj do katalogu”. Nic nie zostanie dodane bez Twojego zatwierdzenia.',
+        content: 'Kliknij „Wgraj cennik” i dodaj cennik jako arkusz, PDF, plik Word lub zdjęcie. Wyodrębnimy każdą pozycję, jej kategorię, jednostkę i cenę i zwykle w minutę pokażemy wersję roboczą. Jeśli to się nie uda, w ciągu 24 godzin od wgrania sprawdzimy plik i przekażemy Ci wynik, również wtedy, gdy nie da się z niego odczytać cen. W tym czasie możesz zamknąć okno: baner na stronie Katalog poinformuje, gdy będzie gotowe. Sprawdź nazwy, jednostki i ceny, odznacz zbędne pozycje i kliknij „Dodaj do katalogu”. Nic nie zostanie dodane bez Twojego zatwierdzenia.',
         tip: 'Jeśli katalog nadal zawiera pozycje referencyjne CueQuote, zaznacz „Usuń pozycje referencyjne CueQuote, których ten cennik nie zastępuje”, aby zostały tylko Twoje ceny.',
       },
       {
