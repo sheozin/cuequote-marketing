@@ -1695,7 +1695,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ouvrir l\'onglet Plan de salle',
-        content: 'Ouvrez un devis ou un budget d\'événement dans l\'éditeur et cliquez sur Plan de salle dans la barre d\'onglets. Le concepteur de scène s\'ouvre dans la page. Si le devis a déjà un design enregistré, il s\'ouvre avec ce design. S\'il n\'en a pas encore, le concepteur part de la proposition : la scène, l\'écran, les enceintes, l\'éclairage et les places assises viennent de son brief et de ses lignes. Partir de la proposition et Partir de zéro vous permettent de recommencer à tout moment.',
+        content: 'Ouvrez un devis ou un budget d\'événement dans l\'éditeur et cliquez sur Plan de salle dans la barre d\'onglets. Le concepteur de scène s\'ouvre dans la page. Si le devis a déjà un design enregistré, il s\'ouvre avec ce design. S\'il n\'en a pas encore, le concepteur part du devis : la scène, l\'écran, les enceintes, l\'éclairage et les places assises viennent de son brief et de ses lignes. Partir de la proposition et Partir de zéro vous permettent de recommencer à tout moment.',
       },
       {
         title: 'Concevoir la scène',
