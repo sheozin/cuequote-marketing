@@ -182,7 +182,7 @@ const ARTICLE_KEYS = [
   {
     id: "billing-plans",
     key: "billingPlans",
-    contentKeys: ["content1", "content2"],
+    contentKeys: ["content1", "content2", "content3"],
     stepKeys: ["step1", "step2", "step3", "step4"],
   },
   {
@@ -212,7 +212,7 @@ const ARTICLE_KEYS = [
   // ── New features ──
   { id: 'feedback-support', key: 'feedbackSupport', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5'] },
   { id: 'catalog-suggestions', key: 'catalogSuggestions', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3'] },
-  { id: 'planner-budget', key: 'plannerBudget', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5'] },
+  { id: 'planner-budget', key: 'plannerBudget', contentKeys: ['content1', 'content2', 'content3'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5'] },
   { id: 'multi-currency-pricing', key: 'multiCurrencyPricing', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4'] },
   { id: 'proposal-approval-workflow', key: 'proposalApprovalWorkflow', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3', 'step4', 'step5'] },
   { id: 'custom-categories', key: 'customCategories', contentKeys: ['content1', 'content2'], stepKeys: ['step1', 'step2', 'step3'] },

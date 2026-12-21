@@ -2354,7 +2354,8 @@
       "step3": "Pro (79 €/mois) : 40 générations IA/mois, devis illimités, 5 utilisateurs, modèles personnalisés, support prioritaire",
       "step4": "Business (179 €/mois) : 120 générations IA/mois, devis illimités, 20 utilisateurs, accès API, support dédié",
       "tip": "Vous pouvez changer de forfait à tout moment depuis Paramètres → Facturation. Les modifications prennent effet au début du prochain cycle de facturation.",
-      "content2": "Vous avez un code cadeau ou un code de lancement CueQuote ? Saisissez-le à l'inscription, sous Vous avez un code cadeau ou de lancement ?, ou plus tard dans Facturation. L'offre d'un code cadeau démarre dès que votre espace de travail est configuré et dure le nombre de mois inclus dans le code. Un code de lancement donne 60 jours de Starter aux entreprises du pays pour lequel il a été créé : le pays de votre entreprise (Paramètres, Entreprise) et le pays depuis lequel vous vous connectez doivent tous deux être ce pays. Dans les deux cas, le compte repasse ensuite à l'offre Free, sauf si vous vous abonnez, et aucun code ne peut être ajouté à un espace qui paie déjà par carte."
+      "content2": "Vous avez un code cadeau ou un code de lancement CueQuote ? Saisissez-le à l'inscription, sous Vous avez un code cadeau ou de lancement ?, ou plus tard dans Facturation. L'offre d'un code cadeau démarre dès que votre espace de travail est configuré et dure le nombre de mois inclus dans le code. Un code de lancement donne 60 jours de Starter aux entreprises du pays pour lequel il a été créé : le pays de votre entreprise (Paramètres, Entreprise) et le pays depuis lequel vous vous connectez doivent tous deux être ce pays. Dans les deux cas, le compte repasse ensuite à l'offre Free, sauf si vous vous abonnez, et aucun code ne peut être ajouté à un espace qui paie déjà par carte.",
+      "content3": "Une proposition est comptée dans le quota du forfait Free lorsqu’elle reçoit sa première ligne, et non à son ouverture. Un brouillon vide, par exemple ouvert avec « Créer depuis le catalogue » puis laissé, n’utilise pas le quota. Une proposition déjà comptée le reste, même si vous supprimez ses lignes ou la proposition elle-même."
     },
     "settings": {
       "title": "Paramètres",
@@ -2662,7 +2663,8 @@
       "step3": "Consultez la section Équipements & Services ; chaque article indique pourquoi il est nécessaire et une fourchette budgétaire",
       "step4": "Examinez les Recommandations d'équipe pour connaître les rôles techniques requis, le nombre de personnes et la fourchette de tarif journalier",
       "step5": "Lisez le Calendrier événementiel et la section Conseils pro pour travailler efficacement avec les prestataires",
-      "tip": "Utilisez la fourchette budgétaire lors des demandes de devis. Si un devis dépasse la fourchette, demandez au prestataire d'expliquer la différence"
+      "tip": "Utilisez la fourchette budgétaire lors des demandes de devis. Si un devis dépasse la fourchette, demandez au prestataire d'expliquer la différence",
+      "content3": "Chaque ligne du budget garde sa fourchette basse à haute après l’enregistrement et est enregistrée au milieu de cette fourchette, pour que le total corresponde à ce que vous avez examiné. L’équipe est chiffrée par jour : personnes multipliées par jours et par tarif journalier. Dans l’éditeur, le panneau planificateur affiche l’estimation faite à la génération du budget à côté du total actuel, et les doublons, révisions et modèles gardent les fourchettes."
     },
     "multiCurrencyPricing": {
       "title": "Tarification multidevise",

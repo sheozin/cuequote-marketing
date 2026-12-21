@@ -434,6 +434,10 @@ export const TUTORIALS_DE: Tutorial[] = [
         title: 'Nutzung überwachen',
         content: 'Die Abrechnungsseite zeigt, wie viele Angebote Sie in diesem Monat erstellt und wie viele KI-Generierungen Sie verbraucht haben. Beide Zähler beginnen am 1. jedes Monats neu, nicht an Ihrem Abrechnungsdatum. Im Free-Tarif hat eine neue Eventfirma insgesamt 3 Entwürfe; diese werden nicht zurückgesetzt. Wenn Sie Ihr Limit erreichen, können Sie auf einen höheren Tarif upgraden.',
       },
+      {
+        title: 'Wann ein Angebot zählt',
+        content: 'Im Free-Tarif zählt ein Angebot zu Ihrem Kontingent, sobald es seine erste Position erhält, nicht schon beim Anlegen. Wenn Sie „Aus dem Katalog erstellen“ öffnen und das Angebot leer lassen, verbraucht das keines Ihrer enthaltenen Angebote mehr. Ein Angebot, das einmal gezählt wurde, gibt den Platz nicht zurück, auch wenn Sie seine Positionen entfernen oder es löschen. Ist das Kontingent aufgebraucht, kann ein leerer Entwurf erst nach der Wahl eines Tarifs eine erste Position erhalten.',
+      },
     ],
   },
   {
@@ -1384,6 +1388,10 @@ export const TUTORIALS_DE: Tutorial[] = [
         title: 'Prüfen Sie markierte Preise und Lücken im Leistungsumfang',
         content: 'Dasselbe Panel meldet zwei weitere Dinge. Eine Preisprüfung vergleicht jede Position mit dem, was dieser Posten in der Region Ihrer Veranstaltung üblicherweise kostet, wobei Geräte- und Crew-Sätze getrennt bewertet werden, sodass ein als Stundensatz eingetragener Tagessatz sofort auffällt. Eine Umfangsliste zeigt alles, was Ihr angehängtes Briefing verlangt hat und der Plan noch nicht abdeckt, etwa Catering, Genehmigungen, Fotografie oder Gästetransport, und jeder Eintrag verschwindet, sobald Sie die passende Position ergänzen.',
         tip: 'Die Preisspannen sind bewusst weit. Sie fangen eine fehlende Null ab, keine Meinungsverschiedenheit über 15 %. Lesen Sie eine Markierung als „nochmal ansehen“, nicht als „das ist falsch“.',
+      },
+      {
+        title: 'Die Spanne bleibt nach dem Speichern',
+        content: 'Jede Budgetposition behält die Spanne von niedrig bis hoch, die Sie geprüft haben, und wird zur Mitte dieser Spanne gespeichert, sodass die gespeicherte Summe zur Prüfung passt. Preise gelten pro Tag: Die Crew-Kosten sind Personen mal Tage mal Tagessatz, und die Prüfung zeigt die Tage für jede Rolle. Im Editor zeigt das Planer-Panel die Schätzung vom Zeitpunkt der Erstellung neben der aktuellen Summe. Optionale Positionen liegen innerhalb der Spanne, zählen aber erst zur Summe, wenn Sie sie einbeziehen. Duplikate, Revisionen und Vorlagen behalten die Spannen.',
       },
     ],
   },

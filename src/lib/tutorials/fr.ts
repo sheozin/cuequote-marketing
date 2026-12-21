@@ -434,6 +434,10 @@ export const TUTORIALS_FR: Tutorial[] = [
         title: 'Suivez votre utilisation',
         content: 'La page de facturation indique combien de devis vous avez créés ce mois-ci et combien de générations IA vous avez utilisées. Les deux compteurs repartent de zéro le 1er de chaque mois, et non à votre date de facturation. Avec le forfait Free, une nouvelle entreprise de l\'événementiel dispose de 3 brouillons au total, qui ne se renouvellent pas. Si vous atteignez votre limite, vous pouvez passer à un forfait supérieur.',
       },
+      {
+        title: 'Quand une proposition est comptée',
+        content: 'Avec le forfait Free, une proposition est comptée dans votre quota lorsqu’elle reçoit sa première ligne, et non à sa création. Ouvrir « Créer depuis le catalogue » et laisser la proposition vide n’utilise plus aucune de vos propositions incluses. Une fois comptée, une proposition ne rend pas sa place si vous supprimez ses lignes ou la proposition elle-même. Quand le quota est épuisé, un brouillon vide ne peut recevoir sa première ligne qu’après le choix d’un forfait.',
+      },
     ],
   },
   {
@@ -1384,6 +1388,10 @@ export const TUTORIALS_FR: Tutorial[] = [
         title: 'Vérifiez les prix signalés et les manques de périmètre',
         content: 'Le même panneau signale deux autres choses. Une vérification des prix compare chaque ligne à ce que cet élément coûte habituellement dans la région de votre événement, en jugeant séparément les tarifs matériel et les tarifs équipe, si bien qu\'un tarif journalier saisi comme horaire saute aux yeux. Une liste de périmètre montre tout ce que votre brief joint demandait et que le plan ne couvre pas encore, comme le traiteur, les autorisations, la photographie ou le transport des invités, et chaque entrée disparaît dès que vous ajoutez la ligne qui la comble.',
         tip: 'Les fourchettes de prix sont volontairement larges. Elles repèrent un zéro oublié, pas un désaccord de 15 %. Lisez un signalement comme « à revérifier », pas « c\'est faux ».',
+      },
+      {
+        title: 'La fourchette reste après l’enregistrement',
+        content: 'Chaque ligne du budget garde la fourchette basse à haute que vous avez examinée et est enregistrée au milieu de cette fourchette, pour que le total enregistré corresponde à l’examen. Les prix sont par jour : le coût de l’équipe est le nombre de personnes multiplié par le nombre de jours et par le tarif journalier, et l’examen affiche les jours de chaque rôle. Dans l’éditeur, le panneau planificateur affiche l’estimation faite à la génération du budget à côté du total actuel. Les lignes optionnelles sont dans la fourchette mais restent hors du total tant que vous ne les incluez pas. Les doublons, révisions et modèles gardent les fourchettes.',
       },
     ],
   },

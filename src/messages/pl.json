@@ -2329,7 +2329,8 @@
       "step3": "Pro (79 €/mies.): 40 generacji AI/miesiąc, oferty bez limitu, 5 użytkowników, niestandardowe szablony, priorytetowe wsparcie",
       "step4": "Business (179 €/mies.): 120 generacji AI/miesiąc, oferty bez limitu, 20 użytkowników, dostęp do API, dedykowane wsparcie",
       "tip": "Możesz zmienić plan w dowolnym momencie w Ustawienia → Rozliczenia. Zmiany wchodzą w życie na początku następnego cyklu rozliczeniowego.",
-      "content2": "Masz kod prezentowy lub startowy od CueQuote? Wpisz go podczas rejestracji, w polu Masz kod prezentowy lub startowy?, albo później w zakładce Płatności. Plan z kodu prezentowego zaczyna działać od razu po utworzeniu przestrzeni roboczej i trwa tyle miesięcy, ile obejmuje kod. Kod startowy daje 60 dni planu Starter firmom z kraju, dla którego został utworzony: kraj firmy (Ustawienia, Firma) i kraj, z którego się łączysz, muszą być tym krajem. W obu przypadkach konto wraca potem do planu Free, chyba że wykupisz subskrypcję, i żadnego kodu nie można dodać do przestrzeni, która już płaci kartą."
+      "content2": "Masz kod prezentowy lub startowy od CueQuote? Wpisz go podczas rejestracji, w polu Masz kod prezentowy lub startowy?, albo później w zakładce Płatności. Plan z kodu prezentowego zaczyna działać od razu po utworzeniu przestrzeni roboczej i trwa tyle miesięcy, ile obejmuje kod. Kod startowy daje 60 dni planu Starter firmom z kraju, dla którego został utworzony: kraj firmy (Ustawienia, Firma) i kraj, z którego się łączysz, muszą być tym krajem. W obu przypadkach konto wraca potem do planu Free, chyba że wykupisz subskrypcję, i żadnego kodu nie można dodać do przestrzeni, która już płaci kartą.",
+      "content3": "Oferta wlicza się do limitu planu Free, gdy dostaje pierwszą pozycję, a nie gdy zostaje otwarta. Pusty szkic, na przykład otwarty przez „Zbuduj z katalogu” i pozostawiony, nie zużywa limitu. Oferta, która została już policzona, liczy się nadal, nawet jeśli usuniesz jej pozycje lub całą ofertę."
     },
     "settings": {
       "title": "Ustawienia",
@@ -2637,7 +2638,8 @@
       "step3": "Sprawdź sekcję Sprzęt i usługi; każdy element pokazuje dlaczego jest potrzebny i zakres budżetu",
       "step4": "Przejrzyj Rekomendacje ekipy, aby zobaczyć potrzebne role techniczne, liczbę osób i typowe stawki dzienne",
       "step5": "Przeczytaj Harmonogram wydarzenia i sekcję Wskazówki dotyczące pracy z dostawcami",
-      "tip": "Używaj zakresu budżetu przy prośbach o wyceny; jeśli oferta wykracza poza zakres, poproś dostawcę o wyjaśnienie różnicy"
+      "tip": "Używaj zakresu budżetu przy prośbach o wyceny; jeśli oferta wykracza poza zakres, poproś dostawcę o wyjaśnienie różnicy",
+      "content3": "Każda pozycja budżetu zachowuje po zapisaniu swój zakres od najniższej do najwyższej kwoty i jest zapisywana w połowie tego zakresu, więc suma zgadza się z przeglądem. Ekipa jest wyceniana za dzień: liczba osób razy liczba dni razy stawka dzienna. W edytorze panel planera pokazuje szacunek z chwili wygenerowania budżetu obok aktualnej sumy, a duplikaty, rewizje i szablony zachowują zakresy."
     },
     "multiCurrencyPricing": {
       "title": "Wycena wielowalutowa",

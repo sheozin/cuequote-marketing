@@ -434,6 +434,10 @@ export const TUTORIALS_PL: Tutorial[] = [
         title: 'Monitoruj zużycie',
         content: 'Strona Płatności pokazuje, ile ofert utworzono w tym miesiącu i ile generacji AI wykorzystano. Oba liczniki zerują się 1. dnia każdego miesiąca, a nie w dniu rozliczeniowym. W planie Free nowa firma eventowa ma łącznie 3 szkice i ta pula się nie odnawia. Jeśli osiągniesz limit, możesz przejść na wyższy plan.',
       },
+      {
+        title: 'Kiedy oferta się liczy',
+        content: 'W planie Free oferta wlicza się do limitu, gdy dostaje pierwszą pozycję, a nie w chwili utworzenia. Otwarcie „Zbuduj z katalogu” i pozostawienie pustej oferty nie zużywa już żadnej z ofert w planie. Gdy oferta została już policzona, usunięcie jej pozycji lub całej oferty nie zwraca miejsca. Gdy limit jest wykorzystany, pusty szkic nie może dostać pierwszej pozycji, dopóki nie wybierzesz planu.',
+      },
     ],
   },
   {
@@ -1342,6 +1346,10 @@ export const TUTORIALS_PL: Tutorial[] = [
         title: 'Sprawdź oznaczone ceny i luki w zakresie',
         content: 'Ten sam panel zwraca uwagę na dwie rzeczy. Kontrola cen porównuje każdą pozycję z tym, ile zwykle kosztuje w regionie Twojego wydarzenia, oceniając osobno stawki sprzętu i ekipy, dzięki czemu stawka dzienna wpisana jako godzinowa od razu się wyróżnia. Lista zakresu pokazuje wszystko, o co prosił załączony brief, a czego plan jeszcze nie obejmuje, na przykład catering, pozwolenia, fotografię czy transport gości, i każdy wpis znika, gdy dodasz pozycję, która go wypełnia.',
         tip: 'Widełki cenowe są celowo szerokie. Wyłapują brakujące zero, a nie 15% różnicy zdań. Czytaj ostrzeżenie jako „sprawdź jeszcze raz”, nie „to jest błąd”.',
+      },
+      {
+        title: 'Zakres zostaje po zapisaniu',
+        content: 'Każda pozycja budżetu zachowuje przejrzany zakres od najniższej do najwyższej kwoty i jest zapisywana w połowie tego zakresu, więc zapisana suma zgadza się z przeglądem. Ceny są za dzień: koszt ekipy to liczba osób razy liczba dni razy stawka dzienna, a przegląd pokazuje liczbę dni dla każdej roli. W edytorze panel planera pokazuje szacunek z chwili wygenerowania budżetu obok aktualnej sumy. Pozycje opcjonalne mieszczą się w zakresie, ale nie wchodzą do sumy, dopóki ich nie włączysz. Duplikaty, rewizje i szablony zachowują zakresy.',
       },
     ],
   },

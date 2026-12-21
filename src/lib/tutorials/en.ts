@@ -435,6 +435,10 @@ export const TUTORIALS_EN: Tutorial[] = [
         title: 'Monitor your usage',
         content: 'The billing page shows how many proposals you have created this month and how many AI generations you have used. Both counters restart on the 1st of each month, not on your billing date. On the Free plan, a new event company has 3 drafts in total, and these do not reset. If you reach your limit, you can upgrade to a higher plan.',
       },
+      {
+        title: 'When a proposal counts',
+        content: 'On the Free plan a proposal counts toward your allowance when it gets its first line, not when it is created. Opening "Build from catalog" and leaving the proposal empty no longer uses one of your included proposals. Once a proposal has counted, removing its lines or deleting it does not give the slot back. When the allowance is used up, an empty draft cannot get its first line until you choose a plan.',
+      },
     ],
   },
   {
@@ -1385,6 +1389,10 @@ export const TUTORIALS_EN: Tutorial[] = [
         title: 'Check the flagged prices and the scope gaps',
         content: 'The same panel raises two other things. A price check compares each line with what that item usually costs in your event\'s region, judging equipment rates and crew rates separately, so a day rate typed as an hourly one stands out. A scope list shows anything your attached brief asked for that the plan does not yet cover, such as catering, permits, photography or guest transport, and each entry disappears as soon as you add the line that fills it.',
         tip: 'The price bands are deliberately wide. They catch a missing zero, not a 15% difference of opinion. Read a flag as "look again", not "this is wrong".',
+      },
+      {
+        title: 'Keep the range after you save',
+        content: 'Every planner line keeps the low to high range you reviewed, and it is saved at the middle of that range, so the saved total matches the review. Prices are per day: crew cost is people times days times the day rate, and the review shows the days for each role. In the editor, the planner panel shows the estimate from when the budget was generated next to the current total. Optional lines sit inside the range but stay out of the total until you include them. Duplicates, revisions and templates keep the ranges.',
       },
     ],
   },
