@@ -1666,7 +1666,7 @@ export const TUTORIALS_PL: Tutorial[] = [
       },
       {
         title: 'Dopasuj pozycje do katalogu',
-        content: 'Dla każdej pozycji CueQuote proponuje produkt z Twojego katalogu. Zmień go w razie potrzeby albo wybierz „Brak dopasowania, bez ceny”. Ceny zawsze pochodzą z Twojego katalogu, nigdy z projektu. Jeśli jednostki się różnią, na przykład m² w projekcie i sztuki w katalogu, zaznacz pole potwierdzenia. Druk liczony jest jednorazowo, a liczbę dni możesz ustawić dla każdej pozycji. Jeśli oferta ma już pasującą pozycję, wybierz Zaktualizuj moją pozycję, Zostaw ofertę bez zmian albo Dodaj jako nową pozycję, a zaznacz pozycje oferty, których nie ma już w projekcie, aby je usunąć.',
+        content: 'Dla każdej pozycji CueQuote proponuje produkt z Twojego katalogu. Zmień go w razie potrzeby albo wybierz „Brak dopasowania, bez ceny”. Ceny zawsze pochodzą z Twojego katalogu, nigdy z projektu. Jeśli jednostki się różnią, na przykład m² w projekcie i sztuki w katalogu, zaznacz pole potwierdzenia. Druk liczony jest jednorazowo, a liczbę dni możesz ustawić dla każdej pozycji. Jeśli oferta ma już pasującą pozycję, wybierz Zaktualizuj moją pozycję, Zostaw ofertę bez zmian albo Dodaj jako nową pozycję. Zaznacz też pozycje oferty, których nie ma już w projekcie, aby je usunąć.',
         tip: 'Odznacz Zachowaj przy wszystkim, co zapewnia obiekt, na przykład meblach.',
       },
       {
