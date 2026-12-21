@@ -1391,7 +1391,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Die Spanne bleibt nach dem Speichern',
-        content: 'Jede Budgetposition behält die Spanne von niedrig bis hoch, die Sie geprüft haben, und wird zur Mitte dieser Spanne gespeichert, sodass die gespeicherte Summe zur Prüfung passt. Preise gelten pro Tag: Die Crew-Kosten sind Personen mal Tage mal Tagessatz, und die Prüfung zeigt die Tage für jede Rolle. Im Editor zeigt das Planer-Panel die Schätzung vom Zeitpunkt der Erstellung neben der aktuellen Summe. Optionale Positionen liegen innerhalb der Spanne, zählen aber erst zur Summe, wenn Sie sie einbeziehen. Duplikate, Revisionen und Vorlagen behalten die Spannen.',
+        content: 'Jede Budgetposition behält die Spanne von niedrig bis hoch, die Sie geprüft haben, und wird mit dem Mittelwert dieser Spanne gespeichert, sodass die gespeicherte Summe zur Prüfung passt. Preise gelten pro Tag: Die Crew-Kosten sind Personen mal Tage mal Tagessatz, und die Prüfung zeigt die Tage für jede Rolle. Im Editor zeigt das Planer-Panel die Schätzung vom Zeitpunkt der Erstellung neben der aktuellen Summe. Optionale Positionen liegen innerhalb der Spanne, zählen aber erst zur Summe, wenn Sie sie einbeziehen. Duplikate, Überarbeitungen und Vorlagen behalten die Spannen.',
       },
     ],
   },

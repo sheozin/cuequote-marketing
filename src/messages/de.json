@@ -2662,7 +2662,7 @@
       "step4": "Prüfen Sie die Crew-Empfehlungen für benötigte technische Rollen, Personenzahl und typische Tagesratespanne",
       "step5": "Lesen Sie den Veranstaltungszeitplan und den Abschnitt Profitipps zur Arbeit mit Dienstleistern",
       "tip": "Verwenden Sie den Budgetkorridor bei Angebotsanfragen. Liegt ein Angebot außerhalb des Korridors, bitten Sie den Dienstleister um eine Erklärung",
-      "content3": "Jede Budgetposition behält nach dem Speichern ihre Spanne von niedrig bis hoch und wird zur Mitte dieser Spanne gespeichert, sodass die Summe zur Prüfung passt. Die Crew wird pro Tag berechnet: Personen mal Tage mal Tagessatz. Im Editor zeigt das Planer-Panel die Schätzung vom Zeitpunkt der Erstellung neben der aktuellen Summe, und Duplikate, Revisionen und Vorlagen behalten die Spannen."
+      "content3": "Jede Budgetposition behält nach dem Speichern ihre Spanne von niedrig bis hoch und wird mit dem Mittelwert dieser Spanne gespeichert, sodass die Summe zur Prüfung passt. Die Crew wird pro Tag berechnet: Personen mal Tage mal Tagessatz. Im Editor zeigt das Planer-Panel die Schätzung vom Zeitpunkt der Erstellung neben der aktuellen Summe, und Duplikate, Überarbeitungen und Vorlagen behalten die Spannen."
     },
     "multiCurrencyPricing": {
       "title": "Mehrwährungs-Preisgestaltung",

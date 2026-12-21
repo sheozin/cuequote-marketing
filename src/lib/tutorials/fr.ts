@@ -1391,7 +1391,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'La fourchette reste après l’enregistrement',
-        content: 'Chaque ligne du budget garde la fourchette basse à haute que vous avez examinée et est enregistrée au milieu de cette fourchette, pour que le total enregistré corresponde à l’examen. Les prix sont par jour : le coût de l’équipe est le nombre de personnes multiplié par le nombre de jours et par le tarif journalier, et l’examen affiche les jours de chaque rôle. Dans l’éditeur, le panneau planificateur affiche l’estimation faite à la génération du budget à côté du total actuel. Les lignes optionnelles sont dans la fourchette mais restent hors du total tant que vous ne les incluez pas. Les doublons, révisions et modèles gardent les fourchettes.',
+        content: 'Chaque ligne du budget garde la fourchette basse à haute que vous avez examinée et est enregistrée au milieu de cette fourchette, pour que le total enregistré corresponde à l’examen. Les prix sont par jour : le coût de l’équipe est le nombre de personnes multiplié par le nombre de jours et par le tarif journalier, et l’examen affiche les jours de chaque rôle. Dans l’éditeur, le panneau planificateur affiche l’estimation faite à la génération du budget à côté du total actuel. Les lignes optionnelles sont dans la fourchette mais restent hors du total tant que vous ne les incluez pas. Les copies, révisions et modèles gardent les fourchettes.',
       },
     ],
   },

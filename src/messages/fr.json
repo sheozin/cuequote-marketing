@@ -2664,7 +2664,7 @@
       "step4": "Examinez les Recommandations d'équipe pour connaître les rôles techniques requis, le nombre de personnes et la fourchette de tarif journalier",
       "step5": "Lisez le Calendrier événementiel et la section Conseils pro pour travailler efficacement avec les prestataires",
       "tip": "Utilisez la fourchette budgétaire lors des demandes de devis. Si un devis dépasse la fourchette, demandez au prestataire d'expliquer la différence",
-      "content3": "Chaque ligne du budget garde sa fourchette basse à haute après l’enregistrement et est enregistrée au milieu de cette fourchette, pour que le total corresponde à ce que vous avez examiné. L’équipe est chiffrée par jour : personnes multipliées par jours et par tarif journalier. Dans l’éditeur, le panneau planificateur affiche l’estimation faite à la génération du budget à côté du total actuel, et les doublons, révisions et modèles gardent les fourchettes."
+      "content3": "Chaque ligne du budget garde sa fourchette basse à haute après l’enregistrement et est enregistrée au milieu de cette fourchette, pour que le total corresponde à ce que vous avez examiné. L’équipe est chiffrée par jour : personnes multipliées par jours et par tarif journalier. Dans l’éditeur, le panneau planificateur affiche l’estimation faite à la génération du budget à côté du total actuel, et les copies, révisions et modèles gardent les fourchettes."
     },
     "multiCurrencyPricing": {
       "title": "Tarification multidevise",
