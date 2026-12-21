@@ -2749,8 +2749,8 @@
     },
     "eventLayoutDesigner": {
       "title": "Stage Designer",
-      "content1": "The Stage Designer lets you design the stage for an event in 3D inside CueQuote: stage, LED walls, sound, lighting, monitors and seating. Open a proposal and click the Layout tab. The design is saved with the proposal and opens again next time.",
-      "content2": "When the design is ready, Review in CueQuote turns it into quote lines. You match each line to your own catalogue, so prices always come from your catalogue, and the preview picture is added to the proposal PDF. Lines you typed yourself are never changed. The Stage Designer is available on Pro and Business plans.",
+      "content1": "The Stage Designer lets you design the stage for an event in 3D inside CueQuote: stage, LED walls, sound, lighting, monitors and seating. Open a proposal and click the Layout tab. The design is saved with the proposal and opens again next time. A proposal without a design opens with one started from its brief and lines, ready for you to adjust. Start from the proposal and Start blank let you begin again at any time.",
+      "content2": "When the design is ready, Review in CueQuote turns it into quote lines. You match each line to your own catalogue, so prices always come from your catalogue, and the preview picture is added to the proposal PDF. Lines already in your quote change only if you choose: for each design line you pick Update my line, Keep my quote as it is or Add as a new line, and you can delete quote lines the design no longer has. The Stage Designer is available on Pro and Business plans.",
       "step1": "Open a proposal in the editor and click the Layout tab",
       "step2": "In the Setup tab, set the venue, stage, LED wall, audio, lighting and seating, and add the event name and artwork in Branding",
       "step3": "In the Projects tab, set the rental days, click Review quote lines, then Review in CueQuote",

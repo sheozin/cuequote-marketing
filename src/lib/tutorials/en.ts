@@ -1696,7 +1696,7 @@ export const TUTORIALS_EN: Tutorial[] = [
     steps: [
       {
         title: 'Open the Layout tab',
-        content: 'Open a proposal or event budget in the editor and click Layout in the tab bar. The Stage Designer opens inside the page. If the proposal already has a saved design, it opens with that design.',
+        content: 'Open a proposal or event budget in the editor and click Layout in the tab bar. The Stage Designer opens inside the page. If the proposal already has a saved design, it opens with that design. If it has none yet, the designer starts from the proposal: the stage, screen, speakers, lights and seating come from its brief and lines. Start from the proposal and Start blank let you begin again at any time.',
       },
       {
         title: 'Design the stage',
@@ -1709,7 +1709,7 @@ export const TUTORIALS_EN: Tutorial[] = [
       },
       {
         title: 'Match each line to your catalogue',
-        content: 'For each line CueQuote suggests an item from your catalogue. Change it if needed, or choose "No match, leave unpriced". Prices always come from your catalogue, never from the design. If the units differ, for example m² in the design and each in your catalogue, tick that you checked it. Print is charged once, and you can set the days for any line.',
+        content: 'For each line CueQuote suggests an item from your catalogue. Change it if needed, or choose "No match, leave unpriced". Prices always come from your catalogue, never from the design. If the units differ, for example m² in the design and each in your catalogue, tick that you checked it. Print is charged once, and you can set the days for any line. Where your quote already has a matching line, choose Update my line, Keep my quote as it is or Add as a new line, and tick any quote line the design no longer has to delete it.',
         tip: 'Untick Keep for anything the venue provides, such as furniture.',
       },
       {

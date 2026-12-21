@@ -1695,7 +1695,7 @@ export const TUTORIALS_DE: Tutorial[] = [
     steps: [
       {
         title: 'Tab Layout öffnen',
-        content: 'Öffnen Sie ein Angebot oder Eventbudget im Editor und klicken Sie in der Tab-Leiste auf Layout. Der Bühnendesigner öffnet sich auf der Seite. Hat das Angebot schon ein gespeichertes Design, öffnet er sich mit diesem Design.',
+        content: 'Öffnen Sie ein Angebot oder Eventbudget im Editor und klicken Sie in der Tab-Leiste auf Layout. Der Bühnendesigner öffnet sich auf der Seite. Hat das Angebot schon ein gespeichertes Design, öffnet er sich mit diesem Design. Hat es noch keins, startet der Designer aus dem Angebot: Bühne, Leinwand, Lautsprecher, Licht und Bestuhlung kommen aus Briefing und Positionen. Mit Aus dem Angebot starten und Leer starten fangen Sie jederzeit neu an.',
       },
       {
         title: 'Bühne gestalten',
@@ -1708,7 +1708,7 @@ export const TUTORIALS_DE: Tutorial[] = [
       },
       {
         title: 'Positionen dem Katalog zuordnen',
-        content: 'Für jede Position schlägt CueQuote einen Artikel aus Ihrem Katalog vor. Ändern Sie ihn bei Bedarf oder wählen Sie „Keine Zuordnung, ohne Preis“. Preise kommen immer aus Ihrem Katalog, nie aus dem Design. Unterscheiden sich die Einheiten, zum Beispiel m² im Design und Stück im Katalog, bestätigen Sie, dass Sie das geprüft haben. Druck wird einmal berechnet, und für jede Position können Sie die Tage festlegen.',
+        content: 'Für jede Position schlägt CueQuote einen Artikel aus Ihrem Katalog vor. Ändern Sie ihn bei Bedarf oder wählen Sie „Keine Zuordnung, ohne Preis“. Preise kommen immer aus Ihrem Katalog, nie aus dem Design. Unterscheiden sich die Einheiten, zum Beispiel m² im Design und Stück im Katalog, bestätigen Sie, dass Sie das geprüft haben. Druck wird einmal berechnet, und für jede Position können Sie die Tage festlegen. Hat Ihr Angebot schon eine passende Position, wählen Sie Meine Position aktualisieren, Angebot so lassen oder Als neue Position hinzufügen, und haken Sie Angebotspositionen an, die das Design nicht mehr hat, um sie zu löschen.',
         tip: 'Entfernen Sie das Häkchen bei Behalten für alles, was der Veranstaltungsort stellt, zum Beispiel Möbel.',
       },
       {

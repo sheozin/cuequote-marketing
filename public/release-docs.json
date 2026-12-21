@@ -90,11 +90,13 @@
   "1.93.0": {
     "docs": {
       "billingPlans": "counts toward the Free allowance when it gets its first line item",
-      "plannerBudget": "keeps its low to high range after you save"
+      "plannerBudget": "keeps its low to high range after you save",
+      "eventLayoutDesigner": "started from its brief and lines"
     },
     "tutorials": [
       "When a proposal counts",
-      "Keep the range after you save"
+      "Keep the range after you save",
+      "the designer starts from the proposal"
     ]
   }
 }

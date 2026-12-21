@@ -1695,7 +1695,7 @@ export const TUTORIALS_FR: Tutorial[] = [
     steps: [
       {
         title: 'Ouvrir l\'onglet Plan de salle',
-        content: 'Ouvrez un devis ou un budget d\'événement dans l\'éditeur et cliquez sur Plan de salle dans la barre d\'onglets. Le concepteur de scène s\'ouvre dans la page. Si le devis a déjà un design enregistré, il s\'ouvre avec ce design.',
+        content: 'Ouvrez un devis ou un budget d\'événement dans l\'éditeur et cliquez sur Plan de salle dans la barre d\'onglets. Le concepteur de scène s\'ouvre dans la page. Si le devis a déjà un design enregistré, il s\'ouvre avec ce design. S\'il n\'en a pas encore, le concepteur part de la proposition : la scène, l\'écran, les enceintes, l\'éclairage et les places assises viennent de son brief et de ses lignes. Partir de la proposition et Partir de zéro vous permettent de recommencer à tout moment.',
       },
       {
         title: 'Concevoir la scène',
@@ -1708,7 +1708,7 @@ export const TUTORIALS_FR: Tutorial[] = [
       },
       {
         title: 'Associer chaque ligne au catalogue',
-        content: 'Pour chaque ligne, CueQuote propose un article de votre catalogue. Changez-le si besoin, ou choisissez « Aucune correspondance, sans prix ». Les prix viennent toujours de votre catalogue, jamais du design. Si les unités diffèrent, par exemple m² dans le design et pièce dans le catalogue, cochez la case pour confirmer que vous l\'avez vérifié. L\'impression est facturée une fois, et vous pouvez régler les jours de chaque ligne.',
+        content: 'Pour chaque ligne, CueQuote propose un article de votre catalogue. Changez-le si besoin, ou choisissez « Aucune correspondance, sans prix ». Les prix viennent toujours de votre catalogue, jamais du design. Si les unités diffèrent, par exemple m² dans le design et pièce dans le catalogue, cochez la case pour confirmer que vous l\'avez vérifié. L\'impression est facturée une fois, et vous pouvez régler les jours de chaque ligne. Si votre devis a déjà une ligne correspondante, choisissez Mettre à jour ma ligne, Garder mon devis tel quel ou Ajouter comme nouvelle ligne, et cochez les lignes du devis que le design n\'a plus pour les supprimer.',
         tip: 'Décochez Garder pour tout ce que le lieu fournit, comme le mobilier.',
       },
       {
