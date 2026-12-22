@@ -64,7 +64,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/ai-proposal-generation.mp4',
+    videoUrl: '/videos/ai-proposal-generation-ar.mp4',
     whatYouLearn: [
       'كيفية كتابة أوصاف فعاليات فعّالة للذكاء الاصطناعي',
       'كيف يختار الذكاء الاصطناعي المعدات بناءً على الكتالوج',
@@ -128,7 +128,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'الهوية البصرية',
     mode: 'both',
-    videoUrl: '/videos/pdf-templates.mp4',
+    videoUrl: '/videos/pdf-templates-ar.mp4',
     whatYouLearn: [
       'أنماط قوالب PDF الثمانية ومتى تستخدم كلاً منها',
       'أين يظهر لون علامتك التجارية في ملف PDF',
@@ -176,7 +176,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الإعداد',
     mode: 'av',
-    videoUrl: '/videos/equipment-catalog.mp4',
+    videoUrl: '/videos/equipment-catalog-ar.mp4',
     whatYouLearn: [
       'كيفية إضافة وتنظيم بنود المعدات',
       'فهم فئات المعدات',
@@ -230,7 +230,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'الأساسيات',
     mode: 'both',
-    videoUrl: '/videos/client-management.mp4',
+    videoUrl: '/videos/client-management-ar.mp4',
     whatYouLearn: [
       'إضافة وتعديل ملفات العملاء',
       'كيف تُؤثِّر أنواع العملاء على الشروط المُولَّدة بالذكاء الاصطناعي',
@@ -272,7 +272,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/terms-details-editor.mp4',
+    videoUrl: '/videos/terms-details-editor-ar.mp4',
     whatYouLearn: [
       'تعديل ما يشمله العرض وما يستثنيه لكل عرض',
       'تحديد شروط دفع مخصصة',
@@ -328,7 +328,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/sharing-and-tracking.mp4',
+    videoUrl: '/videos/sharing-and-tracking-ar.mp4',
     whatYouLearn: [
       'إرسال العروض عبر البريد الإلكتروني',
       'المشاركة عبر رابط',
@@ -397,7 +397,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الحساب',
     mode: 'both',
-    videoUrl: '/videos/billing-and-subscriptions.mp4',
+    videoUrl: '/videos/billing-and-subscriptions-ar.mp4',
     whatYouLearn: [
       'مقارنة خطط الاشتراك الأربع',
       'كيفية الترقية إلى خطة مدفوعة',
@@ -448,7 +448,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/client-portal.mp4',
+    videoUrl: '/videos/client-portal-ar.mp4',
     whatYouLearn: [
       'كيف يُسجِّل العملاء في البوابة',
       'ما يراه العملاء في لوحة تحكم البوابة',
@@ -478,7 +478,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الفواتير',
     mode: 'both',
-    videoUrl: '/videos/invoice-payments.mp4',
+    videoUrl: '/videos/invoice-payments-ar.mp4',
     whatYouLearn: [
       'تسجيل الدفعات الكاملة والجزئية على الفواتير',
       'عرض سجل الدفعات والتراجع عن حالة "مدفوعة"',
@@ -532,7 +532,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الفواتير',
     mode: 'both',
-    videoUrl: '/videos/invoicing.mp4',
+    videoUrl: '/videos/invoicing-ar.mp4',
     whatYouLearn: [
       'كيفية إنشاء فواتير من العروض',
       'إعداد طرق الدفع (بنك، PayPal)',
@@ -597,7 +597,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الحساب',
     mode: 'both',
-    videoUrl: '/videos/team-management.mp4',
+    videoUrl: '/videos/team-management-ar.mp4',
     whatYouLearn: [
       'كيفية دعوة أعضاء الفريق إلى مساحة العمل',
       'الأدوار الخمسة وصلاحيات كل منها',
@@ -641,7 +641,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/scope-templates.mp4',
+    videoUrl: '/videos/scope-templates-ar.mp4',
     whatYouLearn: [
       'إنشاء القوالب من الصفر',
       'حفظ العروض الحالية كقوالب',
@@ -681,7 +681,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/smart-suggestions.mp4',
+    videoUrl: '/videos/smart-suggestions-ar.mp4',
     whatYouLearn: [
       'تفعيل الاقتراحات الذكية على العروض',
       'إضافة عناصر متكررة ربما فاتتك',
@@ -717,7 +717,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الإعداد',
     mode: 'av',
-    videoUrl: '/videos/inventory-management.mp4',
+    videoUrl: '/videos/inventory-management-ar.mp4',
     whatYouLearn: [
       'اختيار الوحدات المتتبَّعة أو الدفعة الواحدة لكل عنصر في الكتالوج',
       'إعداد المخزون بإدخال الأعداد أو لصق الأرقام التسلسلية أو استيراد CSV',
@@ -806,7 +806,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الإعداد',
     mode: 'both',
-    videoUrl: '/videos/supplier-work-orders.mp4',
+    videoUrl: '/videos/supplier-work-orders-ar.mp4',
     whatYouLearn: [
       'إصدار أمر عمل من داخل العمل، في وضع نشاطك أو وضع المنظّم',
       'ما يراه المورّد، وبيانات العميل التي لا تخرج أبداً',
@@ -848,7 +848,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الإعداد',
     mode: 'av',
-    videoUrl: '/videos/crew-scheduling.mp4',
+    videoUrl: '/videos/crew-scheduling-ar.mp4',
     whatYouLearn: [
       'بناء قائمة الطاقم بالأدوار والمهارات والأجور اليومية',
       'تعيين أعضاء الطاقم للعروض الفائزة',
@@ -910,7 +910,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الإعداد',
     mode: 'av',
-    videoUrl: '/videos/crew-badges.mp4',
+    videoUrl: '/videos/crew-badges-ar.mp4',
     whatYouLearn: [
       'إعداد مناطق الدخول وفئات البطاقات',
       'معاينة البطاقة قبل الطباعة',
@@ -957,7 +957,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الإعداد',
     mode: 'av',
-    videoUrl: '/videos/badge-print-file.mp4',
+    videoUrl: '/videos/badge-print-file-ar.mp4',
     whatYouLearn: [
       'اختيار تصميم يظهر بشعارك وألوانك',
       'ظهر البطاقة: العنوان وميثاق الطاقم والشعار النصي ورمز QR',
@@ -999,7 +999,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/proposal-comparison.mp4',
+    videoUrl: '/videos/proposal-comparison-ar.mp4',
     whatYouLearn: [
       'إضافة العروض للمقارنة عبر روابط المشاركة أو الرموز',
       'مراجعة بطاقات الموردين مع درجات القيمة',
@@ -1040,7 +1040,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/proposal-comments.mp4',
+    videoUrl: '/videos/proposal-comments-ar.mp4',
     whatYouLearn: [
       'كيف يترك العملاء تعليقات في صفحة المشاركة',
       'الإشارة إلى بنود محددة في التعليق',
@@ -1068,7 +1068,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'advanced',
     category: 'الإعداد',
     mode: 'av',
-    videoUrl: '/videos/costing-margins.mp4',
+    videoUrl: '/videos/costing-margins-ar.mp4',
     whatYouLearn: [
       'تحديد من يرى بيانات التكلفة (المالك والمسؤول، ويمكن إضافة المبيعات)',
       'ضبط هدف الهامش الافتراضي واستثناءات كل فئة',
@@ -1109,7 +1109,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'منظم الفعاليات',
     mode: 'planner',
-    videoUrl: '/videos/vendor-management.mp4',
+    videoUrl: '/videos/vendor-management-ar.mp4',
     icon: '🏪',
     whatYouLearn: [
       'إضافة شركات وجهات اتصال إلى قائمة الموردين لديك',
@@ -1160,7 +1160,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'منظم الفعاليات',
     mode: 'planner',
-    videoUrl: '/videos/quote-comparison.mp4',
+    videoUrl: '/videos/quote-comparison-ar.mp4',
     icon: '📊',
     whatYouLearn: [
       'طلب تسعير قسم من عدة موردين من تبويب المورّدون',
@@ -1213,7 +1213,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'منظم الفعاليات',
     mode: 'planner',
-    videoUrl: '/videos/market-rate-budgets.mp4',
+    videoUrl: '/videos/market-rate-budgets-ar.mp4',
     icon: '💰',
     whatYouLearn: [
       'كيف ينشئ الذكاء الاصطناعي نطاقات ميزانية منخفضة ومرتفعة للفعاليات',
@@ -1261,7 +1261,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'الأساسيات',
     mode: 'both',
-    videoUrl: '/videos/feedback-support.mp4',
+    videoUrl: '/videos/feedback-support-ar.mp4',
     whatYouLearn: [
       'كيفية إرسال الملاحظات وتقارير الأخطاء وطلبات الميزات',
       'تتبع حالة طلباتك',
@@ -1300,7 +1300,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'الإعداد',
     mode: 'av',
-    videoUrl: '/videos/catalog-suggestions.mp4',
+    videoUrl: '/videos/catalog-suggestions-ar.mp4',
     whatYouLearn: [
       'كيف يُعلِّم الذكاء الاصطناعي العناصر غير الموجودة في كتالوجك',
       'إضافة العناصر المقترحة إلى الكتالوج بنقرة واحدة',
@@ -1335,7 +1335,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'منظم الفعاليات',
     mode: 'planner',
-    videoUrl: '/videos/planner-budget-review.mp4',
+    videoUrl: '/videos/planner-budget-review-ar.mp4',
     whatYouLearn: [
       'قراءة الخطة قسماً قسماً وإعادة تسمية الأقسام بنفسك',
       'قراءة نظرة عامة على الميزانية بنطاق منخفض-مرتفع',
@@ -1403,7 +1403,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'منظم الفعاليات',
     mode: 'planner',
-    videoUrl: '/videos/planner-budget-tracking.mp4',
+    videoUrl: '/videos/planner-budget-tracking-ar.mp4',
     whatYouLearn: [
       'تعديل الجدول الزمني ليوم الفعالية واختيار ظهوره في ملف PDF وصفحة المشاركة أو لا',
       'قراءة المخطط والملتزم به والمدفوع والمتبقي في تبويب الخطة',
@@ -1474,7 +1474,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'منظم الفعاليات',
     mode: 'planner',
-    videoUrl: '/videos/planner-tasks.mp4',
+    videoUrl: '/videos/planner-tasks-ar.mp4',
     whatYouLearn: [
       'إضافة مهمة بتاريخ استحقاق ومسؤول وملاحظة',
       'تحويل نصيحة من الذكاء الاصطناعي إلى مهمة',
@@ -1515,7 +1515,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الإعداد',
     mode: 'both',
-    videoUrl: '/videos/multi-currency-pricing.mp4',
+    videoUrl: '/videos/multi-currency-pricing-ar.mp4',
     icon: '💱',
     whatYouLearn: [
       'كيفية إضافة أسعار USD وGBP وعملات أخرى إلى عناصر الكتالوج',
@@ -1557,7 +1557,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/proposal-approval-workflow.mp4',
+    videoUrl: '/videos/proposal-approval-workflow-ar.mp4',
     icon: '✅',
     whatYouLearn: [
       'تفعيل سير الاعتماد في الإعدادات',
@@ -1603,7 +1603,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'العروض',
     mode: 'av',
-    videoUrl: '/videos/price-sync.mp4',
+    videoUrl: '/videos/price-sync-ar.mp4',
     icon: '🔄',
     whatYouLearn: [
       'كيفية اكتشاف تناقضات الأسعار بين الكتالوج وبنود العرض',
@@ -1640,7 +1640,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'منظم الفعاليات',
     mode: 'planner',
-    videoUrl: '/videos/production-budget-planning.mp4',
+    videoUrl: '/videos/production-budget-planning-ar.mp4',
     whatYouLearn: [
       'التبديل إلى وضع المنظّم لميزانية إنتاج الفعالية',
       'وصف فعاليتك للحصول على تقديرات ميزانية دقيقة بواسطة الذكاء الاصطناعي',
@@ -1725,7 +1725,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'الحساب',
     mode: 'both',
-    videoUrl: '/videos/two-factor-authentication.mp4',
+    videoUrl: '/videos/two-factor-authentication-ar.mp4',
     whatYouLearn: [
       'تفعيل المصادقة الثنائية من صفحة الحساب',
       'مسح رمز QR باستخدام تطبيق المصادقة',
@@ -1764,7 +1764,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/ocr-file-attachments.mp4',
+    videoUrl: '/videos/ocr-file-attachments-ar.mp4',
     whatYouLearn: [
       'إرفاق الملفات بعرض جديد',
       'كيف يعمل OCR تلقائياً على المستندات الممسوحة والصور',
@@ -1800,7 +1800,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'العروض',
     mode: 'both',
-    videoUrl: '/videos/real-time-comment-notifications.mp4',
+    videoUrl: '/videos/real-time-comment-notifications-ar.mp4',
     whatYouLearn: [
       'كيف تعمل الإشعارات الفورية عندما يعلق العملاء',
       'ما تراه على بطاقة الإشعار',
@@ -1836,7 +1836,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'beginner',
     category: 'الإعداد',
     mode: 'av',
-    videoUrl: '/videos/website-quote-form.mp4',
+    videoUrl: '/videos/website-quote-form-ar.mp4',
     whatYouLearn: [
       'إنشاء مفتاح widget لنطاقاتك',
       'لصق النموذج في موقعك',
@@ -1879,7 +1879,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'advanced',
     category: 'الإعداد',
     mode: 'av',
-    videoUrl: '/videos/webhooks.mp4',
+    videoUrl: '/videos/webhooks-ar.mp4',
     whatYouLearn: [
       'إضافة نقطة نهاية واختيار الأحداث',
       'الحفاظ على أمان مفتاح التوقيع',
@@ -1922,7 +1922,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الإعداد',
     mode: 'both',
-    videoUrl: '/videos/getting-supplier-quotes.mp4',
+    videoUrl: '/videos/getting-supplier-quotes-ar.mp4',
     whatYouLearn: [
       'سؤال عدة موردين عن السعر بخطوة واحدة',
       'ما يراه المورد عند فتح الرابط',
@@ -1969,7 +1969,7 @@ export const TUTORIALS_AR: Tutorial[] = [
     difficulty: 'intermediate',
     category: 'الإعداد',
     mode: 'both',
-    videoUrl: '/videos/supplier-compliance.mp4',
+    videoUrl: '/videos/supplier-compliance-ar.mp4',
     whatYouLearn: [
       'معرفة ما لدى المورد وما ينقص لهذا العمل',
       'طلب رفع الشهادات دون إنشاء حساب',
