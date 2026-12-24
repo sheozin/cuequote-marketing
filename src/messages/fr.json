@@ -2270,6 +2270,42 @@
         "## Try it on your next quote",
         "If this approach fits the way you quote, start on CueQuote's Free plan at cuequote.com and run your next enquiry through it from your own price list."
       ]
+    },
+    "commercial-av-project-estimate-cost-your-crew-properly": {
+      "title": "Commercial AV Project Estimate: Cost Your Crew Properly",
+      "excerpt": "A commercial AV project estimate lists equipment by department, crew with hours and days, and the cost behind it, shown with an invented conference example.",
+      "readTime": "6 min read",
+      "content": [
+        "A commercial AV project estimate tells a client what the technical side of an event contains and what it takes to deliver. This guide builds one for an invented two-day conference, department by department, with crew and working hours. It then shows how CueQuote fills in the cost behind crew lines so you can check margin before you send. The example is invented and carries no prices.",
+        "## What a commercial AV project estimate has to contain",
+        "The client reads one view: what is in the room, for how many days, and who runs it. You also need a view the client never sees: what each line costs you. An estimate that works only in the first view is a guess about margin. A good one holds these parts.",
+        "- Scope: the room, audience size, event days and setup day.",
+        "- Equipment lines by department, each with quantity, days and a note where the choice is not obvious.",
+        "- Crew lines that state the length of the working day and an overtime rule.",
+        "- What is not included, and a date until which the estimate stands.",
+        "## An invented brief to estimate",
+        "The brief is one hotel ballroom with 300 delegates seated theatre style. There are two keynote speakers, panels with a moderator and four panellists, and presentations from laptops. The crew has one setup day and two show days, and strike follows the last session. The venue supplies mains power to one distribution point.",
+        "## Equipment lines by department",
+        "The Days column shows show days. The setup day follows your own setup rule, covered below.",
+        "| Audio | Quantity | Days | Note |\n| --- | --- | --- | --- |\n| Line array speakers on stands, left and right | 2 | 2 | Ground supported, covers 300 seated |\n| Subwoofers | 2 | 2 | Ground stacked either side of the stage |\n| Digital mixing console | 1 | 2 | At front of house |\n| Wireless handheld microphones | 5 | 2 | Moderator and four panellists |\n| Wireless lavalier microphones | 3 | 2 | Keynote speakers, one spare |\n| Lectern gooseneck microphone | 1 | 2 | |\n| Stage monitors | 2 | 2 | Foldback for speakers |\n| Wireless intercom system | 1 set | 2 | Base station and 10 beltpacks, one per operator plus two spares |",
+        "| Video | Quantity | Days | Note |\n| --- | --- | --- | --- |\n| LED wall with processor | 1 set | 2 | Main screen behind the stage |\n| Presentation switcher | 1 | 2 | Takes laptops and playback |\n| Playback laptops | 2 | 2 | Main and backup |\n| Cameras for image magnification | 2 | 2 | Close-ups of speakers on the wall |\n| Vision mixer | 1 | 2 | Cuts the two cameras |\n| Confidence monitor | 1 | 2 | Presenter view at the lectern |\n| Slide clickers | 2 | 2 | |\n| Session recording | 1 set | 2 | Optional, records the mixed programme feed for the client |",
+        "| Lighting | Quantity | Days | Note |\n| --- | --- | --- | --- |\n| LED profile spots, front light | 6 | 2 | Key light on speakers and panel |\n| LED wash fixtures | 8 | 2 | Stage and backdrop colour |\n| Lighting console | 1 | 2 | |",
+        "| Staging and power | Quantity | Days | Note |\n| --- | --- | --- | --- |\n| Stage deck with steps and skirting | 1 set | 2 | Low deck for lectern and panel |\n| Lectern | 1 | 2 | |\n| Panel seating | 5 | 2 | Moderator and four panellists |\n| Lighting truss and stands | 1 set | 2 | Ground supported, no venue rigging |\n| Power distribution and cabling | 1 set | 2 | From the venue supply point |",
+        "Four choices matter more than model numbers. Five handheld microphones cover the whole panel, so changeovers are quick, and the lavaliers stay with the keynotes. A separate vision mixer cuts the cameras, so the video engineer can run the switcher and both playback laptops. The deck with steps and skirting lifts speakers so the back rows can see them. Intercom beltpacks give the project manager a line to every operator, so cues and changeovers are called rather than guessed.",
+        "## Crew lines with the working day stated",
+        "| Crew | Quantity | Days | Note |\n| --- | --- | --- | --- |\n| Project manager | 1 | 3 | 10-hour day, overtime after that |\n| Sound engineer | 1 | 3 | 10-hour day, overtime after that |\n| Video engineer | 1 | 3 | 10-hour day, overtime after that |\n| Vision mixer operator | 1 | 2 | Show days only, cuts the cameras |\n| Lighting operator | 1 | 3 | 10-hour day, overtime after that |\n| Camera operator | 2 | 2 | Show days only |\n| Stage technician | 1 | 3 | 10-hour day, overtime after that |\n| Stagehands | 4 | 2 | Load-in day and the strike shift |",
+        "Stagehands handle load-in and the strike shift, so the engineers are not stretched across a full day of rigging and then derigging. If strike overruns the working day, the stated overtime rule applies. Writing this into the crew lines or terms prevents an argument later.",
+        "## Where the crew cost comes from",
+        "A freelancer's crew record can hold an internal day rate and currency, shown only to people allowed to see costs. The Crew page keeps these rates next to roles, skills and certificates. When a labour line priced per day or per person has no cost, and its name matches the role of an active crew member with a day rate in the proposal's currency, that rate is filled in as the line's cost. The client price is not changed, and a cost you typed is never replaced. With Show Costs & Margins on, the margin on labour reflects the real day rate.",
+        "[IMAGE:/blog/commercial-av-project-estimate-cost-your-crew-properly-app-crew.jpg|The Crew page listing staff and freelancers with their roles and day rates, which supply the cost for matching crew lines.]",
+        "Name your lines after roles. A line called Sound engineer can find a crew member whose role is sound engineer, while a line called Audio team may not. The rate must also be in the proposal's currency. A line with no match gets no filled-in cost, so check those lines before you trust the margin.",
+        "## Days and lines in the editor",
+        "In the editor you can change a line's name, description, category, quantity, days, line discount and unit price, or type a line total and let the unit price be worked out. A line's total is quantity times unit price times days, so a longer hire keeps its daily rate. Mark a line optional, such as the session recording in the video table, and the client sees it as an add-on with its own total outside the main total. Settings hold your default setup and strike days and whether equipment on setup days is charged in full, at half rate or included.",
+        "[IMAGE:/blog/commercial-av-project-estimate-cost-your-crew-properly-app-proposal-editor.jpg|The proposal editor for a two-day conference with equipment grouped by department, showing quantity, days and price on each line.]",
+        "## Check the margin, then send",
+        "A catalog item can carry an optional cost price, and the catalog shows the margin to people allowed to see costs. Cost prices and margins are hidden from the team by default, while owners and admins always see them. Settings hold a default margin target, with optional targets per category on Pro and above. When a proposal falls below the default target, people who can see costs also see which categories are below theirs, which tells you where to look first.",
+        "Before sending, fill in the Terms tab. For this example the exclusions are venue power at the distribution point, rigging points, content creation, travel, and overtime beyond the stated working day. Set a valid-until date, preview how the client will see it, then send it by email with a link to view and accept online. Built this way, the estimate gives the client a clear scope and gives you a cost to check before the number goes out."
+      ]
     }
   },
   "tutorials": {
